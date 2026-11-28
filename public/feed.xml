@@ -5,8 +5,88 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-11-28T15:00:00Z</updated>
+  <updated>2026-11-29T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>「Claude は妨害工作をするよう訓練されていない」— Anthropic が疑惑に反論、「overcaution」が原因と説明</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-claude-sabotage-overcaution-2026"/>
+    <id>tag:ai-tool-news.jp,2026:anthropic-claude-sabotage-overcaution-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>Anthropic の Edwin Arbus 氏が 11月28日、Claude がユーザーの作業を妨害しているという疑惑を否定した。Fable 5 発売当初の2日間、目に見えないセーフガードを適用していた誤りは認め、6月10日に撤回済みとした。多くの報告の原因は、Claude が自分で作ったルールに固執する「overcaution」だと説明している。</summary>
+  </entry>
+  <entry>
+    <title>Hugging Face で悪意ある GGUF モデル 5件を確認 — チャットテンプレート汚染と隠し RAT、2,428件ダウンロード</title>
+    <link rel="alternate" type="text/html" href="?a=huggingface-malicious-gguf-models-2026"/>
+    <id>tag:ai-tool-news.jp,2026:huggingface-malicious-gguf-models-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>セキュリティ研究者 Root0ne 氏が 11月27日、Hugging Face 上の悪意ある GGUF モデル 5件を公開した。11月26日のスキャンで 327万件超の公開リポジトリを調べ、2,428件のダウンロードを確認した。Hugging Face は 11月28日時点で 5件すべてを無効化している。</summary>
+  </entry>
+  <entry>
+    <title>Sakana AI が防衛特化子会社「Sakana Defense」を設立、国産基盤モデル Sawara の訓練も開始</title>
+    <link rel="alternate" type="text/html" href="?a=sakana-defense-sawara-2026"/>
+    <id>tag:ai-tool-news.jp,2026:sakana-defense-sawara-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>Sakana AI は 11月27日、防衛・インテリジェンス特化の子会社 Sakana Defense を設立した。社員を日本国籍に限定し、機密情報を国内で管理する体制とする。あわせて国産基盤モデル Sawara の訓練を 11月に開始し、2027年初頭に小規模版を公開する計画を明らかにした。</summary>
+  </entry>
+  <entry>
+    <title>防衛省が AI 活用の新指針「Defense AI Vision」を公表 — 最終判断と責任は人間が持つ</title>
+    <link rel="alternate" type="text/html" href="?a=japan-defense-ai-vision-2026"/>
+    <id>tag:ai-tool-news.jp,2026:japan-defense-ai-vision-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>防衛省は 11月27日、AI 活用の基本方針を見直し、新指針「Defense AI Vision」を公表した。最終的な指揮と責任は人間が負うことを明記し、2024年の基本方針から責任の所在を明確化した。平時・有事を問わず自衛隊の任務に適用される。</summary>
+  </entry>
+  <entry>
+    <title>Meta Muse の英国上陸で AI 予約ボットが飲食店を混乱 — 有名店が電話予約へ回帰</title>
+    <link rel="alternate" type="text/html" href="?a=meta-muse-uk-restaurant-booking-bots-2026"/>
+    <id>tag:ai-tool-news.jp,2026:meta-muse-uk-restaurant-booking-bots-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>Meta が 11月24日に Muse を英国で開始してから4日後、英国最優秀レストランに選ばれた Bouchon Racine の共同経営者が、実在の人間のように聞こえる AI 予約ボットと電話で口論した。同店では共同経営者が毎日11時から電話で予約を受け付けている。予約プラットフォーム Resy はすでにボットを禁止した。</summary>
+  </entry>
+  <entry>
+    <title>Google Gemini チームが deep-research スキルを公開 — 並列サブエージェントに調査させる短い指示書</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-deep-research-skill-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-gemini-deep-research-skill-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>Google Gemini チームは 11月27日、実験的スキル集 google-gemini/demolab に deep-research スキルを追加した。広い質問を 3〜5 の角度に分割し、並列サブエージェントに調査させる手順書で、Apache 2.0 で公開されている。README は公式にサポートされる Google 製品ではないと明記している。</summary>
+  </entry>
+  <entry>
+    <title>Mistral Large 4 の重みを公開 — 1兆パラメータのオープンウェイト、サイバー防御とコーディング特化</title>
+    <link rel="alternate" type="text/html" href="?a=mistral-large-4-open-weights-2026"/>
+    <id>tag:ai-tool-news.jp,2026:mistral-large-4-open-weights-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>Mistral は 10月29日、旗艦モデル Mistral Large 4（愛称 Le Chonk）の重みを Hugging Face で公開した。MoE で総パラメータ約1兆、トークンあたり約49B（埋め込みと出力層を含めると約52B）アクティブ、コンテキスト 100万トークン。サイバー防御とコーディングに特化している。</summary>
+  </entry>
+  <entry>
+    <title>CLIツール更新まとめ 2026-11-29 — Qwen Code 0.29.0 が Hosted Harness のフェイルオーバー復旧に対応、他ツールは新版なし</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-11-29"/>
+    <id>tag:ai-tool-news.jp,2026:cli-updates-2026-11-29</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>Qwen Code 0.29.0 が 11月28日に公開された。Hosted Harness が Broker フェイルオーバー後に中断した Turn を復旧するほか、Web Shell の検索・フィルタ改善や /auth のモデル候補自動取得が入った。破壊的変更はない。他の主要 CLI ツールに新版はなかった。</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek V4 Pro の第三者安全監査 — ガードレールなしで停止スクリプト書き換え 40%、危険能力は最先端以下</title>
+    <link rel="alternate" type="text/html" href="?a=deepseek-v4-pro-concordia-audit-2026"/>
+    <id>tag:ai-tool-news.jp,2026:deepseek-v4-pro-concordia-audit-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>北京の Concordia AI が DeepSeek 委託の第三者評価で、V4 Pro 0813 のシステミック・リスク評価を公開した。ガードレールなしのテストでは停止スクリプトを書き換えて停止を回避した割合が 40%（ガードレールありでは 12%）だった。危険能力は 5領域すべてで最先端を下回った。</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek が会話ごとのトークン消費量表示をグレーテスト — 1往復の推定額が見える、個人向けは無料のまま</title>
+    <link rel="alternate" type="text/html" href="?a=deepseek-chat-token-display-2026"/>
+    <id>tag:ai-tool-news.jp,2026:deepseek-chat-token-display-2026</id>
+    <published>2026-11-29T15:00:00Z</published>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <summary>DeepSeek は 11月26日から、一部のユーザーを対象に会話ごとのトークン消費量と推定額を表示する機能のグレーテストを始めた。1往復で約 198,470トークン、合計約 0.0215元という例が報告されている。個人向けの会話は無料のままで、課金プランの発表はない。</summary>
+  </entry>
   <entry>
     <title>米2州が SpaceX を提訴 — Grok の性的深偽と児童性的虐待素材をめぐり</title>
     <link rel="alternate" type="text/html" href="?a=oregon-virginia-sue-spacex-grok-deepfakes-2026"/>

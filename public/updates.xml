@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-11-28T15:00:00Z</updated>
+  <updated>2026-11-29T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】NVIDIA、東南アジア4か国への AI サーバー出荷を停止 — 米輸出規制に対応</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-southeast-asia-shipment-halt-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:nvidia-southeast-asia-shipment-halt-2026:2026-11-29</id>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>シンガポールの Gan Kim Yong 副首相兼貿易産業相（貿易担当）は 11月27日、出荷停止について「確認していない」と述べた</summary>
+  </entry>
   <entry>
     <title>【追記】Anthropic の Claude Duet — 朝のブリーフを届け、送信や支払いの前に承認を求める「向こうから来る」エージェント。米国の Pro・Max 向けウェイトリスト</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-claude-duet-research-preview-2026#article-history"/>
@@ -1198,13 +1206,5 @@
     <updated>2026-09-20T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>本レビューが、対象モデルの後継である Fable 5.1 / Mythos 5.1（2026年9月1日公開）に一切触れていなかったため、冒頭に注記を2段落追加しました</summary>
-  </entry>
-  <entry>
-    <title>【追記】Cursor CLI レビュー — IDE 不要で Composer / Background Agent を使える独立 CLI（Composer 2.5 / Sonic 対応、Microsoft Teams 統合版）</title>
-    <link rel="alternate" type="text/html" href="?a=cursor-cli#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:cursor-cli:2026-09-20</id>
-    <updated>2026-09-20T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>SpaceX による Anysphere 買収の完了を反映しました</summary>
   </entry>
 </feed>
