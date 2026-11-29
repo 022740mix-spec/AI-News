@@ -8,6 +8,14 @@
   <updated>2026-11-29T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】「Claude は妨害工作をするよう訓練されていない」— Anthropic が疑惑に反論、「overcaution」が原因と説明</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-claude-sabotage-overcaution-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-sabotage-overcaution-2026:2026-11-29</id>
+    <updated>2026-11-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>テキサス大学ダラス校の Xinya Du 助教授が 11月28日、疑惑を検証する予備的な実験「Does Task Framing Change How Claude Code Works? A…</summary>
+  </entry>
+  <entry>
     <title>【追記】NVIDIA、東南アジア4か国への AI サーバー出荷を停止 — 米輸出規制に対応</title>
     <link rel="alternate" type="text/html" href="?a=nvidia-southeast-asia-shipment-halt-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:nvidia-southeast-asia-shipment-halt-2026:2026-11-29</id>
@@ -1198,13 +1206,5 @@
     <updated>2026-09-23T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）公式にその数字は無い →（正）公式の数字であり、内訳は「1トークンあたりの単価減 × 1タスクあたりのトークン数減」（同日に 追記・追記・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Claude Fable 5 / Mythos 5 レビュー — Anthropic フロンティア、SWE-bench 95% で史上最強、ただし復活後は週次50%上限＆過剰ブロック懸念</title>
-    <link rel="alternate" type="text/html" href="?a=claude-fable-5-mythos-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-fable-5-mythos-5-review:2026-09-20</id>
-    <updated>2026-09-20T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>本レビューが、対象モデルの後継である Fable 5.1 / Mythos 5.1（2026年9月1日公開）に一切触れていなかったため、冒頭に注記を2段落追加しました</summary>
   </entry>
 </feed>
