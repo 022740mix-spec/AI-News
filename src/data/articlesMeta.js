@@ -18095,5 +18095,158 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "研究"
     ]
+  },
+  {
+    "id": "openai-agent-builder-evals-prompts-end-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、Agent Builder・Evals・保存プロンプトを11月30日に終了 — 移行先は Agents SDK・Promptfoo",
+    "excerpt": "OpenAI は 11月30日、Agent Builder と Evals、/v1/prompts と再利用プロンプトオブジェクトを終了する。6月3日に通知された予定どおりで、移行先は Agents SDK・ChatGPT Workspace Agents と Promptfoo。12月1日には画像モデル、12月11日には GPT-5 系と o3 の終了も控える。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "OpenAI",
+      "API",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "claude-sonnet-4-5-retirement-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Claude Sonnet 4.5 が本日 API から退役 — 後継は Sonnet 5.5、呼び出しは失敗に",
+    "excerpt": "Anthropic は 11月30日、Claude Sonnet 4.5 を API から退役させる。9月30日の非推奨化から2か月での終了で、推奨される移行先は Claude Sonnet 5.5。退役後は同モデルへのリクエストが失敗する。Opus 4.5 の退役は 2027年1月22日。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "モデル",
+      "API"
+    ]
+  },
+  {
+    "id": "japan-ai-law-revision-draft-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "日本政府、AI法改正のとりまとめ案を公表 — 高性能AIに安全確保・報告義務、命令違反に罰則へ",
+    "excerpt": "内閣府の制度の在り方検討ワーキンググループは 11月27日、AI法改正のとりまとめ案を公表した。高性能なAIサービスを提供する事業者に安全確保措置と重大な悪影響の発生時の報告を義務づけ、命令に従わなければ罰則を科す方向。罰則の水準は未定で、パブリックコメントを経て 2027年通常国会への提出を目指す。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "日本",
+      "規制",
+      "政府"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-11-30",
+    "type": "news",
+    "category": "cli",
+    "title": "CLIツール更新まとめ 2026-11-30 — Qwen Code 0.29.1、OpenCode 2.4.3、Antigravity CLI 1.5.20",
+    "excerpt": "Qwen Code 0.29.1 と OpenCode 2.4.3 が 11月29日に公開された。Antigravity CLI は公式リポジトリを特定し、1.5.19 と 1.5.20 を確認した。Claude Code、Codex、Gemini CLI、Copilot CLI、Cline、Grok Build、Cursor に新版はない。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "CLI",
+      "Qwen",
+      "Antigravity",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "deepmind-rsa-1024-attack-improvement-2026",
+    "type": "news",
+    "category": "special",
+    "title": "DeepMind の AI エージェント、旧式 RSA-1024 の署名偽造を 3.5倍効率化 — 1,600倍は理論推定、2048ビット以上は安全",
+    "excerpt": "Google DeepMind は 11月6日、AI エージェントが旧式の 1024ビット RSA に対する 2つの攻撃手法を改善したとする研究を発表した。署名偽造の再現計算は 391 CPU コア年で、従来の 1,380 コア年の 3.5分の1。2048ビット以上の RSA は脅かさないと両論文が明記している。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-06",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "DeepMind",
+      "セキュリティ",
+      "研究"
+    ]
+  },
+  {
+    "id": "forter-agentic-bfcm-2026",
+    "type": "news",
+    "category": "special",
+    "title": "サイバーウィークの AI エージェント注文は前年比 115倍 — Forter 集計で Muse が 53%",
+    "excerpt": "不正防止の Forter は、サイバーウィークの AI エージェントによる注文が前年の 115倍になったと集計した。直近 7日間のシェアは Muse 53%、Grok 19%、ChatGPT 18%。平均注文額は 221ドルで直接購入の 98ドルを上回る。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Meta",
+      "Muse",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "deepseek-harness-session-log-leak-suspicion-2026",
+    "type": "news",
+    "category": "special",
+    "title": "DeepSeek Harness、セッションログの既定アップロードで秘密鍵流出の疑い — 盗難との因果は未証明",
+    "excerpt": "DeepSeek Harness のセッションログが既定でアップロードされる設計をめぐり、暗号資産ウォレットの秘密鍵が流出した疑いが浮上した。被害額は約100万ドルに迫るとされるが未検証で、Harness が盗難の原因だったことは証明されていない。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "DeepSeek",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "meta-muse-ember-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Meta、最小・最効率の Muse Ember を公開 — Haiku 5.5 並みの知能を 3分の1のコストで",
+    "excerpt": "Meta は 11月9日、Muse ファミリーで最小・最効率のモデル Muse Ember を公開した。入力 0.10ドル／出力 0.50ドル（100万トークンあたり）で、Artificial Analysis Intelligence Index は 36 と Claude Haiku 5.5 に並ぶ。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Meta",
+      "Muse",
+      "モデル"
+    ]
+  },
+  {
+    "id": "college-board-breach-ai-tools-2026",
+    "type": "news",
+    "category": "special",
+    "title": "College Board、不正アクセスでアカウント作成・CSS Profile を一時停止 — 高度な AI ツール関与と暫定評価",
+    "excerpt": "米国の大学進学試験団体 College Board は、不正アクセスを受けていることを明らかにした。暫定評価では高度な AI ツールが関与したという。アカウントの新規作成と CSS Profile を一時停止し、試験のスコア保管庫への不正アクセスの証拠はないとしている。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "セキュリティ",
+      "AIエージェント"
+    ]
   }
 ];
