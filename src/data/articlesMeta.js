@@ -18007,5 +18007,93 @@ export const ARTICLES_META = [
       "中国",
       "料金"
     ]
+  },
+  {
+    "id": "uk-parliament-metr-report-anthropic-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "英議会委員会、Anthropic に METR 報告書の無修正版を 12月4日までに提出要求",
+    "excerpt": "英国下院のビジネス・イノベーション・科学・貿易委員会が 11月27日、Anthropic に METR による AI 研究開発加速の評価報告書の無修正版を求める書簡を送った。Anthropic は公開版で最も有益な証拠の大部分を削除したと METR が述べている。回答期限は 12月4日。",
+    "date": "2026-11-29",
+    "newsDate": "2026-11-27",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "規制",
+      "AI安全性",
+      "透明性"
+    ]
+  },
+  {
+    "id": "todoist-breach-ai-code-reviewer-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Todoist 侵害、AI コードレビューは流出コードの PR を「通常」と判断 — CEO が明かす",
+    "excerpt": "Todoist の CEO、Amir Salihefendić 氏が 11月28日、11月22〜23日の不正アクセスで攻撃者が出したデータ流出コードを含むプルリクエストを、同社の AI コードレビューが見逃していたと明かした。約6%のユーザーのメールアドレスと旧式パスワードハッシュが流出した。",
+    "date": "2026-11-29",
+    "newsDate": "2026-11-28",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "セキュリティ",
+      "コードレビュー",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "hexpm-cve-2026-129514-rce-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Hex.pm、CVSS 10.0 の RCE 脆弱性で 6台のサーバーが侵害 — 2016年から潜んでいた欠陥",
+    "excerpt": "Elixir・Erlang のパッケージレジストリ Hex.pm が 11月24日、攻撃者が 11月23日に脆弱性 CVE-2026-129514 を悪用し、6台のウェブサーバーで OS コマンドを実行したとする報告を公開した。欠陥は 2016年2月から残っていた。パッケージの改ざんの証拠はない。",
+    "date": "2026-11-29",
+    "newsDate": "2026-11-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "セキュリティ",
+      "オープンソース",
+      "サプライチェーン"
+    ]
+  },
+  {
+    "id": "gemini-4-hadwiger-proof-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Gemini 4 Carbon、70年越しのハドヴィガー予想 3次元版の証明を発見 — Lean 4 で検証",
+    "excerpt": "Google の研究者らが 11月24日、ハドヴィガーの被覆予想の 3次元版を証明したとするプレプリントを公開した。証明は Gemini 4 Carbon 上の実験ハーネスが発見し、Lean 4 による形式化で検証された。査読はまだ受けていない。",
+    "date": "2026-11-29",
+    "newsDate": "2026-11-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "Gemini 4",
+      "数学",
+      "研究"
+    ]
+  },
+  {
+    "id": "openai-gpt-6-astra-theophys-eval-2026",
+    "type": "news",
+    "category": "model",
+    "title": "GPT-6 Astra、理論物理の研究レベル問題 50問中 49問を正解 — 1問あたり 3ドル未満",
+    "excerpt": "理論物理の研究レベル問題 50問を AI エージェントに解かせるベンチマーク「TheoPhysEval」で、Codex に組み込んだ GPT-6 Astra が 49問（98%）を正解した。Claude Opus 5.5 は 46問（92%）。11月28日には New York Times がこの結果を報じた。",
+    "date": "2026-11-29",
+    "newsDate": "2026-10-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "OpenAI",
+      "GPT-6",
+      "ベンチマーク",
+      "研究"
+    ]
   }
 ];
