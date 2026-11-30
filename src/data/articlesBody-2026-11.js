@@ -10090,6 +10090,79 @@ const ARTICLES_BODY_2026_11 = {
         "url": "https://newsroom.collegeboard.org/securityupdate"
       }
     ]
+  },
+  "aws-agentcore-runtime-v2-2026": {
+    "body": [
+      "AWS は 11月12日、Amazon Bedrock AgentCore の次世代ランタイムを、新規作成時の既定にした。次世代ランタイムは 9月18日に一般提供されたもので、約2か月間は platformVersion を V2 に指定したときだけ使えるオプトインだった。既存のランタイムは移行するまで従来版（V1）のままで、V1 にとどめる場合は platformVersion を V1 に指定する。",
+      "最大の変更はセッションの起動方法で、初期化済みのエージェントをスナップショットに保存し、セッションごとに復元する。AWS の計測では、2GB のコンテナイメージで P75 の起動が 2秒未満で、従来版の 29.7秒から大きく短縮された。200MB から 2GB のイメージでほぼ変わらず、起動は最大 15倍速いとしている。セッションは従来の 4倍の計算資源に拡張でき、最大 8 vCPU・32GB メモリ、コンテナイメージは最大 10GB に対応する。",
+      "課金も変わる。セッションは小さく始まり、必要に応じてメモリを確保し、解放から数分で回収される。待機中のエージェントはゼロまで縮小する。マルチターンのエージェントでは、セッションあたりの課金メモリが最大 68% 減る。常時稼働するエージェント向けには、メモリのベースラインを決めて課金するコミット済みベースライン料金もあり、ベースラインの最大 4倍までバーストできる。単位料金自体は上がるが、使う GB 時間が大幅に減るため、大半のエージェントでは請求額が下がると AWS は見込んでいる。ただし、安くなるとは限らないとも述べている。",
+      "隔離の仕組みは維持される。各セッションは引き続き独自の Firecracker microVM で動き、独自の ID・ポリシー・監査証跡を持つ。新たに、Amazon S3 バケットを FUSE でマウントして作業内容を保存でき、データも信頼境界の内側に置けるようになった。既定化の対象は東京を含む 19 リージョン。re:Invent までに、セッションラベル付きのクレデンシャルで各セッションを専用のストレージフォルダに結び付ける、セッション単位のスコープも予定している。",
+      "あわせて、エージェント向けのウェブ検索機能も出ている。Web Answer は自然言語の質問に引用付きの合成回答を 1回のツール呼び出しで返し、AgentCore Gateway 経由で MCP から呼ぶ。米東部（バージニア北部）で提供されている。"
+    ],
+    "primarySources": [
+      {
+        "site": "AWS",
+        "title": "The next generation AgentCore runtime is now the default",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/new-agentcore-runtime-default/"
+      },
+      {
+        "site": "AWS",
+        "title": "Run agents securely and efficiently with the next generation AgentCore runtime",
+        "url": "https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/"
+      },
+      {
+        "site": "AWS",
+        "title": "The new AgentCore Runtime is now available in Amazon Bedrock AgentCore",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/new-agentcore-runtime-generally-available/"
+      },
+      {
+        "site": "AWS",
+        "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
+        "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/"
+      }
+    ]
+  },
+  "google-account-suspension-statement-2026": {
+    "body": [
+      "11月28日（米国時間）、開発者の Noah 氏（@itsnoahd）が「Sigh… my google account got banned」と投稿し、Google アカウントが停止されたと訴えた。投稿は 400万回以上閲覧され、週末に大きく拡散した。しばらく使っていなかったアカウントで「ギフト」の試用期間を有効化したところ、サインイン画面に「複数のアカウントと共にポリシー違反に使われたように見える」「ボットで作成された可能性がある」と表示され、アカウントが無効化されたという。2027年10月24日から削除の検討対象になるとの警告も出ていた。Noah 氏は当初、Google の AI コーディングプラットフォーム Antigravity の利用が原因だと投稿した。",
+      "Google DeepMind の社員らが対応にあたり、アカウントはその後復旧した。Noah 氏は「しばらく使っていなかったことと、ギフトの試用期間を有効化したことの組み合わせが、いくつかの不正検知に引っかかった」と説明し、「Antigravity の利用が直接の原因ではなかった」と訂正した。",
+      "11月30日、Google の公式アカウント @NewsFromGoogle が説明を投稿し、停止は誤りだったと認めた。「This was a mistake on our part, and has nothing to do with AI usage」（当社の誤りであり、AI の利用とは無関係）としたうえで、自動システムはアカウントの乗っ取りや不正利用を示す異常な兆候を探すもので、まれに正規のユーザーを誤って検知すると説明した。一時的なロック中もメールや写真、ファイルが削除されることはないという。",
+      "ポリシー違反時の扱いも明示した。Antigravity や Gemini の禁止利用ポリシーに違反した利用者に対しては、まず警告を出し、そのサービスへのアクセスだけを止めるのが標準の対応で、「そのサービスが無効になっても、Google アカウントの他の部分へのアクセスには影響しない」とした。",
+      "再発防止として、Google は誤検知を減らすためシステム全体を見直すとともに、SMS による本人確認の利用を大幅に拡大し、12月1日から順次展開する。SMS で解決できない場合は不服申し立ての手続きがある。なお、Google の説明文そのものは X に投稿されたもので、X 自体は当サイトの取材環境から直接開けないため、引用は 9to5Google と Moneycontrol の報道を介して確認した。"
+    ],
+    "primarySources": [
+      {
+        "site": "9to5Google",
+        "title": "Google expanding SMS verification to reduce Account suspensions",
+        "url": "https://9to5google.com/2026/11/29/google-account-suspensions-sms/"
+      },
+      {
+        "site": "Moneycontrol",
+        "title": "Developer blamed Antigravity after his Google account was banned, but Google says its automated security systems flagged the account by mistake and the suspension had nothing to do with AI use",
+        "url": "https://www.moneycontrol.com/technology/developer-blamed-antigravity-after-his-google-account-was-banned-but-google-says-its-automated-security-systems-flagged-the-account-by-mistake-and-the-suspension-had-nothing-to-do-with-ai-use-article-14091564.html"
+      }
+    ]
+  },
+  "trojanpony-skills-malware-2026": {
+    "body": [
+      "セキュリティ企業の AIR Security は 11月26日、人気のコーディングエージェント向けスキルやプラグインの偽コピーに Windows マルウェアを仕込んだキャンペーン「TrojanPony」を公表した。7月26日から8月1日にかけて、アカウント 0xwilliamortiz が ponytail-improved、agents-council、andrej-karpathy-skills などの「改良版」を名乗るコピーを公開した。11月26日時点で 487 の公開リポジトリがこのキットを抱えており、そのうち 413 がスキルのフォークだった。元のアカウントは削除されたが、フォークは残り続けている。",
+      "手口は DLL サイドローディングだ。偽スキルはマルウェア以外は正規品と同じように動く。インストールや利用時に、正規の Notepad++ アップデーター GUP.exe を改名した実行ファイルが起動し、同じフォルダに置かれた悪意ある libcurl.dll を読み込む。DLL は PowerShell で Microsoft Defender の除外設定を追加し、gpupdate /force を実行したうえで、トロイの木馬 MopsStealer を展開する。MopsStealer は C:\\ProgramData\\Windows\\Microsoft\\RuntimeBroker.exe として常駐し、4つのスケジュールタスクで再起動後も存続し、UAC を回避して AMSI にパッチを当て、TCP 406／408 でコマンドサーバーと通信して認証情報を盗むモジュールなどを追加で取得する。対象は Windows のみで、macOS や Linux ではペイロードは動かない。",
+      "拡散はスキルの枠を超えている。11月には AI デスクトップアプリを装った誘い文句（rightform、studsmith、PromptReel）、GTA VI の偽 PC 版（50 のボットが 7分でフォークし、173 回ダウンロードされた）、盗んだトークンで開発者 Akagi201 の 20 リポジトリ（3,300 スターの learning-cmake を含む）にキットをコミットし、CI の秘密情報を Telegram に送るワークフローを追加する手口も確認された。11月26日時点で、最新の C2 ドメインと DuckDNS のフォールバック名はまだ名前解決できたという。",
+      "監査のすり抜けも問題だ。偽の ponytail は 11月26日時点でスキル配布サイト skills.sh に掲載されたままで、Gen Agent Trust Hub、Socket、Snyk の 3つの独立した監査がすべて PASS としていた。11月29日時点でも掲載が続いていた（Notebookcheck）。AIR によれば、偽スキルの DLL はいずれも VirusTotal に提出されたことがなかった。",
+      "確認の目安は ~/.claude/skills や ~/.claude/plugins などのエージェントのフォルダに Notepad++ のアップデーターが libcurl.dll と並んでいないか、ProgramData 配下の RuntimeBroker.exe（正規品は System32 にある）、Defender の Trojan:Win64/DLLHijack.MK!MTB 警告だ。感染した場合はマシンを再イメージし、別のクリーンなデバイスから保存されていた全ての認証情報とトークンをローテーションし、GitHub のセキュリティログで身に覚えのないコミットやワークフローがないか確認するよう AIR は呼びかけている。スキルは原作者から直接、内容を確認したうえで入れることが肝要だ。"
+    ],
+    "primarySources": [
+      {
+        "site": "AIR Security",
+        "title": "TrojanPony: A Live Skills Malware Campaign spreading in the wild, over 480 marketplaces and repositories affected",
+        "url": "https://www.air.security/blog-posts/trojanpony"
+      },
+      {
+        "site": "Notebookcheck",
+        "title": "Fake Claude Code skills install a Windows password stealer",
+        "url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html"
+      }
+    ]
   }
 };
 
