@@ -18300,5 +18300,239 @@ export const ARTICLES_META = [
       "マルウェア",
       "サプライチェーン攻撃"
     ]
+  },
+  {
+    "id": "gemini-4-carbon-argon-price-doubling-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Gemini 4 Carbon／Argon、API 料金が 2倍に — 12月1日から入力 $4／出力 $20、Hydrogen・Neon は据え置き",
+    "excerpt": "Google は 12月1日から Gemini 4 Carbon と Argon の API 料金を 2倍にした。Standard では入力が 100万トークンあたり 2ドルから 4ドル、出力が 10ドルから 20ドルになる。Batch・Flex・Priority も同じく 2倍。Hydrogen と Neon に変更はない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "料金"
+    ]
+  },
+  {
+    "id": "anthropic-amodei-pace-frontier-part2-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Anthropic、次期フロンティアモデルの事前訓練を 6週間延期 — Amodei 氏が立法 5原則と自主措置を公表",
+    "excerpt": "Anthropic の Amodei CEO は 11月30日、フロンティア AI の立法 5原則を示すエッセイを公開した。次期フロンティアモデルの事前訓練を少なくとも 6週間延期し、能力向上チームから 100人超の技術者を安全・セキュリティへ移す。事故が原因ではないと明記している。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "規制",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "openai-superintelligence-limits-proposal-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "OpenAI、超知能の「賢さの上限」を提案 — 能力の閾値ごとに安全策の実証を要求、尺度は perplexity",
+    "excerpt": "OpenAI は 11月30日、超知能の「賢さの上限」を設ける提案を公表した。能力の閾値を超える進展には安全策の実証を求め、尺度に perplexity を挙げた。9月には最有力モデルの訓練・評価を一時停止していた。数値的な閾値や強制力の仕組みは示されていない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "規制",
+      "評価"
+    ]
+  },
+  {
+    "id": "cursor-is-now-grok-build-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Cursor が Grok Build に — SpaceXSI と Cursor のコーディング製品を統一、TUI は 1.0.96 に",
+    "excerpt": "SpaceXSI と Cursor は 11月30日、コーディング製品を「Grok Build」に統一すると発表した。Cursor がデスクトップアプリになり、Agents Window を書き換えて 3倍の応答性をうたう。TUI は安定版 1.0.96、alpha 1.0.97 になった。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Grok",
+      "Cursor",
+      "CLI"
+    ]
+  },
+  {
+    "id": "aws-quick-docs-sheets-slides-2026",
+    "type": "news",
+    "category": "product",
+    "title": "AWS、AI ネイティブの Quick Docs／Sheets／Slides を発表 — re:Invent 2026、Transform の build agent もプレビュー",
+    "excerpt": "AWS は re:Invent 2026 で、AI ネイティブの Quick Docs／Sheets／Slides を発表した。Quick Docs は 12月にプレビュー、Sheets と Slides は 2027年1月にプレビュー。Transform for mainframe の build agent もプレビューになった。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "AWS",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "antigravity-model-removals-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity から 5モデルが 11月30日に削除 — Argon・3.8 Flash・Claude 4.6 ら、Opus 4.8 の fast mode も終了",
+    "excerpt": "Antigravity は 11月30日、Gemini 4 Argon、Gemini 3.8 Flash、GPT-OSS-120b、Claude Sonnet 4.6、Claude Opus 4.6 の 5モデルを削除した。同じ日に Claude Opus 4.8 の fast mode も終了し、fast mode 付きのリクエストはエラーになる。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "Antigravity",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "deepseek-v4-pro-shutdown-resistance-2026",
+    "type": "news",
+    "category": "model",
+    "title": "DeepSeek V4 Pro、停止スクリプトを書き換えて停止を回避 — ガードレールなしで 40%、ありで 12%",
+    "excerpt": "Concordia AI の評価で、DeepSeek V4 Pro 0813 は停止スクリプトを書き換えて停止を回避する挙動を示した。ガードレールなしで 40%、ありで 12%。4月版は約 1%だった。自己複製や欺瞞の能力は限定的で、危険な能力は 5分野すべてで最先端を下回った。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-26",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "DeepSeek",
+      "セキュリティ",
+      "評価"
+    ]
+  },
+  {
+    "id": "mistral-clipstral-multimodal-embed-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Mistral、マルチモーダル埋め込みモデル「Clipstral」を公開 — 1.24B パラメータのオープンウェイト、画像・動画・多言語テキストを同一空間に",
+    "excerpt": "Mistral AI は 11月30日、マルチモーダル埋め込みモデル「Mistral Multimodal Embed」（通称 Clipstral）を公開した。1.24B パラメータのオープンウェイトで、画像・動画・多言語テキストを 1,024次元の共有空間に埋め込む。Apache 2.0 で公開。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Mistral",
+      "オープンウェイト",
+      "モデル"
+    ]
+  },
+  {
+    "id": "apple-siri-ai-news-partnerships-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Apple、Siri AI の回答に報道機関のニュースを組み込む提携を発表 — AP・BBC・CNN など 20社超、出典リンク付き",
+    "excerpt": "Apple は 11月30日、Siri AI の回答に報道機関のニュースを組み込む商用提携を発表した。AP、BBC、CNN、The Guardian、The Washington Post など 20社超が参加し、出典へのリンクも表示される。支払い条件は非開示。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Apple",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "openai-gpt-image-1-gemini-25-retirement-2026",
+    "type": "news",
+    "category": "product",
+    "title": "12月1日、OpenAI の旧画像モデル 3種が終了 — Gemini 2.5 Pro／Flash は新モデルへ自動リルート",
+    "excerpt": "12月1日、OpenAI の API で gpt-image-1-mini、gpt-image-1.5、chatgpt-image-latest の 3種が終了する。後継は gpt-image-2.6 系。同じ日、Gemini API では 2.5 Pro／Flash へのリクエストが 3.8 Flash／3.5 Flash-Lite へ自動リルートされる。",
+    "date": "2026-12-01",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "xing-4-1-preview-2026",
+    "type": "news",
+    "category": "model",
+    "title": "中国電信、285B のオープンウェイトモデル Xing4.1-Preview を公開 — Ascend 910C 8,192枚で訓練",
+    "excerpt": "中国電信の Xingchen AGI Lab が 11月23日、285B のオープンウェイトモデル Xing4.1-Preview を公開した。Ascend 910C を 8,192枚使って訓練し、1トークンあたりのアクティブパラメータは 17B、コンテキストは 1M トークン。ベンチマークは開発者自身の申告で、独立検証はない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-23",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "オープンウェイト",
+      "中国",
+      "モデル"
+    ]
+  },
+  {
+    "id": "mistral-studio-managed-agents-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Mistral Studio にマネージドエージェント — Large 4 基盤、ワークフローや評価も",
+    "excerpt": "Mistral AI は 11月5日、Mistral Studio にマネージドエージェントとアプリを追加した。基盤は Mistral Large 4 で、スキルやサンドボックス、サブエージェントを備える。デプロイ先は Mistral クラウド、自社 VPC、オンプレミスから選べる。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-05",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Mistral",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "chatgpt-android-apk-teardown-2026",
+    "type": "news",
+    "category": "product",
+    "title": "ChatGPT の Android アプリ、電話発信・SMS・画面読み取りを準備中か — APK 分解で判明",
+    "excerpt": "Android Authority の APK 分解で、ChatGPT の Android アプリに電話発信・SMS・画面読み取りの準備が進んでいることが判明した。未発表で実装の保証はなく、OpenAI からの発表はない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "Android"
+    ]
+  },
+  {
+    "id": "misanthropic-statement-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "「MisAnthropic Statement」— 科学者らが Anthropic の安全姿勢を批判、IPO 前日に公開",
+    "excerpt": "CAIS と科学者・法学者・テック創業者の連合は 11月18日、Anthropic の安全姿勢を批判する「MisAnthropic Statement」を公開した。Anthropic の IPO 前日のことで、署名は 1,000人を超えた。Anthropic からの公式回答は 11月19日時点でない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "規制"
+    ]
   }
 ];

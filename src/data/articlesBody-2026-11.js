@@ -6290,7 +6290,8 @@ const ARTICLES_BODY_2026_11 = {
       "【追記 2026-11-22】11月21日、Lean と Mathlib のコミュニティが共同声明を出し、Alpöge 氏の証明が正しいと認証した。MIT の Sutherland 氏がまとめる検証ページでは、con-leche とその Rust 実装 con-ron の --compare モードが、5つの定理すべてが Mathlib のリーマン予想の記述と一致することを確認したとされている。同じページでは、独立実装の検証器 nanoda と con-leche、lean4lean が証明のエクスポートを受け入れたとされている。一方、Lean 公式の lake comparator の全体実行と、エクスポートの Lean カーネルでの再実行は、11月22日時点ではまだ進行中とされている。クレイ数学研究所は賞金の手続き上は問題を未解決としており、人間が読める証明の公開と査読はこれからだ。",
       "【追記 2026-11-23】MIT の Sutherland 氏による検証ページが更新された。Comparator v4.33.0 による通しの実行（64時間8分）で、命題の比較と公理チェックが通過した。Lean の既定カーネル（約9時間8分）と paranoid カーネル（約10時間）によるエクスポートの再実行は、MIMALLOC アロケータの設定を上げたうえで受理された（既定設定での paranoid カーネル実行はなお進行中）。lake comparator v4.36.0 は実行中で、Robin1984 comparator は完了した。con-leche の --verified による結合エクスポートも受理され、宣言数は1,472,825件にのぼる。",
       "一方で、J. L. Nielsen 氏（Center for Topological Physics）は11月20日に PhilArchive で批判論文を公開し、Alpöge 氏の証明は無効だと主張した。幾何条件を表す述語 anyGeometry が恒真（fun _ _ _ => True）と定義されており、幾何学的データが何も検証されずに通過すること、除数の高さが幾何から導かれたものではなく行側の式を写したもので、等式が rfl（定義上の同一性）で閉じられていることが根拠とされる。Lean のカーネルが型の正しさを検証することと、幾何学的な内容が独立に確立されていることは別の問題だという指摘で、この批判に対する決着はまだついていない。Clay 数学研究所は賞の観点からは問題を未解決としており、人間が読める形の証明と査読はこれからだ。",
-      "【追記 2026-11-26】11月25日、Anthropic の Luke Sernau 氏が、Alpöge 氏の証明をもとにした短い版の Lean 証明「grh-lean」を GitHub に公開した。Anthropic の同僚と Claude との共同作業によるもので、読みやすい版が約30万行、同じ5つの定理を証明するコンパクト版が約7万6,000行で、元の約1,700万行から大幅に短くなった。Lean v4.35.0 と Mathlib を使い、公理は propext、Classical.choice、Quot.sound のみである。リポジトリは Sernau 氏個人のアカウントにあり、Anthropic からの公式発表は確認できていない。README によれば機械による検証のみを通っており、数学者が読み通したわけではなく、論文も付いていない。"
+      "【追記 2026-11-26】11月25日、Anthropic の Luke Sernau 氏が、Alpöge 氏の証明をもとにした短い版の Lean 証明「grh-lean」を GitHub に公開した。Anthropic の同僚と Claude との共同作業によるもので、読みやすい版が約30万行、同じ5つの定理を証明するコンパクト版が約7万6,000行で、元の約1,700万行から大幅に短くなった。Lean v4.35.0 と Mathlib を使い、公理は propext、Classical.choice、Quot.sound のみである。リポジトリは Sernau 氏個人のアカウントにあり、Anthropic からの公式発表は確認できていない。README によれば機械による検証のみを通っており、数学者が読み通したわけではなく、論文も付いていない。",
+      "11月21日、Lean Focused Research Organization と Mathlib Initiative が共同声明で、Alpöge 氏の証明が正しいことに「完全な確信がある」と表明した。根拠は 4点で、証明対象が Mathlib の既存の定式化であること、ライブラリがコンパイルに成功したこと、数十人が同一のエクスポートファイルを再現したこと、独立したツール 2種が定理の一致を確認し、複数の独立カーネルが受理したことだ。証明は 1,700万行、17万5,187ファイル、エクスポートは 61.57 GB に及ぶ。MIT の Andrew Sutherland 氏は 11月20日に全モジュールを 0 エラーでコンパイルした。なお、証明の長さを「25万ページ」とする数字は、Alpöge 氏本人が 11月23日に冗談だったと説明している。共同声明はあくまで形式的な正しさの認証で、人間が読める形の証明と査読はこれからだ。"
     ],
     "primarySources": [
       {
@@ -6337,6 +6338,11 @@ const ARTICLES_BODY_2026_11 = {
       {
         "title": "Alpöge's proof of the Riemann hypothesis（Wikipedia）",
         "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"
+      },
+      {
+        "title": "Lean verification of the Riemann Hypothesis",
+        "site": "Lean Community Blog",
+        "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
       }
     ]
   },
@@ -8870,13 +8876,19 @@ const ARTICLES_BODY_2026_11 = {
       "ARTEX は AI エージェントが偵察から攻撃対象の発見、悪用、検証、報告までをほとんど人の手を介さずに進める仕組みだ。攻撃者が対象範囲を定めると、目標モデルが検証可能な目的に分解し、プランナーエージェントが知識グラフを見ながら短い攻撃指示を出し、ワーカーエージェントが実際のシェルと攻撃ツールで実行する。確認された脆弱性はレポーターエージェントが再現手順と概念実証付きで記録する。設定と防御次第では、偵察から永続的で特権を持つアクセスまで数分で到達しうるとしている。",
       "使うモデルは攻撃者が選べる。フロンティアモデル、オープンモデル、ガードレールを外したモデルのいずれでも動かせ、1つのモデルが失敗すれば別のモデルに切り替えるプール機能もあるため、特定の提供者の安全対策や可観測性の範囲内に収まるとは限らない。組み込むツールは nmap、sqlmap、hydra、nuclei、Metasploit、John the Ripper、hashcat など既存のペネトレーションテスト用ツールで、ARTEX 自体は新しい攻撃手法を導入しているわけではない。公開された秘密情報の検索、サプライチェーン侵害、インターネットに面したシステムの走査といった攻撃が、ここ数週間で複数確認されている。",
       "ARTEX は2026年7月に GitHub ユーザー Autumn-27 が中国語インターフェースのオープンソースとして公開した。元の開発者は10月にソースを削除したが、フォークした開発者が各言語版を公開し続けている。11月には中国のサイバーセキュリティ企業 ThreatBook（微步在线）が ARTEX の所有権を主張し、「ARTEX Pro」の商用提供を始めた。",
-      "防御側の手がかりとして、Microsoft は行動面の信号を挙げている。ARTEX は短時間に多様なリクエストを送り、同じ手法の変形を繰り返し試すため、機械的な速度での活動の連なりが最も確実な兆候になる。ユーザーエージェント文字列 `artex-enrich/` と `norma/` も手がかりになるが、攻撃者はこれらを変えることがある。対策として、インターネットに面した露出の削減、認証情報と秘密情報の保護、横方向の移動経路の制限、Defender XDR での自動攻撃遮断の有効化を推奨している。ハニーポットやデコイ、タルピット、「偽の成功」を与える仕組みも、AI による攻撃を正規の資産から引き離す手段として挙げられている。"
+      "防御側の手がかりとして、Microsoft は行動面の信号を挙げている。ARTEX は短時間に多様なリクエストを送り、同じ手法の変形を繰り返し試すため、機械的な速度での活動の連なりが最も確実な兆候になる。ユーザーエージェント文字列 `artex-enrich/` と `norma/` も手がかりになるが、攻撃者はこれらを変えることがある。対策として、インターネットに面した露出の削減、認証情報と秘密情報の保護、横方向の移動経路の制限、Defender XDR での自動攻撃遮断の有効化を推奨している。ハニーポットやデコイ、タルピット、「偽の成功」を与える仕組みも、AI による攻撃を正規の資産から引き離す手段として挙げられている。",
+      "FBI は 11月13日、ARTEX に関する FLASH-20261113-001「Threat Overview of ARTEX Autonomous Penetration Testing Framework」（13ページ、TLP:CLEAR）を発行した。2026年8月以降、金融、政府、技術、防衛、半導体、エネルギー、医療、製造、通信、法務の 10セクターで悪用され、標的選定から特権アクセスまで 3時間未満の事例がある。韓国金融機関への攻撃では約 6万7,000人分の個人情報が流出し、ConnectWise のサプライチェーン侵害では 2,250超の Microsoft 365 テナントへサインインが試みられた。2026年11月初旬時点で 1,600超の公開 ARTEX コンソールが確認されている。攻撃者側で最も一般的なのは低コストの DeepSeek モデルだとしている。11月27日にはオランダの NCSC が 23ページの CTI レポート（TLP:CLEAR、オランダ語）を公開し、隔離した仮想マシンでの ARTEX の実験結果を載せた。"
     ],
     "primarySources": [
       {
         "site": "Microsoft",
         "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
         "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+      },
+      {
+        "title": "FLASH-20261113-001: Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+        "site": "FBI / IC3",
+        "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
       }
     ]
   },
@@ -9620,7 +9632,8 @@ const ARTICLES_BODY_2026_11 = {
       "Sakana AI は 2026年11月27日、防衛とインテリジェンスに特化した子会社 Sakana Defense を設立した。社長は Sakana AI 共同創業者兼社長の伊藤錬氏が兼務し、防衛事業本部長の佐藤元紀氏が転籍する。社員を日本国籍に限定し、AI モデルを国内で運用して機密情報が国外に渡らない体制とし、防衛省からの受注獲得を目指す。顧客・契約・製品名・納期の発表はない。sakana.ai の公式発表は本環境から直接確認できていないため、本記事は NHK など複数報道で内容を確認している。",
       "国産基盤モデル Sawara については、TechCrunch が 11月28日に CEO の David Ha 氏のインタビューを掲載した。Sawara の訓練に 2026年11月に着手し、2027年初頭に小規模版、その後大規模版をリリースする予定だ。主眼は日本の製造業・産業の強化と、監査可能でオンプレミスに展開できる国産 AI だ。パラメータ数、アーキテクチャ、ベンチマーク、価格は未公表である。Sawara 計画自体は 10月に発表済みで、今回の新規性は訓練の開始と詳細にある。",
       "Ha 氏は、短期的には日本に安全保障関連の能力へのニーズがあると述べた。政府機関向けには訓練データの監査可能性、モデルのカスタマイズ、オンプレミス展開が求められるという。Sakana は 7月に防衛省と研究契約を結んでおり、情報の分析と統合に AI をどう使うかを探っている。総務省とも偽情報の検出で協力している。IPO の憶測については当面の計画はないと否定し、最終的には日本での上場を目指すと述べた。",
-      "Sakana の防衛への動きは今月に相次いでいる。11月11日には Rogers 元 NSA 長官と Moran 元 CIA 駐在首席を防衛・サイバーセキュリティ担当の上級顧問に任命し、11月20日には Security Research Group を設立した。同日、防衛省は新指針「Defense AI Vision」を公表しており、詳細は別記事で伝える。なお、Sakana Defense の設立と Defense AI Vision の公表に因果関係があるかは未確認である。"
+      "Sakana の防衛への動きは今月に相次いでいる。11月11日には Rogers 元 NSA 長官と Moran 元 CIA 駐在首席を防衛・サイバーセキュリティ担当の上級顧問に任命し、11月20日には Security Research Group を設立した。同日、防衛省は新指針「Defense AI Vision」を公表しており、詳細は別記事で伝える。なお、Sakana Defense の設立と Defense AI Vision の公表に因果関係があるかは未確認である。",
+      "Sakana AI は 11月30日、子会社 Sakana Defense K.K. の設立を正式に発表した。設立は 11月27日付で、防衛省向けに自衛隊の指揮統制システムやドローン向けの AI の受注を目指す。伊藤錬氏が会長兼 CEO を兼務し、佐藤元紀氏が COO を務める。従業員数は非開示。顧客・契約・製品名・納期の発表はない。"
     ],
     "primarySources": [
       {
@@ -9642,6 +9655,11 @@ const ARTICLES_BODY_2026_11 = {
         "title": "Introducing Sakana AI's Security Research Group",
         "site": "Sakana AI",
         "url": "https://sakana.ai/security-research-group/"
+      },
+      {
+        "title": "Japan's Sakana AI Sets Up Defense-Related Unit",
+        "site": "nippon.com",
+        "url": "https://www.nippon.com/en/articles/print/58189"
       }
     ]
   },
@@ -9929,13 +9947,19 @@ const ARTICLES_BODY_2026_11 = {
     "body": [
       "Anthropic は 11月30日、Claude Sonnet 4.5（claude-sonnet-4-5-20250929）を API から退役させる。Anthropic のモデル廃止予定ページによると、9月30日に非推奨化され、推奨される移行先は Claude Sonnet 5.5。退役後は同モデルへのリクエストが失敗し、Messages API では 404 の not_found_error が返る。",
       "日程は Anthropic が運営するプラットフォーム——Claude API、AWS 上の Claude Platform、Anthropic が管理する Google Cloud 上の Claude モデル、Microsoft Foundry——に適用される。Amazon Bedrock や Google が管理する Google Cloud などパートナーが運営するプラットフォームは独自の日程を定めるため、退役日が異なる場合がある。",
-      "同じページでは、Claude Opus 4.5（claude-opus-4-5-20251101）が 11月23日に非推奨化され、2027年1月22日に退役することも示されている。移行先は Claude Opus 5.5。また API バージョン 2026-10-21 では temperature、top_p、top_k が削除され、設定すると 400 エラーが返る。"
+      "同じページでは、Claude Opus 4.5（claude-opus-4-5-20251101）が 11月23日に非推奨化され、2027年1月22日に退役することも示されている。移行先は Claude Opus 5.5。また API バージョン 2026-10-21 では temperature、top_p、top_k が削除され、設定すると 400 エラーが返る。",
+      "同じ 11月30日には、Claude Opus 4.8 の fast mode も終了した。Claude Code 2.1.316（10月31日）で 10月30日に非推奨化され、11月30日に削除されると予告されていた。削除後、Opus 4.8 に fast mode を指定したリクエストはエラーになり、通常速度の Opus 4.8 へはフォールバックしない。高速化を続けたければ Opus 5.5 の fast mode（入力 100万トークンあたり 8ドル、出力 40ドル）へ移行する。Opus 4.8 そのものは API に残る。"
     ],
     "primarySources": [
       {
         "site": "Anthropic",
         "title": "Model deprecations - Claude Platform Docs",
         "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      {
+        "title": "Release v2.1.316 · anthropics/claude-code",
+        "site": "GitHub",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316"
       }
     ]
   },
