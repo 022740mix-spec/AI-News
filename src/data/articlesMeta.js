@@ -18248,5 +18248,57 @@ export const ARTICLES_META = [
       "セキュリティ",
       "AIエージェント"
     ]
+  },
+  {
+    "id": "aws-agentcore-runtime-v2-2026",
+    "type": "news",
+    "category": "product",
+    "title": "AWS、Bedrock AgentCore の次世代ランタイムを新規作成の既定に — 起動は2秒未満へ、8 vCPU・32GB に対応",
+    "excerpt": "AWS は 11月12日、Amazon Bedrock AgentCore の次世代ランタイム（V2）を新規作成時の既定にした。9月18日の一般提供から約2か月、オプトインから既定へ移る。スナップショット復元で起動は P75 で 2秒未満、セッションは最大 8 vCPU・32GB。単位料金は上がるが、使う分だけの課金で大半のエージェントは請求額が下がると AWS は見込んでいる。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-12",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "AWS",
+      "エージェント",
+      "Amazon Bedrock"
+    ]
+  },
+  {
+    "id": "google-account-suspension-statement-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google、アカウント停止は「誤り」と認める — Antigravity・Gemini の利用は原因ではない、SMS 本人確認を拡大へ",
+    "excerpt": "開発者の Google アカウントが停止された騒動を受け、Google は公式アカウントで「当社の誤りであり、AI の利用とは無関係」と説明した。自動システムの誤検知が原因で、Antigravity や Gemini のポリシー違反ではアカウント全体は止めず、まず警告して当該サービスだけを止めるのが標準の対応だとした。SMS による本人確認の利用を大幅に拡大し、12月1日から順次展開する。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Antigravity"
+    ]
+  },
+  {
+    "id": "trojanpony-skills-malware-2026",
+    "type": "news",
+    "category": "product",
+    "title": "偽の Claude Code スキルに Windows トロイの木馬 — TrojanPony、487 の公開リポジトリに拡散、監査は 3件とも PASS",
+    "excerpt": "セキュリティ企業の AIR Security は、人気のコーディングエージェント向けスキルやプラグインの偽コピーに Windows マルウェアを仕込んだキャンペーン「TrojanPony」を公表した。7月から続く手口で、11月26日時点で 487 の公開リポジトリがキットを抱える。偽スキルはスキル配布サイトに掲載されたまま 3つの独立した監査をすべて通過しており、原作者から直接入手することの重要性を改めて示している。",
+    "date": "2026-11-30",
+    "newsDate": "2026-11-26",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Claude Code",
+      "セキュリティ",
+      "マルウェア",
+      "サプライチェーン攻撃"
+    ]
   }
 ];

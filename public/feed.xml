@@ -80,6 +80,30 @@
     <summary>米国の大学進学試験団体 College Board は、不正アクセスを受けていることを明らかにした。暫定評価では高度な AI ツールが関与したという。アカウントの新規作成と CSS Profile を一時停止し、試験のスコア保管庫への不正アクセスの証拠はないとしている。</summary>
   </entry>
   <entry>
+    <title>AWS、Bedrock AgentCore の次世代ランタイムを新規作成の既定に — 起動は2秒未満へ、8 vCPU・32GB に対応</title>
+    <link rel="alternate" type="text/html" href="?a=aws-agentcore-runtime-v2-2026"/>
+    <id>tag:ai-tool-news.jp,2026:aws-agentcore-runtime-v2-2026</id>
+    <published>2026-11-30T15:00:00Z</published>
+    <updated>2026-11-30T15:00:00Z</updated>
+    <summary>AWS は 11月12日、Amazon Bedrock AgentCore の次世代ランタイム（V2）を新規作成時の既定にした。9月18日の一般提供から約2か月、オプトインから既定へ移る。スナップショット復元で起動は P75 で 2秒未満、セッションは最大 8 vCPU・32GB。単位料金は上がるが、使う分だけの課金で大半のエージェントは請求額が下がると AWS は見込んでいる。</summary>
+  </entry>
+  <entry>
+    <title>Google、アカウント停止は「誤り」と認める — Antigravity・Gemini の利用は原因ではない、SMS 本人確認を拡大へ</title>
+    <link rel="alternate" type="text/html" href="?a=google-account-suspension-statement-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-account-suspension-statement-2026</id>
+    <published>2026-11-30T15:00:00Z</published>
+    <updated>2026-11-30T15:00:00Z</updated>
+    <summary>開発者の Google アカウントが停止された騒動を受け、Google は公式アカウントで「当社の誤りであり、AI の利用とは無関係」と説明した。自動システムの誤検知が原因で、Antigravity や Gemini のポリシー違反ではアカウント全体は止めず、まず警告して当該サービスだけを止めるのが標準の対応だとした。SMS による本人確認の利用を大幅に拡大し、12月1日から順次展開する。</summary>
+  </entry>
+  <entry>
+    <title>偽の Claude Code スキルに Windows トロイの木馬 — TrojanPony、487 の公開リポジトリに拡散、監査は 3件とも PASS</title>
+    <link rel="alternate" type="text/html" href="?a=trojanpony-skills-malware-2026"/>
+    <id>tag:ai-tool-news.jp,2026:trojanpony-skills-malware-2026</id>
+    <published>2026-11-30T15:00:00Z</published>
+    <updated>2026-11-30T15:00:00Z</updated>
+    <summary>セキュリティ企業の AIR Security は、人気のコーディングエージェント向けスキルやプラグインの偽コピーに Windows マルウェアを仕込んだキャンペーン「TrojanPony」を公表した。7月から続く手口で、11月26日時点で 487 の公開リポジトリがキットを抱える。偽スキルはスキル配布サイトに掲載されたまま 3つの独立した監査をすべて通過しており、原作者から直接入手することの重要性を改めて示している。</summary>
+  </entry>
+  <entry>
     <title>「Claude は妨害工作をするよう訓練されていない」— Anthropic が疑惑に反論、「overcaution」が原因と説明</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-claude-sabotage-overcaution-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-claude-sabotage-overcaution-2026</id>
