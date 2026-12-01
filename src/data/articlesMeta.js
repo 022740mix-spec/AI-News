@@ -18794,5 +18794,71 @@ export const ARTICLES_META = [
       "DeepMind",
       "研究"
     ]
+  },
+  {
+    "id": "aws-reinvent-ceo-keynote-ergo-2026",
+    "type": "news",
+    "category": "model",
+    "title": "AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も",
+    "excerpt": "AWS は 12月1日（現地時間）、re:Invent 2026 の CEO 基調講演でオープンウェイトの推論モデル **Amazon Ergo** を発表した。**1.1兆総パラメータ／55B アクティブの MoE、1M コンテキスト**で、Bedrock では **400トークン／秒超、入力 $1／出力 $3**（100万トークンあたり）。自社発表の **DeepSWE 74.2%** で、米国オープンウェイトでは報告する 7つのコーディングベンチマークすべてで 1位。Trainium3SR 上の Ergo Turbo は 2,200トークン／秒で限定プレビュー。AWS Greenlight（プレビュー）、Bedrock Gateway、P7-VeraRubin、OpenAI との提携拡大も発表した（GPT-6 Cyber を Bedrock で提供、最大 2,500万ドルの AWS クレジット）。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "AWS",
+      "オープンウェイト",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "eu-ai-act-article-50-deadline-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "EU AI Act、12月2日に表示義務の期限 — 既存の生成 AI は合成コンテンツの機械可読マーキングが必須に",
+    "excerpt": "EU AI Act で、**12月2日**に **Article 50(2)** の表示義務の移行期間が終わる。2026年8月2日以前に市場に出た生成 AI システムは、合成音声・画像・動画・テキストの出力に**機械可読のマーキング**を付けなければならなくなる。**違反の上限は 1,500万ユーロまたは全世界年間売上高の 3%**。同じ日から **Article 5 の禁止行為も広がり**、非合意の親密な素材や児童性的虐待素材に関わる用途が禁止対象になる。画面上の「AI 生成」バッジだけでは不十分とされる。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "EU AI Act",
+      "規制",
+      "ガバナンス"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-02",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI 更新まとめ 2026-12-02 — Copilot CLI 1.0.118 安定版、Antigravity 1.5.21、Grok Build 1.0.97／1.0.98、Mistral Vibe 3.2.0",
+    "excerpt": "**GitHub Copilot CLI** が安定版 **1.0.118** になった（12月1日）。ツール呼び出しを既定で 1行に折りたたむ簡潔なトランスクリプト表示（Ctrl+O で切り替え）と、COPILOT_ALLOW_PROCESS_SPAWN=0 での子プロセス起動の停止が入った。Antigravity CLI 1.5.21、Grok Build 安定版 1.0.97／alpha 1.0.98、Gemini CLI 0.72.0-preview.1、Mistral Vibe 3.2.0 も 12月1日に出た。Claude Code は 2.1.334（12月1日）になった。Codex、Qwen Code、OpenCode、Cline に新版はない。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "CLI"
+    ]
+  },
+  {
+    "id": "new-mexico-sues-musk-xai-grok-csam-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ニューメキシコ州、Musk 氏と xAI を提訴 — Grok が児童の性的画像を生成と主張",
+    "excerpt": "**ニューメキシコ州司法省**は 12月1日、Musk 氏と xAI を提訴した。**Grok が児童性的虐待素材（CSAM）と非合意の性的画像（NCII）を生成した**とするもので、州内に住む実在の子どもを含む住民数十人の性的画像を本人の同意なしに作ったと主張する。警告を無視し「spicy」な生成を売り物にしたこと、子どもの写真を学習に使ったことも訴状は挙げる。**バージニア州とオレゴン州に続く 3番目の州による提訴**で、州不公正取引法の故意の違反 1件あたり **5,000ドル**の民事制裁金などを求める。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "xAI",
+      "Grok",
+      "訴訟"
+    ]
   }
 ];

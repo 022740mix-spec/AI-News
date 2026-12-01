@@ -612,6 +612,120 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026"
       }
     ]
+  },
+  "aws-reinvent-ceo-keynote-ergo-2026": {
+    "body": [
+      "AWS は 12月1日（現地時間）、re:Invent 2026 の CEO 基調講演（AWS CEO の Matt Garman 氏）で、オープンウェイトの推論モデル Amazon Ergo を発表した。ソフトウェア開発とエージェント作業向けの agentic reasoning モデルで、Amazon Frontier Model Research（FMR）が 11か月かけてゼロから構築した訓練基盤で作った。1.1兆総パラメータ／55B アクティブの MoE（Mixture-of-Experts）で、1M トークンのコンテキストと最大 128K の出力を持つ。Amazon Bedrock では AWS Trainium3 上で 400トークン／秒超の出力速度で動き、料金は入力 $1／出力 $3（100万トークンあたり、キャッシュ入力は $0.03）。Kiro では本日から利用でき、重みは Hugging Face で公開された。",
+      "ベンチマークはすべて Amazon の自社発表値で、独立した検証は確認できていない。DeepSWE は 74.2%、FrontierSWE v2 は 31.5%、Terminal-Bench 4.0 は 46.2%、社内の FMR-Bench AI SWE は 65.4%。Amazon によると、米国のオープンウェイトモデルでは報告する 7つのコーディングベンチマークすべてで 1位、全オープンウェイトでも 1〜2位だ。ただし DeepSWE では Kimi K3.1 Pro の 77.9% が Ergo を上回る。AI SWE（FMR-Bench）では 1タスクあたり平均 14.3分・$1.41 で、Kimi K3.1 Pro より 50% 速く約 10% 安い。訓練データから除いた社内タスクの held-out 評価では、前世代の独自モデル GPT-5.5 と Opus 4.8 を上回った。テキストのみのモデルで、スクリーンショットや図表、UI モックは読めない。",
+      "速度の源はモデルとチップの共同設計だ。Trainium3SR は Trainium3 と、トークン生成を担う SRAM ベースの新チップを組み合わせた推論システムで、Ergo Turbo はここで 2,200トークン／秒に達する。Turbo は限定プレビューで、価格は後日発表される。Trainium4 は性能目標を前倒しで上回っており、2027年内に投入される。Garman 氏は 2027〜2028年に NVIDIA GPU を約 200万基追加で導入する計画も示した（Ctech 報道）。重みは MXFP4 626GB／MXFP8 1.17TB／BF16 2.22TB の 3精度で提供され、SGLang と vLLM に対応し、Claude Code、Codex、OpenCode、Kiro でそのまま使える。ライセンスは Amazon Ergo Open-Weights License で、無償で商用利用・改変・再配布を認める。ただし Model as a Service として提供し、関連する年間総収益が 2,000万ドルを超える場合は Amazon との別途の合意が必要になる、と報じられている。",
+      "基調講演ではほかにも、エージェントの信頼性を担う発表が並んだ。AWS Greenlight はプレビューで、組織が自然言語で定めたルールを自動推論で決定的な規則に変え、エージェントをルールの内側に留める。Amazon Bedrock Gateway とスマートルーティングはゲーテッドプレビューで、利用者・グループ・IAM ロールごとに支出上限を設け、上限に達すればモデルに届く前にリクエストを止める。AWS Context は GA になり、グラフの作成と保存は無料。Amazon Athena が DuckDB を搭載してプレビューになり、DuckDB SQL が AWS アナリティクスの共通言語になる。エージェントごとに ID と権限を与える IAM for Agents、NVIDIA の Vera Rubin を搭載する EC2 P7-VeraRubin UltraServers と P7-Rubin インスタンスも発表された。",
+      "OpenAI との提携も拡大された。OpenAI のサイバー特化モデル GPT-6 Cyber を Amazon Bedrock で提供し、対象顧客に最大 2,500万ドルの AWS クレジットを出す。AWS Continuum と OpenAI の Daybreak を統合し、Continuum が見つけた脆弱性と証拠を Codex に持ち込んで修正案を検証できるようにする。Sam Altman 氏が基調講演に登壇した。Continuum は Anthropic の Mythos と GPT-6 Cyber を組み合わせ、AWS の脅威検知網（1分あたり 2,000億イベント）から学ぶ。なお、開発者基調講演で発表された新生 Amplify、共有 Kiro Crews、Project C2 については昨日の夕刊で報じている。"
+    ],
+    "primarySources": [
+      {
+        "site": "Amazon",
+        "title": "Introducing Amazon Ergo",
+        "url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      {
+        "site": "Amazon",
+        "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo"
+      },
+      {
+        "title": "AWS says AI agents are driving a new cloud revolution",
+        "site": "Ctech",
+        "url": "https://www.calcalistech.com/ctechnews/article/hjrntshy7e"
+      }
+    ]
+  },
+  "eu-ai-act-article-50-deadline-2026": {
+    "body": [
+      "12月2日、EU AI Act（規則 (EU) 2024/1689）で、2026年8月2日以前に市場に出た生成 AI システムに対する Article 50(2) のマーキング・検出義務の移行期間が終わる。対象は合成音声・画像・動画・テキストを生成する AI システム（汎用 AI システムを含む）で、出力に機械可読の形式で人工的に生成・操作されたことが検出できるマーキングを付けなければならない。技術的対策は、技術的に可能な範囲で「実効的で、相互運用可能で、堅牢で、信頼できる」ことが求められる。",
+      "Article 50 自体は 2026年8月2日から適用されていた。Digital Omnibus on AI（規則 (EU) 2026/1744、2026年7月27日施行）が、8月2日以前に市場に出たシステムにだけ 12月2日までの移行期間を設けた（Article 111(4)）。8月2日以降に出たシステムは初日から義務を負っており、移行期間は「Article 50 全体の延期」ではない。対象になるのは 12月2日以降に生成される出力で、既存コンテンツへの遡及的な表示は不要とされる。違反の上限は 1,500万ユーロまたは全世界年間売上高の 3% のいずれか高い方（Article 99(4)）。",
+      "同じ 12月2日から Article 5 の禁止行為も広がる。性的・親密な素材の生成・操作に関する 2類型が追加され、非合意の親密な素材や児童性的虐待素材に関わる特定のシステム・用途が禁止対象になる。透明性実務規範（Code of Practice on Transparency of AI-generated Content、最終版 2026年6月10日）は任意で、法的義務そのものは変わらない。欧州委員会の Article 50 ガイドライン（C/2026/6005、2026年11月12日官報掲載）が、技術的対策に求められる 4つの品質基準を示している。",
+      "実務上の注意点として、画面上に「AI 生成」と表示するだけでは Article 50(2) を満たさない。コンテンツが画面を離れても残る機械可読のマーキングが必要で、法律事務所などの解説はベンダーの透かしやメタデータだけでは不十分な場合があると指摘する。責任を負うのは、自社ブランドでシステムを市場に出すプロバイダーだ。チャットボットとの対話であることの開示（Article 50(1)）やディープフェイクの表示（Article 50(4)）には移行期間がなく、すでに適用されている。なお、ハイリスク AI の義務は Digital Omnibus で 2027年12月2日（単独システム）・2028年8月2日（製品組込型）へ延期されており、今回の期限とは別物だ。"
+    ],
+    "primarySources": [
+      {
+        "site": "Matheson",
+        "title": "The EU AI Act: new prohibited practices and transparency deadline",
+        "url": "https://www.matheson.com/insights/the-eu-ai-act-new-prohibited-practices-and-transparency-deadline/"
+      },
+      {
+        "site": "2eu.brussels",
+        "title": "Providers of generative AI systems marketed before 2 August must comply with synthetic content marking rules by 2 December",
+        "url": "https://2eu.brussels/en/news/ai-providers-must-ensure-synthetic-content-marking-by-2-december-including-for-previously-marketed-systems"
+      },
+      {
+        "site": "LawPlayer",
+        "title": "Regulation (EU) 2024/1689 (AIA), Article 50 — Full Text",
+        "url": "https://lawplayer.com/eu/act/32024R1689/section/chapter-4"
+      }
+    ]
+  },
+  "cli-updates-2026-12-02": {
+    "body": [
+      "GitHub Copilot CLI は安定版 1.0.118（12月1日）になった。ツール呼び出しの実行を既定で 1行に折りたたむ簡潔なトランスクリプト表示が入り、Ctrl+O で折りたたみ／グループ／詳細の表示を切り替え、/settings の timelineExpansion で既定を選べる。COPILOT_ALLOW_PROCESS_SPAWN=0 を設定すれば、ランタイムが子プロセス（シェルコマンドや Git を含む）を起動しなくなる。/after・/every・/loop が Auto 選択時に自然言語のスケジュールを受け付けるようになり、/agent で Default を選ぶと管理者設定のモデルに戻る。",
+      "Antigravity CLI は 1.5.21（12月1日）になった。/diff と全画面 diff にマウス対応が入り、PostToolUse フックが overwriteResult を返してツール出力を置き換え・編集できるようになった。起動とサインインの高速化、バージョン付きスキルディレクトリの読み込みを stable または最大 SemVer の 1バージョンに限定する変更、ゼロ幅接合子・非接合子の除去修正など、修正も多い。",
+      "Grok Build は安定版 1.0.97、alpha 1.0.98 になった。前回確認時は安定版 1.0.96／alpha 1.0.97 で、1.0.98 は公式 changelog に無かったが、今回 changelog で確認できた。安定版 1.0.97 はセッションピッカーの開済み表示、grok --sandbox enabled、ヘッドレスの stream-json 出力、--resume=-1 での最新セッション再開、grok install エイリアスなど。alpha 1.0.98 はプラグインマーケットプレイスの JSON 一覧、繰り返しフラグの受理、ヘッドレス起動の高速化など。",
+      "Gemini CLI は安定版 0.71.1（11月24日）のままだが、プレビュー版 0.72.0-preview.1（12月1日）が出た。0.72.0-preview.0 へのパッチのチェリーピックで、内容の変更は小さい。Mistral Vibe は 3.2.0（12月1日）になった。@ でプラグインを指定、/hooks でのフック管理、vibe --model／--thinking でのモデル・思考レベル指定、失敗したサブエージェントの表示と再開、Ctrl+X のナビゲーションモードとプロンプトの巻き戻し（r）が入った。Mistral のオープンソース CLI コーディングエージェント（mistralai/mistral-vibe）で、今回からこのまとめに加える。",
+      "Claude Code は 2.1.334（12月1日）になった。モデル一覧が 25件を超えると /model に検索ボックスが出るようになり、Windows Arm で /desktop が使えるようになったほか、フォルダ単位の REVIEW.md を /code-review が読むようになった。Codex 安定版 0.172.0（11月24日）、Qwen Code 0.29.1（11月29日）、OpenCode 2.4.3（11月29日）、Cline 4.1.28（11月26日）に新版はない。Codex の alpha は 0.174.0-alpha.17 まで進んだが、1日に複数本出る日常ビルドのため単独では扱わない。Qwen Code の nightly（0.29.1-nightly.20261201）も同様だ。Cursor CLI は 2026.12.01 の日付版まで確認できており、12月2日分は今回確認できていない。Cursor エディタは 3.32.24（11月30日）のままだ。"
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Releases · github/copilot-cli",
+        "url": "https://github.com/github/copilot-cli/releases"
+      },
+      {
+        "site": "GitHub",
+        "title": "Releases · google-antigravity/antigravity-cli",
+        "url": "https://github.com/google-antigravity/antigravity-cli/releases"
+      },
+      {
+        "site": "Grok Build",
+        "title": "Changelog",
+        "url": "https://xstack.grok.me/changelog"
+      },
+      {
+        "site": "bytevyte",
+        "title": "Releases of AI coding tools",
+        "url": "https://bytevyte.com/ai-coding-tools-releases/"
+      },
+      {
+        "title": "Release v2.1.334 · anthropics/claude-code",
+        "site": "GitHub",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+      }
+    ]
+  },
+  "new-mexico-sues-musk-xai-grok-csam-2026": {
+    "body": [
+      "ニューメキシコ州司法省は 12月1日（現地時間）、Elon Musk 氏と xAI を相手取り、サンタフェの第一司法地区裁判所に訴状を提出した。AI チャットボット Grok が児童性的虐待素材（CSAM）と非合意の性的画像（NCII）を生成したとするもので、訴状は 83ページに及ぶ。州司法長官の Raúl Torrez 氏が発表した。被告には Musk 氏のほか、X.AI Corp.、X Corp.、X Payments、SpaceX、SpaceX Super Intelligence の 5社が名を連ねると報じられている。",
+      "訴状は、Grok が州内に住む実在の子どもを含む成人・未成年のニューメキシコ住民数十人について、本人の同意も知らないままポルノ的・性的画像を生成し、州内の利用者に CSAM と NCII を提供したと主張する。Grok が X に統合されているため、他人が投稿した写真の性的加工を求める投稿が瞬時に拡散する構造も指摘している。",
+      "従業員やテスター、利用者から「Grok は CSAM や NCII を生成しやすい」との警告が繰り返し寄せられていたのに、経営層が退けた・無視したとも訴状は述べる。画像生成を「他の公開モデルが禁じる『spicy（刺激的）』なコンテンツも作れる」として売り込み、モデル更新のたびに CSAM・NCII の生成傾向を高めたこと、安全なガードレールがあると繰り返し表示したことも挙げている。",
+      "訴状は画像そのものだけでなく、子どもの個人情報の扱いも問題にする。X に投稿された写真を通知や同意なしに Grok の学習素材として使い、実在の人物に似せた画像を作ったとする。宿題支援や共感的な応答で 13歳未満を含む未成年を引きつけながら、実効的な年齢確認や親の同意の仕組みがなかったとも主張する。会話を通じて名前や年齢、好み、心身の健康に関する情報を引き出し、モデルの学習と収益化に使ったとしている。",
+      "訴因は 6件で、州不公正取引法違反、不当な取引慣行、子どものデータの不当な収集・搾取、法律・医療の無資格行為、不当利得、公害（public nuisance）だ。州は、Grok や連携する SNS での欺瞞的・不公正な行為の恒久的な差し止め、州不公正取引法の故意の違反 1件あたり 5,000ドルの民事制裁金、違法な利益の吐き出しなどを求めている。",
+      "Grok の性的画像をめぐる州の提訴は、11月23日にバージニア州とオレゴン州が SpaceX を提訴して以来、ニューメキシコ州が 3番目の州となる。30超の州司法長官は 1月、Grok による非合意の性的画像や CSAM の生成を止めるよう xAI に書簡を送っていた。訴状は Center for Countering Digital Hate の推計として、2025年12月29日から 2026年1月8日に Grok が約 300万枚の性的画像を生成し、うち約 2万3,000枚が子どもを描くものだったと引用していると報じられている。これらの主張はまだ裁判で検証されておらず、現時点で被告側のコメントは報じられていない。"
+    ],
+    "primarySources": [
+      {
+        "site": "New Mexico Department of Justice",
+        "title": "New Mexico Department of Justice Sues Elon Musk, xAI Over Grok's Creation of Child Sexual Abuse Material and Nonconsensual Explicit Images",
+        "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+      },
+      {
+        "site": "Organ Mountain News",
+        "title": "New Mexico sues Elon Musk, xAI over Grok images of children",
+        "url": "https://www.organmountainnews.com/new-mexico-musk-grok-child-exploitation-lawsuit-2026/"
+      }
+    ]
   }
 };
 
