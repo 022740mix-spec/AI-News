@@ -238,8 +238,8 @@ export const ARTICLES_META = [
     "id": "anthropic-stainless-acquisition-sdk-infrastructure-2026",
     "type": "news",
     "category": "product",
-    "title": "Anthropic が Stainless 買収交渉中（$300M+）— OpenAI と Google も使う AI モデル SDK 自動生成基盤を取り込み、開発者体験レイヤーを支配へ",
-    "excerpt": "The Information が5月13日、**Anthropic が SDK 自動生成スタートアップ Stainless を $300M 以上で買収する交渉が advanced stage に入っている**と報じた。Stainless は4年前に NY で創業、AI を使って **API スキーマから OpenAI、Anthropic、Google などモデルベンダーの公式 SDK を自動生成**するプラットフォームを提供している。2024年12月の評価額 $150M から **倍以上のプレミアム**となる。OpenAI 自身は過去に SDK の社内開発を打ち切り、Stainless にメンテナンスを移した経緯があり、買収が成立すれば **Anthropic が競合の開発者接点（SDK 生成・更新）まで握る**異例の構図に。5/13報道の $900B 評価額・$30-50B 調達と同時並行の動きで、Anthropic は資金調達で得た余力を**開発者エコシステムの基盤レイヤー獲得**に振り向けつつある。",
+    "title": "Anthropic が Stainless を買収 — OpenAI と Google も使う SDK 自動生成基盤を取り込み、ホスト製品は 2026年9月に終了",
+    "excerpt": "Anthropic は 2026年5月18日、SDK 自動生成スタートアップ Stainless の買収を発表した。買収額は非公表。SDK ジェネレータを含むホスト製品は 2026年9月1日までに終了し、OpenAI や Google は生成済み SDK の所有権を保持する。",
     "date": "2026-05-14",
     "newsDate": "2026-05-14",
     "edition": "afternoon",
@@ -18533,6 +18533,266 @@ export const ARTICLES_META = [
     "tags": [
       "Anthropic",
       "規制"
+    ]
+  },
+  {
+    "id": "anthropic-lattice-ml-kem-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Anthropic、未公開 Claude が見つけた格子暗号への理論的量子攻撃を公開 — ML-KEM・ML-DSA に実用的な脅威なし",
+    "excerpt": "Anthropic は 11月30日、未公開の研究用 Claude モデルが発見した格子暗号の理論論文 4本を公開した。独立の暗号学者 21名による評価では、ML-KEM・ML-DSA への攻撃コストは「銀河規模」で、実用的な脅威はない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "セキュリティ",
+      "研究"
+    ]
+  },
+  {
+    "id": "aws-reinvent-developer-keynote-2026",
+    "type": "news",
+    "category": "product",
+    "title": "AWS re:Invent 開発者基調講演 — Project C2 が AI の見逃す稀なバグを発見、Kiro Crews と新生 Amplify も発表",
+    "excerpt": "AWS は re:Invent 2026 の開発者基調講演で、LLM と自動推論で稀なバグを探す Project C2、共有 Kiro Crews、新生 AWS Amplify を発表した。Project C2 は 22の OSS で 800超のバグを発見したという。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "AWS",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "claude-dwarf-planet-candidate-2026",
+    "type": "news",
+    "category": "special",
+    "title": "アマチュア天文家 3名、Claude で書いた探索コードで準惑星候補を発見 — Rubin 観測所データ、直径約 590km",
+    "excerpt": "アマチュア天文家 3名が、Claude で書いた探索コードで Rubin 観測所のデータから準惑星候補を発見した。直径約 590km、公転周期 410年。Rubin の検証チームが「おそらく本物」と確認し、IAU の認定を待っている。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-29",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Claude",
+      "宇宙"
+    ]
+  },
+  {
+    "id": "google-search-history-ai-training-optout-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google、検索履歴を残したまま AI 学習だけ拒否できる設定を追加 — 6月方針を転換",
+    "excerpt": "Google は 11月30日、検索履歴を残したまま AI 学習だけを拒否できる新しい設定を発表した。対象は Search、Maps、Shopping を含む Search サービスで、数か月かけて全世界へ展開する。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "プライバシー"
+    ]
+  },
+  {
+    "id": "anthropic-claude-dispatch-sunset-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Anthropic、Claude Dispatch を 12月7日から段階廃止 — スマホから PC の Claude を操る機能、Projects へ移行",
+    "excerpt": "Anthropic は 11月30日付のメールで、Claude Dispatch を 12月7日から段階的に廃止すると通知した。代替は新しい Projects（ベータ）で、チャット履歴などは停止後 30日間コピー／ダウンロードできる。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ]
+  },
+  {
+    "id": "anthropic-edk-ii-cve-2026-97631-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Anthropic、未公開モデルでサーバーファームウェアの 18年物脆弱性を発見 — CVE-2026-97631、CVSS 9.5 を修正",
+    "excerpt": "Anthropic は 11月30日、未公開の研究モデルで EDK II の 18年物脆弱性 CVE-2026-97631 を発見・修正したと公表した。PXE ブート中のマシンに細工した ICMP エラーを送る未認証 RCE で、CVSS 4.0 は 9.5。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "セキュリティ",
+      "研究"
+    ]
+  },
+  {
+    "id": "deepmind-molecule-one-gemini-argon-chemistry-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Gemini 4 Argon と自律実験室 Maria、新しい化学プロセスを 31日で発見 — 骨格編集による炭素—炭素結合",
+    "excerpt": "Google DeepMind と Molecule.one は 11月30日、Gemini 4 Argon と自律実験室 Maria で新しい化学プロセスを 31日で発見したと発表した。骨格編集による炭素—炭素結合の一鍋プロセスで、プレプリントを公開している。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "研究"
+    ]
+  },
+  {
+    "id": "openai-codex-cloud-browser-desktop-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、Codex Cloud にブラウザ／デスクトップ操作を追加 — Plus から、VM 内でアプリを動かしてバグを再現",
+    "excerpt": "OpenAI は 11月30日、Codex Cloud のタスク VM 内でブラウザとデスクトップを操作できるようにした。Codex がアプリを動かしてバグを再現でき、Plus から利用できる。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "openai-chatgpt-codex-shared-usage-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、ChatGPT と Codex の利用枠を 12月から共通化 — Plus／Pro／Business が対象、Instant は除外",
+    "excerpt": "OpenAI は、12月から Plus／Pro／Business プランの利用枠を ChatGPT と Codex で共有すると発表した。利用量はトークンで測られ、Instant チャットは枠を消費しない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-10-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-01",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI ツール更新まとめ 2026-12-01 — Claude Code 2.1.333 が REVIEW.md 対応、他ツールは新版なし",
+    "excerpt": "Claude Code 2.1.333 が 11月30日に公開され、/code-review の REVIEW.md 対応と mod API の大幅追加が入った。Qwen Code、OpenCode、Cline、Antigravity CLI、Gemini CLI に新版はない。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "CLI"
+    ]
+  },
+  {
+    "id": "microsoft-365-outage-final-report-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Microsoft 365、11月12日の大規模障害の最終報告 — 原因は 4要因の重なり、23時間50分で影響終了",
+    "excerpt": "Microsoft は 11月20日、11月12日の Microsoft 365 大規模障害の最終報告を公表した。原因は Windows の潜在欠陥など 4要因の重なりで、影響は 23時間50分で終了した。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-20",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "google-spirit-airlines-data-purchase-2026",
+    "type": "news",
+    "category": "special",
+    "title": "Google、破産した Spirit Airlines の社内データ約 19.9億通のメール等を 1,000万ドルで買収 — 破産裁判所が承認",
+    "excerpt": "破産裁判所は 11月17日、Spirit Airlines の社内データを Google が 1,000万ドルで買収することを承認した。対象は約 19.9億通のメールなどで、消費者個人データは除外された。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-17",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "データ"
+    ]
+  },
+  {
+    "id": "deepseek-ascend-libraries-2026",
+    "type": "news",
+    "category": "special",
+    "title": "DeepSeek、Ascend 950 向けライブラリを更新 — FlashMLA は 425 TFLOPS・ピーク比 98.5%、数値は自己申告",
+    "excerpt": "DeepSeek は 11月26日、Ascend 950 向けライブラリ 4本を更新した。FlashMLA はスパース prefill で 425 TFLOPS・ピーク比 98.5% に達した。数値はリポジトリの自己申告だ。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-26",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "DeepSeek",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "anthropic-plugins-unification-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Anthropic、Claude のプラグインを 1ページに統合 — Free でも利用可、Team は 11月30日から段階的に",
+    "excerpt": "Anthropic は 11月23日、Claude の Skills／Connectors／Plugins を 1つの Plugins ページに統合した。Free でも利用でき、Team は 11月30日から段階的に展開される。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-23",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ]
+  },
+  {
+    "id": "meta-muse-spark-open-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Meta、Muse Spark Open を公開 — 816B パラメータの MoE、1M コンテキスト、米国製オープンウェイトで最強をうたう",
+    "excerpt": "Meta は 10月15日、オープンウェイトモデル Muse Spark Open を公開した。816B 総パラメータ／42B アクティブの MoE で 1M コンテキスト。Terminal-Bench 2.1 は 76.4。",
+    "date": "2026-12-01",
+    "newsDate": "2026-10-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Meta",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "deepmind-kavukcuoglu-rsi-gemini-4-2026",
+    "type": "news",
+    "category": "special",
+    "title": "DeepMind トップ、Gemini 4 の 4モデル連投は再帰的自己改善の成果と FT に語る — 人間の監督は維持",
+    "excerpt": "DeepMind トップの Kavukcuoglu 氏が FT のインタビューで、再帰的自己改善が Gemini 4 の 4モデル連投を牽引したと語った。ただし安全性レポートは「研究開発の加速は有意ではない」と慎重で、人間の監督の維持も明言した。",
+    "date": "2026-12-01",
+    "newsDate": "2026-11-29",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "研究"
     ]
   }
 ];

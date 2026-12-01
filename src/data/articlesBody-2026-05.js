@@ -507,7 +507,8 @@ const ARTICLES_BODY_2026_05 = {
       "- **5/14** Stainless 買収報道（本記事）",
       "**コンピュート供給 → モデル配布 → 業界別パッケージング → 開発者接点**と、レイヤーごとに**買い揃え・契約・統合**が並列で進行している構図だ。OpenAI も Deployment Company + Tomoro 買収（5/11）、Daybreak（5/11-12）と対抗するが、SDK 基盤を一気に押さえに行く Anthropic の動きは、配布レイヤーで一段抜け出す可能性を示す。",
       "## 公式確認の現状",
-      "**5月14日時点で、Anthropic も Stainless も買収交渉について公式に確認していない**。本記事は The Information の独占報道に Reuters、Investing.com、複数の業界メディアが追随した報道時点情報として記述している。クローズの有無、最終的な買収額、運営方針は今後の正式発表を待つ必要がある。"
+      "**5月14日時点で、Anthropic も Stainless も買収交渉について公式に確認していない**。本記事は The Information の独占報道に Reuters、Investing.com、複数の業界メディアが追随した報道時点情報として記述している。クローズの有無、最終的な買収額、運営方針は今後の正式発表を待つ必要がある。",
+      "【追記 2026-12-01】Anthropic は 2026年5月18日、Stainless の買収を公式に発表した。買収額は非公表で、Stainless のチームと技術は Anthropic の開発者プラットフォームに統合される。SDK ジェネレータを含むホスト製品は 2026年9月1日までに終了すると Anthropic が確認し、新規登録や新規プロジェクト、SDK の新規生成は停止された。既存の顧客は生成済みの SDK の所有権を保持し、改変や拡張ができる。"
     ],
     "tables": [
       {
@@ -560,6 +561,11 @@ const ARTICLES_BODY_2026_05 = {
         "title": "Anthropic Eyes $300M Stainless Acquisition To Strengthen AI Infrastructure",
         "site": "Open Source For You",
         "url": "https://www.opensourceforu.com/2026/05/anthropic-eyes-300m-stainless-acquisition-to-strengthen-ai-infrastructure/"
+      },
+      {
+        "title": "Anthropic acquires Stainless",
+        "site": "Anthropic",
+        "url": "https://www.anthropic.com/news/anthropic-acquires-stainless"
       }
     ]
   },
