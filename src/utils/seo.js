@@ -150,7 +150,7 @@ export function syncDocumentSeo(ctx) {
 
   const ogImage = selectedArticle?.coverImage?.src
     ? resolveMediaSrc(selectedArticle.coverImage.src)
-    : absolutePublicAsset("og.svg");
+    : absolutePublicAsset("og.png");
 
   upsertMetaProperty("og:title", ogTitle);
   upsertMetaProperty("og:description", desc);
@@ -162,4 +162,5 @@ export function syncDocumentSeo(ctx) {
 
   upsertMetaName("twitter:title", ogTitle);
   upsertMetaName("twitter:description", desc);
+  upsertMetaName("twitter:image", ogImage);
 }
