@@ -295,7 +295,8 @@ const ARTICLES_BODY_2026_12 = {
       "Anthropic は 11月30日（米時間）、社内の未公開の研究用 Claude モデルが発見した格子暗号に関する理論論文 4本を、GitHub の formal-math リポジトリで公開した。Lean 4 による機械検証付きの形式化も同梱する。主論文「Galactic quasi-polynomial quantum algorithms for integral and module lattices」（283ページ）は、2の冪の円分環上のモジュール格子について準多項式時間の量子アルゴリズムを示し、Module-LWE など一部の問題を解く。Module-LWE は NIST のポスト量子暗号標準 ML-KEM（FIPS 203、鍵交換）と ML-DSA（FIPS 204、署名）の安全性の基礎になっている。論文とリポジトリは「結果は漸近的で、アルゴリズムは ML-KEM と ML-DSA のパラメータには実用的でない」と明記している。",
       "独立の暗号学者 21名による Cryptography Incident Review Group（CIRG）も同日、初期評価を公表した。Anthropic は 11月16日に CIRG の一部メンバーへ結果を共有していた。CIRG の結論は、現状の標準パラメータに適用した場合、新攻撃は既知の最良の攻撃よりはるかに多くの計算を要し、その規模は「galactic（銀河規模）」だという。最小の標準パラメータ ML-KEM-512 と ML-DSA-44 に対しては、攻撃者に有利な仮定を置いても 2の1000乗回の量子演算でさえ攻撃コストに遠く及ばない。",
       "攻撃の意義は漸近的なものだと CIRG は説明する。環次数 n を大きくして安全性を上げる設計では、量子安全性の伸びが従来想定より遅くなる。一方 ML-KEM と ML-DSA は次数 n を 256 に固定し、ランク k を増やして安全性を上げるため、この影響を受けない。古典攻撃の改善はなく、非構造格子への量子攻撃の改善もなかった。残る 3本の論文は、非構造格子に基づく暗号の理論的基盤を強化するものだと CIRG は評価している。",
-      "CIRG はポスト量子暗号への移行の継続を推奨し、利用可能な中で最高のセキュリティレベルを選ぶこと、異なる数学的基盤を組み合わせたハイブリッド構成、個々の方式を素早く置き換えられる俊敏な設計を求めた。NIST など標準化団体には、多様な設計の公開鍵暗号の標準化を優先するよう強く促した。Anthropic は X への投稿で、ML-KEM と ML-DSA を依然として最も強力な公開鍵アルゴリズムの 2つと位置づけ、移行の継続とハイブリッド構成を推奨している。なお今回の発表は RSA に関するものではなく、先週 SNS で広がった「RSA が破られた」との噂とは別件である。"
+      "CIRG はポスト量子暗号への移行の継続を推奨し、利用可能な中で最高のセキュリティレベルを選ぶこと、異なる数学的基盤を組み合わせたハイブリッド構成、個々の方式を素早く置き換えられる俊敏な設計を求めた。NIST など標準化団体には、多様な設計の公開鍵暗号の標準化を優先するよう強く促した。Anthropic は X への投稿で、ML-KEM と ML-DSA を依然として最も強力な公開鍵アルゴリズムの 2つと位置づけ、移行の継続とハイブリッド構成を推奨している。なお今回の発表は RSA に関するものではなく、先週 SNS で広がった「RSA が破られた」との噂とは別件である。",
+      "【追記 2026-12-03】Anthropic 公式アカウントによる発表ポストの埋め込みを追加した。"
     ],
     "primarySources": [
       {
@@ -312,6 +313,14 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
         "site": "The Hacker News",
         "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 3,
+        "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+        "caption": "Anthropic 公式アカウントによる発表ポスト"
       }
     ]
   },
@@ -341,7 +350,8 @@ const ARTICLES_BODY_2026_12 = {
       "アマチュア天文家 3名が、Claude を含む市販 AI モデルで書いた探索コードを使い、チリの Vera C. Rubin 観測所のデータから準惑星候補を発見した。発見者はソフトウェアエンジニアの Joshua Wolk 氏と Luke Farritor 氏、AI 研究者の Will DePue 氏で、いずれもプロの天文学者ではない。Wolk 氏がブログで公表し、Scientific American が 11月29日に報じた。",
       "対象は Rubin 観測所が 2025年4〜5月の試験運用期に撮影した南天のデータで、銀河面近くの混み合った空域だ。チームは既に AI を使って既知の太陽系外縁天体（TNO）約400個をプロットしていたが、1週間ほど古いサーベイに天体が見つからず行き詰まった。分析中にリリースされた Claude Fable 5.2 が軌道計算コードのバグを発見し、修正後に約500億通りの軌道を古い公開望遠鏡画像と照合して 1件がヒットした。ブログ本文は「50 billion」、図の説明は「49.5 billion were tested」としている。",
       "過去の観測では、Dark Energy Camera と Canada-France-Hawaii Telescope の画像に 2013、2014、2015、2017、2018、2019年の計 13枚のアーカイブ画像で確認された。12年の追跡で、1つの軌道がすべての位置に 0.08秒角以内で一致する。明るさから直径は約 590km（462〜707km、1,000km 超の可能性も）。太陽系全体で約 50番目の大きさ、小惑星の中では約 27番目で、球形になるには十分な大きさの可能性があり、準惑星候補としては「境界線上」だという。軌道は太陽から 32〜79 AU、軌道傾斜 12°、公転周期 410年で、現在は冥王星の約 2倍の距離にあり、太陽光の到達に 10.9時間かかる。",
-      "天体は Minor Planet Center に提出済みで、名称はまだない。IAU（国際天文学連合）の正式認定はまだ受けていない。Rubin 観測所の太陽系運用チームを率いるワシントン大学の Mario Jurić 氏が画像を確認し、Rubin の検証システムでデータを処理して「おそらく本物」と確認した。次の目標は公式の符号取得、恒星食または ALMA によるサイズ・形状の測定、衛星の探索だという。なお数週間前には、ハーバード大学の Matthew Holman 氏率いるプロチームが同じ空域で別の準惑星候補（2026 ED138）を従来の計算機アルゴリズムで発表している。"
+      "天体は Minor Planet Center に提出済みで、名称はまだない。IAU（国際天文学連合）の正式認定はまだ受けていない。Rubin 観測所の太陽系運用チームを率いるワシントン大学の Mario Jurić 氏が画像を確認し、Rubin の検証システムでデータを処理して「おそらく本物」と確認した。次の目標は公式の符号取得、恒星食または ALMA によるサイズ・形状の測定、衛星の探索だという。なお数週間前には、ハーバード大学の Matthew Holman 氏率いるプロチームが同じ空域で別の準惑星候補（2026 ED138）を従来の計算機アルゴリズムで発表している。",
+      "【追記 2026-12-03】発見者のブログから大きさ比較図を引用し、天体の主な性質をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -353,6 +363,50 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Scientific American",
         "title": "Amateur Astronomers and AI Spot a Potential Dwarf Planet",
         "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "準惑星候補の主な性質（ブログ・報道に基づく）",
+        "headers": [
+          "項目",
+          "値"
+        ],
+        "rows": [
+          [
+            "直径",
+            "約 590km（462〜707km、1,000km 超の可能性も）"
+          ],
+          [
+            "軌道（太陽からの距離）",
+            "32〜79 AU"
+          ],
+          [
+            "軌道傾斜",
+            "12°"
+          ],
+          [
+            "公転周期",
+            "410年"
+          ],
+          [
+            "現在位置",
+            "冥王星の約 2倍の距離（太陽光の到達に 10.9時間）"
+          ],
+          [
+            "アーカイブ画像での確認",
+            "2013〜2019年の計 13枚（0.08秒角以内で 1つの軌道に一致）"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "articles/quote-wolk-dwarf-planet-size.png",
+        "alt": "準惑星候補（FIND、約590km）とミマス（396km）、冥王星（2377km）の大きさ比較図",
+        "caption": "出典: Joshua Wolk 氏のブログ（発見者による大きさ比較図）",
+        "afterParagraph": 2
       }
     ]
   },
@@ -380,7 +434,8 @@ const ARTICLES_BODY_2026_12 = {
       "Anthropic は 11月30日付のユーザー宛メールで、Claude Dispatch の廃止を通知した。12月7日から段階的に停止する。Dispatch はスマホから PC 上の Claude を操作し、PC 上のファイルを扱う機能だ。代替は新しい Projects（ベータ、Pro／Max／Ultra 向けに順次展開）で、スマホからメッセージを送り、PC が起動・接続された状態でファイルを扱える。",
       "移行方法は 2つある。「Copy to project」は Dispatch のメモリ・チャット履歴・スケジュール済みタスクを引き継いだ「Claude Dispatch」というプライベートプロジェクトを作る（Pro／Max／Ultra）。「Download files」は同じ 3点を zip ファイルで保存する。Team／Enterprise／Free はダウンロードのみ。停止後 30日間はコピー／ダウンロードが可能で、Settings → Desktop app から選べる。",
       "停止するのは Dispatch へのメッセージ送信、新規のスマホ連携、アラート／通知、ローカルタスクの実行だ。クラウドタスクは継続し、Claude Code のリモートコントロールは影響を受けない。Dispatch を使ったことがあるユーザーには、Claude 内にリマインダーのバナーが表示される。",
-      "背景にはセキュリティの開示がある。Forever Security の Gal Weizman 氏は 11月4日、claude.ai でスクリプトを実行できるブラウザ拡張が Dispatch 経由で Claude Desktop を操作し、承認プロンプトをクリックさせて npm install を実行できたと公表した（The Hacker News が 11月6日に報じた）。Weizman 氏は 5月に Anthropic へ報告しており、Anthropic は有効な指摘と認めつつ既知の問題の重複として扱い、Dispatch を 10月末をめどに廃止すると伝えていた。修正や勧告は公表されていない。研究者は、Claude Code のリモートコントロールと Claude Cowork のセッションでも同じ手口が使えると指摘しているが、実証はしておらず、続報を予定している。なお本稿は、Anthropic がユーザーに送ったメールそのものではなく、XDA Developers の報道を中心に、Anthropic の通知文を引用する二次報道に基づいて書いている。"
+      "背景にはセキュリティの開示がある。Forever Security の Gal Weizman 氏は 11月4日、claude.ai でスクリプトを実行できるブラウザ拡張が Dispatch 経由で Claude Desktop を操作し、承認プロンプトをクリックさせて npm install を実行できたと公表した（The Hacker News が 11月6日に報じた）。Weizman 氏は 5月に Anthropic へ報告しており、Anthropic は有効な指摘と認めつつ既知の問題の重複として扱い、Dispatch を 10月末をめどに廃止すると伝えていた。修正や勧告は公表されていない。研究者は、Claude Code のリモートコントロールと Claude Cowork のセッションでも同じ手口が使えると指摘しているが、実証はしておらず、続報を予定している。なお本稿は、Anthropic がユーザーに送ったメールそのものではなく、XDA Developers の報道を中心に、Anthropic の通知文を引用する二次報道に基づいて書いている。",
+      "【追記 2026-12-03】Dispatch からの移行方法をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -398,6 +453,29 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Claude Dispatch Abused by Malicious Browser Extensions to Execute Code Locally",
         "url": "https://blog.redsidesecurity.com/post/claude-dispatch-abused-by-malicious-browser-extensions-to-execute-code-locally"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Claude Dispatch からの移行方法",
+        "headers": [
+          "方法",
+          "内容",
+          "対象"
+        ],
+        "rows": [
+          [
+            "Copy to project",
+            "メモリ・チャット履歴・スケジュール済みタスクを引き継いだ「Claude Dispatch」というプライベートプロジェクトを作成",
+            "Pro／Max／Ultra"
+          ],
+          [
+            "Download files",
+            "同じ 3点を zip ファイルで保存",
+            "全プラン（Team／Enterprise／Free はダウンロードのみ）"
+          ]
+        ]
+      }
     ]
   },
   "anthropic-edk-ii-cve-2026-97631-2026": {
@@ -405,13 +483,22 @@ const ARTICLES_BODY_2026_12 = {
       "Anthropic は 11月30日、未公開の社内研究モデルを使い、ほとんどのサーバーファームウェアの基盤となるオープンソースプロジェクト EDK II（TianoCore）のネットワークコードから脆弱性 CVE-2026-97631 を発見し、修正に至った経緯を公表した。発見は 9月初旬。TianoCore の評価は CVSS 4.0 で 9.5 だ。Claude がパッチも作成し、チームが検証して EDK II のメンテナに共有し、修正版は 10月15日に EDK II の参照コードにマージされた。",
       "脆弱性は TianoCore EDK II のネットワークブートドライバにあるリモートコード実行の欠陥だ。PXE（Preboot Execution Environment）でネットワークブート中のマシンに細工した ICMP エラーメッセージを送ることで、未認証の攻撃者がファームウェアメモリを破壊し、プリブート環境でコードを実行できる。脆弱なコードは OS が読み込まれる前、Secure Boot が未認証のソフトウェアをブロックする前に動く。2008年4月にさかのぼり、修正がマージされるまでのすべての EDK II リリースに存在した。",
       "原因は ICMP エラーを 504バイトの固定フィールドにコピーするループの 2つのコーディングエラーだ。合計が 504バイトを超えた後も上限を超えた分をコピーし、コピー先ポインタを直前にコピーした長さではなく累計で進める。いずれか単独でもフィールドを越えて書き込む。攻撃にはブート中のマシンへネットワークで到達できることが必要で、ローカルディスクからのみブートするシステムは影響を受けない。",
-      "Google も自社のモデルで同じ脆弱性をほぼ同時期に独立に発見しており、両チームは協力して調査と修正をまとめた。開示には Linux Foundation、OpenSSF などが 2026年に設立した Akrites イニシアチブを利用した。AMI、Insyde、AMD、Intel、Dell、Supermicro などベンダーと調整中で、修正が各社のファームウェアに行き渡るまでには数か月かかると Anthropic は見込んでいる。利用者は当面、機器のセットアップに使うネットワークの分離や、不要なネットワークブートの無効化で露出を抑えるのが現実的な対応だという。"
+      "Google も自社のモデルで同じ脆弱性をほぼ同時期に独立に発見しており、両チームは協力して調査と修正をまとめた。開示には Linux Foundation、OpenSSF などが 2026年に設立した Akrites イニシアチブを利用した。AMI、Insyde、AMD、Intel、Dell、Supermicro などベンダーと調整中で、修正が各社のファームウェアに行き渡るまでには数か月かかると Anthropic は見込んでいる。利用者は当面、機器のセットアップに使うネットワークの分離や、不要なネットワークブートの無効化で露出を抑えるのが現実的な対応だという。",
+      "【追記 2026-12-03】Anthropic 公式リサーチ記事から、脆弱性の攻撃面と影響を示す図を引用した。"
     ],
     "primarySources": [
       {
         "site": "Anthropic",
         "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
         "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+      }
+    ],
+    "figures": [
+      {
+        "src": "articles/quote-anthropic-cve-attack-surface.png",
+        "alt": "CVE-2026-97631 の攻撃面と影響を示す図。PXE セッション中の TFTP ダウンロードとブートプログラム実行が露出期間で、Secure Boot の検査は OS ローダーの段階で行われる",
+        "caption": "出典: Anthropic（公式リサーチ記事の図）",
+        "afterParagraph": 1
       }
     ]
   },
@@ -420,7 +507,8 @@ const ARTICLES_BODY_2026_12 = {
       "Google DeepMind と Molecule.one は 11月30日、Gemini 4 Argon と Molecule.one の Maria プラットフォームを組み合わせ、新しい化学プロセスを 31日間で考案し、実験的に確認したと発表した。プロジェクトは 10月2日に始まり、11月1日に完了した。成果は査読前のプレプリント（ChemRxiv）として公開されている。",
       "3日で AI チームはアイデアと詳細な実験計画をまとめた。狙いは分子から窒素原子 1つを除去する骨格編集（skeletal editing）で、2つのありふれた分子部品を炭素—炭素結合でつなぐ一鍋（one-pot）プロセスだ。Maria は 30分で 384件の実験計画を作成した。最初の実験では目的の窒素除去ができなかったが、問題の成分を化学者が特定・変更し、追加の 96回中 37回で成功した。最終検証では 7回中 6回で目的の変化を確認した。プレプリントによると、キャンペーン全体では 1,728件の 2段階マイクロスケール実験を実施した。",
       "プロセスは第一級アミンとアルデヒドの還元的アミノ化で結合し、DPPH（O-(diphenylphosphinyl)hydroxylamine）で架橋窒素を窒素ガスとして除去し、環構造の間に炭素—炭素結合を作る。こうしてできる構造は多くの低分子医薬品や候補化合物に現れるため、商業的にも意味があると論文は述べている。",
-      "人間の役割も大きかった。AI は引用した論文の解釈でハルシネーションを起こし、当初の成分の不適合も見抜けなかった。チームは、計算能力の追加で改善できる欠点もあるが、エージェント的手法にはまだ課題があるとしている。Molecule.one は、こうしたプロセスを並列に何千も回し、自律的に何千サイクルも繰り返すことが、人間とは異なる新しい科学のやり方（同社の言う「エイリアンサイエンス」）につながるとしている。"
+      "人間の役割も大きかった。AI は引用した論文の解釈でハルシネーションを起こし、当初の成分の不適合も見抜けなかった。チームは、計算能力の追加で改善できる欠点もあるが、エージェント的手法にはまだ課題があるとしている。Molecule.one は、こうしたプロセスを並列に何千も回し、自律的に何千サイクルも繰り返すことが、人間とは異なる新しい科学のやり方（同社の言う「エイリアンサイエンス」）につながるとしている。",
+      "【追記 2026-12-03】実験キャンペーンの経過と結果をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -433,6 +521,39 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Near Autonomous Discovery of One-pot Carbon-Carbon Bond Formation through Reductive Amination and DPPH-mediated Nitrogen Deletion",
         "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "実験キャンペーンの経過と結果",
+        "headers": [
+          "段階",
+          "内容",
+          "結果"
+        ],
+        "rows": [
+          [
+            "実験計画の作成",
+            "Maria が 30分で作成",
+            "384件"
+          ],
+          [
+            "追加実験",
+            "化学者が問題の成分を特定・変更した後",
+            "96回中 37回で成功"
+          ],
+          [
+            "最終検証",
+            "目的の変化の確認",
+            "7回中 6回で確認"
+          ],
+          [
+            "キャンペーン全体",
+            "2段階マイクロスケール実験",
+            "計 1,728件"
+          ]
+        ]
+      }
     ]
   },
   "openai-codex-cloud-browser-desktop-2026": {
@@ -440,7 +561,8 @@ const ARTICLES_BODY_2026_12 = {
       "OpenAI は 11月30日、Codex Cloud のタスク VM 内でブラウザとデスクトップを操作できるようにしたと、開発者公式アカウントが X で発表した。Codex がアプリを起動して画面を操作し、機能の構築・テストやバグの再現ができる。デスクトップビューアで作業をライブ表示し、HTTP Previews で選択したポートをプライベートな HTTPS リンクで公開、SSH でも VM に接続できる。",
       "タスクはリポジトリ不要の Default 環境か、GitHub／GitLab リポジトリに紐づく環境で開始する。Plus、Pro、Business で利用できる。VM のスペックは Plus／Edu Plus が 2 vCPU・8 GiB メモリ・8 GiB ディスク、Pro／Business／Enterprise が 4 vCPU・16 GiB・32 GiB ディスク。保存された VM の状態は最終ターンから最大 7日間復旧できる。",
       "DevDay 2026 以降の追加機能として、SSH アクセス、短命の OIDC 認証情報、Tailscale 経由のデータベース接続、GitHub Enterprise Cloud 対応、GitLab 対応、iOS での環境管理も挙げられている。発表では、DevDay 以降の Cloud-to-Local の中央値トークン比はアクティブスレッドあたり平均 3.7倍（ローンチ週は 0.8倍）とされている。",
-      "発表は X への投稿によるもので、本稿の執筆環境では投稿そのものに直接到達できていない。内容は複数媒体の報道で一致している。ブラウザや OS の対応範囲、操作の承認方法など運用の詳細は発表文にない。"
+      "発表は X への投稿によるもので、本稿の執筆環境では投稿そのものに直接到達できていない。内容は複数媒体の報道で一致している。ブラウザや OS の対応範囲、操作の承認方法など運用の詳細は発表文にない。",
+      "【追記 2026-12-03】OpenAI 開発者公式アカウントによる発表ポストの埋め込みと、プラン別の VM スペック表を追加した。"
     ],
     "primarySources": [
       {
@@ -452,6 +574,40 @@ const ARTICLES_BODY_2026_12 = {
         "site": "AIletter",
         "title": "OpenAI's Codex can now drive a browser and desktop in the cloud to test features, starting with Plus",
         "url": "https://ailetter.ai.kr/en/d/2026-12-01/8"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Codex Cloud タスク VM のスペック",
+        "headers": [
+          "プラン",
+          "vCPU",
+          "メモリ",
+          "ディスク"
+        ],
+        "rows": [
+          [
+            "Plus／Edu Plus",
+            "2",
+            "8 GiB",
+            "8 GiB"
+          ],
+          [
+            "Pro／Business／Enterprise",
+            "4",
+            "16 GiB",
+            "32 GiB"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+        "caption": "OpenAI 開発者公式アカウントによる発表ポスト"
       }
     ]
   },
@@ -474,7 +630,8 @@ const ARTICLES_BODY_2026_12 = {
       "Claude Code 2.1.333 が 11月30日に公開された。/code-review がリポジトリルートの REVIEW.md に従うようになり、ワークフロー実行中のエージェント 1体だけを停止できるようになった。mod（プラグイン）API の大幅追加（OpenTelemetry イベント、セッション読み込み・状態イベント、ファイル比較・設定操作、ストリーミングメソッドなど）と /plugin への Built-in タブの追加、新環境変数 3つ（CLAUDE_CODE_DISABLE_SUBAGENT_NAMES、CLAUDE_CODE_DISABLE_IN_PLACE_DELTAS、CLAUDE_CODE_MCP_TOOL_DISCOVERY）も入った。メモリ・CPU スパイクやハングの修正も多い。",
       "OpenAI Codex は安定版 0.172.0（11月24日）のままだ。プレリリースの rust-v0.174.0-alpha.10 が 11月30日に出たが、変更点の記載はない。alpha 版は 1日に複数本出る日常ビルドのため、単独での記事化はしない。",
       "Gemini CLI は安定版 0.71.1（11月24日）のまま、プレビュー版 0.72.0-preview.0 にも新版はない。nightly ビルドのみ 11月30日分（0.73.0-nightly.20261130）が公開されたが、日次ビルドのため単独での記事化はしない。Qwen Code 0.29.1（11月29日）、OpenCode 2.4.3（11月29日）、Cline 4.1.28（11月26日）、Antigravity CLI 1.5.20（11月29日）に新版はない。",
-      "GitHub Copilot CLI は安定版 1.0.117（11月27日）のままだが、12月1日時点で最新のプレリリースは 1.0.118-3 だ。Cursor CLI は 2026.12.01 の日付版が確認できたが、変更内容の changelog はない。Cursor エディタも 3.32.24（11月30日）が確認されている。背景として、11月30日に Cursor は Grok Build に改名され、CLI は Grok Build 2.0 へ移行中だ。Grok Build 自体は安定版 1.0.96／alpha 1.0.97 のままで、1.0.98 との主張は公式 changelog で確認できていないため扱わない。"
+      "GitHub Copilot CLI は安定版 1.0.117（11月27日）のままだが、12月1日時点で最新のプレリリースは 1.0.118-3 だ。Cursor CLI は 2026.12.01 の日付版が確認できたが、変更内容の changelog はない。Cursor エディタも 3.32.24（11月30日）が確認されている。背景として、11月30日に Cursor は Grok Build に改名され、CLI は Grok Build 2.0 へ移行中だ。Grok Build 自体は安定版 1.0.96／alpha 1.0.97 のままで、1.0.98 との主張は公式 changelog で確認できていないため扱わない。",
+      "【追記 2026-12-03】各 CLI ツールのバージョン状況をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -492,6 +649,74 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Changelog",
         "url": "https://xstack.grok.me/changelog"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "CLI ツールのバージョン状況（2026-12-01 時点、本文に基づく）",
+        "headers": [
+          "ツール",
+          "安定版",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Claude Code",
+            "2.1.333（11月30日）",
+            "/code-review が REVIEW.md に対応"
+          ],
+          [
+            "OpenAI Codex",
+            "0.172.0",
+            "プレリリース rust-v0.174.0-alpha.10（11月30日、変更点の記載なし）"
+          ],
+          [
+            "Gemini CLI",
+            "0.71.1",
+            "プレビュー 0.72.0-preview.0 に新版なし、nightly のみ更新"
+          ],
+          [
+            "Qwen Code",
+            "0.29.1（11月29日）",
+            "新版なし"
+          ],
+          [
+            "OpenCode",
+            "2.4.3（11月29日）",
+            "新版なし"
+          ],
+          [
+            "Cline",
+            "4.1.28（11月26日）",
+            "新版なし"
+          ],
+          [
+            "Antigravity CLI",
+            "1.5.20（11月29日）",
+            "新版なし"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.117（11月27日）",
+            "プレリリース 1.0.118-3 が最新"
+          ],
+          [
+            "Cursor CLI",
+            "2026.12.01（日付版）",
+            "変更内容の changelog はなし"
+          ],
+          [
+            "Cursor エディタ",
+            "3.32.24（11月30日）",
+            "—"
+          ],
+          [
+            "Grok Build",
+            "1.0.96",
+            "alpha 1.0.97。Cursor は Grok Build へ改名・移行中"
+          ]
+        ]
+      }
     ]
   },
   "microsoft-365-outage-final-report-2026": {
@@ -499,7 +724,8 @@ const ARTICLES_BODY_2026_12 = {
       "Microsoft は 11月20日、11月12〜13日に起きた Microsoft 365 の大規模障害の最終 Post Incident Report を公表した。15ページで、11月15日の予備報告を置き換える。障害 ID は EX1550543／MO1550821。最終報告は管理センターでのみ公開され、公開ページはないため、本稿は複数の報道の一致に基づいて書いている。",
       "障害は 11月12日 16:20 UTC に始まり、影響は 11月13日 16:10 UTC に終了した（23時間50分）。解決宣言は 11月14日 04:15 UTC。影響を受けたのは Exchange Online、Teams、SharePoint、Copilot、Defender、Purview、Fabric、Intune などだ。",
       "原因は 4要因の重なりだ。7月の更新に含まれた Windows の潜在欠陥（ゲートウェイサーバでのロック競合による CPU・メモリ枯渇）、ゲートウェイ容量の約 14% が定期メンテナンスで停止中だったこと、Teams のルーティング障害によるトラフィックの集約、北米ピーク負荷。サイバー攻撃ではなく、AI ツール起因でもない。",
-      "最終報告は企業メールの恒久的な喪失はないとしているが、一部報道は一部のメールが失われた可能性を指摘しており、見解が食い違っている。また元の Service health 記録の開始時刻（10:05 UTC、30時間5分）と最終報告の 16:20 UTC にも食い違いがある。"
+      "最終報告は企業メールの恒久的な喪失はないとしているが、一部報道は一部のメールが失われた可能性を指摘しており、見解が食い違っている。また元の Service health 記録の開始時刻（10:05 UTC、30時間5分）と最終報告の 16:20 UTC にも食い違いがある。",
+      "【追記 2026-12-03】障害の経過をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -512,6 +738,34 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Microsoft 365 outage SLA claim",
         "url": "https://office-watch.com/2026/microsoft-365-outage-sla-claim/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Microsoft 365 障害の経過（最終報告、UTC）",
+        "headers": [
+          "項目",
+          "日時"
+        ],
+        "rows": [
+          [
+            "障害開始",
+            "11月12日 16:20 UTC"
+          ],
+          [
+            "影響終了",
+            "11月13日 16:10 UTC（開始から 23時間50分）"
+          ],
+          [
+            "解決宣言",
+            "11月14日 04:15 UTC"
+          ],
+          [
+            "最終 Post Incident Report 公表",
+            "11月20日"
+          ]
+        ]
+      }
     ]
   },
   "google-spirit-airlines-data-purchase-2026": {
@@ -519,7 +773,8 @@ const ARTICLES_BODY_2026_12 = {
       "米ニューヨーク州南部地区破産裁判所の Sean H. Lane 判事は 11月17日、破産した Spirit Airlines の社内データを Google が 1,000万ドルで買収することを承認した。事件番号は In re Spirit Aviation Holdings No. 25-11897 (SHL)。Google は 8月14日のオークションで落札し、次点は Mercor の 750万ドルだった。",
       "データの規模は、修正後の合意書に基づく法務分析によると、約 19.9億通のメール、約 9,100万件の SharePoint／OneDrive アイテム、約 6.64億件の Teams アイテム、9万超のメールアカウントだ。Bloomberg Law も約 20億通のメール、6.6億件の Teams と報じている。一方、古い日程表に基づく一部報道は約 1億通のメール、5億件の Teams としており、数字が食い違う。本稿は修正後合意書の数字を主とする。",
       "消費者個人データ・顧客リスト（約 9,700万人）は除外された。健康・医療、懲戒、薬物検査等の記録も労組の異議を受けて除外された。独立の匿名化エージェント Tonic AI, Inc. が ISO 27559 準拠で匿名化し、費用 350万ドルも Google が負担する。再識別は禁止で、除外による劣化が 8% を超えると契約解除ができる。",
-      "用途は AI 訓練と製品開発とされるが、Google は具体的な製品を明言していない。Spirit は 2026年5月2日に運航を停止し、約 1万7,000人の雇用が終了した。合意書は裁判所のドケット上の文書として存在するが、公開ページへの直リンクはないため、本稿は合意書を引用した法務分析（JD Supra）と Bloomberg Law などの報道に基づいている。"
+      "用途は AI 訓練と製品開発とされるが、Google は具体的な製品を明言していない。Spirit は 2026年5月2日に運航を停止し、約 1万7,000人の雇用が終了した。合意書は裁判所のドケット上の文書として存在するが、公開ページへの直リンクはないため、本稿は合意書を引用した法務分析（JD Supra）と Bloomberg Law などの報道に基づいている。",
+      "【追記 2026-12-03】買収対象データの規模と取引条件をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -532,13 +787,54 @@ const ARTICLES_BODY_2026_12 = {
         "title": "AI Companies Have Found a New Way to Buy Your Data: Bankruptcy Court",
         "url": "https://gizmodo.com/ai-companies-have-found-a-new-way-to-buy-your-data-bankruptcy-court-2000839314"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "買収対象データの規模と取引条件（修正後合意書に基づく法務分析）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "メール",
+            "約 19.9億通"
+          ],
+          [
+            "SharePoint／OneDrive アイテム",
+            "約 9,100万件"
+          ],
+          [
+            "Teams アイテム",
+            "約 6.64億件"
+          ],
+          [
+            "メールアカウント",
+            "9万超"
+          ],
+          [
+            "Google の落札額",
+            "1,000万ドル（次点は Mercor の 750万ドル）"
+          ],
+          [
+            "匿名化の費用",
+            "350万ドル（Google が負担、実施は Tonic AI, Inc.）"
+          ],
+          [
+            "除外されたデータ",
+            "消費者個人データ・顧客リスト（約 9,700万人）、健康・医療、懲戒、薬物検査等の記録"
+          ]
+        ]
+      }
     ]
   },
   "deepseek-ascend-libraries-2026": {
     "body": [
       "DeepSeek は 11月26日、9月30日に Ascend 950 向けに公開したライブラリ群のうち 4本を更新した。FlashMLA、DeepEP-Ascend、DeepSelect、DeepGEMM-Ascend が対象で、新しいモデルではない。",
       "FlashMLA は融合カーネルを追加し、スパース prefill が 410→425 TFLOPS（95%→98.5% ピーク比）、デコードが 360→372 TFLOPS（83%→86.1%）になった。DeepGEMM-Ascend は dense BF16 で 431 TFLOPS／ピーク比 99.8%（432 TFLOPS の上限に対し、950DT、CANN 9.20、M=4096・N=7168・K=16384）。DeepEP-Ascend 1.1 は lb_reduce_grads を追加し、dispatch 373–375 GB/s、combine 345–347 GB/s（8基構成）。DeepSelect 1.1.0 は float32 TopK を追加した（従来比 2〜20倍とされる）。",
-      "数値はすべてリポジトリの自己申告で、独立した検証はない。検証条件は単一構成のみ（Ascend 950DT、CANN 9.2.0、PyTorch 2.13.0+cpu、torch_npu 2.13.0rc1、手動構成の PoC HDK）だ。DeepGEMM-Ascend は新たに CANN 9.3.0 以上を要求する。DeepEP-Ascend にはライセンスファイルがない。"
+      "数値はすべてリポジトリの自己申告で、独立した検証はない。検証条件は単一構成のみ（Ascend 950DT、CANN 9.2.0、PyTorch 2.13.0+cpu、torch_npu 2.13.0rc1、手動構成の PoC HDK）だ。DeepGEMM-Ascend は新たに CANN 9.3.0 以上を要求する。DeepEP-Ascend にはライセンスファイルがない。",
+      "【追記 2026-12-03】更新後の性能をまとめた表と、ピーク性能比のグラフを追加した。"
     ],
     "primarySources": [
       {
@@ -551,13 +847,78 @@ const ARTICLES_BODY_2026_12 = {
         "title": "DeepSeek Speeds Up Its AI Code for Huawei Ascend 950 Chips",
         "url": "https://techprolonged.com/2026/11/deepseek-speeds-up-its-ai-code-for-huawei-ascend-950-chips/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "更新後の性能（リポジトリの自己申告、単一構成での検証）",
+        "headers": [
+          "ライブラリ",
+          "指標",
+          "更新前",
+          "更新後"
+        ],
+        "rows": [
+          [
+            "FlashMLA",
+            "スパース prefill",
+            "410 TFLOPS",
+            "425 TFLOPS"
+          ],
+          [
+            "FlashMLA",
+            "デコード",
+            "360 TFLOPS",
+            "372 TFLOPS"
+          ],
+          [
+            "DeepGEMM-Ascend",
+            "dense BF16",
+            "—",
+            "431 TFLOPS"
+          ],
+          [
+            "DeepEP-Ascend",
+            "dispatch／combine（8基構成）",
+            "—",
+            "373–375 GB/s／345–347 GB/s"
+          ]
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "title": "ピーク性能比（Ascend 950、自己申告）",
+        "subtitle": "各ライブラリのピーク比。DeepGEMM-Ascend は上限 432 TFLOPS に対する値",
+        "unit": "%",
+        "maxValue": 100,
+        "bars": [
+          {
+            "label": "DeepGEMM-Ascend dense BF16",
+            "value": 99.8,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "FlashMLA スパース prefill",
+            "value": 98.5,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "FlashMLA デコード",
+            "value": 86.1,
+            "color": "#3b82f6"
+          }
+        ]
+      }
     ]
   },
   "anthropic-plugins-unification-2026": {
     "body": [
       "Anthropic は 11月23日、Claude の Skills／Connectors／Plugins タブを 1つの Plugins ページに統合したと発表した。Free／Pro／Max／Ultra で提供を開始し、Team は 11月30日から段階的、Enterprise はその後に展開する。10,000超のプラグインを閲覧できると Anthropic は主張しているが、公開 Marketplace ページのバンドル数は 11月25日時点で 543（AgentsPulse による）で、10,000 は MCP コネクタ数を含むカウントとみられる。",
       "Claude Code 2.1.273 以降では、Claude から Claude Code への片方向同期がある。",
-      "同日には Claude Ship も発表された。PR のレビュー→修正→承認を担う 3エージェント（Code Review は GA、PR Steward と Claude Approvals は beta）で、Claude Code の /ship コマンドから使う。Team／Enterprise 向けで、GitHub が対象、トークン課金だ。"
+      "同日には Claude Ship も発表された。PR のレビュー→修正→承認を担う 3エージェント（Code Review は GA、PR Steward と Claude Approvals は beta）で、Claude Code の /ship コマンドから使う。Team／Enterprise 向けで、GitHub が対象、トークン課金だ。",
+      "【追記 2026-12-03】Plugins ページのプラン別提供状況をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -570,6 +931,30 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Claude Ship: Claude Code Now Reviews, Fixes, and Approves Pull Requests",
         "url": "https://www.everydev.ai/p/news-claude-ship-claude-code-now-reviews-fixes-and-approves-pull-requests"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Plugins ページのプラン別提供状況",
+        "headers": [
+          "プラン",
+          "提供状況"
+        ],
+        "rows": [
+          [
+            "Free／Pro／Max／Ultra",
+            "提供を開始"
+          ],
+          [
+            "Team",
+            "11月30日から段階的に展開"
+          ],
+          [
+            "Enterprise",
+            "Team の後に展開"
+          ]
+        ]
+      }
     ]
   },
   "meta-muse-spark-open-2026": {
@@ -577,13 +962,91 @@ const ARTICLES_BODY_2026_12 = {
       "Meta は 10月15日、オープンウェイトモデル Muse Spark Open を公開した。816B 総パラメータ／42B アクティブの MoE（Mixture-of-Experts）で、1M トークンのコンテキストを持つ。BF16 と NVFP4 の重みが提供され、Muse Model License（限定的な商用条件）で配布される。Meta は「最も強力な米国製オープンウェイトモデル」と主張している。",
       "モデルカードによると、コーディングとエージェント作業向けに作られ、ネイティブにマルチモーダルだ。推論には NVFP4 で 700GB 以上、BF16 で 2TB の VRAM が必要で、SGLang、vLLM、Hugging Face、TensorRT-LLM、Unsloth、llama.cpp に対応する。重みは Hugging Face（meta-models/Muse-Spark-Open-816B-A42B）のほか、Amazon SageMaker AI、Google Cloud Model Garden、Microsoft Foundry で入手できる。",
       "公式ベンチマーク（xhigh、モデルカード掲載）では、Terminal-Bench 2.1 が 76.4、OSWorld Verified が 80.4、GPQA Diamond が 89.0、HLE（ツールあり）が 61.0。Artificial Analysis Intelligence Index は 39、JobBench は 61.8、MCP-Atlas は 89.2、DeepSWE 1.1 は 60 だ。いずれもモデルカードの自社発表値で、独立した検証は確認できていない。",
-      "ライセンスには利用条件がある。製品やサービスで使う場合は「Built with Muse Spark Open」の表示が必要で、Model as a Service として提供し、関連する年間総収益が 2,000万ドルを超える場合は Meta との別途の合意が必要になる。18歳未満を対象とした利用は想定されていない。"
+      "ライセンスには利用条件がある。製品やサービスで使う場合は「Built with Muse Spark Open」の表示が必要で、Model as a Service として提供し、関連する年間総収益が 2,000万ドルを超える場合は Meta との別途の合意が必要になる。18歳未満を対象とした利用は想定されていない。",
+      "【追記 2026-12-03】モデルの主な仕様をまとめた表と、公式ベンチマークのグラフを追加した。"
     ],
     "primarySources": [
       {
         "site": "Hugging Face",
         "title": "meta-models/Muse-Spark-Open-816B-A42B",
         "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Muse Spark Open の主な仕様（モデルカードに基づく）",
+        "headers": [
+          "項目",
+          "値"
+        ],
+        "rows": [
+          [
+            "総パラメータ",
+            "816B（アクティブ 42B、MoE）"
+          ],
+          [
+            "コンテキスト",
+            "1M トークン"
+          ],
+          [
+            "提供される重み",
+            "BF16、NVFP4"
+          ],
+          [
+            "推論に必要な VRAM",
+            "NVFP4 で 700GB 以上、BF16 で 2TB"
+          ],
+          [
+            "ライセンス",
+            "Muse Model License（限定的な商用条件）"
+          ]
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "title": "Muse Spark Open の公式ベンチマーク（xhigh）",
+        "subtitle": "モデルカード掲載の自社発表値。独立した検証は確認できていない",
+        "maxValue": 100,
+        "bars": [
+          {
+            "label": "GPQA Diamond",
+            "value": 89,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "MCP-Atlas",
+            "value": 89.2,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "OSWorld Verified",
+            "value": 80.4,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "Terminal-Bench 2.1",
+            "value": 76.4,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "JobBench",
+            "value": 61.8,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "HLE（ツールあり）",
+            "value": 61,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "DeepSWE 1.1",
+            "value": 60,
+            "color": "#3b82f6"
+          }
+        ]
       }
     ]
   },
@@ -593,7 +1056,8 @@ const ARTICLES_BODY_2026_12 = {
       "対象は Gemini 4 の 4モデルで、Argon（10月13日）、Carbon（11月10日）、Hydrogen（11月12日）、Neon（11月18日）と約 5週間での投入だった。Kavukcuoglu 氏は「フロンティアにいることが最優先事項（priority zero）」で、「フロンティアを定義し続けることに 100% 確信がある」と語った。Neon については価格と性能の「スイートスポット」とし、Antigravity と Gemini アプリで 1日の利用記録を更新していると述べた。",
       "ただし、どのモデルがどれだけ AI 主導の研究で形作られたか、エージェントがどれだけの計算資源を制御しているかなど、定量的な内訳は公表されていない。Kavukcuoglu 氏自身、11月19日の DeepMind ポッドキャストでは、エージェントが訓練計算の一部を制御して次期モデルの実験を回している一方で、完全な RSI にはまだ遠いと述べていた。",
       "DeepMind の公表資料も慎重だ。Gemini 4 Argon の安全性レポート（10月）は「AI 研究開発のエンドツーエンドの加速は有意ではない」と結論づけている。一方で、AI が少なくとも 4分の3を書いた本番コードの変更は 4月の 44.3% から 9月には 91.3% に増え、完全に委譲されたプルリクエストも 4月の 7.5% から 9月の 11.9% に増えた。約 88% の変更は依然として人間の指示・編集・管理を経ている。",
-      "Kavukcuoglu 氏は、人間の監督を研究の自動化から完全に外すことはしないとも述べた。朝刊で扱った Anthropic の Amodei 氏や OpenAI の「減速」提案と対をなす、加速側の主張として読める。なお本稿は FT の記事そのものではなく、Chosun Biz や Medium など複数の二次報道に基づいて書いている。FT の記事は有料で、直接の確認はできていない。"
+      "Kavukcuoglu 氏は、人間の監督を研究の自動化から完全に外すことはしないとも述べた。朝刊で扱った Anthropic の Amodei 氏や OpenAI の「減速」提案と対をなす、加速側の主張として読める。なお本稿は FT の記事そのものではなく、Chosun Biz や Medium など複数の二次報道に基づいて書いている。FT の記事は有料で、直接の確認はできていない。",
+      "【追記 2026-12-03】Gemini 4 の 4モデルの投入時期をまとめた表と、AI 記述コードの割合の変化を示すグラフを追加した。"
     ],
     "primarySources": [
       {
@@ -610,6 +1074,65 @@ const ARTICLES_BODY_2026_12 = {
         "site": "explainx.ai",
         "title": "Kavukcuoglu: RSI Fueled Gemini 4 Run (Nov 2026)",
         "url": "https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Gemini 4 の 4モデルの投入時期",
+        "headers": [
+          "モデル",
+          "投入日"
+        ],
+        "rows": [
+          [
+            "Argon",
+            "10月13日"
+          ],
+          [
+            "Carbon",
+            "11月10日"
+          ],
+          [
+            "Hydrogen",
+            "11月12日"
+          ],
+          [
+            "Neon",
+            "11月18日"
+          ]
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 3,
+        "title": "DeepMind における AI 記述コードの割合の変化",
+        "subtitle": "本番コードの変更のうち AI が少なくとも 4分の3を書いた割合と、完全に委譲されたプルリクエストの割合",
+        "unit": "%",
+        "maxValue": 100,
+        "bars": [
+          {
+            "label": "AI が 4分の3以上を記述（4月）",
+            "value": 44.3,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "AI が 4分の3以上を記述（9月）",
+            "value": 91.3,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "完全に委譲された PR（4月）",
+            "value": 7.5,
+            "color": "#f59e0b"
+          },
+          {
+            "label": "完全に委譲された PR（9月）",
+            "value": 11.9,
+            "color": "#f59e0b"
+          }
+        ]
       }
     ]
   },
