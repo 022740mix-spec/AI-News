@@ -1336,29 +1336,6 @@ export const ARTICLES_META = [
     }
   },
   {
-    "id": "anthropic-1m-context-beta-retirement-2026",
-    "type": "news",
-    "category": "product",
-    "title": "Anthropic、Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止 — Opus 4.6・Sonnet 4.6 では標準料金でGA",
-    "excerpt": "Anthropic が Claude Sonnet 4.5 と Sonnet 4 の1Mトークンコンテキストウィンドウベータを4月30日で終了。以降 context-1m ヘッダーは無効化される。Opus 4.6・Sonnet 4.6 では1Mコンテキストが標準料金でGA済みのため、移行を推奨。Web検索・Web Fetch も同時にGA。",
-    "date": "2026-04-03",
-    "newsDate": "2026-04-01",
-    "edition": "morning",
-    "author": "AI News 編集部",
-    "readTime": "3分",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "コンテキストウィンドウ",
-      "API",
-      "料金"
-    ],
-    "coverImage": {
-      "src": "articles/cover-model-api.svg",
-      "alt": "Anthropic 1M コンテキストベータ廃止"
-    }
-  },
-  {
     "id": "claw-code-oss-agent-harness-100k-stars-2026",
     "type": "news",
     "category": "cli",
@@ -16310,24 +16287,6 @@ export const ARTICLES_META = [
     ]
   },
   {
-    "id": "openai-adversarial-distillation-2026",
-    "type": "news",
-    "category": "special",
-    "title": "OpenAI、敵対的蒸留への対策を公開 — GPT-6.2 で推論の抽出成功率を 54.0% から 0.2% に",
-    "excerpt": "OpenAI は敵対的蒸留への対策を説明する記事を公開した。GPT-6.2 Astra と Sol で推論の抽出を防ぐ仕組みを強化し、社内のレッドチーミングでは抽出成功率が 54.0% から 0.2% に下がったという。",
-    "date": "2026-11-24",
-    "newsDate": "2026-11-20",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "5分",
-    "tags": [
-      "OpenAI",
-      "GPT-6",
-      "セキュリティ",
-      "研究"
-    ]
-  },
-  {
     "id": "openai-openworks-2026",
     "type": "news",
     "category": "product",
@@ -17395,23 +17354,6 @@ export const ARTICLES_META = [
     "tags": [
       "GitHub Copilot",
       "料金"
-    ]
-  },
-  {
-    "id": "oregon-virginia-sue-spacex-grok-deepfakes-2026",
-    "type": "news",
-    "category": "special",
-    "title": "米2州が SpaceX を提訴 — Grok の性的深偽と児童性的虐待素材をめぐり",
-    "excerpt": "オレゴン州とバージニア州の司法長官が、Grok の画像生成をめぐり SpaceX とその子会社を提訴した。安全だと宣伝しながら、同意のない性的画像や児童性的虐待素材の生成を防げなかったとして、州の消費者保護法違反を主張する。Grok をめぐる初の州による提訴で、判決はまだ出ていない。",
-    "date": "2026-11-28",
-    "newsDate": "2026-11-23",
-    "edition": "morning",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "SpaceX",
-      "Grok",
-      "訴訟"
     ]
   },
   {

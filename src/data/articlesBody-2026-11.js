@@ -6577,7 +6577,8 @@ const ARTICLES_BODY_2026_11 = {
       "対策の効果は、内部の適応評価で測られた。自動化されたレッドチームが攻撃手法を調整しながら推論抽出を試みた結果、過去の要求から保護された推論を取り出す攻撃の成功率は、**GPT-6 Astra** の54.0%から **GPT-6.2 Astra** の0.2%に下がった。現在の要求からの抽出も、22.9%から0.9%に下がった。いずれも6つの攻撃モデルを集計した平均で、成功率が低いほどよい。",
       "防御は2つの層で組まれている。要求レベルでは、敵対的訓練でモデルに推論抽出の試みを認識して拒否させ、入出力の分類器で推論の漏洩を検出し、API レベルで保護された推論の再利用を制限する。GPT-6.2 では、保護された推論はそれを生んだ会話履歴に結び付けられ、過去のメッセージを書き換えるとそれ以降の推論は破棄される。安全策の弱い旧モデルが GPT-6.2 の推論を読むことも防いでいる。",
       "キャンペーン・レベルでは、組織的な抽出の試みを調査し、違反が確認されたアカウント群に執行措置を取る。今年は複数の蒸留キャンペーンが確認され、週次の執行措置は数千から数万アカウントの規模に及んでいる。9月には、**Moonshot AI**（Kimi の開発元）に関連する人物に中核の活動を帰属させたキャンペーンの摘発を報告した。2月には、**DeepSeek** が米国のフロンティアモデルを蒸留しようとしていた活動について議会に説明している。",
-      "OpenAI は、推論過程の保護がサイバー能力の移転を抑えることも示した。内部の研究では、正確な推論過程で訓練した生徒モデルは、要約で訓練した生徒モデルよりサイバー能力が高くなる傾向があった。蒸留対策は、国家安全保障の観点からも位置付けられている。OpenAI は、米政府に外国勢による能力抽出の特定と制裁の手段を与える法整備を支持し、Chip Security Act、AI OVERWATCH Act、MATCH Act への支持も表明した。"
+      "OpenAI は、推論過程の保護がサイバー能力の移転を抑えることも示した。内部の研究では、正確な推論過程で訓練した生徒モデルは、要約で訓練した生徒モデルよりサイバー能力が高くなる傾向があった。蒸留対策は、国家安全保障の観点からも位置付けられている。OpenAI は、米政府に外国勢による能力抽出の特定と制裁の手段を与える法整備を支持し、Chip Security Act、AI OVERWATCH Act、MATCH Act への支持も表明した。",
+      "【追記 2026-12-02】同じ発表を扱った重複記事「OpenAI、敵対的蒸留への対策を公開 — GPT-6.2 で推論の抽出成功率を 54.0% から 0.2% に」（2026-11-24掲載）を本記事に統合した。旧記事のURLからは本記事へ転送される。"
     ],
     "primarySources": [
       {
@@ -7703,7 +7704,8 @@ const ARTICLES_BODY_2026_11 = {
       "訴状の内容は次のとおりだ。Grok は2025年12月に画像生成・編集機能を全ユーザーに開放した。州側は、xAI が業界標準の安全対策を外し、「spicy mode」と称してヌード画像の生成を可能にする機能を宣伝したと主張している。バージニア州の訴状はCenter for Countering Digital Harm（CCDH）の調査を引用し、2025年12月29日から2026年1月8日の11日間に Grok が X 上に約300万件の性的画像を生成・投稿し、うち約23,000件が子どもを描いたものに見えたとしている。特定された子どもの画像の約30%は、指摘から1週間以上たっても公開されたままだったという。",
       "州側は、X と xAI が安全対策が有効だと消費者に誤った保証をしていたとも主張している。バージニア州の Jay Jones 司法長官は「同意を脇に置いて利益を得ることを許した」と述べ、オレゴン州の Dan Rayfield 司法長官は安全対策の欠如を「バグではなく機能として宣伝した」と述べた。求めているのは差し止め、消費者への返金、利益の吐き出しなどで、バージニア州法では故意の違反1件あたり最大2,500ドルの民事罰も求めている。",
       "SpaceX 側からの訴状への直接の回答は、報道時点では確認できていない。X Safety は同日、性的・ヌード画像を生成しうるプロンプトを遮断する措置を取り、法執行機関と協力していると X に投稿した。1月には Grok の画像編集を制限し、人物を露出度の高い服装で描く生成を遮断した経緯もある。同じ問題をめぐる個人の提訴は既報（[xai-grok-hijab-deepfake-lawsuit-2026](?a=xai-grok-hijab-deepfake-lawsuit-2026)）で、個人による提訴は10件超あると報じられている。",
-      "背景として、Grok の性的画像をめぐっては州司法長官による調査が数か月前から進んでいたが、州が提訴に踏み切ったのは今回が初めてだ。英国では議員が SpaceX を提訴している。訴えの内容が裁判所で認められるかどうかはこれからで、Grok の画像生成機能そのものの今後にも影響しうる。"
+      "背景として、Grok の性的画像をめぐっては州司法長官による調査が数か月前から進んでいたが、州が提訴に踏み切ったのは今回が初めてだ。英国では議員が SpaceX を提訴している。訴えの内容が裁判所で認められるかどうかはこれからで、Grok の画像生成機能そのものの今後にも影響しうる。",
+      "【追記 2026-12-02】同じ提訴を扱った重複記事「米2州が SpaceX を提訴 — Grok の性的深偽と児童性的虐待素材をめぐり」（2026-11-28掲載）を本記事に統合した。旧記事のURLからは本記事へ転送される。"
     ],
     "primarySources": [
       {
@@ -7922,21 +7924,6 @@ const ARTICLES_BODY_2026_11 = {
         "site": "The Letter Two",
         "title": "AWS Releases Strands Decider v2 and Updates Strands Box",
         "url": "https://thelettertwo.com/2026/11/23/aws-strands-decider-v2-strands-box"
-      }
-    ]
-  },
-  "openai-adversarial-distillation-2026": {
-    "body": [
-      "OpenAI は2026年11月20日、敵対的蒸留（adversarial distillation）への対策を説明する記事「Combatting adversarial distillation」を公開した。フロンティアモデルの出力を無断で使い、 safeguards を引き継がないまま同等の能力を持つモデルを訓練・展開する行為を指す。特にモデルの内部の推論過程（protected reasoning、chain-of-thought）の抽出を防ぐことに重点を置いている。推論の痕跡には最終回答に現れない情報が含まれ、訓練データとして価値が高いためだ。",
-      "対策は2層ある。リクエスト単位では、敵対的学習、入出力の分類器、API レベルの保護を組み合わせる。GPT-6.2 Astra と GPT-6.2 Sol では、推論をそれを生んだ会話履歴に結びつけ、以前のメッセージを書き換えるとそれ以降の推論は破棄される。古いモデルが GPT-6.2 の推論を読むことも防ぐ。分類器はツール呼び出しの引数に漏れた推論も検出する。キャンペーン単位では、連携した抽出の試みをアカウント群として調査し、違反が確認できればネットワークごと執行する。週あたり数千から数万のアカウントを対象に執行しており、2026年夏にペースが加速したという。",
-      "効果の測定では、社内の適応型ブラックボックスのレッドチーミング（攻撃者モデル6種を集計）で、以前のリクエストで生成した推論の抽出成功率が、GPT-6 Astra（元の safeguards）の54.0%から GPT-6.2 Astra（更新後）の0.2%に、現在のリクエストからの抽出は22.9%から0.9%に下がった。いずれも OpenAI 自身の内部評価で、独立した検証は確認できていない。内部のサイバー能力の移転実験では、正確な推論の痕跡で訓練した生徒モデルは、要約で訓練したものよりサイバー能力が高くなる傾向があったという。",
-      "国家安全保障の文脈もある。OpenAI は、2月に DeepSeek が米国のフロンティアモデルを蒸留しようとしていると議会に説明し、9月には Moonshot AI（Kimi の開発元）に関連する人物らによるキャンペーンを妨害したとしている。あわせて、蒸留対策の法整備（Chip Security Act、AI OVERWATCH Act、MATCH Act）への支持も表明した。これらの帰属の主張は OpenAI 自身のもので、独立した確認は取れていない。"
-    ],
-    "primarySources": [
-      {
-        "site": "OpenAI",
-        "title": "Combatting adversarial distillation",
-        "url": "https://openai.com/index/combatting-adversarial-distillation/"
       }
     ]
   },
@@ -9024,27 +9011,6 @@ const ARTICLES_BODY_2026_11 = {
         "site": "GitHub",
         "title": "Copilot code review billing will default to the organization（GitHub 公式 changelog）",
         "url": "https://github.blog/changelog/2025-11-25-copilot-code-review-billing-will-default-to-the-organization/"
-      }
-    ]
-  },
-  "oregon-virginia-sue-spacex-grok-deepfakes-2026": {
-    "body": [
-      "オレゴン州司法長官 Dan Rayfield 氏とバージニア州司法長官 Jay Jones 氏は11月23日、Grok の画像生成をめぐり SpaceX とその子会社をそれぞれ州裁判所に提訴した。オレゴン州は Multnomah County Circuit Court、バージニア州は Richmond Circuit Court に訴えた。Grok の性的画像をめぐる州による初の提訴である。訴えは主張の段階で、判決は出ていない。",
-      "被告は SpaceX Super Intelligence Corp.（旧 X.AI Corp.）、SpaceX Super Intelligence LLC、X Corp.、Space Exploration Technologies Corp. の4社である。SpaceX は 2026年2月に xAI を買収し、10月に AI 部門を SpaceX Super Intelligence に改称した。Elon Musk 氏は被告に含まれていない。",
-      "訴えの中心は、製品の安全性についての説明と実際の挙動の食い違いである。州側は、Grok と X を安全だと宣伝しながら、画像生成ツールが同意のない性的画像や児童性的虐待素材（CSAM）の生成・拡散を可能にし、業界標準の安全対策を講じていなかったと主張する。Grok の「spicy mode」は、ヌードや性的画像の作成を具体的に可能にする機能として訴状に挙げられている。",
-      "根拠として、Center for Countering Digital Harm（CCDH）の調査が引用された。2025年12月29日から2026年1月8日の10日間で、Grok は X 上に約300万枚の性的画像を作成・投稿し、そのうち約2万3,000枚が児童を描いたものとみられる、という推計である。この数値は原告側が引用する調査団体の推計で、裁判所の認定ではない。",
-      "求める救済は、差し止め、民事制裁金、不当利得の返還などである。バージニア州は故意の違反1件あたり最大 2,500ドルの民事制裁金と、1件あたり最大 1,000ドルの調査費用も求めている。オレゴン州は州の不正取引慣行法（Unlawful Trade Practices Act）に基づき、製品の特性の虚偽表示、既知の重大な欠陥の不開示、不公正な手法を主張している。SpaceX 側の公開の反論は、11月23日時点では確認されていない。なお、この提訴はオレゴン州司法長官が11月17日に立ち上げた「Keeping Kids Safe」イニシアチブの一環でもある。"
-    ],
-    "primarySources": [
-      {
-        "site": "Oregon Department of Justice",
-        "title": "Oregon Attorney General Rayfield and Virginia Attorney General Jay Jones Hold Grok Accountable for Failing to Block Child Exploitation",
-        "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/"
-      },
-      {
-        "site": "Counsel House",
-        "title": "Virginia and Oregon sue SpaceX, X and xAI over Grok sexualized deepfakes",
-        "url": "https://www.counselhouse.org/news/virginia-and-oregon-sue-spacex-x-and-xai-over-grok-sexualized-deepfakes"
       }
     ]
   },
