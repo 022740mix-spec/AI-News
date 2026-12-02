@@ -3369,7 +3369,8 @@ const ARTICLES_BODY_2026_03 = {
       "---",
       "**【訂正 2026-08-11】** 総合評価を **4 → 3.5** に修正しました。当サイトは「5つの軸（AI品質・使いやすさ・コスパ・拡張性・企業向け）を加重平均して総合スコアを算出する」と公表していますが、本記事の公表値はその計算結果（3.4）と乖離していました。各軸の評価そのものは変更しておらず、**公表している算出方法どおりに総合スコアを計算し直した**ものです。",
       "【訂正 2026-10-03】（誤）CLI（aws q コマンド）→（正）CLI（q コマンド）。Amazon Q Developer の CLI は AWS CLI のサブコマンドではなく、単独の `q` コマンドです（AWS と Kiro の公式ドキュメントは更新手順を `q update` と記載）。",
-      "【追記 2026-10-03】Amazon Q Developer の CLI は **Kiro CLI** にリブランドされています。Kiro の公式ドキュメントによれば、Kiro CLI は2025年11月17日から提供され、自動更新を有効にしていた環境では11月24日に Q Developer CLI が Kiro CLI へ自動更新されました。Q Developer CLI を使い続けることもできますが、新機能と修正は Kiro CLI にのみ提供されます。また AWS の製品ページには「2027年4月30日に Amazon Q Developer の IDE プラグインのサポートを終了する」との告知があり、同等の機能として Kiro が案内されています。料金は2026年10月3日時点でも Free Tier と Pro Tier（$19/ユーザー/月）の2段階で、Free Tier はエージェント型チャットが月50回までです。これから導入を検討する場合は、Kiro 側の提供条件もあわせて確認してください。"
+      "【追記 2026-10-03】Amazon Q Developer の CLI は **Kiro CLI** にリブランドされています。Kiro の公式ドキュメントによれば、Kiro CLI は2025年11月17日から提供され、自動更新を有効にしていた環境では11月24日に Q Developer CLI が Kiro CLI へ自動更新されました。Q Developer CLI を使い続けることもできますが、新機能と修正は Kiro CLI にのみ提供されます。また AWS の製品ページには「2027年4月30日に Amazon Q Developer の IDE プラグインのサポートを終了する」との告知があり、同等の機能として Kiro が案内されています。料金は2026年10月3日時点でも Free Tier と Pro Tier（$19/ユーザー/月）の2段階で、Free Tier はエージェント型チャットが月50回までです。これから導入を検討する場合は、Kiro 側の提供条件もあわせて確認してください。",
+      "サポート終了の詳細が AWS 公式発表（2026-04-30）で確定している。Amazon Q Developer の IDE プラグインと有料サブスクリプションは **2027-04-30 にサポート終了**となり、新規申込（Free Tier の新規アカウント作成と新規サブスクリプション作成）は **2026-05-15 で停止**済み。既存の契約者は終了日まで利用でき、既存の Pro サブスクリプションへのユーザー追加も可能。AWS マネジメントコンソール内の Q Developer と Slack / Teams 向けのチャットアプリは対象外で継続する。後継は Kiro で、IDE プラグインで使っていた補完・チャット・コード生成は Kiro 側に揃っていると AWS は案内している。これから AWS 系の AI 開発支援を導入する場合は Q Developer ではなく Kiro を前提に検討すべき段階に入った。"
     ],
     "primarySources": [
       {
@@ -3391,6 +3392,11 @@ const ARTICLES_BODY_2026_03 = {
         "title": "Amazon Q Developer Pricing",
         "site": "AWS",
         "url": "https://aws.amazon.com/q/developer/pricing/"
+      },
+      {
+        "title": "Amazon Q Developer end-of-support announcement",
+        "site": "AWS DevOps & Developer Productivity Blog",
+        "url": "https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/"
       }
     ]
   },

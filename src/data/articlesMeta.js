@@ -3344,7 +3344,7 @@ export const ARTICLES_META = [
       "AWS",
       "クラウド"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 3,
       "使いやすさ": 3,
@@ -19195,5 +19195,24 @@ export const ARTICLES_META = [
       "Anthropic",
       "Claude"
     ]
+  },
+  {
+    "id": "kiro",
+    "type": "review",
+    "category": "cli",
+    "title": "Kiro レビュー — AWS のスペック駆動エージェント開発環境",
+    "excerpt": "AWS が Amazon Q Developer の後継として提供するエージェント開発環境。IDE と CLI の両形態があり、仕様（スペック）を起点に実装を進める「スペック駆動開発」を掲げる。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-02",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "CLI",
+      "AWS",
+      "エディタ",
+      "エージェント"
+    ],
+    "lastReviewed": "2026-12-02",
+    "reviewCategory": "cli"
   }
 ];
