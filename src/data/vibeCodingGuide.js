@@ -1108,9 +1108,9 @@ export const VIBE_MEDIA_TAXONOMY = [
         since: "2023頃〜",
       },
       {
-        tool: "Windsurf",
-        company: "Codeium / Exafunction",
-        traits: "エージェント寄りフローとセットで語られることが多い",
+        tool: "Devin Desktop（旧 Windsurf）",
+        company: "Cognition",
+        traits: "エージェント管理を中心に据えた IDE（2026-06-02 に Windsurf から改名）",
         since: "2024頃〜",
       },
       {
@@ -2612,6 +2612,79 @@ export const TOOL_REFERENCES = [
     },
   },
   {
+    id: "devin",
+    label: "Devin",
+    title: "Devin 日常リファレンス",
+    lead: "Cognition のコーディングエージェント製品群。2026-06-02 にエディタの Windsurf が Devin Desktop へ改名され、製品は Devin Cloud / Devin Desktop / Devin CLI / Devin Review の4つに統一された。導入手順は公式 https://docs.devin.ai/ を参照。",
+    ref: {
+      terms: [
+        {
+          word: "製品構成: Cloud / Desktop / CLI / Review",
+          section: "製品構成",
+          mean: "Devin は1つの製品ではなく面の違いで分かれる。Devin Cloud は自律型のクラウドエージェント、Devin Desktop は IDE（旧 Windsurf）、Devin CLI はターミナル用エージェント、Devin Review はプルリクエストのレビュー機能。利用量は製品共通のクレジットから消費される。",
+        },
+        {
+          word: "Devin Cloud: タスクを丸ごと任せる",
+          section: "製品構成",
+          mean: "課題を渡すとクラウド上の専用環境で作業し、プルリクエストまで作る自律型エージェント。もともとの「Devin」はこれを指した。Desktop や CLI から作業を委任する先にもなる。",
+        },
+        {
+          word: "Devin Desktop: 旧 Windsurf の IDE",
+          section: "製品構成",
+          mean: "VS Code 系の IDE。2026-06-02 の通常アップデートで Windsurf から改名された。プラン・設定・拡張機能はそのまま引き継がれる。複数エージェントを管理する Agent Command Center が中心画面になり、ローカル作業とクラウド委任をここから行き来する。シェルコマンドは `surf` から `devin-desktop` に変わった。",
+          code: "devin-desktop .",
+          codeLang: "bash",
+        },
+        {
+          word: "Devin Local と Cascade の終了",
+          section: "製品構成",
+          mean: "Desktop 内蔵のローカルエージェントは Devin Local。旧来の Cascade は役目を終え、2026-07-01 に既定の座を Devin Local へ譲り、その後アプリから削除された。Devin Local は Devin CLI と同じ実行基盤で作られている。",
+        },
+        {
+          word: "Devin CLI: ターミナルで使う",
+          section: "製品構成",
+          mean: "ターミナルで動くローカルエージェント。手元の作業をその場でこなし、大きな作業は Devin Cloud へ委任できる。",
+          code: "curl -fsSL https://cli.devin.ai/install.sh | bash\ndevin",
+          codeLang: "bash",
+        },
+        {
+          word: "Devin Review: PR レビュー",
+          section: "製品構成",
+          mean: "プルリクエストをレビューする機能。関連する変更をまとめて説明し、バグやセキュリティ上の問題を指摘する。Cloud エージェントが作った PR の受け取り口にもなる。",
+        },
+        {
+          word: "ACP（Agent Client Protocol）",
+          section: "連携",
+          mean: "エージェントとエディタをつなぐ公開プロトコル。Devin Desktop は ACP 対応の他社エージェントを内蔵実行できる。",
+        },
+      ],
+      sections: [
+        {
+          title: "料金",
+          body: [
+            {
+              term: "プラン構成",
+              mean: "Free、Pro（月額 $20）、Max（月額 $200）、Teams、Enterprise（個別見積もり）。改名で料金は変わっていない。利用量は Devin Cloud / Desktop / CLI / Review で共通のクレジットから消費される。最新の枠と単価は公式の料金ページで確認すること。",
+            },
+          ],
+        },
+        {
+          title: "実践Tips",
+          body: [
+            {
+              term: "Windsurf からの移行",
+              mean: "既存の Windsurf は通常のアップデートで Devin Desktop になる。再インストールや設定の作り直しは不要。ドキュメントや社内手順書の製品名は Devin Desktop に読み替える。",
+            },
+            {
+              term: "ローカルとクラウドの使い分け",
+              mean: "対話しながら進める作業は Desktop / CLI のローカルエージェント、任せて離れる作業は Devin Cloud、という分担が基本。Desktop から Cloud へ委任して Review で受け取る流れが製品群の想定導線。",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     id: "copilot",
     label: "VS Code + Copilot",
     ref: {
@@ -2816,6 +2889,7 @@ export const GUIDE_SECTION_META = {
   "tool:codex": { lastReviewed: "2026-12-02", reviews: ["openai-codex-agent"] },
   "tool:gemini-cli": { lastReviewed: "2026-12-02", reviews: ["gemini-cli"] },
   "tool:antigravity-cli": { lastReviewed: "2026-12-02", reviews: [] },
+  "tool:devin": { lastReviewed: "2026-12-02", reviews: ["windsurf"] },
   "tool:copilot": { lastReviewed: null, reviews: ["github-copilot-cli"] },
   // Power Apps は対応するレビュー記事が無い。価格を8種類抱えており、
   // 突き合わせ先が無いまま古びる。レビューを作るか、価格の記述を
