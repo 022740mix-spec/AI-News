@@ -3076,169 +3076,71 @@ a.article-embed__x-link {
   .seasonal-scene-wrap { display: none; }
 }
 
-/* ── 季節エフェクト共通 ── */
-.seasonal-container {
+/* ── 季節エフェクト（Canvas） ── */
+.seasonal-canvas {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: var(--z-seasonal);
-  overflow: hidden;
 }
 
-/* ── 季節パーティクル共通 ── */
-.seasonal-particle {
-  position: absolute;
-  top: -2rem;
+/* ── 冬：モミの木のオーナメントの瞬き ── */
+.ornament-twinkle {
+  animation: ornamentTwinkle 3.2s ease-in-out infinite;
+}
+@keyframes ornamentTwinkle {
+  0%, 100% { opacity: 0.3; }
+  50%      { opacity: 0.85; }
 }
 
-/* ── 春：桜の花びら ── */
-.sakura-anim {
-  animation:
-    sakuraFall var(--fall-dur, 12s) cubic-bezier(0.2, 0, 0.8, 1) infinite,
-    sakuraSway var(--sway-dur, 4s) ease-in-out infinite alternate;
-}
-.sakura-anim--settle {
-  animation:
-    sakuraFall var(--fall-dur, 12s) cubic-bezier(0.2, 0, 0.8, 1) forwards,
-    sakuraSway var(--sway-dur, 4s) ease-in-out infinite alternate;
-}
-
-/* 縦の落下：加速しながら落ちる + 回転 */
-@keyframes sakuraFall {
-  0%   { transform: translateY(-5vh) rotate(0deg); opacity: 0; }
-  5%   { opacity: 1; }
-  70%  { opacity: 1; }
-  92%  { opacity: 0.8; }
-  100% { transform: translateY(98vh) rotate(var(--rot-end, 600deg)); opacity: 0.6; }
-}
-/* 横揺れ：風で左右にゆらゆら */
-@keyframes sakuraSway {
-  0%   { margin-left: 0; }
-  100% { margin-left: var(--drift, 40px); }
-}
-
-/* 地面に積もった花びら — なびき＋舞い上がり */
-.sakura-ground {
-  position: absolute;
-  bottom: 0;
+/* ── 冬のサプライズ：サンタのソリ ── */
+.santa-sleigh {
+  position: fixed;
+  top: 8%;
   left: 0;
-  right: 0;
-  height: 8px;
-  background: linear-gradient(90deg,
-    transparent 0%,
-    rgba(249, 168, 212, 0.15) 10%,
-    rgba(252, 187, 206, 0.3) 25%,
-    rgba(249, 168, 212, 0.1) 40%,
-    rgba(252, 187, 206, 0.35) 55%,
-    rgba(249, 168, 212, 0.15) 70%,
-    rgba(252, 187, 206, 0.25) 85%,
-    transparent 100%
-  );
-  border-radius: 3px 3px 0 0;
-  animation: groundFadeIn 8s ease forwards, groundSway 6s ease-in-out infinite;
-  opacity: 0;
+  width: 250px;
+  pointer-events: none;
+  z-index: var(--z-seasonal);
+  color: rgba(51, 65, 110, 0.55);
+  animation: santaCross 19s linear forwards;
 }
-@keyframes groundFadeIn {
-  0%   { opacity: 0; }
-  100% { opacity: 1; }
+[data-theme="dark"] .santa-sleigh {
+  color: rgba(165, 195, 255, 0.5);
 }
-@keyframes groundSway {
-  0%, 100% { background-position: 0 0; }
-  50%      { background-position: 30px 0; }
+.santa-sleigh--rev {
+  animation-name: santaCrossRev;
 }
-/* 舞い上がる花びら（地面から） */
-.seasonal-container:has(.sakura-anim)::after,
-.seasonal-container:has(.sakura-anim)::before {
-  content: "";
-  position: absolute;
-  bottom: 10px;
-  width: 0.55em;
-  height: 0.55em;
-  background: radial-gradient(ellipse at 30% 20%, #fcc, #f9a8d4 50%, transparent 72%);
-  border-radius: 50% 0 50% 50%;
-  opacity: 0;
-  animation: sakuraRise 12s ease-in-out infinite;
+.santa-sleigh--rev svg {
+  transform: scaleX(-1);
 }
-.sakura-container::before {
-  left: 25%;
-  animation-delay: 4s;
+.santa-sleigh__bob {
+  animation: santaBob 2.6s ease-in-out infinite alternate;
 }
-.sakura-container::after {
-  left: 68%;
-  animation-delay: 9s;
-  font-size: 0.9em;
+@keyframes santaCross {
+  from { transform: translateX(-290px); }
+  to   { transform: translateX(100vw); }
 }
-@keyframes sakuraRise {
-  0%, 85%, 100% { opacity: 0; transform: translateY(0) rotate(0deg) translateX(0); }
-  88%  { opacity: 0.5; }
-  92%  { opacity: 0.4; transform: translateY(-15vh) rotate(-180deg) translateX(30px); }
-  96%  { opacity: 0.2; transform: translateY(-25vh) rotate(-300deg) translateX(-10px); }
-  98%  { opacity: 0; transform: translateY(-30vh) rotate(-360deg) translateX(20px); }
+@keyframes santaCrossRev {
+  from { transform: translateX(100vw); }
+  to   { transform: translateX(-290px); }
 }
-
-/* ── 夏：蛍 ── */
-.firefly {
-  position: absolute;
-  border-radius: 50%;
-  background: #a3e635;
-  box-shadow: 0 0 6px 2px rgba(163, 230, 53, 0.6), 0 0 20px 4px rgba(163, 230, 53, 0.2);
-  animation:
-    fireflyGlow var(--fly-dur, 5s) ease-in-out infinite,
-    fireflyMove var(--fly-dur, 5s) ease-in-out infinite alternate;
+@keyframes santaBob {
+  from { transform: translateY(-5px) rotate(-1deg); }
+  to   { transform: translateY(6px) rotate(1.1deg); }
 }
-@keyframes fireflyGlow {
-  0%, 100% { opacity: 0; box-shadow: 0 0 4px 1px rgba(163, 230, 53, 0.3); }
-  30%      { opacity: 1; box-shadow: 0 0 8px 3px rgba(163, 230, 53, 0.7), 0 0 25px 6px rgba(163, 230, 53, 0.3); }
-  50%      { opacity: 0.6; }
-  70%      { opacity: 1; box-shadow: 0 0 10px 4px rgba(163, 230, 53, 0.8), 0 0 30px 8px rgba(163, 230, 53, 0.3); }
+.santa-star {
+  animation: santaTwinkle 1.8s ease-in-out infinite;
 }
-@keyframes fireflyMove {
-  0%   { transform: translate(0, 0); }
-  25%  { transform: translate(var(--fly-x, 20px), var(--fly-y, -15px)); }
-  50%  { transform: translate(calc(var(--fly-x, 20px) * -0.5), calc(var(--fly-y, -15px) * 0.7)); }
-  75%  { transform: translate(calc(var(--fly-x, 20px) * 0.8), calc(var(--fly-y, -15px) * -0.3)); }
-  100% { transform: translate(calc(var(--fly-x, 20px) * -0.3), var(--fly-y, -15px)); }
+@keyframes santaTwinkle {
+  0%, 100% { opacity: 0.15; }
+  50%      { opacity: 0.9; }
 }
-
-/* ── 秋：紅葉 ── */
-.autumn-anim {
-  animation:
-    sakuraFall var(--fall-dur, 10s) cubic-bezier(0.15, 0, 0.85, 1) infinite,
-    sakuraSway var(--sway-dur, 3s) ease-in-out infinite alternate;
+@media (max-width: 640px) {
+  .santa-sleigh { width: 150px; top: 6%; }
 }
-
-/* ── 冬：雪の結晶 ── */
-.snow-anim {
-  animation:
-    snowFall var(--fall-dur, 14s) linear infinite,
-    sakuraSway var(--sway-dur, 4s) ease-in-out infinite alternate;
-  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.4));
-}
-@keyframes snowFall {
-  0%   { transform: translateY(-5vh) rotate(0deg); opacity: 0; }
-  5%   { opacity: 1; }
-  90%  { opacity: 1; }
-  100% { transform: translateY(100vh) rotate(180deg); opacity: 0.5; }
-}
-.snow-ground {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 10px;
-  background: linear-gradient(90deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.15) 15%,
-    rgba(255, 255, 255, 0.3) 30%,
-    rgba(255, 255, 255, 0.1) 45%,
-    rgba(255, 255, 255, 0.35) 60%,
-    rgba(255, 255, 255, 0.2) 75%,
-    rgba(255, 255, 255, 0.25) 90%,
-    transparent 100%
-  );
-  border-radius: 5px 5px 0 0;
-  animation: groundFadeIn 10s ease forwards;
-  opacity: 0;
+@media (prefers-reduced-motion: reduce) {
+  .santa-sleigh { display: none; }
+  .ornament-twinkle { animation: none; }
 }
 
 /* ── ページネーション ── */

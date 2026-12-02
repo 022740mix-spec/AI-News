@@ -1,7 +1,7 @@
 import { useEffect, useRef, useContext } from "react";
 import { SITE_NAME, SITE_DESCRIPTION } from "../data/articleHelpers.js";
 import { LangContext, L } from "../context/LangContext.js";
-import { ACCENT_PRESETS, SORTS } from "../constants.js";
+import { ACCENT_PRESETS, SORTS, isAccentAvailable } from "../constants.js";
 import { handleKeyActivate } from "../utils/a11y.js";
 import { IconSearch, IconSun, IconMoon } from "./Icons.jsx";
 
@@ -88,7 +88,7 @@ function HamburgerMenu({ isOpen, onClose, onSection, currentSection, accentId, o
         <div className="hamburger-accent">
           <span className="hamburger-accent__label">{lang === "en" ? "Theme Color" : "テーマカラー"}</span>
           <div className="hamburger-accent__dots">
-            {ACCENT_PRESETS.map(p => (
+            {ACCENT_PRESETS.filter(p => isAccentAvailable(p)).map(p => (
               <button
                 key={p.id}
                 className={`hamburger-accent__dot${accentId === p.id ? " is-active" : ""}`}

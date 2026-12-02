@@ -35,6 +35,7 @@ import {
   ACCENT_PRESETS,
   REVIEW_CATEGORIES,
   getSeasonalAccentId,
+  isAccentAvailable,
 } from "./constants.js";
 import { syncDocumentSeo } from "./utils/seo.js";
 import { syncAppUrl, readInitialRouteState } from "./utils/routing.js";
@@ -84,11 +85,12 @@ export default function App() {
     const stored = localStorage.getItem(STORAGE_ACCENT);
     const seasonal = getSeasonalAccentId();
     if (!stored) return seasonal;
-    // 保存されているのが季節プリセットなら、現在の季節に寄せる。
-    // 春に桜を選んだ人へ9月も桜を出し続けないため。
-    // 季節と結び付かないテーマ（ブルー）を選んでいる人の選択は尊重する。
+    // 保存されているプリセットが今の季節に選べるものなら、その選択を尊重する。
+    // 季節外れの季節プリセット（春に選んだ桜を冬に開いた等）や未知の値は、
+    // 現在の季節のプリセットに寄せる。判定は constants の isAccentAvailable に一元化。
     const preset = ACCENT_PRESETS.find(p => p.id === stored);
-    return preset?.season ? seasonal : stored;
+    if (!preset) return seasonal;
+    return isAccentAvailable(preset) ? stored : seasonal;
   });
   const [lang, setLang] = useState(() => localStorage.getItem(STORAGE_LANG) || "ja");
   const searchRef = useRef(null);

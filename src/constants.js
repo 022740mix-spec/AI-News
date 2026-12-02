@@ -26,13 +26,32 @@ export const ACCENT_PRESETS = [
  *   秋 9/16〜11/30 … 紅葉
  *   冬 12/1〜2/28  … 雪
  */
-export function getSeasonalAccentId(date = new Date()) {
+export function getSeasonKey(date = new Date()) {
   const m = date.getMonth() + 1;
   const d = date.getDate();
-  if (m >= 3 && m <= 5) return "sakura";
-  if (m >= 6 && (m < 9 || (m === 9 && d <= 15))) return "green";
-  if ((m === 9 && d >= 16) || m === 10 || m === 11) return "orange";
-  return "purple";
+  if (m >= 3 && m <= 5) return "spring";
+  if (m >= 6 && (m < 9 || (m === 9 && d <= 15))) return "summer";
+  if ((m === 9 && d >= 16) || m === 10 || m === 11) return "autumn";
+  return "winter";
+}
+
+const SEASON_ACCENT_IDS = { spring: "sakura", summer: "green", autumn: "orange", winter: "purple" };
+
+export function getSeasonalAccentId(date = new Date()) {
+  return SEASON_ACCENT_IDS[getSeasonKey(date)];
+}
+
+/**
+ * そのプリセットが今の季節に選べるかどうか。
+ *
+ * 季節プリセットは「その季節だけのサプライズ」として出すため、期間外は
+ * 選択 UI に並べない。季節と結び付かないテーマ（ブルー）は常に選べる。
+ * 判定の境界は getSeasonKey と一元化し、ここだけが正本になる。
+ */
+export function isAccentAvailable(preset, date = new Date()) {
+  if (!preset) return false;
+  if (!preset.season) return true;
+  return preset.season === getSeasonKey(date);
 }
 
 export const FILTERS = [
