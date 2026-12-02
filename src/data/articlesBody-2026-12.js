@@ -3225,6 +3225,31 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset"
       }
     ]
+  },
+  "kiro": {
+    "body": [
+      "**Kiro** は **AWS** が提供するエージェント開発環境で、**Amazon Q Developer の後継**と位置づけられる。IDE（Code OSS ベースの専用エディタ）と CLI の両形態があり、CLI は旧 Q Developer CLI の後継として 2025-11-17 に提供が始まった。Q Developer の IDE プラグインと有料サブスクリプションが 2027-04-30 にサポート終了となるため、AWS 系の AI 開発支援は Kiro への移行が前提になる。",
+      "中心の考え方は「スペック駆動開発」で、いきなりコードを書かせるのではなく、要件・設計・タスクに分解した仕様（スペック）を先に作り、それに沿ってエージェントが実装を進める。プロジェクトの前提を書くステアリングファイル、イベント駆動の自動化（Hooks）、MCP 対応など、長時間の作業を任せるための仕組みが揃う。Q Developer で使えたエージェント型コーディング、インラインチャット、ターミナル統合も引き継がれている。",
+      "料金は無料枠があり、有料は Pro（月額 $19）から。利用量に応じた段階制で、上位プランと組織向けの提供もある（最新の枠と単価は公式の料金ページで確認すること）。モデルは Amazon Bedrock 経由で提供され、最新の Claude 系モデルは Q Developer ではなく Kiro 側に先行して提供される。",
+      "位置づけとしては、AWS を主インフラにするチームにとっての移行先であり、汎用エディタ＋エージェントという競合とは「仕様を起点にする」点で差別化している。Q Developer からの移行ガイドも AWS / Kiro 公式に用意されている。"
+    ],
+    "primarySources": [
+      {
+        "site": "Kiro",
+        "title": "Kiro 公式サイト",
+        "url": "https://kiro.dev/"
+      },
+      {
+        "site": "AWS DevOps & Developer Productivity Blog",
+        "title": "Amazon Q Developer end-of-support announcement",
+        "url": "https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/"
+      },
+      {
+        "site": "Kiro",
+        "title": "Migrating from Amazon Q Developer CLI",
+        "url": "https://kiro.dev/docs/upgrade-guides/migrating-from-q/"
+      }
+    ]
   }
 };
 

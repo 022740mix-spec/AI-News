@@ -208,6 +208,14 @@
     <summary>Anthropic は開発者向け公式 X アカウント @ClaudeDevs で、Pro、Max、Ultra、Team の全ユーザーに利用制限の無料フルリセット 1回分を付与したと発表した（11月10日）。全モデル・全制限が対象で、期限は 12月10日 14:00 PT（日本時間 12月11日 07:00）。Settings &gt; Usage または clau.de/reset の「Reset for free」から実行する。意図せず制限を多く消費する問題の修正と、前日の Fable リセットで救済しきれなかった層への対応が理由だ。</summary>
   </entry>
   <entry>
+    <title>Kiro レビュー — AWS のスペック駆動エージェント開発環境</title>
+    <link rel="alternate" type="text/html" href="?a=kiro"/>
+    <id>tag:ai-tool-news.jp,2026:kiro</id>
+    <published>2026-12-02T15:00:00Z</published>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <summary>AWS が Amazon Q Developer の後継として提供するエージェント開発環境。IDE と CLI の両形態があり、仕様（スペック）を起点に実装を進める「スペック駆動開発」を掲げる。</summary>
+  </entry>
+  <entry>
     <title>Gemini 4 Carbon／Argon、API 料金が 2倍に — 12月1日から入力 $4／出力 $20、Hydrogen・Neon は据え置き</title>
     <link rel="alternate" type="text/html" href="?a=gemini-4-carbon-argon-price-doubling-2026"/>
     <id>tag:ai-tool-news.jp,2026:gemini-4-carbon-argon-price-doubling-2026</id>
