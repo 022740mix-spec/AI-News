@@ -851,7 +851,7 @@ const _AI_COMPANIES_UNSORTED = [
       tickers: [],
       detail: "非上場。Founders Fund 等が出資、2026年時点で評価額20億ドル超と報道",
     },
-    products: ["Devin", "Devin Desktop", "Devin Local", "Windsurf"],
+    products: ["Devin Cloud", "Devin Desktop", "Devin CLI", "Devin Review", "Devin Local"],
     officialUrl: "https://devin.ai/",
     notes: [
       "「AIソフトウェアエンジニア」として話題を呼んだ自律型コーディングエージェント",
