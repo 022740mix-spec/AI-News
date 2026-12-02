@@ -621,7 +621,8 @@ const ARTICLES_BODY_2026_12 = {
       "基調講演ではほかにも、エージェントの信頼性を担う発表が並んだ。AWS Greenlight はプレビューで、組織が自然言語で定めたルールを自動推論で決定的な規則に変え、エージェントをルールの内側に留める。Amazon Bedrock Gateway とスマートルーティングはゲーテッドプレビューで、利用者・グループ・IAM ロールごとに支出上限を設け、上限に達すればモデルに届く前にリクエストを止める。AWS Context は GA になり、グラフの作成と保存は無料。Amazon Athena が DuckDB を搭載してプレビューになり、DuckDB SQL が AWS アナリティクスの共通言語になる。エージェントごとに ID と権限を与える IAM for Agents、NVIDIA の Vera Rubin を搭載する EC2 P7-VeraRubin UltraServers と P7-Rubin インスタンスも発表された。",
       "OpenAI との提携も拡大された。OpenAI のサイバー特化モデル GPT-6 Cyber を Amazon Bedrock で提供し、対象顧客に総額で最大 2,500万ドルの AWS クレジットを出す（1社あたり最大 5万ドル、2027年3月31日まで）。AWS Continuum と OpenAI の Daybreak を統合し、Continuum が見つけた脆弱性と証拠を Codex に持ち込んで修正案を検証できるようにする。Sam Altman 氏が基調講演に登壇した。Continuum は Anthropic の Mythos と GPT-6 Cyber を組み合わせ、AWS の脅威検知網（1分あたり 2,000億イベント）から学ぶ。なお、開発者基調講演で発表された新生 Amplify、共有 Kiro Crews、Project C2 については昨日の夕刊で報じている。",
       "【訂正 2026-12-02】（誤）対象顧客に最大 2,500万ドルの AWS クレジットを出す →（正）対象顧客に総額で最大 2,500万ドルの AWS クレジットを出す（1社あたり最大 5万ドル、2027年3月31日まで）。2,500万ドルはプログラム全体の総額で、顧客1社あたりの上限ではない。",
-      "【追記 2026-12-02】Ergo は Garman 氏の CEO 基調講演の中で、Peter DeSantis 氏（基盤 AI・カスタムシリコン・量子担当 SVP）が登壇して発表した。"
+      "【追記 2026-12-02】Ergo は Garman 氏の CEO 基調講演の中で、Peter DeSantis 氏（基盤 AI・カスタムシリコン・量子担当 SVP）が登壇して発表した。",
+      "公式発表ポストの埋め込み、公式チャートの引用、ベンチマークの表とグラフを追加した。"
     ],
     "primarySources": [
       {
@@ -648,6 +649,91 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
         "site": "SiliconANGLE",
         "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Amazon Ergo の主なベンチマーク（Amazon の自社発表値、独立検証なし。Kimi K3.1 Pro の値は公式モデルカードによる）",
+        "headers": [
+          "指標",
+          "Ergo",
+          "備考"
+        ],
+        "rows": [
+          [
+            "DeepSWE",
+            "74.2%",
+            "Kimi K3.1 Pro が 77.9% で首位"
+          ],
+          [
+            "FrontierSWE v2",
+            "31.5%",
+            "—"
+          ],
+          [
+            "Terminal-Bench 4.0",
+            "46.2%",
+            "Kimi K3.1 Pro が 63.3% で首位"
+          ],
+          [
+            "FMR-Bench AI SWE（社内）",
+            "65.4%",
+            "—"
+          ],
+          [
+            "AI SWE 1タスクあたり",
+            "平均 14.3分・$1.41",
+            "Kimi K3.1 Pro より 50% 速く、約 10% 安い"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/awsdevelopers/status/2127837994090389936",
+        "caption": "AWS Developers 公式アカウントによる Amazon Ergo 発表ポスト"
+      }
+    ],
+    "figures": [
+      {
+        "src": "articles/quote-amazon-ergo-scaling-law.svg",
+        "alt": "Amazon Ergo のスケーリング則チャート。訓練計算量に対する損失（NPB、小さいほど良い）をコードと文書で示す。予測はコード 0.1562／文書 0.4311、実測はコード 0.1559／文書 0.4301",
+        "caption": "出典: Amazon 公式発表「Introducing Amazon Ergo」（Amazon FMR）— スケーリング則の予測と実測の比較チャート",
+        "afterParagraph": 0
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "title": "Ergo と Kimi K3.1 Pro の比較（公式発表値）",
+        "subtitle": "DeepSWE と Terminal-Bench 4.0（pass@1）。Kimi の値は Amazon の公式モデルカードによる",
+        "unit": "%",
+        "maxValue": 100,
+        "bars": [
+          {
+            "label": "DeepSWE / Ergo",
+            "value": 74.2,
+            "color": "#ff9900"
+          },
+          {
+            "label": "DeepSWE / Kimi",
+            "value": 77.9,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "Terminal-Bench / Ergo",
+            "value": 46.2,
+            "color": "#ff9900"
+          },
+          {
+            "label": "Terminal-Bench / Kimi",
+            "value": 63.3,
+            "color": "#3b82f6"
+          }
+        ]
       }
     ]
   },
