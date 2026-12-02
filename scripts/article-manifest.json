@@ -1,7 +1,7 @@
 {
   "note": "記事IDの一覧。check-article-manifest.mjs が照合する。記事追加後に --update で更新する。",
   "generatedAt": "2026-12-02",
-  "count": 945,
+  "count": 946,
   "ids": [
     "academy-oscars-ai-acting-screenplay-ineligible-2026",
     "agent-self-authorization-approval-gate-2026",
@@ -560,6 +560,7 @@
     "kimi-code-2-8-0-2026",
     "kimi-k2-5-review",
     "kimi-k25-moonshot-2026",
+    "kiro",
     "kling-ai-review",
     "kyutai-aura-streaming-avatar-2026",
     "langchain-langgraph-3-cves-data-leak-2026",
