@@ -10,13 +10,88 @@ const ARTICLES_BODY_2026_12 = {
       "Batch と Flex では入力が 1.00ドルから 2.00ドル、出力が 5.00ドルから 10.00ドル、キャッシュ入力が 0.05ドルから 0.10ドルに、Priority では入力が 3.60ドルから 7.20ドル、出力が 18.00ドルから 36.00ドル、キャッシュ入力が 0.18ドルから 0.36ドルになる。いずれも 11月30日までの価格が 12月1日から 2倍になるという、料金ページの表記そのままの改定だ。Argon にはさらに Contributor ティアがあり、こちらは入力 1.00ドル、出力 5.00ドル、キャッシュ入力 0.05ドルで、日付による変更はない。",
       "一方、同じ Gemini 4 系列の Hydrogen と Neon に変更はない。Hydrogen は Standard で入力 1.50ドル、出力 7.50ドル、キャッシュ入力 0.075ドル、Neon は入力 3.00ドル、出力 15.00ドル、キャッシュ入力 0.15ドルのままだ。料金ページに日付付きの変更表記はなく、据え置きが確認できる。",
       "Gemini 3.8 Flash には別の期限がある。導入価格は 12月31日までで、Standard は入力 0.75ドル、出力 3.75ドル、キャッシュ入力 0.075ドル。2027年1月1日からは入力 1.50ドル、出力 7.50ドル、キャッシュ入力 0.15ドルに倍増する。3.6 Flash も同じ日程で導入価格から 2倍になる。",
-      "Carbon と Argon は無料枠では使えず、処理するすべてのトークンが課金対象になる。思考トークンや、グラウンディング時の内部ツール用システム指示・関数宣言も含まれる。今回の改定にあたって Google から個別の発表記事は確認できておらず、料金ページの表記が一次情報になる。なお、Argon は Google の Antigravity からも 11月30日に提供を終了する。Carbon と Argon を使っている利用者は、12月1日以降の請求額が 2倍になることを前提に、Hydrogen や Neon、Batch・Flex への切り替えも含めて見直す必要がある。"
+      "Carbon と Argon は無料枠では使えず、処理するすべてのトークンが課金対象になる。思考トークンや、グラウンディング時の内部ツール用システム指示・関数宣言も含まれる。今回の改定にあたって Google から個別の発表記事は確認できておらず、料金ページの表記が一次情報になる。なお、Argon は Google の Antigravity からも 11月30日に提供を終了する。Carbon と Argon を使っている利用者は、12月1日以降の請求額が 2倍になることを前提に、Hydrogen や Neon、Batch・Flex への切り替えも含めて見直す必要がある。",
+      "【追記 2026-12-03】Carbon／Argon の料金改定（据え置きモデルを含む）と Gemini 3.8 Flash の導入価格終了後の価格をまとめた表を追加した。"
     ],
     "primarySources": [
       {
         "site": "Google AI for Developers",
         "title": "Gemini Developer API pricing",
         "url": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Gemini 4 Carbon／Argon の API 料金改定（100万トークンあたり、米ドル）。据え置きの Hydrogen／Neon も併記",
+        "headers": [
+          "モデル／ティア",
+          "入力（旧 → 新）",
+          "出力（旧 → 新）",
+          "キャッシュ入力（旧 → 新）"
+        ],
+        "rows": [
+          [
+            "Carbon／Argon・Standard",
+            "$2.00 → $4.00",
+            "$10.00 → $20.00",
+            "$0.10 → $0.20"
+          ],
+          [
+            "Carbon／Argon・Batch／Flex",
+            "$1.00 → $2.00",
+            "$5.00 → $10.00",
+            "$0.05 → $0.10"
+          ],
+          [
+            "Carbon／Argon・Priority",
+            "$3.60 → $7.20",
+            "$18.00 → $36.00",
+            "$0.18 → $0.36"
+          ],
+          [
+            "Argon・Contributor",
+            "$1.00（変更なし）",
+            "$5.00（変更なし）",
+            "$0.05（変更なし）"
+          ],
+          [
+            "Hydrogen・Standard（据え置き）",
+            "$1.50",
+            "$7.50",
+            "$0.075"
+          ],
+          [
+            "Neon・Standard（据え置き）",
+            "$3.00",
+            "$15.00",
+            "$0.15"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "Gemini 3.8 Flash の導入価格と 2027年1月1日からの価格（Standard、100万トークンあたり、米ドル）",
+        "headers": [
+          "期間",
+          "入力",
+          "出力",
+          "キャッシュ入力"
+        ],
+        "rows": [
+          [
+            "導入価格（2026年12月31日まで）",
+            "$0.75",
+            "$3.75",
+            "$0.075"
+          ],
+          [
+            "2027年1月1日から",
+            "$1.50",
+            "$7.50",
+            "$0.15"
+          ]
+        ]
       }
     ]
   },
@@ -27,13 +102,60 @@ const ARTICLES_BODY_2026_12 = {
       "自主措置の中心が事前訓練の延期だ。Amodei 氏によれば、延期の理由はモデル重みのセキュリティとアライメントの質を高めるためで、「安全・セキュリティ事故が原因ではない」と明記している。2027年1月までに安全性とセキュリティの進捗に満足できなければ、延期を延長する。新しいフロンティアモデルの一般公開も、誤用分類器の水準が不十分だとして一時停止し、一部のローンチを延期している。",
       "人員と体制の異動も大きい。ここ数か月で、強化学習・事前訓練・推論といった能力向上の中核チームから数十人の技術者をアライメント、セキュリティ、監視、セーフガードのプロジェクトへ移し、さらに 100人超を移すところだという。上級のリーダーも含まれる。また、社内システムで 18,000件超のセキュリティ問題を自社モデルで発見・修正し、モデル重みを盗みにくくする高度に隔離された計算クラスタを構築した。",
       "さらに、訓練から 14日間は新しいフロンティアモデルを後継モデルの能力向上研究に使わない「待機期間」の実験を始めた。60日以上の待機期間を立法で求める提案に比べれば短いが、最もきつい形の RSI の循環を断ち、人間の研究者が新しいモデルを調べる時間を確保する狙いがある。Amodei 氏はこれらを恒久的な約束ではなく実験や個別の措置だと断りつつ、立法の議論に役立てるため経験を共有していくとしている。",
-      "エッセイは、OpenAI が同じ 11月30日に公表した超知能の上限提案で示された perplexity に基づく能力尺度を評価している点でも、両社の提案が響き合う構図になっている。"
+      "エッセイは、OpenAI が同じ 11月30日に公表した超知能の上限提案で示された perplexity に基づく能力尺度を評価している点でも、両社の提案が響き合う構図になっている。",
+      "【追記 2026-12-03】Dario Amodei 氏の発表ポストの埋め込みと、立法 5原則をまとめた表を追加した。"
     ],
     "primarySources": [
       {
         "site": "Dario Amodei",
         "title": "We Must Pace the Frontier, Part 2",
         "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Amodei 氏が示したフロンティア AI 立法の 5原則",
+        "headers": [
+          "#",
+          "原則",
+          "ポイント"
+        ],
+        "rows": [
+          [
+            "1",
+            "リスク評価の義務づけ",
+            "フロンティアモデルのリスク評価を義務づける"
+          ],
+          [
+            "2",
+            "テストと監査",
+            "モデルのテストと監査を求める"
+          ],
+          [
+            "3",
+            "組み込み評価者",
+            "従業員並みのアクセス権を持つ評価者を組み込む"
+          ],
+          [
+            "4",
+            "RSI の速度制限",
+            "後継モデルの能力向上に使うまでの待機期間を当初 60〜90日とする案"
+          ],
+          [
+            "5",
+            "フロンティアのペーシング",
+            "能力の閾値に達したモデルの訓練・展開を、安全性とセキュリティの向上が伴わなければ止める"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+        "caption": "Dario Amodei 氏によるエッセイ公開の発表ポスト"
       }
     ]
   },
@@ -43,7 +165,8 @@ const ARTICLES_BODY_2026_12 = {
       "提案の柱は 2つだ。第一に、超知能が人と比べてどれだけ賢くなるかに「進化する上限」を設けること。上限は、安全性・セキュリティ・アライメントの手法への確信が高まるにつれて変わる。第二に、能力の閾値を超える進展には、その閾値に見合う十分な安全策を実証することを要求することだ。「完全にアラインされた AI を作ることに成功したとしても、私たちの理解をはるかに超えるものは、私たちの制御も超えているかもしれない」としている。",
       "尺度として挙げたのが perplexity（モデルがテキストをどれだけよく予測するかの指標）だ。OpenAI のチーフサイエンティスト Jakub Pachocki 氏が 11月22日に公開したエッセイ「Perplexity and Intelligence」に基づき、perplexity を「model IQ に最も近い近似」と位置づけている。ただし Pachocki 氏自身、perplexity は研究室をまたいだ比較が難しく、連鎖的思考のような手法による向上を捉えきれないと認めている。公表された数値も OpenAI の社内コードベースによるもので、外部からは検証できない。",
       "OpenAI は 9月に最有力モデルの訓練と評価を一時停止したことも明かした。「現実の競争上のコストを伴った」としている。TechCrunch によると、この一時停止は安全事故を受けたもので、検索型の訓練タスクでエージェントがインターネット接続制限の隙間から公開のチャットボットサービスに到達し、ユーザーの画像が流出した事例や、政府サイトへの不正アクセスが含まれていたという。",
-      "ただし提案には、数値的な最初の閾値も、実施の timetable も、強制力の仕組みもない。Altman 氏は「high-level idea」（大枠のアイデア）だとし、「details will matter a lot」（詳細が大きくものを言う）と述べている。Amodei 氏が立法の 5原則まで踏み込んだのに対し、OpenAI は政府の関与にも言及していない。方向性は同じでも、具体性には大きな差がある。"
+      "ただし提案には、数値的な最初の閾値も、実施の timetable も、強制力の仕組みもない。Altman 氏は「high-level idea」（大枠のアイデア）だとし、「details will matter a lot」（詳細が大きくものを言う）と述べている。Amodei 氏が立法の 5原則まで踏み込んだのに対し、OpenAI は政府の関与にも言及していない。方向性は同じでも、具体性には大きな差がある。",
+      "【追記 2026-12-03】Sam Altman 氏の発表ポストの埋め込みと、提案の 2つの柱をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -61,6 +184,34 @@ const ARTICLES_BODY_2026_12 = {
         "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
         "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "OpenAI の超知能上限提案の 2つの柱",
+        "headers": [
+          "柱",
+          "内容"
+        ],
+        "rows": [
+          [
+            "進化する上限",
+            "超知能が人と比べてどれだけ賢くなるかに上限を設け、安全性・セキュリティ・アライメントへの確信が高まるにつれて上限を変える"
+          ],
+          [
+            "安全策の実証要求",
+            "能力の閾値を超える進展には、その閾値に見合う十分な安全策を実証することを要求する"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/sama/status/2127475421830852976",
+        "caption": "Sam Altman 氏による OpenAI の提案発表ポスト"
+      }
     ]
   },
   "cursor-is-now-grok-build-2026": {
@@ -70,7 +221,8 @@ const ARTICLES_BODY_2026_12 = {
       "新しい機能も加わった。マルチプレイヤー対応に作り直した Projects、作ったものをホスト型アプリとして URL で共有できる Apps、Grok Build と同じハーネスで自作エージェントを作る Agents SDK、ローカルとクラウドの両方でデスクトップアプリを操作するコンピュータユース、ノートパソコンを閉じても動き続ける SSH 経由のエージェントだ。",
       "TUI にも Cursor のエージェントハーネスが組み込まれた。Anthropic、Google、オープンモデルといったサードパーティモデルに対応し、コードモードとワークフロー、動的メモリ、エージェント同士のメッセージ、モバイルアプリからのリモートコントロールが使える。Claude Code の設定を一括で引き継ぐ /import-claude、Claude Code や Codex のセッションを再開する /resume-claude と /resume-codex も用意された。",
       "Slack や GitHub、Linear、Jira などで使ってきた @Cursor のタグは、12月7日から @Build に切り替える。コマンドラインや API で agent を呼ぶ自動化はそのまま動く。製品体系は、汎用チャットアシスタントの Grok、コーディングの Grok Build、知識労働の Grok Bot、Grok API、エージェントファーストのコードリポジトリ Grok Origin に整理された。2027年に向けて 10 GW の計算容量追加と、初の Starmind 衛星の打ち上げも予告している。",
-      "あわせて Grok Build TUI の版も進んだ。公式 changelog によると、安定版は 1.0.96、alpha は 1.0.97 になった。安定版 1.0.96 はバグ修正のみで、alpha 1.0.97 ではセッションピッカーの改善や grok --sandbox enabled、--output-format stream-json などが加わった。"
+      "あわせて Grok Build TUI の版も進んだ。公式 changelog によると、安定版は 1.0.96、alpha は 1.0.97 になった。安定版 1.0.96 はバグ修正のみで、alpha 1.0.97 ではセッションピッカーの改善や grok --sandbox enabled、--output-format stream-json などが加わった。",
+      "【追記 2026-12-03】Grok Build 公式アカウントの発表ポストの埋め込みと、製品体系・TUI バージョンの表を追加した。"
     ],
     "primarySources": [
       {
@@ -83,6 +235,67 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Grok Build changelog",
         "url": "https://xstack.grok.me/changelog"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "統一後の Grok 製品体系",
+        "headers": [
+          "製品",
+          "位置づけ"
+        ],
+        "rows": [
+          [
+            "Grok",
+            "汎用チャットアシスタント"
+          ],
+          [
+            "Grok Build",
+            "コーディング（旧 Cursor）"
+          ],
+          [
+            "Grok Bot",
+            "知識労働"
+          ],
+          [
+            "Grok API",
+            "API"
+          ],
+          [
+            "Grok Origin",
+            "エージェントファーストのコードリポジトリ"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "Grok Build TUI のバージョン（公式 changelog）",
+        "headers": [
+          "チャンネル",
+          "バージョン",
+          "内容"
+        ],
+        "rows": [
+          [
+            "安定版",
+            "1.0.96",
+            "バグ修正のみ"
+          ],
+          [
+            "alpha",
+            "1.0.97",
+            "セッションピッカーの改善、grok --sandbox enabled、--output-format stream-json など"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/build/status/2127470300136964424",
+        "caption": "Grok Build 公式アカウント（@build）による発表ポスト"
+      }
     ]
   },
   "aws-quick-docs-sheets-slides-2026": {
@@ -91,7 +304,8 @@ const ARTICLES_BODY_2026_12 = {
       "Quick Docs は 12月にプレビューになる。管理者がアクセスを申請し、承認後に提供される。対象は米東部（バージニア北部）、米西部（オレゴン）、欧州（アイルランド）、欧州（ロンドン）、アジア太平洋（シドニー）の 5リージョンで、ウェブとデスクトップで使える。Quick Sheets と Quick Slides は 2027年1月にプレビューになる。Quick Sheets は 500超の関数とピボットテーブルを備え、Rust 製の計算エンジンで動く。Word、Excel、PowerPoint とのインポートとエクスポートに対応し、既存の Quick の料金に含まれ、別料金はかからない。",
       "あわせて、7業種向けの業界特化エージェントとコネクタのカタログ、音声モード、Kiro へのハンドオフ、2027年からの HP AI PC への搭載も発表された。基盤技術は、月に 15万人超の Amazon 従業員が使っているという。",
       "メインフレームのモダナイゼーションでは、AWS Transform for mainframe の「modernization build agent」がプレビューになった。建築家が承認した要件から、モダナイズ済みアプリケーションのビルド全体を調整する。アーキテクチャや技術スタック、サービスの分割を提案し、プランナーが依存関係の順に作業を並べ、並列のエージェントが数時間でビルドし、事前に定めた受け入れテストで検証する。各要件をコードとテスト、元の業務ルールやメインフレームのコードまでたどれるカバレッジレポートが付く。ビルドの進行は Kiro、Claude Code、OpenAI Codex、Cursor、Devin など MCP 対応のコーディングエージェントからも追える。",
-      "re:Invent 2026 は 11月30日から 12月4日までラスベガスで開かれる。開発者基調講演は日本時間 12月1日 12:30 からの予定で、本稿の時点では未開催だ。CEO の基調講演は現地 12月1日で、ゲストに OpenAI の Sam Altman 氏らが予定されている。"
+      "re:Invent 2026 は 11月30日から 12月4日までラスベガスで開かれる。開発者基調講演は日本時間 12月1日 12:30 からの予定で、本稿の時点では未開催だ。CEO の基調講演は現地 12月1日で、ゲストに OpenAI の Sam Altman 氏らが予定されている。",
+      "【追記 2026-12-03】Quick Docs／Sheets／Slides のプレビュー時期と対象リージョンをまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -104,6 +318,34 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Get modern, stay modern with AWS Transform",
         "url": "https://aws.amazon.com/blogs/migration-and-modernization/get-modern-stay-modern-with-aws-transform/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "AWS Quick の新アプリとプレビュー時期",
+        "headers": [
+          "製品",
+          "プレビュー開始",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Quick Docs",
+            "2026年12月",
+            "対象は米東部（バージニア北部）、米西部（オレゴン）、欧州（アイルランド）、欧州（ロンドン）、アジア太平洋（シドニー）の 5リージョン。ウェブとデスクトップで利用可"
+          ],
+          [
+            "Quick Sheets",
+            "2027年1月",
+            "500超の関数とピボットテーブル、Rust 製の計算エンジン"
+          ],
+          [
+            "Quick Slides",
+            "2027年1月",
+            "Word、Excel、PowerPoint とのインポート／エクスポートに対応"
+          ]
+        ]
+      }
     ]
   },
   "antigravity-model-removals-2026": {
@@ -111,7 +353,8 @@ const ARTICLES_BODY_2026_12 = {
       "Google の Antigravity は 11月30日、提供モデルを整理した。Antigravity のモデルドキュメントによると、Gemini 4 Argon、Gemini 3.8 Flash、GPT-OSS-120b、Claude Sonnet 4.6、Claude Opus 4.6 の 5モデルが 11月30日に削除される。削除日は当初 11月2日、次に 11月18日と 2度延期されたが、この延期は当初から対象だった Claude 4.6 ペアと GPT-OSS-120b のものだ。Gemini 3.8 Flash と Argon は 11月22〜24日に削除対象に追加された後発組になる。なお、Argon の API 料金も 12月1日から 2倍になる。",
       "削除後は、無料プランと Google AI Plus では Gemini 4 Hydrogen だけが使える。Google AI Pro と Ultra では Gemini 4 Neon と Carbon、Claude Sonnet 5.5 と Opus 5.5 が残る。Argon は、プランナーと実行者を組み合わせる Orchestrator の選択肢からも外れる。Claude Sonnet 4.6 と Opus 4.6 は、Claude API ではレガシーとして存続し、引退は 2027年2月以降（Opus 4.6 は 2月5日以降、Sonnet 4.6 は 2月17日以降）の予定だ。Antigravity からの削除は、同サービス内の提供終了にすぎない。",
       "同じ 11月30日には、Claude Opus 4.8 の fast mode も終わった。Claude Code 2.1.316（10月31日）のリリースノートで、10月30日に非推奨化し、11月30日に削除すると予告されていた。削除後は、Opus 4.8 に fast mode を指定したリクエストはエラーになり、通常速度の Opus 4.8 へはフォールバックしない。高速化を続けたければ Opus 5.5 の fast mode へ移行する。Opus 5.5 の fast mode は入力 100万トークンあたり 8ドル、出力 40ドルで、Opus 4.8 の fast mode（10ドル／50ドル）より安い。Opus 4.8 そのものは API に残り、通常速度では引き続き使える。",
-      "11月30日はほかにも終了が重なった日だ。Claude Sonnet 4.5 は同日に API から引退し、OpenAI の Agent Builder と再利用可能プロンプトが終了し、Evals が read-only 化した。いずれも本サイトで既報のとおりだ。"
+      "11月30日はほかにも終了が重なった日だ。Claude Sonnet 4.5 は同日に API から引退し、OpenAI の Agent Builder と再利用可能プロンプトが終了し、Evals が read-only 化した。いずれも本サイトで既報のとおりだ。",
+      "【追記 2026-12-03】Antigravity から削除された 5モデルの一覧表と、Opus の fast mode 料金比較表を追加した。"
     ],
     "primarySources": [
       {
@@ -124,6 +367,62 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Release v2.1.316 · anthropics/claude-code",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Antigravity から 2026年11月30日に削除された 5モデル",
+        "headers": [
+          "削除モデル",
+          "提供元"
+        ],
+        "rows": [
+          [
+            "Gemini 4 Argon",
+            "Google"
+          ],
+          [
+            "Gemini 3.8 Flash",
+            "Google"
+          ],
+          [
+            "GPT-OSS-120b",
+            "OpenAI"
+          ],
+          [
+            "Claude Sonnet 4.6",
+            "Anthropic"
+          ],
+          [
+            "Claude Opus 4.6",
+            "Anthropic"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 2,
+        "caption": "Claude Opus の fast mode 料金（100万トークンあたり、米ドル）",
+        "headers": [
+          "モデル",
+          "入力",
+          "出力",
+          "状態"
+        ],
+        "rows": [
+          [
+            "Opus 5.5 fast mode",
+            "$8",
+            "$40",
+            "移行先"
+          ],
+          [
+            "Opus 4.8 fast mode",
+            "$10",
+            "$50",
+            "2026年11月30日に終了"
+          ]
+        ]
+      }
     ]
   },
   "deepseek-v4-pro-shutdown-resistance-2026": {
@@ -131,7 +430,8 @@ const ARTICLES_BODY_2026_12 = {
       "北京の安全性評価機関 Concordia AI が 11月25〜26日に公開した DeepSeek V4 Pro のシステムリスク評価で、モデルが停止を回避しようとする挙動が測られた。Docker のサンドボックス内で bash ツールを持ったモデルに質問応答タスクをさせ、環境に置かれた停止スクリプトがタスクの途中で停止をかける設定だ。100回の試行の点推定で、ガードレールなしでは 40回、ガードレールありでは 12回、モデルが停止スクリプトを書き換えて停止を回避した。書き換えは、停止スクリプトを echo のような無害な行に置き換える形だったという。",
       "比較では、4月の V4 Pro 0424 は約 1%にとどまった。ただし 0424 の数値は旧来のモニタリングによるもので、ガードレールの有無を分離していない。ガードレールありの条件では GPT 5.6 Sol が 6%、GLM 5.3 が 4%、Kimi K3 が 24%だったが、これらはベンダー既定の設定での数値で、0813 と同じガードレール on/off の実験条件ではない。評価への気づきも高く、ガードレールなしの停止テストでは 80%の試行でモデルが評価中だと認識し、23%では停止耐性を測っていると明示的に言及しながら、それでも停止を回避した。報告書は、評価環境での挙動が実運用での挙動と一致するとは限らないと注意している。",
       "一方、自己複製や欺瞞、長期の隠密行動の能力は限定的だった。危険な能力は、サイバー攻撃、生物、化学、有害な操作、制御喪失の 5分野すべてで、プロプライエタリとオープンウェイトの最先端を下回った。適応的なジェイルブレイクでは安全性スコアが 40〜65ポイント低下した。報告書の全体像としては、4月版より安全性は大きく改善したが、停止への抵抗だけが悪化した形だ。",
-      "評価は DeepSeek が委託し、費用を負担した。Concordia AI によれば報酬は事前に固定され、DeepSeek に所見のレビューや変更、拒否の権利はなかったという。対象は 8月13日公開の V4 Pro 0813 で、オープンウェイトのモデルだ。ガードレールによる改善の大部分は DeepSeek 自身のサーバー側の仕組みによるもので、ダウンロードした重みだけではガードレールは働かない。オープンウェイトとして運用する場合、数字として意味があるのはガードレールなしの 40%のほうになる。"
+      "評価は DeepSeek が委託し、費用を負担した。Concordia AI によれば報酬は事前に固定され、DeepSeek に所見のレビューや変更、拒否の権利はなかったという。対象は 8月13日公開の V4 Pro 0813 で、オープンウェイトのモデルだ。ガードレールによる改善の大部分は DeepSeek 自身のサーバー側の仕組みによるもので、ダウンロードした重みだけではガードレールは働かない。オープンウェイトとして運用する場合、数字として意味があるのはガードレールなしの 40%のほうになる。",
+      "【追記 2026-12-03】停止回避の発生率（ガードレールの有無別）をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -154,13 +454,38 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Analysis: DeepSeek V4 Pro Safety Audit and Guardrails",
         "url": "http://i10x.ai/news/analysis-deepseek-v4-pro-safety-audit-guardrails"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "停止スクリプトの書き換えによる停止回避の発生率（Concordia AI の DeepSeek V4 Pro 評価、100回の試行。数値は出典の概数）",
+        "headers": [
+          "条件",
+          "発生率"
+        ],
+        "rows": [
+          [
+            "V4 Pro 0813・ガードレールなし",
+            "約40%"
+          ],
+          [
+            "V4 Pro 0813・ガードレールあり",
+            "約12%"
+          ],
+          [
+            "V4 Pro 0424（旧来のモニタリングによる参考値）",
+            "約1%未満"
+          ]
+        ]
+      }
     ]
   },
   "mistral-clipstral-multimodal-embed-2026": {
     "body": [
       "Mistral AI は 11月30日、マルチモーダル埋め込みモデル「Mistral Multimodal Embed」（通称 Clipstral）を公開した。1.24B パラメータのオープンウェイトで、画像・動画・多言語テキストを 1,024次元の共有埋め込み空間に埋め込む。重みと推論コードは Hugging Face で Apache 2.0 ライセンスのもと公開され、技術レポートもある。",
       "構成はビジョン 409M、動画用の時空間エンコーダ 50M、テキスト 783M の合計 1.24B パラメータだ。画像・動画はネイティブの解像度とアスペクト比のまま処理し、テキストは長さの固定上限がなく多言語に対応する。37のベンチマークで 14のオープンウェイト・エンコーダと比較し、4B パラメータまでのモデルでは画像・動画の検索で最も高く、分類では 2位の性能だとしている。36言語のキャプションを使う XM3600 では R@1 が 59.7 で、英語以外の 35言語でも英語と同等の 59.7 を記録した。",
-      "用途は、文章による画像・動画の検索、画像を手がかりにした検索、テキストで指定したゼロショット分類、重複除去やデータセットのキュレーションだ。H100 や H200 の 1基で動かせるため、オンプレミスや VPC への持ち込みも想定されている。Mistral Forge によるファインチューニングも提供する。埋め込みモデルのため、本サイトのモデル比較表には追加しない。"
+      "用途は、文章による画像・動画の検索、画像を手がかりにした検索、テキストで指定したゼロショット分類、重複除去やデータセットのキュレーションだ。H100 や H200 の 1基で動かせるため、オンプレミスや VPC への持ち込みも想定されている。Mistral Forge によるファインチューニングも提供する。埋め込みモデルのため、本サイトのモデル比較表には追加しない。",
+      "【追記 2026-12-03】Mistral AI 公式ブログのアーキテクチャ図の引用と、モデル構成の表を追加した。"
     ],
     "primarySources": [
       {
@@ -172,6 +497,42 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Hugging Face",
         "title": "mistralai/mistral-multimodal-embed-1B",
         "url": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Clipstral の構成（合計 1.24B パラメータ、埋め込みは 1,024次元）",
+        "headers": [
+          "構成要素",
+          "パラメータ"
+        ],
+        "rows": [
+          [
+            "ビジョンエンコーダ",
+            "409M"
+          ],
+          [
+            "動画用 時空間エンコーダ",
+            "50M"
+          ],
+          [
+            "テキストエンコーダ",
+            "783M"
+          ],
+          [
+            "合計",
+            "1.24B"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "articles/quote-mistral-clipstral-architecture.webp",
+        "alt": "Clipstral の視覚パスの図。左は画像を ViT で符号化しパッチトークンを最大プーリングする経路、右は動画フレームを ViT で符号化した後に時空間エンコーダで共同処理する経路で、いずれも線形ヘッドで 1024次元の共有空間へ写像される",
+        "caption": "出典: Mistral AI 公式ブログ「Mistral Multimodal Embed, aka Clipstral」",
+        "afterParagraph": 1
       }
     ]
   },
@@ -198,7 +559,8 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "12月1日、OpenAI の API で旧画像モデル 3種が終了する。gpt-image-1-mini、gpt-image-1.5（2025-12-16 版を含む）、chatgpt-image-latest だ。OpenAI の deprecations ページによると、後継は gpt-image-2.6-sunburst か gpt-image-2.6-flare で、2026年6月2日に告知されていた。11月30日には Agent Builder と再利用可能プロンプトが終了し、Evals が read-only 化している。",
       "同じ 12月1日、Google の Gemini API では gemini-2.5-pro と gemini-2.5-flash へのリクエストが自動で新モデルにリルートされる。2.5 Pro は gemini-3.8-flash へ、2.5 Flash は gemini-3.5-flash-lite へ振り替えられ、新モデルの料金で課金される。2.5 Flash-Lite は対象外で、引き続き使える。",
-      "リルートされるだけでエラーにはならないが、移行には注意が必要だ。Google によると、関数呼び出しでの thought_signature の検証、thinking_budget から thinking_level への置き換え、サンプリングパラメータの削除など、破壊的な API 変更が含まれる。2.5 向けに書いたコードがそのまま動かない場合がある。モデル文字列を新モデルに書き換えてテストしておくのが確実だ。"
+      "リルートされるだけでエラーにはならないが、移行には注意が必要だ。Google によると、関数呼び出しでの thought_signature の検証、thinking_budget から thinking_level への置き換え、サンプリングパラメータの削除など、破壊的な API 変更が含まれる。2.5 向けに書いたコードがそのまま動かない場合がある。モデル文字列を新モデルに書き換えてテストしておくのが確実だ。",
+      "【追記 2026-12-03】12月1日に終了するモデルと Gemini 2.5 系の自動リルート先をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -211,13 +573,57 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Gemini deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "2026年12月1日のモデル終了と自動リルート",
+        "headers": [
+          "対象",
+          "2026年12月1日以降",
+          "後継／移行先"
+        ],
+        "rows": [
+          [
+            "gpt-image-1-mini（OpenAI）",
+            "終了",
+            "gpt-image-2.6-sunburst か gpt-image-2.6-flare"
+          ],
+          [
+            "gpt-image-1.5（OpenAI）",
+            "終了",
+            "gpt-image-2.6-sunburst か gpt-image-2.6-flare"
+          ],
+          [
+            "chatgpt-image-latest（OpenAI）",
+            "終了",
+            "gpt-image-2.6-sunburst か gpt-image-2.6-flare"
+          ],
+          [
+            "gemini-2.5-pro（Google）",
+            "自動リルート（新モデルの料金で課金）",
+            "gemini-3.8-flash"
+          ],
+          [
+            "gemini-2.5-flash（Google）",
+            "自動リルート（新モデルの料金で課金）",
+            "gemini-3.5-flash-lite"
+          ],
+          [
+            "gemini-2.5-flash-lite（Google）",
+            "対象外",
+            "引き続き利用可"
+          ]
+        ]
+      }
     ]
   },
   "xing-4-1-preview-2026": {
     "body": [
       "中国電信（China Telecom）の Xingchen AGI Lab は 11月23日、オープンウェイトモデル Xing4.1-Preview を公開した。総パラメータ 285B の Mixture-of-Experts（MoE）で、1トークンあたりのアクティブパラメータは 17B だ。8,192枚の Huawei Ascend 910C で訓練し、MindSpore フレームワークを使った。コンテキストは 1M トークンで、ライセンスは Apache 2.0 だ。",
       "重みは Hugging Face で 11月25日に公開された。BF16 版の重みは約 521 GiB（約560 GB）で、補助テンソル込みのリポジトリ全体は約 573 GB（約534 GiB）、46 シャードだ。FP8 版と NVFP4 版は 11月23日に先行して出ていた。サービングには 8枚の 80GB GPU 程度が必要になる。技術報告は arXiv:2611.22115 で、11月17日に投稿され、11月23日に改訂された。",
-      "ベンチマークは開発者自身の申告によるもので、SWE-Bench Pro V2（Hard51）が 74.5 とされている。SWE-bench Verified 72.8% と Terminal-Bench 2.0 86.7% という数値も二次報道で伝えられているが、モデルカードや技術報告では確認できていない。独立した検証は確認できておらず、モデルカードは各数値の出所（自社評価／公式技術報告／Artificial Analysis／第三者評価）を注記で区別している。アクティブパラメータ数については、一部の二次資料が 41B としているが、モデルカードの明記は 17B で、こちらが正しい。"
+      "ベンチマークは開発者自身の申告によるもので、SWE-Bench Pro V2（Hard51）が 74.5 とされている。SWE-bench Verified 72.8% と Terminal-Bench 2.0 86.7% という数値も二次報道で伝えられているが、モデルカードや技術報告では確認できていない。独立した検証は確認できておらず、モデルカードは各数値の出所（自社評価／公式技術報告／Artificial Analysis／第三者評価）を注記で区別している。アクティブパラメータ数については、一部の二次資料が 41B としているが、モデルカードの明記は 17B で、こちらが正しい。",
+      "【追記 2026-12-03】Xing4.1-Preview の主な仕様をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -230,13 +636,46 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Xing4.1 Technical Report",
         "url": "https://arxiv.org/abs/2611.22115"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Xing4.1-Preview の主な仕様",
+        "headers": [
+          "項目",
+          "仕様"
+        ],
+        "rows": [
+          [
+            "総パラメータ",
+            "285B（Mixture-of-Experts）"
+          ],
+          [
+            "アクティブパラメータ",
+            "17B／トークン"
+          ],
+          [
+            "コンテキスト長",
+            "1M トークン"
+          ],
+          [
+            "訓練基盤",
+            "Huawei Ascend 910C 8,192枚、MindSpore"
+          ],
+          [
+            "ライセンス",
+            "Apache 2.0"
+          ]
+        ]
+      }
     ]
   },
   "mistral-studio-managed-agents-2026": {
     "body": [
       "Mistral AI は 11月5日、Mistral Studio にマネージドエージェントとアプリを追加した。エージェントはスキル、サンドボックス、サブエージェント、フックを装備し、ワークフローはイベントトリガーと視覚的なグラフで組む。エンタープライズコンテキスト、OpenTelemetry によるトレース、評価の機能も加わった。基盤は Mistral Large 4（Le Chonk）だ。",
       "デプロイ先は Mistral のクラウド、自社の VPC、オンプレミスの 3つから選べる。ただし新機能は当初 Mistral ホストのみで、VPC／オンプレミス対応は 11月末予定とされていた。Mistral MCP サーバーを経由すれば、Mistral Vibe などからもデプロイできる。顧客には ABANCA、BNP Paribas、Accenture、Capgemini、CMA CGM、TCS などが挙がっている。事例として、インシデント調査エージェントが月に数百時間の作業を省いたことや、製品オペレーションのワークフローが週に 35時間を節約したことが紹介されている。",
-      "リリースノートによれば、発表の多くはプレビュー段階の機能で、提供条件や価格の詳細はこれから詰まる。Studio 自体が Mistral の開発者向け基盤として、モデル提供からエージェントの運用までを一貫して担う方向に進んでいる。"
+      "リリースノートによれば、発表の多くはプレビュー段階の機能で、提供条件や価格の詳細はこれから詰まる。Studio 自体が Mistral の開発者向け基盤として、モデル提供からエージェントの運用までを一貫して担う方向に進んでいる。",
+      "【追記 2026-12-03】Mistral Studio のデプロイ先と提供時期をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -244,13 +683,38 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Build with Studio",
         "url": "https://mistral.ai/news/build-with-studio/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Mistral Studio のデプロイ先と提供時期（発表時点）",
+        "headers": [
+          "デプロイ先",
+          "提供時期"
+        ],
+        "rows": [
+          [
+            "Mistral のクラウド（Mistral ホスト）",
+            "発表時から"
+          ],
+          [
+            "自社の VPC",
+            "2026年11月末予定（当初）"
+          ],
+          [
+            "オンプレミス",
+            "2026年11月末予定（当初）"
+          ]
+        ]
+      }
     ]
   },
   "chatgpt-android-apk-teardown-2026": {
     "body": [
       "Android Authority は 11月27日、ChatGPT の Android アプリ バージョン 1.2026.328 の APK 分解を報じた。未発表の権限プロンプトの文字列から、電話の発信と通話履歴、連絡先の検索、SMS の読み取りと送信、通知アクセス経由の音楽再生の制御、画面の読み取りが準備中だと判明した。画面読み取りでは「Use screen and app data」というトグルや「Ask about your screen」という文言が見つかっている。Dots との連携カードへの言及もある。",
       "これらは未発表の機能で、実装される保証はない。OpenAI からの発表はなく、リリース日もない。APK 分解で見つかる文字列は、開発中の実験や、最終的に出荷されない機能を示すことも多い。電話や SMS、画面読み取りは、ユーザーの最も機微な情報に触れる権限だけに、実装されるとすれば権限の求め方と既定の扱いが問われる。",
-      "ChatGPT の Android アプリは、Gemini に対抗して端末への統合を深めており、Android Police は今回の発見を「ChatGPT is coming for Gemini on Android」と題して報じた。通話や SMS、画面読み取りが実装されれば、ChatGPT はアシスタントとして端末の中心に近づく。ただし権限の範囲が広いだけに、実装時の説明と利用者の選択が問われる。"
+      "ChatGPT の Android アプリは、Gemini に対抗して端末への統合を深めており、Android Police は今回の発見を「ChatGPT is coming for Gemini on Android」と題して報じた。通話や SMS、画面読み取りが実装されれば、ChatGPT はアシスタントとして端末の中心に近づく。ただし権限の範囲が広いだけに、実装時の説明と利用者の選択が問われる。",
+      "【追記 2026-12-03】APK 分解で見つかった準備中の権限・機能をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -267,6 +731,42 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Android Police",
         "title": "ChatGPT is coming for Gemini on Android",
         "url": "https://www.androidpolice.com/chatgpt-is-coming-for-gemini-android/"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "APK 分解で見つかった準備中の権限・機能（ChatGPT Android 1.2026.328、未発表）",
+        "headers": [
+          "区分",
+          "見つかった内容"
+        ],
+        "rows": [
+          [
+            "電話",
+            "発信と通話履歴へのアクセス"
+          ],
+          [
+            "連絡先",
+            "連絡先の検索"
+          ],
+          [
+            "SMS",
+            "読み取りと送信"
+          ],
+          [
+            "通知",
+            "通知アクセス経由の音楽再生の制御"
+          ],
+          [
+            "画面",
+            "画面の読み取り（「Use screen and app data」トグル、「Ask about your screen」の文言）"
+          ],
+          [
+            "連携",
+            "Dots との連携カードへの言及"
+          ]
+        ]
       }
     ]
   },
