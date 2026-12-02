@@ -1,7 +1,7 @@
 {
   "note": "記事IDの一覧。check-article-manifest.mjs が照合する。記事追加後に --update で更新する。",
   "generatedAt": "2026-12-02",
-  "count": 948,
+  "count": 945,
   "ids": [
     "academy-oscars-ai-acting-screenplay-ineligible-2026",
     "agent-self-authorization-approval-gate-2026",
@@ -42,7 +42,6 @@
     "ant-group-lingsante-medical-models-2026",
     "ant-ling-3-2-air-2026",
     "anthropic-1m-context-beta-deadline-april30-2026",
-    "anthropic-1m-context-beta-retirement-2026",
     "anthropic-900b-valuation-funding-overtakes-openai-2026",
     "anthropic-accenture-embedded-evaluation-2026",
     "anthropic-accuses-alibaba-claude-distillation-fraud-2026",
@@ -680,7 +679,6 @@
     "openai-122b-funding-852b-valuation-2026",
     "openai-122b-funding-round-852b-valuation-2026",
     "openai-acquires-astral-2026",
-    "openai-adversarial-distillation-2026",
     "openai-adversarial-distillation-gpt-6-2-2026",
     "openai-agent-australia-medicare-breach-2026",
     "openai-agent-builder-evals-prompts-end-2026",
@@ -781,7 +779,6 @@
     "openmaic-multi-agent-classroom-tsinghua-2026",
     "openmed-local-medical-ai-privacy-2026",
     "optical-memory-volantis-funding-2026",
-    "oregon-virginia-sue-spacex-grok-deepfakes-2026",
     "orm-drizzle-prisma-ai-backend-2026",
     "oss-heretic-model-safety-removal-2026",
     "oss-long-horizon-agent-tools-ohmypi-loopx-2026",

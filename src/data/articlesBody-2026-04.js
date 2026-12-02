@@ -1501,7 +1501,8 @@ const ARTICLES_BODY_2026_04 = {
       "移行先は **Claude Sonnet 4.6** または **Claude Opus 4.6** だ。これらのモデルでは1Mコンテキストが**GA（一般提供）**となっており、ベータヘッダー不要・追加料金なしで利用できる。以前は長文コンテキストに割増料金が課されていた（Sonnet の入力が $3→$6/MTok、Opus が $5→$10/MTok に跳ね上がっていた）が、4.6 系では**サーチャージが完全撤廃**された。Sonnet 4.6 は $3/$15、Opus 4.6 は $5/$25（入力/出力、MTok あたり）で全コンテキスト長に統一料金が適用される。",
       "移行作業は最小限だ。APIコール中のモデル名を `claude-sonnet-4-6` または `claude-opus-4-6` に変更し、ベータヘッダーを削除するだけで完了する。コードの他の部分を変更する必要はない。ただし、**Google Cloud Vertex AI や Amazon Bedrock 経由で Claude を利用している場合**、廃止日が異なる可能性がある（Vertex AI では Claude 3.7 Sonnet の廃止が5月11日など）。各クラウドプロバイダーのライフサイクルページを確認してほしい。",
       "今回の1Mベータ廃止は、より大きな**モデル整理の一環**でもある。Claude 3.7 Sonnet はすでに廃止済み（リクエストはエラーを返す）、Claude Haiku 3 は**4月19日に廃止予定**だ。旧モデルに依存しているアプリケーションは、この機会に一括で移行を検討すべきだろう。",
-      "4.6 系への移行で得られるメリットは1Mコンテキストだけではない。**Message Batches API で max_tokens が300Kに拡大**（`output-300k-2026-03-24` ヘッダー使用）、**1リクエストあたり最大600枚の画像/PDFページ**に対応（従来は100枚）、Models API に `capabilities` フィールドが追加されモデルの対応機能をプログラマティックに検出可能になった。**プロンプトキャッシュとバッチ割引も1M全域に標準適用**される。コスト面でも機能面でも、移行しない理由がない。"
+      "4.6 系への移行で得られるメリットは1Mコンテキストだけではない。**Message Batches API で max_tokens が300Kに拡大**（`output-300k-2026-03-24` ヘッダー使用）、**1リクエストあたり最大600枚の画像/PDFページ**に対応（従来は100枚）、Models API に `capabilities` フィールドが追加されモデルの対応機能をプログラマティックに検出可能になった。**プロンプトキャッシュとバッチ割引も1M全域に標準適用**される。コスト面でも機能面でも、移行しない理由がない。",
+      "【追記 2026-12-02】同じ発表を扱った重複記事「Anthropic、Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止 — Opus 4.6・Sonnet 4.6 では標準料金でGA」（2026-04-03掲載）を本記事に統合した。旧記事のURLからは本記事へ転送される。"
     ],
     "tables": [
       {
@@ -2166,26 +2167,6 @@ const ARTICLES_BODY_2026_04 = {
         "title": "NVIDIA Announces Open Physical AI Data Factory Blueprint",
         "site": "NVIDIA Newsroom",
         "url": "https://nvidianews.nvidia.com/news/nvidia-announces-open-physical-ai-data-factory-blueprint-to-accelerate-robotics-vision-ai-agents-and-autonomous-vehicle-development"
-      }
-    ]
-  },
-  "anthropic-1m-context-beta-retirement-2026": {
-    "body": [
-      "Anthropic は2026年4月30日をもって、**Claude Sonnet 4.5** および **Claude Sonnet 4** で提供していた1Mトークンコンテキストウィンドウのベータ版を終了する。4月30日以降、API リクエストに `context-1m-2025-08-07` ベータヘッダーを付与しても無視され、200Kトークンの標準上限を超える入力はエラーになる。",
-      "移行先は **Claude Opus 4.6** または **Claude Sonnet 4.6** だ。これらの新モデルでは1Mトークンコンテキストウィンドウが**標準料金で GA（一般提供）**されており、ベータヘッダーなしでそのまま利用できる。従来は長文コンテキストに25%の追加料金がかかっていたが、Opus 4.6・Sonnet 4.6 では撤廃された。Anthropic は「長文コンテキストは特別な機能ではなく標準機能にすべき」との方針を示している。",
-      "同時に、**Web 検索ツール**と**プログラマティックツール呼び出し**が GA になった。Web 検索は API から直接最新情報を取得でき、Web Fetch は URL を指定してページ内容を取得する。いずれも動的フィルタリングに対応し、ドメイン単位での検索制限が可能だ。",
-      "実務的な影響として、Sonnet 4.5/4 のベータヘッダーに依存しているアプリケーションは4月30日までにモデルを切り替える必要がある。特に Cursor や Claude Code のようなコーディングツール連携で長文コンテキストを使っている場合は、API 呼び出し側のモデル指定を更新すること。移行自体は単純で、モデル名を `claude-sonnet-4-6` または `claude-opus-4-6` に変更するだけだ。"
-    ],
-    "primarySources": [
-      {
-        "title": "Claude Platform Release Notes",
-        "site": "Claude API Docs",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview"
-      },
-      {
-        "title": "Anthropic drops long-context surcharge: 1M token window now at standard pricing",
-        "site": "abit.ee",
-        "url": "https://abit.ee/en/artificial-intelligence/anthropic-claude-opus-46-sonnet-46-context-window-1-million-tokens-pricing-en"
       }
     ]
   },
@@ -3930,7 +3911,7 @@ const ARTICLES_BODY_2026_04 = {
   "overview-2026-week-mar30": {
     "body": [
       "**3月31日（月）** — OpenAI が **$1,220億** の資金調達を完了し、評価額は **$8,520億** に到達した。Amazon が $500億、NVIDIA と SoftBank が各 $300億を出資。同日、npm で**3つのセキュリティ事案**が同時発生——axios のサプライチェーン攻撃で RAT 入り偽パッケージが流出（[axios 攻撃](?a=axios-npm-supply-chain-attack-rat-2026)）、Claude Code の全ソースコード51万行がソースマップ経由で閲覧可能になり（[ソース流出](?a=claude-code-source-leak-npm-sourcemap-2026)）、Claude Code の prompt cache にバグが見つかりトークンが異常消費された（[トークン消失](?a=claude-code-token-drain-prompt-cache-bug-2026)）。LangChain・LangGraph にも重大脆弱性3件が発見された（[CVE 詳細](?a=langchain-langgraph-3-cves-data-leak-2026)）。",
-      "**4月1日（火）** — Gemini API に課金ティア上限が強制適用され、Tier 1 は月 $250 でリクエストが停止される仕様に（[API 変更](?a=gemini-api-billing-tier-spend-cap-2026)）。Anthropic は Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止すると発表（[詳細](?a=anthropic-1m-context-beta-retirement-2026)）。ハーバード大学がバイブコーディングを正式コース化した（[ハーバード](?a=harvard-vibe-coding-course-2026)）。米国 AI 規制では連邦 vs 州のプリエンプション問題が焦点に（[規制分析](?a=us-ai-regulation-federal-vs-state-preemption-2026)）。",
+      "**4月1日（火）** — Gemini API に課金ティア上限が強制適用され、Tier 1 は月 $250 でリクエストが停止される仕様に（[API 変更](?a=gemini-api-billing-tier-spend-cap-2026)）。Anthropic は Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止すると発表（[詳細](?a=anthropic-1m-context-beta-deadline-april30-2026)）。ハーバード大学がバイブコーディングを正式コース化した（[ハーバード](?a=harvard-vibe-coding-course-2026)）。米国 AI 規制では連邦 vs 州のプリエンプション問題が焦点に（[規制分析](?a=us-ai-regulation-federal-vs-state-preemption-2026)）。",
       "**4月2日（水）** — この日だけで **15本** のニュースが集中した。**Cursor 3** がエージェント専用ワークスペース「Agents Window」を搭載し正式ローンチ（[Cursor 3](?a=cursor-3-agent-first-workspace-2026)）。Claude **Computer Use が Windows** に対応（[Windows 版](?a=claude-computer-use-windows-launch-2026)）。Google **Gemma 4** が Apache 2.0 で完全オープン化（[Gemma 4](?a=gemma-4-apache2-edge-moe-dense-2026)）。Alibaba **Qwen 3.6-Plus** がエージェント型コーディングベンチマークで首位級（[Qwen](?a=qwen-3-6-plus-agentic-coding-multimodal-2026)）。Claude Code のアーキテクチャをクリーンルーム再実装した **Claw Code** が公開数日で10万スターを突破（[Claw Code](?a=claw-code-oss-agent-harness-100k-stars-2026)）。",
       "**4月3日（木）** — **Supabase** が $500M 調達で評価額 $100億に到達。バイブコーディング需要が OSS BaaS の急成長を牽引（[Supabase](?a=supabase-500m-funding-10b-valuation-2026)）。Anthropic がバイオテック AI 新興企業 **Coefficient Bio** を約 $400M で買収（[買収](?a=anthropic-coefficient-bio-acquisition-400m-2026)）。不可視 Unicode 文字でマルウェアを混入する「GlassWorm」攻撃が GitHub で急拡大（[GlassWorm](?a=glassworm-invisible-unicode-malware-github-supply-chain-2026)）。",
       "**4月4日（金）** — Anthropic がサードパーティ製ハーネス（OpenClaw 等）のサブスク枠利用を正式停止（[停止](?a=anthropic-claude-third-party-harness-extra-usage-2026)）。Claude の **M365 コネクター**が全プランに開放され、Outlook・OneDrive・SharePoint との連携が可能に（[M365](?a=claude-microsoft-365-connector-all-plans-2026)）。",

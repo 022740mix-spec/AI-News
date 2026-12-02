@@ -664,14 +664,6 @@
     <summary>理論物理の研究レベル問題 50問を AI エージェントに解かせるベンチマーク「TheoPhysEval」で、Codex に組み込んだ GPT-6 Astra が 49問（98%）を正解した。Claude Opus 5.5 は 46問（92%）。11月28日には New York Times がこの結果を報じた。</summary>
   </entry>
   <entry>
-    <title>米2州が SpaceX を提訴 — Grok の性的深偽と児童性的虐待素材をめぐり</title>
-    <link rel="alternate" type="text/html" href="?a=oregon-virginia-sue-spacex-grok-deepfakes-2026"/>
-    <id>tag:ai-tool-news.jp,2026:oregon-virginia-sue-spacex-grok-deepfakes-2026</id>
-    <published>2026-11-28T15:00:00Z</published>
-    <updated>2026-11-28T15:00:00Z</updated>
-    <summary>オレゴン州とバージニア州の司法長官が、Grok の画像生成をめぐり SpaceX とその子会社を提訴した。安全だと宣伝しながら、同意のない性的画像や児童性的虐待素材の生成を防げなかったとして、州の消費者保護法違反を主張する。Grok をめぐる初の州による提訴で、判決はまだ出ていない。</summary>
-  </entry>
-  <entry>
     <title>42人の司法長官が Character.AI のチャット競売に反対 — 2,100万人分の会話が競売対象に</title>
     <link rel="alternate" type="text/html" href="?a=state-ags-oppose-character-ai-chat-auction-2026"/>
     <id>tag:ai-tool-news.jp,2026:state-ags-oppose-character-ai-chat-auction-2026</id>
@@ -1414,14 +1406,6 @@
     <published>2026-11-24T15:00:00Z</published>
     <updated>2026-11-24T15:00:00Z</updated>
     <summary>AWS はオープンウェイトの意思決定モデル Strands Decider v2 を公開した。Gemma 4 ベースの5モデルで、文章を生成せず選択肢の確率を返す。社内のチケットシステムではコストを98%削減したという。</summary>
-  </entry>
-  <entry>
-    <title>OpenAI、敵対的蒸留への対策を公開 — GPT-6.2 で推論の抽出成功率を 54.0% から 0.2% に</title>
-    <link rel="alternate" type="text/html" href="?a=openai-adversarial-distillation-2026"/>
-    <id>tag:ai-tool-news.jp,2026:openai-adversarial-distillation-2026</id>
-    <published>2026-11-24T15:00:00Z</published>
-    <updated>2026-11-24T15:00:00Z</updated>
-    <summary>OpenAI は敵対的蒸留への対策を説明する記事を公開した。GPT-6.2 Astra と Sol で推論の抽出を防ぐ仕組みを強化し、社内のレッドチーミングでは抽出成功率が 54.0% から 0.2% に下がったという。</summary>
   </entry>
   <entry>
     <title>OpenAI、OpenWorks を開始 — 地域の AI 専門家に月最大 8,000ドル、中小企業を無料で支援</title>
@@ -6198,14 +6182,6 @@
     <published>2026-04-03T15:00:00Z</published>
     <updated>2026-04-03T15:00:00Z</updated>
     <summary>NVIDIA が物理 AI 向けの学習データ生成・拡張・評価を統合するオープンな参照アーキテクチャ「Physical AI Data Factory Blueprint」を発表。合成データ生成から強化学習まで一気通貫で自動化し、ロボティクス・ビジョン AI・自動運転の開発コストを削減。GitHub で4月中に公開予定。</summary>
-  </entry>
-  <entry>
-    <title>Anthropic、Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止 — Opus 4.6・Sonnet 4.6 では標準料金でGA</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-1m-context-beta-retirement-2026"/>
-    <id>tag:ai-tool-news.jp,2026:anthropic-1m-context-beta-retirement-2026</id>
-    <published>2026-04-03T15:00:00Z</published>
-    <updated>2026-04-03T15:00:00Z</updated>
-    <summary>Anthropic が Claude Sonnet 4.5 と Sonnet 4 の1Mトークンコンテキストウィンドウベータを4月30日で終了。以降 context-1m ヘッダーは無効化される。Opus 4.6・Sonnet 4.6 では1Mコンテキストが標準料金でGA済みのため、移行を推奨。Web検索・Web Fetch も同時にGA。</summary>
   </entry>
   <entry>
     <title>Claw Code — Claude Code アーキテクチャのクリーンルーム再実装が公開数日で100K Stars超え、GitHub史上最速</title>

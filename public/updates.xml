@@ -360,12 +360,36 @@
     <summary>（誤）対象顧客に最大 2,500万ドルの AWS クレジットを出す →（正）対象顧客に総額で最大 2,500万ドルの AWS クレジットを出す（1社あたり最大 5万ドル、2027年3月31日まで）（同日に 追記 もあり）</summary>
   </entry>
   <entry>
+    <title>【追記】【期限迫る】Claude 旧モデルの1Mコンテキストβが4月30日で終了 — Sonnet 4.5/4は200Kに制限、4.6へ移行を</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-1m-context-beta-deadline-april30-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-1m-context-beta-deadline-april30-2026:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>同じ発表を扱った重複記事「Anthropic、Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止 — Opus 4.6・Sonnet 4.6 では標準料金でGA」…</summary>
+  </entry>
+  <entry>
     <title>【追記】EU AI Act、12月2日に表示義務の期限 — 既存の生成 AI は合成コンテンツの機械可読マーキングが必須に</title>
     <link rel="alternate" type="text/html" href="?a=eu-ai-act-article-50-deadline-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:eu-ai-act-article-50-deadline-2026:2026-12-02</id>
     <updated>2026-12-02T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>「実効的で、相互運用可能で、堅牢で、信頼できる」の 4つの品質基準は Article 50(2) の条文そのものの文言で、ガイドラインはその解釈を示すものだ</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI が蒸留対策を公開、GPT-6.2 Astra の推論抽出の攻撃成功率を54.0%から0.2%に</title>
+    <link rel="alternate" type="text/html" href="?a=openai-adversarial-distillation-gpt-6-2-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-adversarial-distillation-gpt-6-2-2026:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>同じ発表を扱った重複記事「OpenAI、敵対的蒸留への対策を公開 — GPT-6.2 で推論の抽出成功率を 54.0% から 0.2% に」（2026-11-24掲載）を本記事に統合した</summary>
+  </entry>
+  <entry>
+    <title>【追記】バージニア州とオレゴン州が SpaceX を提訴 — Grok が同意のない性的画像を生成したと主張</title>
+    <link rel="alternate" type="text/html" href="?a=virginia-oregon-sue-spacex-grok-deepfakes-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:virginia-oregon-sue-spacex-grok-deepfakes-2026:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>同じ提訴を扱った重複記事「米2州が SpaceX を提訴 — Grok の性的深偽と児童性的虐待素材をめぐり」（2026-11-28掲載）を本記事に統合した</summary>
   </entry>
   <entry>
     <title>【追記】Anthropic が Stainless を買収 — OpenAI と Google も使う SDK 自動生成基盤を取り込み、ホスト製品は 2026年9月に終了</title>
@@ -1182,29 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>Perplexity は検索の外へ広がっている（同日に 追記・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Pika レビュー — 手軽さ重視の動画生成、SNS コンテンツ制作に最適</title>
-    <link rel="alternate" type="text/html" href="?a=pika-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:pika-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>料金と提供形態が変わっている（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Stable Audio レビュー — Stability AI のオープン音楽生成、ローカル実行も可能</title>
-    <link rel="alternate" type="text/html" href="?a=stable-audio-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:stable-audio-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Stability AI は2026年5月20日に新世代の Stable Audio 3.0 を公開した</summary>
-  </entry>
-  <entry>
-    <title>【追記】Suno V5 レビュー — テキストから楽曲を丸ごと生成、音楽制作の民主化</title>
-    <link rel="alternate" type="text/html" href="?a=suno-v5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:suno-v5-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>本レビューの V5 は現行世代ではなくなった（同日に 追記 もあり）</summary>
   </entry>
 </feed>
