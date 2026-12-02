@@ -56,13 +56,13 @@ export function isAccentAvailable(preset, date = new Date()) {
 
 export const FILTERS = [
   { id: "all", label: "すべて", en: "All" },
-  { id: "special", label: "特集", en: "Feature" },
   { id: "model", label: "モデル・API", en: "Models / API" },
-  { id: "cli", label: "CLI・エージェント", en: "CLI / Agents" },
-  { id: "editor", label: "エディタ", en: "Editors" },
+  { id: "cli", label: "開発ツール", en: "Dev Tools" },
   { id: "data", label: "データ・RAG", en: "Data / RAG" },
   { id: "product", label: "プロダクト", en: "Products" },
-  { id: "media", label: "メディア生成", en: "Media Gen" },
+  { id: "media", label: "メディア・音声", en: "Media / Audio" },
+  { id: "business", label: "ビジネス・業界", en: "Business" },
+  { id: "research", label: "研究・論文", en: "Research" },
   { id: "regulation", label: "社会・規制", en: "Society" },
 ];
 
@@ -74,13 +74,13 @@ export const SORTS = [
 
 export function getCategoryIcon(cat) {
   const icons = {
-    special: "特集",
     model: "AI",
-    cli: "CLI",
-    editor: "IDE",
+    cli: "Dev",
     data: "Data",
     product: "SaaS",
     media: "Media",
+    business: "Biz",
+    research: "R&D",
     regulation: "Gov",
   };
   return icons[cat] ?? "";
@@ -92,9 +92,14 @@ export const TYPE_FILTERS = [
   { id: "feature", label: "特集・コラム", en: "Features" },
 ];
 
+/**
+ * レビュー欄のカテゴリ。記事カテゴリ（src/data/articleHelpers.js の CATEGORIES）との対応は
+ * ここに集約する: cli = 記事側の「開発ツール」（2026-12 の分類再編で旧 editor を統合）、
+ * media / product は記事側と同名・同義。モデルレビューは "models" タブ（reviewCategory: "model"）
+ * として別扱いする（App.jsx の reviews 絞り込みを参照）。
+ */
 export const REVIEW_CATEGORIES = [
-  { id: "cli", label: "CLI ツール", description: "ターミナルから AI にコードを書かせる CLI ツール" },
-  { id: "editor", label: "エディタ", description: "AI 統合エディタ・IDE" },
+  { id: "cli", label: "開発ツール", description: "ターミナルから AI にコードを書かせる CLI ツールと、AI 統合エディタ・IDE" },
   { id: "media", label: "メディア生成", description: "画像・動画・音楽の AI 生成ツール", subCategories: [
     { id: "image", label: "画像生成", description: "AI 画像生成ツール" },
     { id: "video", label: "動画生成", description: "AI 動画生成ツール" },

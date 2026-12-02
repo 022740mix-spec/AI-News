@@ -30,7 +30,7 @@ function HomePage({ articles, onSelect, onSection }) {
   // 版の判定はメタの edition（朝の回=morning / 午後の回=afternoon）。
   // edition が無い記事は掲載日だけのグループに落とす。
   // ヒーロー（最新1件）は直上に大きく出るため、各版の一覧からは除く。
-  const CATEGORY_WEIGHT = { model: 30, cli: 20, product: 15, media: 10, regulation: 10, editor: 5, data: 5, special: 0 };
+  const CATEGORY_WEIGHT = { model: 30, cli: 20, product: 15, media: 10, regulation: 10, business: 10, research: 5, data: 5 };
   const importance = (a) =>
     (a.pinned ? 1000 : 0) +
     (a.type === "feature" ? 40 : 0) +
