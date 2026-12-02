@@ -25,3 +25,6 @@ dist-ssr
 
 # ローカル実行用の個人情報検出語（check-private-info.mjs が読む。コミットしない）
 .private-terms
+
+# cron run の作業用一時ディレクトリ
+tmp-*/

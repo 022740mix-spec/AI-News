@@ -41,6 +41,16 @@
  *   "addTables": [                             // 任意。表を足す。位置は段落の文字列で指定する
  *     { "after": "この段落の直後に置く", "caption": "…", "headers": [...], "rows": [[...]] }
  *   ],
+ *   "addEmbeds": [                             // 任意。埋め込みを足す。位置は段落の文字列で指定する
+ *     { "after": "この段落の直後に置く", "type": "x", "url": "https://x.com/.../status/...", "caption": "…" }
+ *   ],
+ *   "addFigures": [                            // 任意。図を足す。src は public/ 配下の実在ファイルか外部 URL
+ *     { "after": "この段落の直後に置く", "src": "articles/quote-....svg", "alt": "…", "caption": "…" }
+ *   ],
+ *   "addCharts": [                             // 任意。棒グラフを足す。位置は段落の文字列で指定する
+ *     { "after": "この段落の直後に置く", "title": "…", "subtitle": "…", "unit": "%", "maxValue": 100,
+ *       "bars": [{ "label": "…", "value": 74.2, "color": "#f59e0b" }] }
+ *   ],
  *   "appendToBody": "【追記 2026-09-20】…",   // 任意。body の末尾に段落を足す（配列も可）
  *   "addPrimarySources": [                     // 任意。出典を足す。url の重複は中断する
  *     { "title": "…", "site": "…", "url": "https://…" }
@@ -77,7 +87,7 @@
  * **find は、その記事の body 内でちょうど1回だけ出現しなければならない。**
  * 0回なら誤り、2回以上なら意図しない箇所を壊しうるため、どちらも中断する。
  */
-import { readFileSync, writeFileSync, readdirSync, unlinkSync } from "node:fs";
+import { readFileSync, writeFileSync, readdirSync, unlinkSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { ARTICLES_META } from "../src/data/articlesMeta.js";
@@ -221,6 +231,70 @@ for (const t of patch.addTables ?? []) {
   ];
 }
 
+// ── 埋め込み・図・グラフの追加 ──
+//
+// **メディアは公開後に足したくなることがある。** 公式ポストの埋め込みや
+// 公式図の引用は、執筆時点では素材が揃わない場合がある。表（addTables）と
+// 同じ考え方で、位置は段落の文字列で指定し、`afterParagraph` はここで決める。
+// 公式画像の引用条件は CLAUDE.md「記事内の画像・埋め込みポリシー」に従うこと。
+// スクリプト側では src の実在だけを検査し、引用条件の判断は執筆側の責任とする。
+const PUBLIC_DIR = join(DATA_DIR, "..", "..", "public");
+const mediaIndex = (after, kindLabel) => {
+  if (typeof after !== "string") fail(`${kindLabel} の各要素は after（位置の目印になる文字列）が必要です。`);
+  const hits = newBody.body.filter((p) => p.includes(after)).length;
+  if (hits === 0) fail(`${kindLabel} の位置が見つかりません: 「${after.slice(0, 60)}」`);
+  if (hits > 1) fail(`${kindLabel} の位置が複数あります: 「${after.slice(0, 60)}」`);
+  return newBody.body.findIndex((p) => p.includes(after));
+};
+for (const e of patch.addEmbeds ?? []) {
+  if (!["x", "youtube"].includes(e.type)) fail(`addEmbeds の type は "x" か "youtube" です: ${JSON.stringify(e).slice(0, 60)}`);
+  if (typeof e.url !== "string" || !/^https:\/\//.test(e.url)) fail(`addEmbeds の url が https URL ではありません: ${JSON.stringify(e).slice(0, 60)}`);
+  const at = mediaIndex(e.after, "addEmbeds");
+  newBody.embeds = [
+    ...(newBody.embeds ?? []),
+    { type: e.type, afterParagraph: at, url: e.url, ...(e.caption ? { caption: e.caption } : {}) },
+  ];
+}
+for (const f of patch.addFigures ?? []) {
+  if (typeof f.src !== "string" || !f.src) fail("addFigures の各要素は src が必要です。");
+  if (!/^https?:\/\//i.test(f.src) && !existsSync(join(PUBLIC_DIR, f.src))) {
+    fail(`addFigures の画像が存在しません: ${f.src}`);
+  }
+  if (typeof f.alt !== "string" || !f.alt) fail("addFigures の各要素は alt が必要です。");
+  const at = mediaIndex(f.after, "addFigures");
+  newBody.figures = [
+    ...(newBody.figures ?? []),
+    {
+      src: f.src,
+      alt: f.alt,
+      ...(f.caption ? { caption: f.caption } : {}),
+      afterParagraph: at,
+      ...(Number.isFinite(f.width) ? { width: f.width } : {}),
+      ...(Number.isFinite(f.height) ? { height: f.height } : {}),
+    },
+  ];
+}
+for (const c of patch.addCharts ?? []) {
+  if (!Array.isArray(c.bars) || !c.bars.length) fail("addCharts の各要素は bars（空でない配列）が必要です。");
+  for (const b of c.bars) {
+    if (typeof b.label !== "string" || !b.label || !Number.isFinite(b.value)) {
+      fail(`addCharts の bars の要素は label と数値の value が必要です: ${JSON.stringify(b).slice(0, 60)}`);
+    }
+  }
+  const at = mediaIndex(c.after, "addCharts");
+  newBody.charts = [
+    ...(newBody.charts ?? []),
+    {
+      afterParagraph: at,
+      ...(c.title ? { title: c.title } : {}),
+      ...(c.subtitle ? { subtitle: c.subtitle } : {}),
+      ...(c.unit ? { unit: c.unit } : {}),
+      ...(Number.isFinite(c.maxValue) ? { maxValue: c.maxValue } : {}),
+      bars: c.bars.map((b) => ({ label: b.label, value: b.value, ...(b.color ? { color: b.color } : {}) })),
+    },
+  ];
+}
+
 // ── 本文末尾への追記 ──
 //
 // **文字列と配列の両方を受ける。** 配列をそのまま push すると body の要素が
@@ -309,7 +383,7 @@ if (removedSources.length) {
 // 手順（status・title・heroScope・pinned・本文・表や図の除去）を1回で行い、**手順の抜けを防ぐ**。
 const retract = patch.retract;
 if (retract !== undefined) {
-  const others = ["replacements", "insertAfter", "replaceTables", "addTables", "appendToBody", "addPrimarySources", "removePrimarySources", "updatePrimarySources", "setMeta"];
+  const others = ["replacements", "insertAfter", "replaceTables", "addTables", "addEmbeds", "addFigures", "addCharts", "appendToBody", "addPrimarySources", "removePrimarySources", "updatePrimarySources", "setMeta"];
   for (const k of others) if (patch[k] !== undefined) fail(`retract は ${k} と併用できません。`);
   if (meta.status === "retracted") fail("既に取り下げ済みの記事です。");
   if (typeof retract.excerpt !== "string" || !retract.excerpt) fail("retract.excerpt（要約）が必要です。");
@@ -344,6 +418,9 @@ if (dryRun) {
   for (const ins of inserts) console.log(`   挿入: 「${ins.find.slice(0, 40)}」の直後に ${ins.paragraphs.length} 段落`);
   for (const t of patch.replaceTables ?? []) console.log(`   表の差し替え: ${typeof t.matchCaption === "string" ? `「${t.matchCaption.slice(0, 40)}」` : `添字 ${t.matchIndex}`}`);
   for (const t of patch.addTables ?? []) console.log(`   表: 「${(t.caption || "").slice(0, 36)}」を「${t.after.slice(0, 30)}」の直後へ`);
+  for (const e of patch.addEmbeds ?? []) console.log(`   埋め込み: ${e.type} ${e.url} を「${e.after.slice(0, 30)}」の直後へ`);
+  for (const f of patch.addFigures ?? []) console.log(`   図: ${f.src} を「${f.after.slice(0, 30)}」の直後へ`);
+  for (const c of patch.addCharts ?? []) console.log(`   グラフ: 「${(c.title || "").slice(0, 36)}」を「${c.after.slice(0, 30)}」の直後へ`);
   for (const para of appended) console.log(`   追記: 「${para.slice(0, 60)}」`);
   for (const src of addedSources) console.log(`   出典の追加: ${src.title} — ${src.url}`);
   for (const src of updatedSources) console.log(`   出典の書き換え: ${src.url} → ${src.title ?? '(title そのまま)'}`);
