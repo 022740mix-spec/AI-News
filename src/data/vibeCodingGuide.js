@@ -2395,65 +2395,76 @@ export const TOOL_REFERENCES = [
     ref: {
       id: "ref-codex",
       title: "Codex（OpenAI）日常リファレンス",
-      lead: "OpenAI が提供する AI コーディングエージェント。デスクトップアプリ・ブラウザ・CLI・IDE 拡張の4形態で提供されている。クラウド上のサンドボックスで安全に実行される点が最大の特徴。バックエンドには GPT-5.x-Codex（コーディング特化モデル）が使われる。公式は https://openai.com/codex/ を参照。\n\n==確認状況について。== インストール方法と実行形態は公式リポジトリ（github.com/openai/codex）で確認しました。一方、**サンドボックス・承認モード・スラッシュコマンド・設定ファイルの詳細は、公式リポジトリでは外部ドキュメントへの案内のみ**で、その参照先には本サイトの調査環境から到達できていません。以下のコマンドや設定の記述は、その制約下で書かれたものです。!!実際の挙動は必ず公式ドキュメントで確認してください。!!",
+      lead: "OpenAI が提供する AI コーディングエージェント。デスクトップアプリ・Web（ChatGPT）・CLI・IDE 拡張の4形態で提供されている。CLI と IDE 拡張は自分の PC 上でローカルに実行され、OS のサンドボックスで保護される。クラウド上でタスクを実行する Codex cloud は別形態。公式ドキュメントは https://developers.openai.com/codex/ を参照。本リファレンスは 2026年12月に公式ドキュメントで全面確認して改訂した。",
       terms: [
         // ── 使い方の種類 ──
         { word: "A. デスクトップアプリで使う", section: "使い方の種類", mean: "Codex の専用アプリ（macOS / Windows）を起動して使う。独自の画面でファイルツリーやチャットが見える。マウス操作で感覚的に使いたい人向け。ターミナルに慣れていない人はここから始めるとよい。" },
-        { word: "B. ChatGPT の画面から使う（Web）", section: "使い方の種類", mean: "ChatGPT（chatgpt.com）の画面左側に「Codex」メニューがある。ここからタスクを投げてクラウド上で実行させる方法。ブラウザだけで完結する。ChatGPT Plus 以上のプランが必要。" },
-        { word: "C. ターミナルから CLI で使う", section: "使い方の種類", mean: "ターミナルで `codex` コマンドを使う方法。Claude Code と同じ感覚で操作できる。オープンソース（GitHub: openai/codex）で公開されており、`npm install -g @openai/codex` でインストールする。" },
-        { word: "D. IDE 拡張機能で使う", section: "使い方の種類", mean: "VS Code・Cursor・Windsurf・JetBrains IDE 向けの Codex 拡張機能をインストールして、エディタ内から直接タスクを投げられる。開いているファイルのコンテキストを自動で認識する。" },
-        { word: "どの方法でも共通", section: "使い方の種類", mean: "処理はクラウドのサンドボックス上で実行される。ローカルのファイルに直接触れないため安全性が高い。結果は PR（Pull Request）として GitHub に提出される。" },
+        { word: "B. ChatGPT の画面から使う（Web）", section: "使い方の種類", mean: "ChatGPT（chatgpt.com）の画面から Codex を使う方法。ブラウザだけで完結し、クラウド実行（Codex cloud）の入口になる。Codex は ChatGPT の各プランに含まれており、プランごとに利用枠が違う。" },
+        { word: "C. ターミナルから CLI で使う", section: "使い方の種類", mean: "ターミナルで `codex` コマンドを使う方法。Claude Code と同じ感覚で操作できる。オープンソース（GitHub: openai/codex）で公開されており、自分の PC 上でローカルに実行される。`npm install -g @openai/codex` などでインストールする。" },
+        { word: "D. IDE 拡張機能で使う", section: "使い方の種類", mean: "VS Code 系エディタ向けの Codex 拡張機能をインストールして、エディタ内から直接タスクを投げられる。開いているファイルのコンテキストを自動で認識する。CLI と同じ設定ファイル（config.toml）を共有する。" },
+        { word: "どの方法でも共通", section: "使い方の種類", mean: "CLI と IDE 拡張は自分の PC 上でローカルに実行される。コマンド実行は OS のサンドボックス（既定ではネットワーク遮断＋ワークスペース内のみ書き込み可）で保護される。クラウドで実行したい場合は Codex cloud という別形態があり、そちらは OpenAI 管理のコンテナで動き、結果は PR として返る。==「全部クラウドで動く」わけではない==点が重要。" },
         // ── 基本操作 ──
-        { word: "入れ方（公式リポジトリで確認）", section: "基本操作", mean: "npm / Homebrew / インストールスクリプト / GitHub Releases のバイナリ、の4系統がある。==Claude Code と違い、公式は自動更新の有無を明記していない。== 更新方法は入れ方に合わせて自分で決めることになる。", code: "npm install -g @openai/codex\nbrew install --cask codex\ncurl -fsSL https://chatgpt.com/codex/install.sh | sh", codeLang: "bash" },
-        { word: "IDE 拡張が使えるエディタ", section: "使い方の種類", mean: "公式リポジトリによると **VS Code・Cursor・Windsurf** で拡張が使える。==Cursor を使いながら中身は Codex、という組み合わせも成立する。== エディタとエージェントは1対1ではない。" },
-        { word: "起動: `codex`（CLI の場合）", section: "基本操作", mean: "ターミナルで対話セッションを開始する。Claude Code と同じようにプロジェクトのフォルダに `cd` で移動してから実行する。ファイル操作はクラウドのサンドボックス上で行われる。", code: "cd C:\\Users\\あなた\\Projects\\my-app\ncodex", codeLang: "bash" },
-        { word: "自動実行: `--full-auto`", section: "基本操作", mean: "確認なしで自動実行するモード。サンドボックス（隔離環境）内で動作するためローカルファイルが直接壊れるリスクは低いが、結果のレビューは必須。", code: "codex --full-auto \"テストを書いて全部パスさせて\"", codeLang: "bash" },
-        { word: "非対話: `codex -q`（quiet モード）", section: "基本操作", mean: "質問への回答だけ返して終了する。CI（自動化パイプライン）やスクリプトからの利用に向く。", code: "codex -q \"このエラーの原因を説明して\"", codeLang: "bash" },
-        { word: "セッション再開", section: "基本操作", mean: "Codex も `codex --continue` で直近のセッションを再開できる。Claude Code の `-c` と同じ機能。", code: "codex --continue", codeLang: "bash" },
+        { word: "入れ方（公式ドキュメントで確認）", section: "基本操作", mean: "インストールスクリプト / npm / Homebrew / GitHub Releases のバイナリ、の4系統がある。更新は `codex update` で行える（自己更新に対応した入れ方の場合。npm で入れた場合は npm で更新する）。", code: "npm install -g @openai/codex\nbrew install --cask codex\ncurl -fsSL https://chatgpt.com/codex/install.sh | sh\ncodex update   # 更新", codeLang: "bash" },
+        { word: "IDE 拡張が使えるエディタ", section: "使い方の種類", mean: "公式によると **VS Code とそのフォーク（Grok Build、Devin Desktop など）** で拡張が使える。==Grok Build を使いながら中身は Codex、という組み合わせも成立する。== エディタとエージェントは1対1ではない。" },
+        { word: "起動: `codex`（CLI の場合）", section: "基本操作", mean: "ターミナルで対話セッションを開始する。Claude Code と同じようにプロジェクトのフォルダに `cd` で移動してから実行する。ファイル操作もコマンド実行もローカルで行われ、サンドボックスの範囲内に制限される。", code: "cd C:\\Users\\あなた\\Projects\\my-app\ncodex", codeLang: "bash" },
+        { word: "非対話: `codex exec`", section: "基本操作", mean: "対話 UI なしで1回だけ実行して終了するモード。進捗は標準エラー、最終メッセージは標準出力に出るので、スクリプトや CI（自動化パイプライン）に組み込める。既定は読み取り専用サンドボックス。`--json` で JSONL 形式の出力も可能。", code: "codex exec \"このリポジトリの構造を要約して\"\ncodex exec --sandbox workspace-write \"失敗しているテストを直して\"", codeLang: "bash" },
+        { word: "自動実行と承認の設定", section: "基本操作", mean: "自動実行の指定は `--sandbox`（サンドボックスの範囲）と `--ask-for-approval`（承認を求める条件）の組み合わせで行う。標準の Auto プリセットは `--sandbox workspace-write --ask-for-approval on-request`。旧来の `--full-auto` フラグは廃止された。承認もサンドボックスも無効化する `--dangerously-bypass-approvals-and-sandbox`（`--yolo`）もあるが、!!使う場面を選び、結果のレビューは必須!!。", code: "codex --sandbox workspace-write --ask-for-approval on-request", codeLang: "bash" },
+        { word: "セッション再開", section: "基本操作", mean: "`codex resume` で過去のセッションの一覧から再開でき、`codex resume --last` で直近のセッションに戻る。保存済みセッションを分岐させたい場合は `codex fork`。", code: "codex resume --last", codeLang: "bash" },
+        { word: "状態確認: `codex doctor`", section: "基本操作", mean: "インストール・設定・認証・実行環境の診断を行うコマンド。動かないときの切り分けに使う。セッション中の残り利用枠や現在の設定は `/status` でも確認できる。" },
         // ── 設定 ──
-        { word: "設定: `AGENTS.md`", section: "設定", mean: "プロジェクトの文脈を Codex に伝える設定ファイル。CLAUDE.md と同じ役割で、コーディング規約やプロジェクト情報を書く。OpenAI 側の命名。==これがないと Codex は何もわからない状態で作業を始める==。", code: "## プロジェクト概要\nReact + TypeScript のWebアプリ\n\n## ルール\n- テストは Jest で書く\n- コミットメッセージは日本語\n- 型定義は必ず付ける", codeLang: "markdown" },
-        { word: "設定: `codex.json`", section: "設定", mean: "Codex の動作設定ファイル。サンドボックスに入れるツール、環境変数、セットアップコマンドなどを指定する。プロジェクトルートに置く。" },
-        { word: "設定: `codex.md`", section: "設定", mean: "AGENTS.md の別名。どちらのファイル名でも Codex は読み込む。チームで名前を統一しておくと混乱が少ない。" },
+        { word: "設定: `AGENTS.md`", section: "設定", mean: "プロジェクトの文脈を Codex に伝える指示書。CLAUDE.md と同じ役割で、コーディング規約やプロジェクト情報を書く。OpenAI 側の命名。`/init` で雛形を自動生成できる。フォルダごとに階層的に置くこともでき、作業場所に近い階層の内容が優先される。==これがないと Codex は何もわからない状態で作業を始める==。", code: "## プロジェクト概要\nReact + TypeScript のWebアプリ\n\n## ルール\n- テストは Jest で書く\n- コミットメッセージは日本語\n- 型定義は必ず付ける", codeLang: "markdown" },
+        { word: "設定: `~/.codex/config.toml`", section: "設定", mean: "Codex の動作設定ファイル（TOML 形式）。ユーザー共通の既定はホームディレクトリの `~/.codex/config.toml` に置く。モデル、承認ポリシー、サンドボックス、MCP サーバーなどを指定する。IDE 拡張の設定画面からも開ける。", code: "approval_policy = \"on-request\"\nsandbox_mode = \"workspace-write\"", codeLang: "toml" },
+        { word: "設定: プロジェクト側 `.codex/config.toml`", section: "設定", mean: "プロジェクトごとに設定を上書きしたい場合は、リポジトリ内に `.codex/config.toml` を置く。ただし読み込まれるのは、そのプロジェクトを「信頼済み」にした場合だけ（安全対策）。優先順位は CLI フラグ > プロジェクト設定 > プロファイル > ユーザー設定 > 既定値。" },
+        { word: "設定: プロファイル", section: "設定", mean: "`--profile 名前` で `~/.codex/名前.config.toml` の設定一式に切り替える。「普段は慎重モード、CI では自動モード」のように用途ごとの設定を使い分ける仕組み。" },
+        // ── サンドボックスと承認 ──
+        { word: "サンドボックスとは", section: "サンドボックスと承認", mean: "ローカル実行時にコマンドを隔離する OS の仕組み。Codex の安全設計は2層構造で、**サンドボックス**が「技術的にできることの範囲」を決め、**承認ポリシー**が「実行前に止まって確認するかどうか」を決める。この2つを分けて理解するのが Codex の設定の要点。" },
+        { word: "`sandbox_mode` の3種類", section: "サンドボックスと承認", mean: "`read-only`（読み取りのみ。相談や調査用）/ `workspace-write`（ワークスペース内のみ書き込み可。既定）/ `danger-full-access`（制限なし）の3段階。設定ファイルの `sandbox_mode` か、起動時の `--sandbox` で指定する。" },
+        { word: "`approval_policy`（承認ポリシー）", section: "サンドボックスと承認", mean: "いつ承認を求めるかの設定。`on-request`（サンドボックスの範囲を超える操作で承認を求める）/ `never`（承認を求めない。失敗した操作はモデルに返される）/ `granular`（操作の種類ごとに細かく指定）の3種。旧 `untrusted` は廃止され、設定に残っていると Codex が起動しなくなるので削除すること。" },
+        { word: "Auto プリセット", section: "サンドボックスと承認", mean: "`--sandbox workspace-write --ask-for-approval on-request` の組み合わせの呼び名。ワークスペース内の読み書きとコマンド実行は自動で進み、範囲外のファイル編集やネットワークアクセスで承認を求める。相談だけしたいときは `/permissions` で Read Only に切り替える。" },
+        { word: "ネットワークの扱い", section: "サンドボックスと承認", mean: "ローカル実行では、コマンドからのネットワークアクセスは既定でオフ。`workspace-write` では設定で有効化できる。Web 検索は別系統で、`web_search` 設定で制御する（既定は OpenAI の検索キャッシュ経由。生のページ取得ではない）。" },
         // ── スラッシュコマンド（CLI） ──
-        { word: "操作: `/model`", section: "スラッシュコマンド", mean: "使用するモデルを切り替える。現行の GPT 系モデルの各バリアントやコーディング特化モデルを選べる。Claude Code の `/model` と同じ役割。" },
-        { word: "操作: `/compact`", section: "スラッシュコマンド", mean: "長い会話を要約して圧縮する。Claude Code の `/compact` と同じ。確認ダイアログが出るので Y で実行。コンテキストが足りなくなったときに使う。" },
+        { word: "操作: `/model`", section: "スラッシュコマンド", mean: "使用するモデルと推論の強さ（reasoning effort）を切り替える。Claude Code の `/model` と同じ役割。" },
+        { word: "操作: `/compact`", section: "スラッシュコマンド", mean: "長い会話を要約して圧縮する。Claude Code の `/compact` と同じ。コンテキストが足りなくなったときに使う。" },
         { word: "操作: `/diff`", section: "スラッシュコマンド", mean: "Git の差分を CLI 内で確認する。ステージ済み・未ステージ・未追跡ファイルをまとめて表示。コミット前の確認に使う。Claude Code の `/diff` と同じ。" },
-        { word: "操作: `/review`", section: "スラッシュコマンド", mean: "ワーキングツリーの変更を AI がレビューし、問題点やテスト不足を指摘する。PR を出す前のセルフレビューに便利。" },
+        { word: "操作: `/review`", section: "スラッシュコマンド", mean: "ワーキングツリーの変更を AI がレビューし、問題点やテスト不足を指摘する。PR を出す前のセルフレビューに便利。非対話で実行する `codex review` コマンドもある。" },
         { word: "操作: `/plan`", section: "スラッシュコマンド", mean: "Plan Mode に切り替える。変更前に AI が計画を提示し、承認してから実行する。Claude Code の `/plan` と同じ。" },
-        { word: "操作: `/permissions`", section: "スラッシュコマンド", mean: "承認プリセットを変更する。Auto（全自動）/ Read Only（読み取りのみ）等を選択。Claude Code の `/permissions` に相当。" },
-        { word: "操作: `/fork`", section: "スラッシュコマンド", mean: "現在の会話を新しいスレッドにクローンする。元の会話は残したまま、別のアプローチを並行して試せる。Claude Code にはない Codex 独自の機能。" },
-        { word: "操作: `/mention`", section: "スラッシュコマンド", mean: "`/mention ファイルパス` で特定のファイルをコンテキストに追加する。Claude Code の `@ファイル名`、Cursor の `@file` と同じ役割。" },
+        { word: "操作: `/permissions`", section: "スラッシュコマンド", mean: "承認プリセットをセッション中に変更する。Auto（自動実行）/ Read Only（読み取りのみ）などのプリセットに加え、カスタムの権限プロファイルも選べる。" },
+        { word: "操作: `/fork`", section: "スラッシュコマンド", mean: "現在の会話を新しいスレッドに複製する。元の会話は残したまま、別のアプローチを並行して試せる。なお Claude Code にも 2026年11月13日の Projects 更新で `/fork` が追加されており、Codex 独自の機能ではなくなっている。" },
+        { word: "操作: `/mention`", section: "スラッシュコマンド", mean: "`/mention ファイルパス` で特定のファイルをコンテキストに追加する。Claude Code の `@ファイル名`、Grok Build の `@file` と同じ役割。" },
+        { word: "操作: `/status`", section: "スラッシュコマンド", mean: "現在のセッション設定（モデル、承認ポリシー、書き込み可能な範囲）とトークン使用量、残りの利用枠を表示する。" },
+        { word: "操作: `/init`", section: "スラッシュコマンド", mean: "現在のディレクトリを分析して AGENTS.md の雛形を生成する。新しいプロジェクトで最初に実行するコマンド。" },
+        { word: "操作: `/mcp`", section: "スラッシュコマンド", mean: "接続されている MCP サーバーと利用可能なツールの一覧を表示する。" },
         { word: "操作: `/new`", section: "スラッシュコマンド", mean: "同じ CLI セッション内で新しい会話を開始する。Claude Code の `/clear` に近い。" },
         { word: "操作: `/clear`", section: "スラッシュコマンド", mean: "ターミナルをクリアし、会話をリセットする。`/new` と似ているが画面もリセットされる。" },
-        { word: "操作: `/fast`", section: "スラッシュコマンド", mean: "高速モードに切り替える。Claude Code の `/fast` と同じ概念。" },
-        { word: "カスタムスラッシュコマンド", section: "スラッシュコマンド", mean: "チームや個人で再利用可能なプロンプトを `/コマンド名` として登録できる。Cursor の `.cursor/commands/` や Claude Code の Skills と同じ仕組み。" },
+        { word: "操作: `/fast`", section: "スラッシュコマンド", mean: "Fast モードに切り替える。対応モデルで応答が高速化する代わりに、利用枠の消費が増える（公式ドキュメントにモデルごとの速度倍率が掲載されている）。Claude Code の `/fast` と同じ概念。" },
+        { word: "Skills（再利用可能な指示）", section: "スラッシュコマンド", mean: "繰り返し使う指示のまとまりを Skill として登録し、再利用できる仕組み。チームや個人で定型作業を共有するのに使う。Claude Code の Skills と同じ発想。" },
         // ── クラウド実行 ──
-        { word: "サンドボックスとは", section: "クラウド実行", mean: "Codex が動く隔離されたクラウド環境のこと。自分の PC のファイルには直接触れず、クラウド上にプロジェクトのコピーを作って作業する。万が一 Codex が暴走しても PC のファイルは無事。" },
+        { word: "Codex cloud とは", section: "クラウド実行", mean: "OpenAI が管理するコンテナ上でタスクを実行する別形態。自分の PC のファイルには触れず、クラウド上にプロジェクトのコピーを作って作業する。セットアップ段階ではネットワークで依存関係をインストールでき、エージェントの実行段階は既定でオフライン。結果は PR（Pull Request）として GitHub に提出される。" },
         { word: "並列タスク実行", section: "クラウド実行", mean: "複数のタスクをクラウド上で同時に走らせられる。例えば「機能Aの実装」と「機能Bのテスト」を並行で依頼できる。それぞれが独立した PR として返ってくる。" },
-        { word: "タスクの進捗確認", section: "クラウド実行", mean: "投げたタスクの進捗は Codex アプリや ChatGPT の Codex メニューで確認できる。「Working」「Completed」「Failed」のステータスが表示される。完了すると PR のリンクが出る。" },
+        { word: "タスクの進捗確認", section: "クラウド実行", mean: "投げたタスクの進捗は Codex アプリや ChatGPT の Codex メニューで確認できる。「Working」「Completed」「Failed」のステータスが表示される。完了すると PR のリンクが出る。CLI からは `codex cloud` でクラウドのチャットを参照・投入できる。" },
         { word: "タスクのキャンセル", section: "クラウド実行", mean: "実行中のタスクは Codex アプリまたは ChatGPT の Codex 画面からキャンセルできる。間違ったタスクを投げてしまったときに使う。" },
         // ── PR ワークフロー ──
-        { word: "PR（Pull Request）のレビュー方法", section: "PR ワークフロー", mean: "Codex がタスクを完了すると GitHub に PR が作られる。GitHub 上で差分（何が変わったか）を確認し、問題なければマージ（取り込み）する。==必ず差分を確認してからマージすること==。" },
+        { word: "PR（Pull Request）のレビュー方法", section: "PR ワークフロー", mean: "Codex cloud がタスクを完了すると GitHub に PR が作られる。GitHub 上で差分（何が変わったか）を確認し、問題なければマージ（取り込み）する。==必ず差分を確認してからマージすること==。" },
         { word: "PR にコメントでフィードバック", section: "PR ワークフロー", mean: "PR の差分で気になる箇所があれば、GitHub 上でコメントを残すと Codex がそのフィードバックを読んで修正してくれる。「この関数名をもっとわかりやすくして」のように書く。" },
         { word: "PR をマージする手順", section: "PR ワークフロー", mean: "差分を確認 → テストが通っていることを確認 → 「Merge pull request」ボタンを押す → ローカルで `git pull` して最新のコードを取得する。", code: "git pull origin main", codeLang: "bash" },
         // ── 料金 ──
-        { word: "料金: Pro（$20/月）", section: "料金", mean: "ChatGPT Plus と共通のプラン。月のタスク数に上限あり。気軽に試す場合はこちら。" },
-        { word: "料金: Pro+（$200/月）", section: "料金", mean: "大量にタスクを投げる人向け。Pro より大幅に多いタスク実行回数が使える。" },
-        { word: "料金: API 従量課金", section: "料金", mean: "API 経由で使う場合は GPT モデルの従量課金。企業での大量利用やCI/CD 連携に向く。" },
+        { word: "料金: ChatGPT プランに含まれる", section: "料金", mean: "Codex は単体の有料プランではなく、ChatGPT の各プラン（Free / Go / Plus / Pro / Business / Enterprise / Edu）に含まれ、プランごとに利用枠が違う。Free / Go はデスクトップアプリで軽いタスクを試す位置づけ。Plus から Web・CLI・IDE 拡張・iOS で使え、クラウド連携（自動コードレビューや Slack 連携）も含まれる。Pro は利用枠が大きく、5時間単位の上限もない。" },
+        { word: "料金: 利用枠とクレジット", section: "料金", mean: "消費量はモデルとタスクの大きさで変わり、公式ドキュメントにモデルごとの「5時間あたりのローカルメッセージ数」の目安が掲載されている。枠を超えた場合はクレジットを購入して延長できる（Plus / Pro）。残量は利用ダッシュボードと CLI の `/status` で確認する。Fast モードは消費が増える点にも注意。" },
+        { word: "料金: API キー利用", section: "料金", mean: "API キーで使う場合は API の従量課金になる。GitHub コードレビューや Slack 連携などのクラウド機能は使えない。CI など共有環境での自動化に向く。" },
         // ── 比較 ──
-        { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "Claude Code はローカルで直接ファイルを編集する。Codex はクラウドのサンドボックスで動作する。ローカル操作の即時性と柔軟性なら Claude Code、安全な並列実行と PR ワークフローなら Codex。" },
-        { word: "Cursor との違い", section: "他ツールとの比較", mean: "Cursor はエディタ内で AI が動作する。Codex はクラウドでコードを書いて PR として返す。Cursor は対話的で細かい指示に向き、Codex はまとまったタスクを丸投げするのに向く。" },
-        { word: "Copilot Workspace との違い", section: "他ツールとの比較", mean: "Copilot Workspace は GitHub Issue から直接コードを生成する GitHub の機能。Codex は ChatGPT から使う OpenAI の機能。どちらも PR を作る点は同じだが、入口が違う。" },
+        { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "どちらもローカル実行が基本のエージェント。Claude Code はローカルでの対話操作と Hooks / Skills / サブエージェントなどの拡張が中心。Codex はローカルに加えて Codex cloud でタスクを丸ごと預けて PR で受け取る形態を持ち、ChatGPT のプランに含まれている点が入口の違い。" },
+        { word: "Grok Build（旧Cursor）との違い", section: "他ツールとの比較", mean: "Grok Build はエディタ内で AI が動作する。Codex はエディタの外（ターミナル・アプリ・クラウド）でコードを書くエージェント。Grok Build は対話的で細かい指示に向き、Codex はまとまったタスクを任せるのに向く。IDE 拡張で Grok Build の中から Codex を使うこともできる。" },
+        { word: "GitHub Copilot との違い", section: "他ツールとの比較", mean: "Copilot はエディタ補完と Chat が中心で、GitHub との統合が強い。Codex はタスク単位で自律実行するエージェントで、ChatGPT のプランで使う。どちらも PR を作る機能を持つが、入口と課金の仕組みが違う。" },
         // ── 実践Tips ──
-        { word: "サンドボックスの制限を理解する", section: "実践Tips", mean: "インターネットアクセスが制限される場合がある。外部 API を呼ぶコードのテストはローカルで別途行う。実行時間にも上限がある。サンドボックスに入っていないツール（特殊なライブラリ等）は使えない。" },
+        { word: "サンドボックスの制限を理解する", section: "実践Tips", mean: "ローカル実行ではネットワークが既定でオフ、書き込みはワークスペース内に限られる。外部 API を呼ぶコードのテストは、設定でネットワークを有効化するか、ローカルで別途行う。クラウド形態ではエージェントの実行段階が既定でオフラインで、実行時間にも上限がある。" },
         { word: "ChatGPT との使い分け", section: "実践Tips", mean: "ChatGPT は質問・相談向け（会話型）。Codex はコードの実行・編集向け（タスク型）。「このエラーの意味は？」→ ChatGPT、「このバグを直して PR にして」→ Codex。デスクトップアプリでは両方がシームレスに使える。" },
         { word: "複数タスクの依存関係に注意", section: "実践Tips", mean: "並列で投げるタスクは互いに依存しないものを選ぶ。「機能 A の実装」と「機能 B のテスト」は OK。「機能 A の実装」と「機能 A のテスト」は A が完了してから B を投げる。" },
-        { word: "==失敗したタスクへの対処==", section: "実践Tips", mean: "タスクが Failed になった場合、エラーログを確認できる。原因の多くは指示が曖昧、サンドボックスに必要なツールがない、テストが通らない、の3つ。指示を具体的に書き直して再実行する。" },
+        { word: "==失敗したタスクへの対処==", section: "実践Tips", mean: "タスクが Failed になった場合、エラーログを確認できる。原因の多くは指示が曖昧、ネットワークや書き込み範囲の制限に引っかかった、テストが通らない、の3つ。指示を具体的に書き直して再実行する。ローカルで動かない場合は `codex doctor` で環境を診断する。" },
         // ── 効果的な使い方 ──
         { word: "タスクの書き方のコツ", section: "効果的な使い方", mean: "「バグを直して」ではなく「src/App.jsx の handleSubmit 関数でフォーム送信時に空文字チェックが抜けているので追加して、テストも書いて」のように具体的に書く。ファイル名・関数名・期待する動作を明示すると精度が上がる。" },
         { word: "段階的にタスクを分割する", section: "効果的な使い方", mean: "大きな機能を1つのタスクで投げるのではなく、「Step 1: データモデルを作成」→「Step 2: API エンドポイントを作成」→「Step 3: フロントを接続」のように分割すると成功率が上がる。" },
         { word: "==Codex が得意なこと==", section: "効果的な使い方", mean: "テスト作成、リファクタリング、ドキュメント生成、定型的な機能追加、コードレビュー、依存関係の更新。明確な仕様があるタスクほど精度が高い。" },
-        { word: "==Codex が苦手なこと==", section: "効果的な使い方", mean: "複雑な設計判断、UI/UX のデザイン、外部 API との連携テスト（サンドボックス制限）、曖昧な要件の解釈。これらは人間が設計を決めてから Codex に実装を任せる方がよい。" },
+        { word: "==Codex が苦手なこと==", section: "効果的な使い方", mean: "複雑な設計判断、UI/UX のデザイン、ネットワーク制限のある環境での外部 API 連携テスト、曖昧な要件の解釈。これらは人間が設計を決めてから Codex に実装を任せる方がよい。" },
       ],
     },
   },
@@ -2619,14 +2630,14 @@ export const TOOL_REFERENCES = [
       lead: "「ファイルを検索したい」「テストを書きたい」など、やりたいことから各ツールの操作方法を引ける辞書。各ツールの方法を改行で区切って表示。",
       terms: [
         // ── ファイル操作 ──
-        { word: "ファイルを検索する", section: "ファイル操作", mean: "Claude Code: Read / Glob ツールで自動検索。指示に含めれば自動で探す。\nCursor: `Cmd+P` でファイル名検索、`@file` で AI に指定。\nCodex: タスク指示に含めればサンドボックス内で検索。\nCopilot: `@workspace` で全体検索、`#file` で指定。\nGemini CLI: 指示に含めれば自動で探す。200万トークンなら全ファイル読み込みも可能。" },
-        { word: "複数ファイルを同時に編集する", section: "ファイル操作", mean: "Claude Code: 自然言語で指示すれば複数ファイルを自律的に編集。\nCursor: Composer（`Cmd+I`）でマルチファイル編集。Agent モードで自律的に複数ファイルを変更。\nCodex: タスク指示に含めればサンドボックス内で複数ファイルを変更。\nCopilot: Agent Mode で複数ファイル変更。\nGemini CLI: 自然言語で指示すれば複数ファイルを編集。" },
-        { word: "変更を元に戻す", section: "ファイル操作", mean: "Claude Code: `git stash` や `git checkout -- ファイル名` で Git 経由で戻す。\nCursor: Composer の Accept / Reject ボタンで個別に取消。Git で `git stash` も可。\nCodex: PR をマージしなければ変更は反映されない。PR を Close する。\nCopilot: Agent Mode の Accept / Discard で個別に取消。\nAider: `/undo` コマンドで直前の変更をロールバック。" },
+        { word: "ファイルを検索する", section: "ファイル操作", mean: "Claude Code: Read / Glob ツールで自動検索。指示に含めれば自動で探す。\nCursor: `Cmd+P` でファイル名検索、`@file` で AI に指定。\nCodex: 指示に含めればワークスペース内を検索。\nCopilot: `@workspace` で全体検索、`#file` で指定。\nGemini CLI: 指示に含めれば自動で探す。200万トークンなら全ファイル読み込みも可能。" },
+        { word: "複数ファイルを同時に編集する", section: "ファイル操作", mean: "Claude Code: 自然言語で指示すれば複数ファイルを自律的に編集。\nCursor: Composer（`Cmd+I`）でマルチファイル編集。Agent モードで自律的に複数ファイルを変更。\nCodex: 指示に含めればワークスペース内で複数ファイルを変更。\nCopilot: Agent Mode で複数ファイル変更。\nGemini CLI: 自然言語で指示すれば複数ファイルを編集。" },
+        { word: "変更を元に戻す", section: "ファイル操作", mean: "Claude Code: `git stash` や `git checkout -- ファイル名` で Git 経由で戻す。\nCursor: Composer の Accept / Reject ボタンで個別に取消。Git で `git stash` も可。\nCodex: ローカルでは Git で戻す。クラウド形態では PR をマージしなければ反映されず、PR を Close する。\nCopilot: Agent Mode の Accept / Discard で個別に取消。\nAider: `/undo` コマンドで直前の変更をロールバック。" },
         // ── テスト ──
-        { word: "テストを書く", section: "テスト", mean: "Claude Code: 「このファイルのテストを書いて」と指示。テストフレームワークは CLAUDE.md で指定。\nCursor: Composer で「テストを書いて」と指示。.cursor/rules でフレームワーク指定。\nCodex: 「テストを追加して全部パスさせて」とタスク投入。サンドボックスで実行まで行う。\nCopilot: 関数を選択 → Chat で「テストを書いて」。`/tests` スラッシュコマンドも使える。\nGemini CLI: 「テストを書いて」と指示。" },
-        { word: "テストを実行する", section: "テスト", mean: "Claude Code: Bash ツールで `npm test` 等を自動実行。Hooks で commit 前に自動テストも設定可能。\nCursor: 統合ターミナルで手動実行。Agent モードなら自動実行も。\nCodex: サンドボックス内でテスト自動実行。結果は PR に反映。\nCopilot: Agent Mode でターミナルコマンドとして実行。\nGemini CLI: ターミナルで自動実行。" },
+        { word: "テストを書く", section: "テスト", mean: "Claude Code: 「このファイルのテストを書いて」と指示。テストフレームワークは CLAUDE.md で指定。\nCursor: Composer で「テストを書いて」と指示。.cursor/rules でフレームワーク指定。\nCodex: 「テストを追加して全部パスさせて」とタスク投入。ローカル（またはクラウド）で実行まで行う。\nCopilot: 関数を選択 → Chat で「テストを書いて」。`/tests` スラッシュコマンドも使える。\nGemini CLI: 「テストを書いて」と指示。" },
+        { word: "テストを実行する", section: "テスト", mean: "Claude Code: Bash ツールで `npm test` 等を自動実行。Hooks で commit 前に自動テストも設定可能。\nCursor: 統合ターミナルで手動実行。Agent モードなら自動実行も。\nCodex: ローカル（またはクラウド）でテスト自動実行。クラウド形態では結果が PR に反映。\nCopilot: Agent Mode でターミナルコマンドとして実行。\nGemini CLI: ターミナルで自動実行。" },
         // ── Git 操作 ──
-        { word: "コミットする", section: "Git 操作", mean: "Claude Code: 変更内容を自動解析してコミットメッセージを生成・コミット。\nCursor: 統合ターミナルから手動で `git commit`。AI はコミットしない。\nCodex: クラウドで PR を自動作成。コミットは自動。\nCopilot: 統合ターミナルから手動。GitHub 上で Coding Agent が PR 作成。\nAider: 変更ごとに自動コミット（設定で無効化可）。" },
+        { word: "コミットする", section: "Git 操作", mean: "Claude Code: 変更内容を自動解析してコミットメッセージを生成・コミット。\nCursor: 統合ターミナルから手動で `git commit`。AI はコミットしない。\nCodex: クラウド形態では PR を自動作成。ローカルでは Git 操作も指示できる。\nCopilot: 統合ターミナルから手動。GitHub 上で Coding Agent が PR 作成。\nAider: 変更ごとに自動コミット（設定で無効化可）。" },
         { word: "PR（Pull Request）を作成する", section: "Git 操作", mean: "Claude Code: `gh pr create` を Bash で実行。指示すれば PR 作成まで自律的に行う。\nCursor: Background Agent で PR 作成可能。\nCodex: タスク完了後に自動で PR 作成（標準ワークフロー）。\nCopilot: Coding Agent が Issue から PR を自動作成。\nGemini CLI: `gh` コマンド経由で PR 作成可能。" },
         // ── 設定 ──
         // ── スラッシュコマンド横断比較 ──
@@ -2639,19 +2650,19 @@ export const TOOL_REFERENCES = [
         { word: "ファイルをコンテキストに追加する", section: "スラッシュコマンド", mean: "Claude Code: `@ファイル名`\nCodex CLI: `/mention ファイルパス`\nGemini CLI: `@ファイル名`\nCursor: `@file`\nCopilot: `#file:ファイル名`\n==プレフィックスがツールごとに異なる点に注意==。" },
         { word: "==プレフィックス記号の対応表==", section: "スラッシュコマンド", mean: "各ツールは `/` `@` `#` `!` を異なる意味で使う。\n`/`（スラッシュ）: Claude Code=操作 / Cursor=プロンプト / Codex=操作 / Gemini=操作 / Copilot=タスク指示\n`@`（アット）: Claude Code=ファイル / Cursor=コンテキスト / Codex=なし / Gemini=ファイル / Copilot=スコープ\n`#`（ハッシュ）: Copilot のみ=ファイル参照\n`!`（エクスクラメーション）: Gemini CLI のみ=シェル直接実行\n==同じ記号でもツールによって意味が違うので、ツールを切り替えるときは注意==。" },
         // ── 設定 ──
-        { word: "プロジェクトルールを設定する", section: "設定", mean: "Claude Code: `CLAUDE.md` をプロジェクトルートに置く。\nCursor: `.cursor/rules` にルールファイルを置く。\nCodex: `AGENTS.md`（または `codex.md`）をプロジェクトルートに置く。\nCopilot: `.github/copilot-instructions.md` を置く。\nGemini CLI: `GEMINI.md` をプロジェクトルートに置く（公式ドキュメントで確認）。" },
-        { word: "AI に読ませたくないファイルを除外する", section: "設定", mean: "Claude Code: `.claude/settings.json` の `ignorePaths` で `.env*` を追加。\nCursor: `.cursorignore` に `.env*` を記述（.gitignore と同じ書式）。\nCodex: `codex.json` でサンドボックスに含めないファイルを指定。\nCopilot: VS Code の `files.exclude` 設定と Copilot の設定で制御。\nGemini CLI: 設定ファイルで指定（公式ドキュメント参照）。" },
+        { word: "プロジェクトルールを設定する", section: "設定", mean: "Claude Code: `CLAUDE.md` をプロジェクトルートに置く。\nCursor: `.cursor/rules` にルールファイルを置く。\nCodex: `AGENTS.md` をプロジェクトルートに置く。\nCopilot: `.github/copilot-instructions.md` を置く。\nGemini CLI: `GEMINI.md` をプロジェクトルートに置く（公式ドキュメントで確認）。" },
+        { word: "AI に読ませたくないファイルを除外する", section: "設定", mean: "Claude Code: `.claude/settings.json` の `ignorePaths` で `.env*` を追加。\nCursor: `.cursorignore` に `.env*` を記述（.gitignore と同じ書式）。\nCodex: 読み書きの範囲とネットワークは config.toml と権限プロファイルで制御する。\nCopilot: VS Code の `files.exclude` 設定と Copilot の設定で制御。\nGemini CLI: 設定ファイルで指定（公式ドキュメント参照）。" },
         // ── セキュリティ ──
-        { word: ".env / API キーの漏洩を防ぐ", section: "セキュリティ", mean: "Claude Code: `.claude/settings.json` の `ignorePaths` に `.env*` を追加。Hooks の PreCommit で gitleaks 等を実行。\nCursor: `.cursorignore` に `.env*` を記述。Privacy Mode を有効化。\nCodex: サンドボックスで動作するためローカル .env は含まれにくいが、codex.json で明示的に除外。\nCopilot: VS Code の files.exclude で .env を非表示に。\n共通: `.gitignore` に `.env*` を必ず追加。git-secrets や gitleaks をプレコミットフックに設定。" },
+        { word: ".env / API キーの漏洩を防ぐ", section: "セキュリティ", mean: "Claude Code: `.claude/settings.json` の `ignorePaths` に `.env*` を追加。Hooks の PreCommit で gitleaks 等を実行。\nCursor: `.cursorignore` に `.env*` を記述。Privacy Mode を有効化。\nCodex: サンドボックスで書き込み範囲が制限される。環境変数の受け渡しは config.toml の shell_environment_policy で制御できる。\nCopilot: VS Code の files.exclude で .env を非表示に。\n共通: `.gitignore` に `.env*` を必ず追加。git-secrets や gitleaks をプレコミットフックに設定。" },
         { word: "コードの学習利用を防ぐ", section: "セキュリティ", mean: "Claude Code: Commercial プラン（Team/Enterprise/API）は学習不使用。Consumer は claude.ai/settings で設定。\nCursor: Privacy Mode（Settings > General）で学習不使用。Ghost Mode で完全無効化。\nCopilot: /settings/copilot/features で「AI model training」を OFF。Business/Enterprise は契約で不使用。==4/24〜 Free/Pro はデフォルト ON なので要確認==。\nGemini CLI: CLI 内にオプトアウト設定なし（2026年3月時点で課題あり）。" },
         { word: "会話履歴を保存する", section: "セキュリティ", mean: "Claude Code: `/export` で会話をファイルに保存。`--continue` / `--resume` でセッション再開。ローカルに `~/.claude/projects/` に保存（最大30日）。Hooks で自動保存も可能。\nCursor: チャット履歴はエディタ内に保持。新規チャットで独立。\nCodex: ChatGPT の画面に履歴が残る。Codex タスク一覧で進捗・結果を確認可能。\nCopilot: VS Code の Chat パネルに履歴。セッション単位で保持。" },
         // ── デバッグ ──
         { word: "エラーの原因を調べる", section: "デバッグ", mean: "Claude Code: エラーメッセージを貼り付けるか、ログファイルを読ませて分析させる。\nCursor: エラーの赤い波線にカーソル → 「Fix with AI」。ターミナルエラーは「Ask AI」ボタン。\nCodex: タスクで「このエラーを修正して」と指示。\nCopilot: `@terminal このエラーの原因は？` で直近のターミナル出力を解析。\nGemini CLI: エラーメッセージを貼り付けて分析させる。" },
         // ── コード理解 ──
-        { word: "コードの意味を説明してもらう", section: "コード理解", mean: "Claude Code: 「このファイルを説明して」と指示。1M コンテキストで広範囲を把握。\nCursor: コードを選択 → `Cmd+L` → 「これを説明して」。\nCodex: `-q` モードで質問のみ可能。\nCopilot: コードを選択 → 右クリック → 「Explain」。`@workspace` でプロジェクト全体の説明も。\nGemini CLI: 200 万トークンで大規模コードベースの全体像を説明させるのに強い。" },
+        { word: "コードの意味を説明してもらう", section: "コード理解", mean: "Claude Code: 「このファイルを説明して」と指示。1M コンテキストで広範囲を把握。\nCursor: コードを選択 → `Cmd+L` → 「これを説明して」。\nCodex: 対話セッションで質問するか、`codex exec` で質問だけを実行。\nCopilot: コードを選択 → 右クリック → 「Explain」。`@workspace` でプロジェクト全体の説明も。\nGemini CLI: 200 万トークンで大規模コードベースの全体像を説明させるのに強い。" },
         { word: "プロジェクト全体の構造を把握する", section: "コード理解", mean: "Claude Code: 起動時に自動でプロジェクト構造を読み取る。\nCursor: `@codebase このプロジェクトの構造を説明して` で全体把握。\nCopilot: `@workspace` で全体を文脈に含める。\nGemini CLI: 200 万トークンのコンテキストで全ファイルを一括読み込み。大規模プロジェクトでの全体把握に最も強い。" },
         // ── 外部連携 ──
-        { word: "外部ツール・API と連携する", section: "外部連携", mean: "Claude Code: MCP サーバーで DB・ブラウザ・SaaS API と連携。Hooks で前後処理。\nCursor: MCP サーバー対応。拡張機能でも連携可能。\nCodex: サンドボックス内での実行に限定。外部 API は制限あり。\nCopilot: VS Code 拡張機能エコシステムで幅広い連携。\nGemini CLI: MCP 対応。Google Cloud サービスとネイティブ統合。" },
+        { word: "外部ツール・API と連携する", section: "外部連携", mean: "Claude Code: MCP サーバーで DB・ブラウザ・SaaS API と連携。Hooks で前後処理。\nCursor: MCP サーバー対応。拡張機能でも連携可能。\nCodex: MCP サーバーで外部ツールと連携。コマンドのネットワークは既定オフで、必要に応じて設定で有効化。\nCopilot: VS Code 拡張機能エコシステムで幅広い連携。\nGemini CLI: MCP 対応。Google Cloud サービスとネイティブ統合。" },
       ],
     },
   },
@@ -2725,14 +2736,14 @@ export const GUIDE_SECTION_META = {
   // ── ツール別リファレンス（TOOL_REFERENCES の id と一致させる） ──
   "tool:claude-code": { lastReviewed: null, reviews: ["claude-code"] },
   "tool:cursor": { lastReviewed: null, reviews: ["cursor-cli", "cursor-editor"] },
-  "tool:codex": { lastReviewed: null, reviews: ["openai-codex-agent"] },
+  "tool:codex": { lastReviewed: "2026-12-02", reviews: ["openai-codex-agent"] },
   "tool:gemini-cli": { lastReviewed: null, reviews: ["gemini-cli"] },
   "tool:copilot": { lastReviewed: null, reviews: ["github-copilot-cli"] },
   // Power Apps は対応するレビュー記事が無い。価格を8種類抱えており、
   // 突き合わせ先が無いまま古びる。レビューを作るか、価格の記述を
   // 落とすかの判断が要る。
   "tool:power-apps": { lastReviewed: null, reviews: [] },
-  "tool:cross-tool": { lastReviewed: null, reviews: ["cli-tools-comparison-2026-march"] },
+  "tool:cross-tool": { lastReviewed: "2026-12-02", reviews: ["cli-tools-comparison-2026-march"] },
 
   // ── ガイド本体 ──
   VIBE_SETUP_GUIDE: { lastReviewed: null, reviews: [] },
