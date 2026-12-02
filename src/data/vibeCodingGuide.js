@@ -341,6 +341,23 @@ export const VIBE_CLAUDE_CODE = {
       code: "claude setup-token",
     },
     {
+      word: "Projects: コーディネーターに仕事を渡す",
+      section: "Projects（並列作業）",
+      mean: "1つの継続した会話が司令塔（コーディネーター）になり、頼んだ仕事ごとにスレッド（個別の Claude Code セッション）を立てて並列に進める仕組み。不具合報告やタスク一覧を会話に貼るだけで、Claude がスレッドへ振り分ける。各スレッドは原則クラウドセッションで、自分の PC が必要な作業は Remote Control 経由でローカル実行もできる。プロジェクトの指示（対象ブランチ等）は全スレッドに最初から効く。Overview で「回答待ち」「レビュー可能」を見渡せ、スマホからも確認・指示できる。ベータ提供で、個人プラン（Pro / Max / Ultra）から展開され、Team / Enterprise では所有者が有効化する形でベータ提供されている。並列に走る分、利用枠の消費は単独セッションより速い。",
+    },
+    {
+      word: "/fork: 会話を分岐させる",
+      section: "Projects（並列作業）",
+      mean: "今の会話・スレッドを分岐させ、別の方向性を並行して試すためのコマンド。Projects のスレッド運用と組み合わせて使う。もともと他ツール側の機能として紹介されることが多かったが、Claude Code 側にも入った。",
+      code: "/fork",
+      codeLang: "text",
+    },
+    {
+      word: "スレッドの共有",
+      section: "Projects（並列作業）",
+      mean: "Projects のスレッドは他のメンバーと共有できる。並列に走らせた作業の経過と結果を、セッションを持っていない人にもそのまま見せられる。",
+    },
+    {
       word: "他ツールからの移行: `claude import`",
       section: "困ったとき",
       mean: "Codex や Gemini CLI の設定を読み込んで取り込む。**乗り換えのたびに設定を書き直さなくてよい。**",
@@ -548,6 +565,11 @@ export const VIBE_CLAUDE_CODE = {
       section: "MCP（ツール拡張）",
       mean: "設定済み MCP サーバーの一覧を表示。接続状態も確認できる。",
       code: "claude mcp list",
+    },
+    {
+      word: "MCP の新機能: Tasks / Elicitation / Skills over MCP",
+      section: "MCP（ツール拡張）",
+      mean: "MCP の拡張仕様への対応が進んでいる。Tasks は長時間タスクの状態管理、Elicitation はツール側からユーザーへ追加情報を尋ねる仕組み、Skills over MCP はスキルを MCP 経由で配る仕組み。接続先サーバーが対応していれば Claude Code から使える。",
     },
     // ── エージェント・チーム ──
     {
@@ -804,6 +826,23 @@ export const VIBE_CLAUDE_CODE = {
       word: "外部スキルファイルの精査",
       section: "セキュリティ",
       mean: "GitHub のスキルファイルの13.4%にクリティカルな問題が含まれていた（Snyk 調査）。隠し文字やプロンプトインジェクションが含まれている可能性がある。==採用前に AI にファイル内容を分析させ、丸ごとではなく部分的に採用する==。",
+    },
+    {
+      word: "/code-review と REVIEW.md",
+      section: "コードレビュー",
+      mean: "変更内容をレビューするコマンド。リポジトリに REVIEW.md（レビュー観点を書いたファイル）を置くと、その観点に沿ってレビューする。フォルダ階層の REVIEW.md にも対応し、変更したファイルより上のフォルダにある REVIEW.md も読み込む（2026-12-01 の更新）。",
+      code: "/code-review",
+      codeLang: "text",
+    },
+    {
+      word: "mods: デスクトップアプリの見た目を変える",
+      section: "デスクトップのカスタマイズ",
+      mean: "Claude デスクトップアプリ（Claude Code）の見た目や画面要素をカスタマイズする仕組み。テーマ編集ツール easel が入り、独自の画面部品（ペイン）を足せる Mod API も提供されている。フルスクリーン表示でペインが画面全体を使える指定等、API は更新が続いている。",
+    },
+    {
+      word: "Claude Duet（関連サービス）",
+      section: "関連サービス",
+      mean: "人に話しかけるように仕事を任せる、自律的に動くエージェントの別アプリ（2026-10-21 にリサーチプレビュー開始）。メールやカレンダー等の接続済みアプリを見て、対応が要るものを知らせ、下書きや下準備まで進め、送信・支払い・署名・削除の前には必ず確認を取る。対象は Pro / Max / Ultra（日本を含む5か国、順次招待制）で、Team / Enterprise ではまだ使えない。追加料金はなく、利用枠はプランと共有する。Claude Code とは別物で、コード作業ではなく日常業務の代行が役割。",
     },
   ],
 };
@@ -2792,7 +2831,7 @@ export const GUIDE_SECTION_META = {
     lastReviewed: null,
     reviews: ["cli-tools-comparison-2026-march", "pricing-comparison-all-tools-2026-march"],
   },
-  VIBE_CLAUDE_CODE: { lastReviewed: null, reviews: ["claude-code"] },
+  VIBE_CLAUDE_CODE: { lastReviewed: "2026-12-02", reviews: ["claude-code"] },
   VIBE_BASIC_RULES: { lastReviewed: null, reviews: [] },
   VIBE_MEDIA_TAXONOMY: { lastReviewed: null, reviews: [] },
   VIBE_GUIDE_PITFALLS: { lastReviewed: null, reviews: [] },
