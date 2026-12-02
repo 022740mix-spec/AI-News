@@ -29,6 +29,7 @@
  *  22. review の rating が ratings の加重平均と一致するか
  *  23. videos / demos の src が public/ 配下に実在するか、サイズが過大でないか、
  *      demos の HTML が外部通信をしていないか（AI 生成コードを iframe で読むための安全確認）
+ *  24. タグが正規タグ辞書（scripts/tag-synonyms.json）の非正規形でないか（警告）
  *
  * 18〜22 は 2026-08 の棚卸で発覚した問題を機械的に再発防止するために追加した。
  * いずれも「データとしては正常だが、読者の画面では壊れている」種類の欠陥で、
@@ -78,6 +79,11 @@ const idDuplicates = new Set();
 const retractedIds = new Set();
 const validCategories = new Set(Object.keys(CATEGORIES));
 const validTypes = new Set(["news", "feature", "review"]);
+
+// タグの正規タグ辞書（非正規形 -> 正規形）。新しい同義語が見つかったらここに追加する。
+const TAG_SYNONYMS = JSON.parse(
+  readFileSync(join(dirname(fileURLToPath(import.meta.url)), "tag-synonyms.json"), "utf-8")
+);
 
 // 7. id 一意性チェック（事前パス）
 for (const a of ARTICLES) {
@@ -187,6 +193,13 @@ for (const a of ARTICLES) {
     error(a.id, "type が未設定です");
   } else if (!validTypes.has(a.type)) {
     error(a.id, `type "${a.type}" は未定義です（有効値: ${[...validTypes].join(", ")}）`);
+  }
+
+  // 24. タグが正規タグ辞書の非正規形（同義語）でないか
+  for (const t of a.tags ?? []) {
+    if (Object.hasOwn(TAG_SYNONYMS, t)) {
+      warn(a.id, `タグ "${t}" は非正規形です。正規タグ "${TAG_SYNONYMS[t]}" を使ってください（scripts/tag-synonyms.json）`);
+    }
   }
 
   // 12. heroScope:"week" に weekRoundupPeriod があるか

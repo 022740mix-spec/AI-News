@@ -55,13 +55,13 @@ export const SITE_URL = "https://022740mix-spec.github.io/AI-News";
 
 /** 記事の category キー → 一覧・詳細のバッジ用 */
 export const CATEGORIES = {
-  special: { label: "特集", color: "#d97706" },
   model: { label: "モデル・API", color: "#2563eb" },
-  cli: { label: "CLI・エージェント", color: "#7c3aed" },
-  editor: { label: "エディタ", color: "#0891b2" },
+  cli: { label: "開発ツール", color: "#7c3aed" },
   data: { label: "データ・RAG", color: "#059669" },
   product: { label: "プロダクト", color: "#0ea5e9" },
-  media: { label: "メディア生成", color: "#db2777" },
+  media: { label: "メディア・音声", color: "#db2777" },
+  business: { label: "ビジネス・業界", color: "#d97706" },
+  research: { label: "研究・論文", color: "#4f46e5" },
   regulation: { label: "社会・規制", color: "#b91c1c" },
 };
 

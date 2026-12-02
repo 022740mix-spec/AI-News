@@ -12,7 +12,7 @@
  * 必須:
  *   id: string           — kebab-case、一意、内部リンク用
  *   type: "news" | "feature" | "review"
- *   category: "special" | "model" | "cli" | "editor" | "data" | "product" | "media" | "regulation"
+ *   category: "model" | "cli" | "data" | "product" | "media" | "business" | "research" | "regulation"
  *   title: string         — 見出し
  *   excerpt: string       — 概要（事実のみ、感想・メタ説明禁止）
  *   body: string[]        — 段落配列（3段落以上）
