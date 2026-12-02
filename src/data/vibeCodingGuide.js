@@ -2698,9 +2698,8 @@ export const TOOL_REFERENCES = [
         { word: "`@workspace`", section: "スコープ指定", mean: "Chat 内でプロジェクト全体を文脈に含める接頭辞。ファイル構成やプロジェクト設定を AI に理解させたいときに使う。", code: "@workspace このプロジェクトの構造を説明して", codeLang: "text" },
         { word: "`@terminal`", section: "スコープ指定", mean: "直近のターミナル出力を文脈に含める。エラーが出たときに「@terminal このエラーを直して」のように使う。", code: "@terminal このエラーの原因と修正方法を教えて", codeLang: "text" },
         { word: "`#file`", section: "スコープ指定", mean: "特定のファイルを文脈に含める。Chat 内で `#file:ファイル名` と書くとそのファイルの内容を AI に渡せる。", code: "#file:src/App.jsx このコンポーネントにダークモードを追加して", codeLang: "text" },
-        { word: "CLI: `gh copilot` インストール", section: "CLI", mean: "ターミナルから Copilot を使う GitHub CLI の拡張。まず以下でインストールする。", code: "gh extension install github/gh-copilot", codeLang: "bash" },
-        { word: "CLI: `gh copilot explain`", section: "CLI", mean: "コマンドの意味を Copilot に聞く。「このコマンド何？」という疑問をターミナルで即解決できる。", code: "gh copilot explain \"git rebase -i HEAD~3\"", codeLang: "bash" },
-        { word: "CLI: `gh copilot suggest`", section: "CLI", mean: "やりたいことを日本語で伝えてコマンドを提案してもらう。", code: "gh copilot suggest \"ポート3000を使っているプロセスを止める\"", codeLang: "bash" },
+        { word: "CLI: Copilot CLI（現行）", section: "CLI", mean: "ターミナルで動く専用エージェント（2026-02-25 に正式提供開始）。計画・ファイル編集・コマンド実行・GitHub の Issue / PR 操作まで行う。プランモードやカスタムエージェント（.agent.md）、Hooks、MCP に対応する。旧来の GitHub CLI 拡張 `gh copilot`（explain / suggest）は提供を終了したので、案内を見かけても使えない。", code: "npm install -g @github/copilot\ncopilot", codeLang: "bash" },
+        { word: "CLI: 非対話実行", section: "CLI", mean: "プロンプトを1回だけ渡して実行するスクリプト向けの使い方。対話画面では計画を立ててから実行するプランモードも使える。", code: "copilot -p \"このリポジトリの構成を説明して\"", codeLang: "bash" },
         // ── スラッシュコマンド（Chat 内） ──
         { word: "==Copilot のスラッシュコマンド==", section: "スラッシュコマンド", mean: "Copilot Chat 内で `/` を打つと利用可能なコマンド一覧が表示される。コードの説明・修正・テスト生成などの定型タスクを一発で指示できる。長いプロンプトを書かなくて済む。" },
         { word: "`/explain` — コードを説明", section: "スラッシュコマンド", mean: "選択したコードの動作を AI が解説する。「この関数は何をしているのか」を素早く把握したいときに使う。最もよく使うコマンド。", code: "/explain", codeLang: "text" },
@@ -2710,9 +2709,10 @@ export const TOOL_REFERENCES = [
         { word: "`/new` — 新しいファイル作成", section: "スラッシュコマンド", mean: "自然言語の指示から新しいファイルやプロジェクトのひな形を生成する。「Express の REST API サーバーを作って」のように使う。", code: "/new Express の REST API サーバー", codeLang: "text" },
         { word: "==`/` `@` `#` の違い==", section: "スラッシュコマンド", mean: "`/` はタスク指示（/fix, /explain 等）。`@` はスコープ指定（@workspace, @terminal 等で AI の参照範囲を決める）。`#` はファイル参照（#file:パスで特定ファイルを渡す）。3つのプレフィックスで役割が分かれている。Gemini CLI の `/ @ !` や Cursor の `/ @` と同じ設計思想。" },
         { word: "設定: `.github/copilot-instructions.md`", section: "設定", mean: "プロジェクトごとの Copilot への指示ファイル。CLAUDE.md や .cursor/rules と同じ役割。", code: "このプロジェクトは React + TypeScript です。\n- コンポーネントは関数コンポーネントで書く\n- CSS は CSS Modules を使う\n- テストは Vitest で書く", codeLang: "markdown" },
-        { word: "料金: 無料枠", section: "料金", mean: "VS Code は無料。Copilot は月 2,000 回の補完と 50 回の Chat が無料で使える（2026年時点）。" },
-        { word: "料金: Individual（$10/月）", section: "料金", mean: "個人向け。無制限の補完と Chat。" },
-        { word: "料金: Business（$19/席/月）", section: "料金", mean: "組織向け。管理者ダッシュボード、ポリシー管理付き。" },
+        { word: "料金: 無料枠", section: "料金", mean: "VS Code は無料。Copilot Free は補完が月 2,000 回まで。Copilot CLI も無料プランで使える。" },
+        { word: "料金: AI Credits（2026-06-01 から）", section: "料金", mean: "課金単位が従来のリクエスト数から GitHub AI Credits に変わった。1クレジット = $0.01 で、Chat・エージェント・CLI 等の利用がモデルの API 単価でトークン換算して消費される。コード補完は有料プランでは無制限で、クレジットを消費しない。各プランに月次のクレジット枠が含まれる。" },
+        { word: "料金: Pro（$10/月）", section: "料金", mean: "個人向け。AI Credits は月 1,500（$15 分）。上位に Pro+（$39/月、7,000 クレジット）と Max（$100/月、20,000 クレジット）がある。" },
+        { word: "料金: Business（$19/席/月）", section: "料金", mean: "組織向け。管理者ダッシュボード、ポリシー管理付き。席料に AI Credits の枠が含まれる。" },
         { word: "料金: Enterprise（$39/席/月）", section: "料金", mean: "SSO、監査ログ、IP 補償（AI 生成コードの知的財産保護）付き。企業導入の判断材料。" },
         // ── 実践Tips ──
         { word: "Agent Mode の変更を確認する", section: "実践Tips", mean: "Agent Mode でファイルを変更すると、エディタ上に差分が表示される。==Accept / Discard で1つずつ確認する習慣をつける==。特に複数ファイルにまたがる変更は全体を見てからAccept する。" },
@@ -2890,7 +2890,7 @@ export const GUIDE_SECTION_META = {
   "tool:gemini-cli": { lastReviewed: "2026-12-02", reviews: ["gemini-cli"] },
   "tool:antigravity-cli": { lastReviewed: "2026-12-02", reviews: [] },
   "tool:devin": { lastReviewed: "2026-12-02", reviews: ["windsurf"] },
-  "tool:copilot": { lastReviewed: null, reviews: ["github-copilot-cli"] },
+  "tool:copilot": { lastReviewed: "2026-12-02", reviews: ["github-copilot-cli"] },
   // Power Apps は対応するレビュー記事が無い。価格を8種類抱えており、
   // 突き合わせ先が無いまま古びる。レビューを作るか、価格の記述を
   // 落とすかの判断が要る。
