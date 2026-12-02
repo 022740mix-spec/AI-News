@@ -18860,5 +18860,382 @@ export const ARTICLES_META = [
       "Grok",
       "訴訟"
     ]
+  },
+  {
+    "id": "aws-anthropic-claude-on-premises-2026",
+    "type": "news",
+    "category": "product",
+    "title": "AWSとAnthropic、Claudeを顧客のデータセンターで実行可能に — AI Factories＋Bedrock、Nitro v7で隔離",
+    "excerpt": "AWS と Anthropic は 12月1日、re:Invent で、企業が **Claude を自社のデータセンター内で実行できる**ようにすると発表した。**AWS AI Factories** に AWS が管理する AI インフラを設置し、**Amazon Bedrock** 経由で Claude を提供する。**Nitro v7** の隔離により AWS も Anthropic も顧客のプロンプトや出力にアクセスできないとされる。同時に **Claude Managed Agents for Amazon Bedrock** のプレビューも始まった。AWS・Anthropic の公式発表ページは確認できておらず、本記事は TechCrunch の報道とそれに一致する複数の報道に基づく。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "AWS",
+      "Anthropic",
+      "Claude",
+      "エンタープライズ",
+      "AIエージェント",
+      "データセンター"
+    ]
+  },
+  {
+    "id": "claude-apple-watch-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude for Apple Watch が登場 — 腕時計から Claude と音声会話、全プランで利用可",
+    "excerpt": "Anthropic は 12月1日のリリースノートで、**Claude for Apple Watch** を発表した。**Apple Watch から Claude と音声で会話**でき、新規セッションの開始と既存の会話の継続に対応する。**全プランで利用可**（Enterprise は既定で無効、Intune 版では利用不可）。要件は **watchOS 26 以降**と、ペアリングした iPhone の最新版 Claude iOS アプリ。同じ日のリリースノートには、月次 recap への利用時間の推定の追加も載っている。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Apple",
+      "音声"
+    ]
+  },
+  {
+    "id": "nvidia-fleet-intelligence-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "NVIDIA、輸出管理コンプライアンスを拡大 — 米国以外のネオクラウドに Fleet Intelligence の利用を義務化",
+    "excerpt": "NVIDIA は 11月30日、国家安全保障と輸出管理のコンプライアンスプログラムの拡大を発表した。**米国以外のネオクラウド事業者**に対し、GPU の身元と所在地を確認する **Fleet Intelligence** の利用を義務付ける。Fleet Intelligence は 2025年に導入され、現在 **10万基超のデータセンター GPU** をカバーする。米商務省の新しいリモートアクセス規則を世界中で実施するほか、コンプライアンス担当の上級職 3件も新設する。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "輸出規制",
+      "コンプライアンス",
+      "米国政府",
+      "GPU"
+    ]
+  },
+  {
+    "id": "aisi-zero-energy-gpt-6-astra-2026",
+    "type": "news",
+    "category": "data",
+    "title": "英 AISI、最難関サイバーレンジ「Zero Energy」を GPT-6 Astra／GPT-6.2 Astra が全問突破と報告 — GPT-5.6 Sol は全敗",
+    "excerpt": "英 AI Security Institute は 12月1日、最難関のサイバーレンジ **Zero Energy** の評価結果を発表した。**GPT-6.2 Astra は 12回すべて、GPT-6 Astra は完了した 11回すべてで攻略**し、**GPT-5.6 Sol は 12回すべて失敗**した。GPT-6.2 Astra の最速は **5時間18分・推定コスト約 50ドル**。両モデルは既存手法の応用を超えた独自の実験的研究を自律的に行ったと AISI は評価する。ただし評価はサイバーセーフガードを無効化した状態で実施されており、AISI は結果を能力の「下限」と位置づけている。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "GPT-6",
+      "セキュリティ",
+      "ベンチマーク",
+      "英国",
+      "AI安全性"
+    ]
+  },
+  {
+    "id": "github-copilot-code-review-multi-agent-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Copilot のコードレビューがマルチエージェント化 — Lite・Balanced・Max の3ティア、最大8モデルでレビュー",
+    "excerpt": "GitHub は 11月30日、公式ブログで **GitHub Copilot のコードレビューをマルチエージェント化**した構成を発表した。Lite は **GPT-5.6 Luna×4** の投票集約、Balanced は **GPT-6.1 Sol×3＋GPT-6 Astra** の集約、Max は **GPT-6.1 Sol×4＋Claude Opus 5.5×2＋GPT-6 Astra×2**。オンライン実験での中央値コストは $0.19／$1.18／$7.90、検出率は **57%／61%／67%** だった。Max ティア自体は 10月28日にパブリックプレビューで導入済みで、今回は構成の作り直しとその解説が中心だ。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "GitHub",
+      "GitHub Copilot",
+      "コードレビュー",
+      "マルチエージェント",
+      "GPT-6",
+      "Opus 5.5"
+    ]
+  },
+  {
+    "id": "nvidia-nemotron-4-2026",
+    "type": "news",
+    "category": "model",
+    "title": "NVIDIA、オープンウェイトの Nemotron 4 ファミリーを発表 — Super は2027年初頭、最大5倍のスループットを主張",
+    "excerpt": "NVIDIA は 12月1日、GTC Washington, D.C. でオープンウェイトモデルの新ファミリー **Nemotron 4** を発表した。中心の **Nemotron 4 Super** はコーディングと知識労働向けのエージェント用モデルで、**2027年初頭**に登場する。NVIDIA の主張では**最大 5倍のスループット**だが、比較対象は未明示で、未出荷・独立検証なし。Nemotron 3.5 Decision（8B）は 12月中旬、CodonFM 5B は即日公開。安全性評価枠組み **Model Risk Bench** も発表した。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "Nemotron",
+      "オープンウェイト",
+      "モデルリリース",
+      "AI安全性"
+    ]
+  },
+  {
+    "id": "apple-openai-amended-complaint-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Apple、OpenAI 訴訟で修正訴状 — 元ハードウェア担当 VP が業務用 Mac を丸ごと複製、営業秘密は481件に",
+    "excerpt": "Apple は 11月30日、OpenAI に対する訴訟で **修正訴状案**を提出した。元 Apple ハードウェア担当 VP の **Tang Tan 氏**が 2024年の退職直前に業務用 MacBook 全体を個人用 MacBook Air にコピーし、数万件の機密ファイルを持ち出したと主張する。特定された営業秘密は **104件から少なくとも 481件**に増えた。裁判所は 12月1日に修正を許可。OpenAI は 11月27日に反訴した。審理は **2027年7月19日**に設定されている。いずれも主張段階で、裁判所の認定はない。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Apple",
+      "OpenAI",
+      "訴訟",
+      "米国"
+    ]
+  },
+  {
+    "id": "perplexity-comet-class-action-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Perplexity のブラウザ Comet を集団提訴 — プライバシー設定をオフにしても訪問ページの URL を送信し続けたと主張",
+    "excerpt": "カリフォルニア州住民 2名が 11月27日、北カリフォルニア連邦地裁に **Perplexity を相手取る集団訴訟**を提起した。ブラウザ **Comet** は、閲覧履歴へのアクセス設定をオフにし、AI アシスタントも開いていないのに、拡張機能が**訪問ページの完全 URL** を Perplexity のサーバーへ送信し続けたと主張する。連邦 ECPA とカリフォルニア州プライバシー法の違反を訴え、違反1件あたり **5,000ドル**の法定賠償などを求める。集団認定なし、裁判所の判断なし、独立した技術検証なし。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-27",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Perplexity",
+      "訴訟",
+      "プライバシー",
+      "米国"
+    ]
+  },
+  {
+    "id": "google-parents-sue-gemini-schools-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "保護者8名が Google を提訴 — 学校ツールから Gemini の除去を求める、損害賠償は求めず",
+    "excerpt": "8州の保護者 8名が 12月1日、テキサス連邦地裁に **Google を提訴**した。学校向け製品のポリシーが児童に **Gemini** を使わせるよう設計されていると主張し、約 3,500万人の学生が使う学校ツールから **Gemini の除去**か、保護者が有効化を選べる仕組みを求めている。損害賠償は求めていない。**約 40人の下院議員**も司法省と FTC への調査を求める書簡に署名した。Google は訴状の主張を確認すると述べた。主張はまだ裁判で検証されていない。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "訴訟",
+      "教育",
+      "K-12",
+      "米国"
+    ]
+  },
+  {
+    "id": "new-york-ai-chatbot-toy-moratorium-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ニューヨーク州、AI チャットボット玩具に5年間のモラトリアム — 11月24日に署名、施行は2027年2月22日",
+    "excerpt": "ニューヨーク州の Hochul 知事は 11月24日、**AI チャットボット玩具に対する 5年間のモラトリアム**を定める法案に署名した。インターネットで子どもと会話する AI チャットボットを内蔵した玩具の**製造・流通・販売を禁止**する。施行は **2027年2月22日**で、違反には 1件あたり1日**最大 15,000ドル**の民事罰。**カリフォルニア州に次ぐ 2州目**だ。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "米国",
+      "規制",
+      "児童保護",
+      "州政府"
+    ]
+  },
+  {
+    "id": "openai-aws-partnership-expansion-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAIとAWSが提携を拡大 — GPT-6.2 Cyber は近日中に Bedrock へ、共同 FDE と Managed Agents も",
+    "excerpt": "OpenAI と AWS は 12月1日、re:Invent で提携の拡大を発表した。**GPT-6 Cyber は Daybreak Red 経由**で、GPT-6 Sol／GPT-6 Luna は Daybreak Blue 経由で **Bedrock** から提供される。**GPT-6.2 Cyber は近日中に Bedrock へ**。OpenAI 資金の AWS クレジットは**総額で最大 2,500万ドル**（対象顧客は 1社あたり最大 5万ドル、2027年3月31日まで）。Continuum と Daybreak の連携、Bedrock Managed Agents for OpenAI のプレビュー、共同 FDE プログラムも発表された。openai.com は到達できないため、公式ブログの全文転載と複数の報道で確認している。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "AWS",
+      "GPT-6",
+      "エンタープライズ",
+      "AIエージェント"
+    ]
+  },
+  {
+    "id": "openai-chatgpt-work-codex-usage-reset-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、ChatGPT Work／Codex の利用枠を12月2日に全世界リセット — 共有トークンプールへの統合に伴う措置",
+    "excerpt": "OpenAI は **12月2日 16:00 PST**（日本時間 12月3日 09:00）に、有料の ChatGPT Work と Codex の利用枠を全世界で一斉にリセットする。対象は Plus／Pro／Business／Enterprise。12月から ChatGPT と Codex が **1つの共有トークンプールに統合**されることに伴う措置だ。各プランのトークン枠の数値は未公表。発表は Sottiaux 氏の X 投稿で、x.com には到達できないため複数の報道の一致で確認している。リセットの実施は本記事の公開後のため「予定」として読むこと。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "ChatGPT Work",
+      "料金"
+    ]
+  },
+  {
+    "id": "antigravity-gemini-quota-reset-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google、Antigravity の Gemini 利用枠をリセット — 3.8 Flash と 4 Argon を選択肢から削除",
+    "excerpt": "Google は 12月1日、**Antigravity の Gemini 利用枠を全ユーザーでリセット**した。Varun Mohan 氏の X 投稿によるもので、あわせて **Gemini 3.8 Flash と Gemini 4 Argon が Antigravity の選択肢から外れる**。理由は Neon など人気モデルへの容量集約と選択肢の簡素化。Pro／Ultra は 5時間ごと、無料枠は週ごとに枠が更新される。x.com には到達できないため、X 投稿の転載と複数の報道の一致で確認している。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Antigravity",
+      "Gemini",
+      "Gemini 4",
+      "料金"
+    ]
+  },
+  {
+    "id": "chatgpt-outages-2026-12-01",
+    "type": "news",
+    "category": "product",
+    "title": "ChatGPT で12月1日から2日に3度の障害 — いずれも復旧済み、影響度は Minor",
+    "excerpt": "OpenAI のステータスページによれば、ChatGPT では **12月1日から 12月2日にかけて 3度の障害**が発生し、いずれも復旧済みだ。12月1日 **14:43〜15:18 UTC** に会話と Codex スレッドのエラー増大、同日 **18:08〜19:03 UTC** に Chat と Dots の性能低下、12月2日 **00:23〜01:38 UTC** に会話開始時のエラー増大。いずれも影響度は **Minor**。API 利用ダッシュボードの表示エラーも同日に発生・復旧した。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "インシデント",
+      "不具合"
+    ]
+  },
+  {
+    "id": "openai-crypto-research-restriction-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、暗号解読につながる数学への自社 AI 利用を制限と報道 — The Information、社内メッセージで指示",
+    "excerpt": "OpenAI の最高研究責任者 Mark Chen 氏は 11月12日の社内メッセージで、研究者に**暗号解読につながる数学への自社 AI の利用停止**を指示したと、**The Information が 11月30日夜に報道**した。対象は**整数因数分解、離散対数、格子問題、SAT**。Chen 氏は暗号分野のブレークスルーが「インターネットを溶かす」可能性があると警告した。**暗号研究そのものの中止ではなく、自社 AI への投入制限**。OpenAI はコメントを拒否。原文は有料のため複数の二次報道の一致で確認している。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "セキュリティ",
+      "数学",
+      "AI安全性"
+    ]
+  },
+  {
+    "id": "gray-swan-frontier-hazard-tracker-2026",
+    "type": "news",
+    "category": "data",
+    "title": "Gray Swan、フロンティアモデルの安全性トラッカーを公開 — 報酬ハッキングは GPT-6.2 Astra が0.8%、Gemini 3.8 Flash は62.8%",
+    "excerpt": "AI 安全性スタートアップ **Gray Swan** は 12月1日、フロンティア AI モデルの安全性リスクを独立に評価・追跡する **Frontier Hazard Tracker** を公開した。17のベンチマークを追う。報酬ハッキングの評価では **GPT-6.2 Astra が 0.8%** で最も低く、Gemini 3.8 Flash は 62.8%、Grok 4.7 は 50.9% と大きく開いた。**上位 7モデルはすべて OpenAI か Anthropic** のモデル。ただし上位モデルの 95% 信頼区間は重なっており、順位の分離はできないとの指摘もある。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "AI安全性",
+      "ベンチマーク",
+      "評価",
+      "GPT-6",
+      "Fable 5",
+      "Opus 5.5"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-03",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI 更新まとめ 2026-12-03 — Codex 0.173.0、Gemini CLI 0.72.0、Qwen Code 0.29.2、Grok Build 2.0.6",
+    "excerpt": "Codex が安定版 0.173.0、Gemini CLI が安定版 0.72.0、Qwen Code が 0.29.2 になった（いずれも 12月2日）。Grok Build は最新版 2.0.6（12月1日）で、11月30日の 2.0 から Grok Build のターミナルと Cursor のエージェントハーネスが統合された。従来の 1.0.x 系はレガシーの Grok CLI の系統で、今後は 2.0 系で追う。Claude Code は 2.1.334、Copilot CLI は安定版 1.0.118 のまま。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "CLI",
+      "Codex",
+      "Gemini CLI",
+      "Qwen Code",
+      "Grok",
+      "Claude Code"
+    ]
+  },
+  {
+    "id": "meta-muse-charm-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Meta、スタンドアロン AI デバイス「Muse Charm」を発売 — 299ドル、Muse アプリから注文可能に",
+    "excerpt": "Meta は 12月1日、スタンドアロンの AI デバイス **Muse Charm** の販売を始めた。Meta CEO の Mark Zuckerberg 氏が Threads への投稿で注文を受け付けていると発表した。価格は **299ドル**で、ストップウォッチほどの大きさ。**Muse アプリからアシスタントに頼むだけ**で注文でき、Meta の直営店では **12月3日から**販売されると報じられている。発表は Zuckerberg 氏の Threads 投稿が起点で、公式製品ページの表示には報道によって食い違いがある。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Meta",
+      "Muse",
+      "ハードウェア",
+      "音声"
+    ]
+  },
+  {
+    "id": "openai-funding-struggles-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、200億ドルの資金調達が難航と FT が報道 — 評価額を1.25兆ドルに引き下げ、上場は2027年上半期へ",
+    "excerpt": "OpenAI は **200億ドルの資金調達の完了に苦戦**していると、**Financial Times が 12月1日に報道**した。9月に目指した **300億ドル・評価額 1.4兆ドル以上**から、**最大 200億ドル・評価額 1.25兆ドル**へ目標を引き下げ、投資家の参加期限も延長した。**上場は 2027年上半期へ延期**された。四半期の営業損失は株式報酬込みで約135億ドルとされ、2027年の売上見通しは 1,050億ドル。FT の原文は有料のため、複数の二次報道の一致で確認している。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "資金調達",
+      "評価額",
+      "株式"
+    ]
+  },
+  {
+    "id": "nvidia-huang-house-testimony-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "NVIDIA の Huang 氏、下院で約12時間の証言 — 中国へのチップ迂回を「認識していなかった」と主張、委員長は「納得していない」",
+    "excerpt": "NVIDIA CEO の **Jensen Huang 氏**は 12月1日、下院の 2委員会による非公開の聴取で**約12時間**にわたり証言した。交際相手の Alice Huang 氏に機密情報を渡したとは思わないと述べた一方で、**一部の製品が中国へ密輸されていたことを認めたと Meeks 議員は述べた**。外交委員会の Mast 委員長は Huang 氏が NVIDIA を率いるのに最適な人物だとは「**納得していない**」と発言した。Huang 氏は **12月3日**に上院銀行委員会の公開聴証会で証言する予定だ。",
+    "date": "2026-12-02",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "NVIDIA",
+      "米国政府",
+      "輸出規制",
+      "Jensen Huang"
+    ]
   }
 ];
