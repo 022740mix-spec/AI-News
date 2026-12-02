@@ -2400,9 +2400,9 @@ export const TOOL_REFERENCES = [
         { word: "Cursor + Claude Code の併用方法", section: "Claude Code 併用", mean: "Cursor の統合ターミナル（Ctrl+` で開く）で `claude` と入力して起動する。Cursor の Composer と Claude Code CLI は別々の AI セッションとして動作するため、それぞれに違う指示を出せる。例: Composer に「全体の設計を考えて」→ Claude Code に「このファイルのテストを書いて」。", code: "claude", codeLang: "bash" },
         { word: "設定: `.cursor/rules`", section: "設定", mean: "プロジェクトごとの AI ルールファイル。使用言語、命名規則、禁止パターンなどを書いておくと Cursor の AI の出力が安定する。CLAUDE.md と同じ役割だが、Cursor 専用の設定。", code: "言語: TypeScript\nフレームワーク: React 19\nスタイル: CSS Modules\n\n禁止:\n- any 型の使用\n- console.log の残置", codeLang: "text" },
         { word: "設定: モデル選択", section: "設定", mean: "Settings → Models で AI モデルを選択できる。Claude Opus/Sonnet、GPT 系、Gemini など複数モデルを切り替えて使える。Composer と Tab 補完で別のモデルを使うこともできる。" },
-        { word: "料金: Hobby（無料）", section: "料金", mean: "月 2,000 回の補完と 50 回のプレミアムリクエスト。個人で試すには十分。" },
-        { word: "料金: Pro（$20/月）", section: "料金", mean: "無制限の補完、500 回のプレミアムリクエスト。日常的に使う人向け。" },
-        { word: "料金: Business（$40/席/月）", section: "料金", mean: "チーム管理、SSO、管理者ダッシュボード付き。企業利用はこのプラン。" },
+        { word: "料金: The X Subscription に統合", section: "料金", mean: "Grok Build（旧 Cursor）の料金は、Grok・X と共通の「The X Subscription」に統合された。新規契約はこの体系になる。利用量は週次の共通プール制で、Grok Build と Grok で共有される。旧来の Hobby / Pro 等の単独プランはレガシー扱いで新規には販売されず、既存契約者は当面そのまま使える。" },
+        { word: "料金: Free / Plus（$8/月）", section: "料金", mean: "Free は利用量に制限付き。Plus（月額 $8、年払い $80）が有料の入口で、ここから Grok Build の利用枠が付く。" },
+        { word: "料金: Premium（$30/月）/ Super（$100/月）/ Ultra（$200/月）", section: "料金", mean: "利用枠は Plus 比で Premium が4倍、Super が15倍、Ultra が50倍。年払いは Premium $300、Super $1,000、Ultra $2,000。Teams は席ごとに $30 / $100 / $200 の3段階。" },
         // ── 実践で知っておくべきこと ──
         { word: "==Composer の変更を元に戻す==", section: "実践Tips", mean: "Composer が行った変更が意図と違った場合、各ファイルの変更箇所に「Accept / Reject」ボタンが表示される。Reject を押せばそのファイルの変更が取り消される。全部まとめて戻したい場合は Git で `git stash` する。" },
         { word: "Agent モードの注意点", section: "実践Tips", mean: "Agent モードは便利だが、意図しないファイルを編集したり、不要なパッケージをインストールすることがある。==大事なプロジェクトでは Normal モードで1つずつ確認する方が安全==。Agent は使い捨ての実験プロジェクトで慣れてから本番に使う。" },
@@ -2885,7 +2885,7 @@ export function filterToolReference(searchQuery, toolId) {
 export const GUIDE_SECTION_META = {
   // ── ツール別リファレンス（TOOL_REFERENCES の id と一致させる） ──
   "tool:claude-code": { lastReviewed: null, reviews: ["claude-code"] },
-  "tool:cursor": { lastReviewed: null, reviews: ["cursor-cli", "cursor-editor"] },
+  "tool:cursor": { lastReviewed: "2026-12-02", reviews: ["cursor-cli", "cursor-editor"] },
   "tool:codex": { lastReviewed: "2026-12-02", reviews: ["openai-codex-agent"] },
   "tool:gemini-cli": { lastReviewed: "2026-12-02", reviews: ["gemini-cli"] },
   "tool:antigravity-cli": { lastReviewed: "2026-12-02", reviews: [] },
