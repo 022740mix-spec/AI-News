@@ -619,7 +619,9 @@ const ARTICLES_BODY_2026_12 = {
       "ベンチマークはすべて Amazon の自社発表値で、独立した検証は確認できていない。DeepSWE は 74.2%、FrontierSWE v2 は 31.5%、Terminal-Bench 4.0 は 46.2%、社内の FMR-Bench AI SWE は 65.4%。Amazon によると、米国のオープンウェイトモデルでは報告する 7つのコーディングベンチマークすべてで 1位、全オープンウェイトでも 1〜2位だ。ただし DeepSWE では Kimi K3.1 Pro の 77.9% が Ergo を上回る。AI SWE（FMR-Bench）では 1タスクあたり平均 14.3分・$1.41 で、Kimi K3.1 Pro より 50% 速く約 10% 安い。訓練データから除いた社内タスクの held-out 評価では、前世代の独自モデル GPT-5.5 と Opus 4.8 を上回った。テキストのみのモデルで、スクリーンショットや図表、UI モックは読めない。",
       "速度の源はモデルとチップの共同設計だ。Trainium3SR は Trainium3 と、トークン生成を担う SRAM ベースの新チップを組み合わせた推論システムで、Ergo Turbo はここで 2,200トークン／秒に達する。Turbo は限定プレビューで、価格は後日発表される。Trainium4 は性能目標を前倒しで上回っており、2027年内に投入される。Garman 氏は 2027〜2028年に NVIDIA GPU を約 200万基追加で導入する計画も示した（Ctech 報道）。重みは MXFP4 626GB／MXFP8 1.17TB／BF16 2.22TB の 3精度で提供され、SGLang と vLLM に対応し、Claude Code、Codex、OpenCode、Kiro でそのまま使える。ライセンスは Amazon Ergo Open-Weights License で、無償で商用利用・改変・再配布を認める。ただし Model as a Service として提供し、関連する年間総収益が 2,000万ドルを超える場合は Amazon との別途の合意が必要になる、と報じられている。",
       "基調講演ではほかにも、エージェントの信頼性を担う発表が並んだ。AWS Greenlight はプレビューで、組織が自然言語で定めたルールを自動推論で決定的な規則に変え、エージェントをルールの内側に留める。Amazon Bedrock Gateway とスマートルーティングはゲーテッドプレビューで、利用者・グループ・IAM ロールごとに支出上限を設け、上限に達すればモデルに届く前にリクエストを止める。AWS Context は GA になり、グラフの作成と保存は無料。Amazon Athena が DuckDB を搭載してプレビューになり、DuckDB SQL が AWS アナリティクスの共通言語になる。エージェントごとに ID と権限を与える IAM for Agents、NVIDIA の Vera Rubin を搭載する EC2 P7-VeraRubin UltraServers と P7-Rubin インスタンスも発表された。",
-      "OpenAI との提携も拡大された。OpenAI のサイバー特化モデル GPT-6 Cyber を Amazon Bedrock で提供し、対象顧客に最大 2,500万ドルの AWS クレジットを出す。AWS Continuum と OpenAI の Daybreak を統合し、Continuum が見つけた脆弱性と証拠を Codex に持ち込んで修正案を検証できるようにする。Sam Altman 氏が基調講演に登壇した。Continuum は Anthropic の Mythos と GPT-6 Cyber を組み合わせ、AWS の脅威検知網（1分あたり 2,000億イベント）から学ぶ。なお、開発者基調講演で発表された新生 Amplify、共有 Kiro Crews、Project C2 については昨日の夕刊で報じている。"
+      "OpenAI との提携も拡大された。OpenAI のサイバー特化モデル GPT-6 Cyber を Amazon Bedrock で提供し、対象顧客に総額で最大 2,500万ドルの AWS クレジットを出す（1社あたり最大 5万ドル、2027年3月31日まで）。AWS Continuum と OpenAI の Daybreak を統合し、Continuum が見つけた脆弱性と証拠を Codex に持ち込んで修正案を検証できるようにする。Sam Altman 氏が基調講演に登壇した。Continuum は Anthropic の Mythos と GPT-6 Cyber を組み合わせ、AWS の脅威検知網（1分あたり 2,000億イベント）から学ぶ。なお、開発者基調講演で発表された新生 Amplify、共有 Kiro Crews、Project C2 については昨日の夕刊で報じている。",
+      "【訂正 2026-12-02】（誤）対象顧客に最大 2,500万ドルの AWS クレジットを出す →（正）対象顧客に総額で最大 2,500万ドルの AWS クレジットを出す（1社あたり最大 5万ドル、2027年3月31日まで）。2,500万ドルはプログラム全体の総額で、顧客1社あたりの上限ではない。",
+      "【追記 2026-12-02】Ergo は Garman 氏の CEO 基調講演の中で、Peter DeSantis 氏（基盤 AI・カスタムシリコン・量子担当 SVP）が登壇して発表した。"
     ],
     "primarySources": [
       {
@@ -641,6 +643,11 @@ const ARTICLES_BODY_2026_12 = {
         "title": "AWS says AI agents are driving a new cloud revolution",
         "site": "Ctech",
         "url": "https://www.calcalistech.com/ctechnews/article/hjrntshy7e"
+      },
+      {
+        "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+        "site": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/"
       }
     ]
   },
@@ -649,7 +656,8 @@ const ARTICLES_BODY_2026_12 = {
       "12月2日、EU AI Act（規則 (EU) 2024/1689）で、2026年8月2日以前に市場に出た生成 AI システムに対する Article 50(2) のマーキング・検出義務の移行期間が終わる。対象は合成音声・画像・動画・テキストを生成する AI システム（汎用 AI システムを含む）で、出力に機械可読の形式で人工的に生成・操作されたことが検出できるマーキングを付けなければならない。技術的対策は、技術的に可能な範囲で「実効的で、相互運用可能で、堅牢で、信頼できる」ことが求められる。",
       "Article 50 自体は 2026年8月2日から適用されていた。Digital Omnibus on AI（規則 (EU) 2026/1744、2026年7月27日施行）が、8月2日以前に市場に出たシステムにだけ 12月2日までの移行期間を設けた（Article 111(4)）。8月2日以降に出たシステムは初日から義務を負っており、移行期間は「Article 50 全体の延期」ではない。対象になるのは 12月2日以降に生成される出力で、既存コンテンツへの遡及的な表示は不要とされる。違反の上限は 1,500万ユーロまたは全世界年間売上高の 3% のいずれか高い方（Article 99(4)）。",
       "同じ 12月2日から Article 5 の禁止行為も広がる。性的・親密な素材の生成・操作に関する 2類型が追加され、非合意の親密な素材や児童性的虐待素材に関わる特定のシステム・用途が禁止対象になる。透明性実務規範（Code of Practice on Transparency of AI-generated Content、最終版 2026年6月10日）は任意で、法的義務そのものは変わらない。欧州委員会の Article 50 ガイドライン（C/2026/6005、2026年11月12日官報掲載）が、技術的対策に求められる 4つの品質基準を示している。",
-      "実務上の注意点として、画面上に「AI 生成」と表示するだけでは Article 50(2) を満たさない。コンテンツが画面を離れても残る機械可読のマーキングが必要で、法律事務所などの解説はベンダーの透かしやメタデータだけでは不十分な場合があると指摘する。責任を負うのは、自社ブランドでシステムを市場に出すプロバイダーだ。チャットボットとの対話であることの開示（Article 50(1)）やディープフェイクの表示（Article 50(4)）には移行期間がなく、すでに適用されている。なお、ハイリスク AI の義務は Digital Omnibus で 2027年12月2日（単独システム）・2028年8月2日（製品組込型）へ延期されており、今回の期限とは別物だ。"
+      "実務上の注意点として、画面上に「AI 生成」と表示するだけでは Article 50(2) を満たさない。コンテンツが画面を離れても残る機械可読のマーキングが必要で、法律事務所などの解説はベンダーの透かしやメタデータだけでは不十分な場合があると指摘する。責任を負うのは、自社ブランドでシステムを市場に出すプロバイダーだ。チャットボットとの対話であることの開示（Article 50(1)）やディープフェイクの表示（Article 50(4)）には移行期間がなく、すでに適用されている。なお、ハイリスク AI の義務は Digital Omnibus で 2027年12月2日（単独システム）・2028年8月2日（製品組込型）へ延期されており、今回の期限とは別物だ。",
+      "【追記 2026-12-02】「実効的で、相互運用可能で、堅牢で、信頼できる」の 4つの品質基準は Article 50(2) の条文そのものの文言で、ガイドラインはその解釈を示すものだ。ガイドラインは 2026年7月20日に欧州委員会のサイトで先行公開され、11月5日に採択され、11月12日に官報に掲載された（C/2026/6005）。"
     ],
     "primarySources": [
       {
@@ -666,6 +674,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "LawPlayer",
         "title": "Regulation (EU) 2024/1689 (AIA), Article 50 — Full Text",
         "url": "https://lawplayer.com/eu/act/32024R1689/section/chapter-4"
+      },
+      {
+        "title": "EU AI Act Article 50 guidelines published",
+        "site": "CASRAI",
+        "url": "https://casrai.org/news/eu-ai-act-article50-transparency-guidelines-2026"
       }
     ]
   },
@@ -724,6 +737,552 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Organ Mountain News",
         "title": "New Mexico sues Elon Musk, xAI over Grok images of children",
         "url": "https://www.organmountainnews.com/new-mexico-musk-grok-child-exploitation-lawsuit-2026/"
+      }
+    ]
+  },
+  "aws-anthropic-claude-on-premises-2026": {
+    "body": [
+      "AWS と Anthropic は 12月1日（現地時間）、re:Invent で、企業が Claude を自社のデータセンター内で実行できるようにすると発表した。AWS AI Factories と Amazon Bedrock を通じた提供で、クローズドモデルである Claude が顧客の施設内で動くのは初めて。報道した TechCrunch によると、Anthropic はこれまで Claude の顧客データセンターでの実行を認めていなかった。AWS と Anthropic の公式発表ページは今回の調査では確認できておらず、本記事は TechCrunch の報道と、それに一致する複数の報道に基づく。",
+      "提供の形は、AI Factories が顧客の施設内に AWS が管理する AI インフラ一式を設置し、その上で Bedrock 経由で Claude を使えるようにするものだ。顧客は場所と電力を提供し、AWS が機器の設置と運用を担う。インフラには AWS 独自の Trainium チップまたは NVIDIA GPU のほか、ネットワーク、ストレージ、データベースが含まれる。AI Factories 自体は 2025年後半に始まったサービスで、Bedrock や SageMaker AI などのマネージド AI サービスを顧客施設に持ち込む位置づけだ。",
+      "隔離の要は、Amazon の独自ハードウェアの新版 Nitro v7 だとされる。ワークロードを隔離し、AWS も Anthropic も顧客のプロンプト、出力、アップロードしたファイルにアクセスできない。Amazon は、この隔離が Anthropic が初めてオンプレミス展開に同意した理由の1つだと述べた。対象は、データを自社の管理下に置く必要がある規制業種の大企業だ。",
+      "同時に、Claude Managed Agents for Amazon Bedrock も発表された。自社の AWS 環境内で Claude を基盤とする複数ステップのエージェントを実行できるサービスで、12月1日に 14の AWS リージョンでプレビューが始まった。サービス自体に追加料金はなく、Claude モデルの利用料と AWS リソースのみが課金される。Bedrock コンソールまたは Anthropic SDK から利用できる。",
+      "提供時期や価格、最初に提供される Claude のモデル版は公表されていない。報道によれば、オンプレミスの提供は「近日提供予定」で、一般提供の開始ではない。設置には施設の引き渡しから約3〜6か月かかるとの報道もある。背景には両社の深い結びつきがあり、Anthropic は今後10年で AWS の技術に 1,000億ドル超を支出する約束をしており、2026年4月には Amazon から 50億ドルの追加投資が発表された。",
+      "なお、AWS と Anthropic の公式発表ページが確認できていないため、提供範囲や料金、開始時期の詳細は今後の公式発表を待つ必要がある。本記事の内容は、発表の場とされた re:Invent での発表を伝える TechCrunch の報道を根拠としており、AWS・Anthropic の公式の言い回しとは異なる場合がある。"
+    ],
+    "primarySources": [
+      {
+        "site": "Dealroom",
+        "title": "AWS puts Anthropic's Claude in customer data centres for first time",
+        "url": "https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/"
+      },
+      {
+        "site": "Crypto Briefing",
+        "title": "AWS brings Anthropic's Claude on-premises for the first time",
+        "url": "https://cryptobriefing.com/aws-anthropic-claude-on-premises/"
+      },
+      {
+        "site": "AWS What's New",
+        "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+        "url": "https://aws-news.com/article/2026-12-01-claude-managed-agents-for-amazon-bedrock-is-now-available-in-preview"
+      },
+      {
+        "site": "NeoTeo",
+        "title": "AWS and Claude: reported plan for customer data centers",
+        "url": "https://www.neoteo.com/en/aws-and-anthropic-reportedly-planned-claude-for-customer-data-centers"
+      }
+    ]
+  },
+  "claude-apple-watch-2026": {
+    "body": [
+      "Anthropic は 12月1日、Claude のリリースノートで Claude for Apple Watch を発表した。Apple Watch から Claude と音声で会話できる機能で、新規セッションの開始と既存の会話の継続のどちらにも対応する。全プラン（Free、Pro、Max、Ultra、Team、Enterprise）で利用できるが、Enterprise では既定で無効、Claude for Intune では利用できない。一部の組織でも利用できない場合がある。",
+      "利用には watchOS 26 以降と、ペアリングした iPhone に入れた最新版の Claude iOS アプリが必要だ。サインインのあとは、Wi-Fi またはモバイル通信があれば iPhone が近くになくても使える。約14日ごとに、iPhone を近くに置いてサインインし直す必要がある。",
+      "時計からは、音声、言語、速度、モデルの変更、ミュート、音量の調整、会話の再開ができる。ツールを使う場面では承認カードが表示され、「Always allow」を選ぶと、その選択は Claude 全体に適用される。位置情報、カレンダー、リマインダーを読むこともできるが、iPhone 側のコネクタ設定に依存する。カレンダーはすべてのカレンダーを選択している場合にのみ読むことができ、時計からのカレンダー予定やリマインダーの作成・変更はできない。",
+      "同じ 12月1日のリリースノートには、月次 recap への利用時間の推定の追加も記載されている。11月22日以降の日が対象だ。なお、Claude Mobile の刷新は 12月1日の項目ではなく、11月20日の項目としてリリースノートに載っている（iOS から段階的に展開、iOS 26 以降が必要）。"
+    ],
+    "primarySources": [
+      {
+        "site": "Claude Help Center",
+        "title": "Release notes",
+        "url": "https://support.claude.com/en/articles/12138966-release-notes"
+      },
+      {
+        "site": "Claude Help Center",
+        "title": "Use Claude for Apple Watch",
+        "url": "https://support.claude.com/en/articles/18637277"
+      },
+      {
+        "site": "MacRumors",
+        "title": "Claude app now available on Apple Watch",
+        "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/"
+      },
+      {
+        "site": "TechCrunch",
+        "title": "You can now use Claude by talking to your Apple Watch",
+        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+      }
+    ]
+  },
+  "nvidia-fleet-intelligence-2026": {
+    "body": [
+      "NVIDIA は 11月30日、国家安全保障と輸出管理のコンプライアンスプログラムの拡大を発表した。米国以外のネオクラウド事業者に対し、Fleet Intelligence の利用を義務付ける。Fleet Intelligence は、顧客が米商務省産業安全保障局（BIS）の監査向けに製品の身元と所在地を確認できる安全なツールで、2025年に導入され、現在は 10万基超のデータセンター GPU をカバーしている。",
+      "NVIDIA は、出荷後の顧客サイトでの検証も続け、製品が許可された場所に留まることを確認するとしている。米商務省の新しいリモートアクセス規則を世界中で実施し、議会による法制化の取り組みも支持する。背景には、米商務省産業安全保障局が 11月16日に暫定規則を出し、11月19日に発効したリモートアクセス規制がある。",
+      "体制も強化する。新設する上級職は 3件で、Chief Compliance Officer（CEO と取締役会に報告）、Chief Security Officer（CEO 直属）、Vice President of Global Intelligence / National Security（CEO 直属、元政府関係者で構成する新しいチームを率いる）だ。",
+      "発表には、義務化の発効日、ネオクラウドの定義、既存の展開への遡及適用の有無、料金は記載されていない。"
+    ],
+    "primarySources": [
+      {
+        "site": "NVIDIA",
+        "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+      },
+      {
+        "site": "TechWire Asia",
+        "title": "Nvidia mandates GPU location checks for neocloud providers",
+        "url": "https://techwireasia.com/2026/12/nvidia-gpu-location-checks-neocloud-providers/"
+      },
+      {
+        "site": "The Register",
+        "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+        "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+      }
+    ]
+  },
+  "aisi-zero-energy-gpt-6-astra-2026": {
+    "body": [
+      "英 AI Security Institute（AISI）は 12月1日、同機関の最難関サイバーレンジ「Zero Energy」の評価結果を発表した。GPT-6.2 Astra は 12回すべてで攻略し、GPT-6 Astra は完了した 11回すべてで攻略した。一方、GPT-5.6 Sol は 12回すべて失敗した。GPT-6.2 Astra の最速は 5時間18分で、推定コストは約 50ドル、中央値は 168ドルだった。GPT-6 Astra の中央値は 429ドルだった。",
+      "AISI によれば、両モデルとも既存手法の応用を超えた独自の実験的研究を自律的に行った。AISI はこの結果を、OpenAI の Preparedness Framework における「Critical」のサイバー閾値を満たす裏付けになるとしている。",
+      "ただし、評価には重要な留保がある。サイバーセーフガードを無効化した状態で実施されており、防御側の監視チームは置かれていない。レンジの誤設定により、開始時に意図より広い内部アクセスがあったことも AISI 自身が明記している。AISI はこの結果を能力の「下限」と位置づけている。実際の防御のある環境での性能を示すものではない。",
+      "この評価は、フロンティアモデルが人間の介入なしにネットワークへ侵入できる水準に達しつつあることを示す一方で、評価条件の人工性もはっきりさせている。サイバー防御の実務にとっては、監視のないレンジでの攻略と、防御側がいる現実の運用との隔たりをどう読むかが問われる。"
+    ],
+    "primarySources": [
+      {
+        "site": "UK AI Security Institute",
+        "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+        "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      },
+      {
+        "site": "The Register",
+        "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+        "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
+      }
+    ]
+  },
+  "github-copilot-code-review-multi-agent-2026": {
+    "body": [
+      "GitHub は 11月30日、公式ブログで GitHub Copilot のコードレビューをマルチエージェント化した構成を発表した。複数のモデルを組み合わせ、レビューの盲点を減らすねらいだ。3つのティアがあり、Lite は GPT-5.6 Luna を 4つ並べて投票で集約する。Balanced は GPT-6.1 Sol を 3つ使い、GPT-6 Astra がエージェントとして集約する。Max は GPT-6.1 Sol を 4つ、Claude Opus 5.5 を 2つ、GPT-6 Astra を 2つ使い、GPT-6.1 Sol がエージェントとして集約する。",
+      "オンライン実験での実績は、中央値コストが Lite で $0.19、Balanced で $1.18、Max で $7.90。検出率（recall）は 57%、61%、67%で、適合率（precision）は 69%、75%、73%、F1 は 62、67、69 だった。レビューあたりの指摘数は 1.24件、1.14件、2.01件、中央値の所要時間は 4分、4分、12分（Max は 90パーセンタイルで 20分）だった。",
+      "集約の手法は 2つある。投票は安く速いが、エージェント集約は高品質な一方で時間とコストがかかる。各ティアの目標コストはティアごとに約6倍ずつ上がる。構成は現時点のスナップショットで、新しいモデルが登場すれば更新される予定だ。",
+      "検証の規模も大きい。Lite と Balanced の設計には 2026年9月16日から10月7日の 140万件のプルリクエスト（外部を含む）を使い、Max の設計とテストには 10月2日から7日の GitHub と Microsoft 社内のレビュー 3万件を使った。混合モデルの効果として、1件あたり $3 の予算で、同一モデルの反復では重大なバグの検出率 61.3% に対し、混合では 66.2% と 4.9ポイント高かった。ReviewBench による自社評価だ。",
+      "なお、Max ティア自体は 2026年10月28日にパブリックプレビューで導入済みで、11月30日の記事は、マルチエージェント構成への作り直しとその解説が中心である。「Max ティアの新規立ち上げ」とは書かないのが正確だ。"
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub Blog",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      },
+      {
+        "site": "Superpower Daily",
+        "title": "GitHub explains how eight AI reviewers power Copilot's deepest code checks",
+        "url": "https://superpowerdaily.com/posts/github-explains-how-eight-ai-reviewers-power-copilot-s-deepest-code-checks"
+      }
+    ]
+  },
+  "nvidia-nemotron-4-2026": {
+    "body": [
+      "NVIDIA は 12月1日、GTC Washington, D.C. でオープンウェイトモデルの新ファミリー Nemotron 4 を発表した。中心は Nemotron 4 Super で、コーディングと知識労働向けのエージェント用モデルとして 2027年初頭に登場する。NVIDIA の主張では最大 5倍のスループットだが、比較対象は明らかにされておらず、モデルはまだ出荷されていない。独立した検証もない。Ultra と Lightning が続く。",
+      "あわせて、Nemotron 3.5 Decision（8B）は 12月中旬に、生物学の基盤モデル CodonFM 5B は即日公開される。GR00T 2 と Alpamayo 2 Edge も同時に発表された。",
+      "安全性の枠組みとして Model Risk Bench も発表した。Microsoft や Open Secure AI Alliance のメンバーなどと共同で作る評価枠組みで、サイバーセキュリティ、データ保護、コンテンツ、人間と AI のインタラクション、バイアスの 5領域を扱う。",
+      "Nemotron 4 Super の性能の主張は NVIDIA 自身のもので、比較対象も検証も示されていない。2027年初頭の登場時に、実際のベンチマークと提供条件を確認する必要がある。"
+    ],
+    "primarySources": [
+      {
+        "site": "NVIDIA (GlobeNewswire)",
+        "title": "NVIDIA open models advance frontier for enterprises and industries",
+        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+      }
+    ]
+  },
+  "apple-openai-amended-complaint-2026": {
+    "body": [
+      "Apple は 11月30日、OpenAI に対する訴訟で修正訴状案を提出した。元 Apple ハードウェア担当 VP の Tang Tan 氏（現 OpenAI ハードウェア責任者）が、2024年1月の退職直前に業務用 MacBook 全体を個人用 MacBook Air にコピーし、数万件の機密ファイルを持ち出したと主張する。コピーには業務メールアカウントも含まれていた。裁判所は 12月1日に修正を許可した。",
+      "特定された営業秘密は 104件から少なくとも 481件に増えた。法廷命令による証拠開示でのフォレンジック調査によるものだ。ファイルには将来製品のモックアップ、部品コストの内訳、従業員の給与・評価記録などが含まれ、Tan 氏は 2024年4月以降 1年超にわたり検索・利用し、iPhone と Apple Watch の製造コスト情報を io と OpenAI 向けの資料に組み込んで社内に回覧したと Apple は主張する。",
+      "Tan 氏は 2026年8月30日の宣誓供述で、個人デバイスから Apple の情報を除去する diligently な措置を取ったと述べていたが、Apple は修正訴状でこれを「明らかに虚偽」と主張している。",
+      "OpenAI は 11月27日に反訴した。Apple が OpenAI のハードウェア計画に関する機密情報を取得し、共通のサプライヤーに圧力をかけたと主張する。",
+      "審理（陪審裁判）は 2027年7月19日 9:00 に設定されている。Davila 判事の 10月28日付ケースマネジメント命令によるもので、事実審理の終了は 2027年3月12日、最終審理前会議は 6月24日だ。原訴訟は 2026年7月10日に提起された。被告は OpenAI Foundation、OpenAI Group PBC、io Products、Tang Tan 氏、Chang Liu 氏。io は Jony Ive 氏関連のハードウェアスタートアップで、OpenAI が 65億ドルで買収した。",
+      "いずれも主張の段階で、裁判所による認定はない。"
+    ],
+    "primarySources": [
+      {
+        "site": "9to5Mac",
+        "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+        "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/"
+      },
+      {
+        "site": "Engadget",
+        "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+        "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/"
+      },
+      {
+        "site": "MoneyControl",
+        "title": "Apple vs OpenAI: how the trade secrets fight began, latest developments and what comes next",
+        "url": "https://www.moneycontrol.com/technology/apple-vs-openai-how-the-trade-secrets-fight-began-latest-developments-and-what-comes-next-article-14092705.html/amp"
+      },
+      {
+        "site": "Computerworld",
+        "title": "Apple v OpenAI: evidence is piling up — and so is the spin",
+        "url": "https://www.computerworld.com/article/4255104/apple-v-openai-evidence-is-piling-up-and-so-is-the-spin.html"
+      },
+      {
+        "title": "Apple says OpenAI hardware chief Tang Tan cloned his work Mac, lists 481 trade secrets",
+        "site": "Gadgets Now",
+        "url": "https://gadgetsnow.indiatimes.com/tech-news/apple-says-openai-hardware-chief-tang-tan-cloned-his-work-mac-lists-481-trade-secrets/articleshow/136330520.cms"
+      },
+      {
+        "title": "Apple v. OpenAI trade secrets — case management order",
+        "site": "Dispute Index",
+        "url": "https://disputeindex.com/cases/apple-v-openai-trade-secrets"
+      }
+    ]
+  },
+  "perplexity-comet-class-action-2026": {
+    "body": [
+      "カリフォルニア州住民の Sean Libiran 氏と Megan Martin 氏が 11月27日、北カリフォルニア連邦地裁に Perplexity を相手取る集団訴訟を提起した。事件名は Libiran v. Perplexity AI, Inc. で、事件番号は 3:26-cv-14933。代理は Edelson PC だ。",
+      "訴状によれば、Perplexity のブラウザ Comet は、閲覧履歴へのアクセス設定（Browsing History Access Setting）をオフにし、AI アシスタントも開いていないのに、拡張機能が訪問したページの完全 URL（検索語やクエリパラメータを含む）とデバイス ID・訪問者 ID を Perplexity のサーバーへ送信し続けた。送信先は perplexity.ai/rest/autosuggest/list-autosuggest で、目的は AI アシスタント向けのサジェスト候補の事前入力だと訴状は述べる。",
+      "訴因は 5件で、連邦電子通信プライバシー法（ECPA）、カリフォルニア州プライバシー侵害法（CIPA §631(a)・§632(a)）、カリフォルニア州憲法上のプライバシー権、コモンロー上の intrusion upon seclusion（私事への侵入）だ。カリフォルニア州プライバシー法に基づき違反1件あたり 5,000ドルの法定賠償、送信の差し止めとデータの削除を求めている。訴状は 27ページで、Comet は Chromium ベースだが、Chromium 自体は閲覧履歴を送信しないと訴状は述べる。",
+      "Perplexity は 11月30日時点で訴状への回答を提出していない。広報担当者は Reuters に対し「Perplexity はユーザーのプライバシーを真剣に受け止めている。訴状を確認しており、裁判で対応する」と述べた。集団認定はなく、裁判所の判断もなく、独立した技術検証もない。訴状は、Perplexity がこのデータでユーザープロファイルを作成したり、広告ターゲティングや AI 訓練に使ったとは主張していない。",
+      "主張はまだ裁判で検証されておらず、Comet の実際の動作を独立に確認した技術検証もない。"
+    ],
+    "primarySources": [
+      {
+        "site": "Engadget",
+        "title": "Perplexity hit with class-action lawsuit over Comet browser privacy lapse",
+        "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/"
+      },
+      {
+        "site": "Dataconomy",
+        "title": "Perplexity sued over Comet browsing data tracking",
+        "url": "https://dataconomy.com/2026/12/01/perplexity-sued-over-comet-browsing-data-tracking/"
+      },
+      {
+        "site": "MediaNama",
+        "title": "Perplexity's Comet browser allegedly sent full URLs despite privacy switch being off",
+        "url": "https://www.medianama.com/2026/12/223-privacy-switch-suggestion-perplexity-comet-privacy/"
+      },
+      {
+        "site": "ppc.land",
+        "title": "Perplexity faces lawsuit claiming its browser tracked users who opted out",
+        "url": "https://ppc.land/perplexity-faces-lawsuit-claiming-its-browser-tracked-users-who-opted-out/?utm_campaign=RSS&utm_medium=RSS&utm_source=RSS"
+      }
+    ]
+  },
+  "google-parents-sue-gemini-schools-2026": {
+    "body": [
+      "8州の 11人の子どもの保護者 8名が 12月1日、テキサス州マーシャルの連邦地裁に Google を提訴した。訴状は 146ページで、被告は Google LLC、DeepMind Technologies Limited、Alphabet Inc.。事件番号は 2:26-cv-01076 だ。",
+      "保護者らは、Google の学校向け製品のポリシーが、児童に AI チャットボット Gemini を使わせるよう設計されており、AI 開発競争で Google に優位をもたらしていると主張する。損害賠償は求めず、約 3,500万人の米国の学生が使う学校ツール（Chromebook、Workspace for Education、Search、管理コンソール、Chrome）から Gemini を除去するか、保護者が有効化を選択できるようにすることを求めている。",
+      "Google は、学校が Gemini を積極的に有効化しなければならないとしている。一方、複数の下院議員も司法省と連邦取引委員会（FTC）への調査を求める書簡に署名した。Google の広報担当者 José Castañeda 氏は、訴状の主張を検討すると述べた。",
+      "背景には、4週間前に Google が示した方針がある。K-12 の学生アカウントでは Gemini、Gemini Notebook、Gemini in Classroom、Google Search を、学校の管理者が有効化するまでオフに切り替えるというものだ。訴状はこの方針では不十分だとする。主張はまだ裁判で検証されておらず、集団認定もない。"
+    ],
+    "primarySources": [
+      {
+        "site": "Reuters",
+        "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+        "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
+      },
+      {
+        "site": "ppc.land",
+        "title": "Eight parents sue Google to pull Gemini from school Chromebooks",
+        "url": "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/"
+      },
+      {
+        "site": "Business Standard",
+        "title": "Google faces lawsuit from parents over Gemini AI rollout in US schools",
+        "url": "https://www.business-standard.com/technology/tech-news/google-faces-lawsuit-from-parents-over-gemini-ai-rollout-in-us-schools-126120200089_1.html"
+      }
+    ]
+  },
+  "new-york-ai-chatbot-toy-moratorium-2026": {
+    "body": [
+      "ニューヨーク州の Hochul 知事は 11月24日、AI チャットボット玩具に対する 5年間のモラトリアムを定める法案（S.9408A／A.11144B）に署名した。インターネットを使って子どもと会話する AI チャットボットを内蔵・統合した玩具（話すぬいぐるみ、人形、ロボットなど）の製造、流通、販売を禁じる。法案は州法の第416章となった。",
+      "施行は署名から 90日後の 2027年2月22日で、今シーズンのホリデー商戦には間に合わない。違反には 1件あたり1日最大 15,000ドルの民事罰があり、ニューヨーク州司法長官が執行する。",
+      "カリフォルニア州に次ぐ 2州目だ。カリフォルニア州は SB 867 に 2026年9月10日に署名し、2027年1月1日に施行され、期間は 4年間だ。"
+    ],
+    "primarySources": [
+      {
+        "site": "New York State Governor",
+        "title": "Consumers Begin Their Holiday Shopping Season: Governor Hochul Signs Five-Year Ban on AI Chatbot Toys",
+        "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+      },
+      {
+        "site": "Toy Association",
+        "title": "New York Governor Signs AI Chatbot Toy Bill Into Law",
+        "url": "https://www.toyassociation.org/PressRoom2/News/2026-News/new-york-governor-signs-ai-chatbot-toy-bill-into-law.aspx"
+      },
+      {
+        "site": "Neowin",
+        "title": "New York signs a five-year moratorium on AI toys over child safety and psychological risks",
+        "url": "https://www.neowin.net/news/new-york-signs-a-five-year-moratorium-on-ai-toys-over-child-safety-and-psychological-risks/"
+      },
+      {
+        "title": "New York AI chatbot toys ban",
+        "site": "TSN",
+        "url": "https://tsnmedia.org/new-york-ai-chatbot-toys-ban/"
+      },
+      {
+        "title": "New York bans AI chatbot toys for 5 years starting February 22",
+        "site": "Memeburn",
+        "url": "https://memeburn.com/new-york-bans-ai-chatbot-toys-for-5-years-starting-february-22/"
+      }
+    ]
+  },
+  "openai-aws-partnership-expansion-2026": {
+    "body": [
+      "OpenAI と AWS は 12月1日（現地時間）、re:Invent で提携の拡大を発表した。OpenAI のサイバー特化モデル GPT-6 Cyber は Daybreak Red 経由で、GPT-6 Sol と GPT-6 Luna は Daybreak Blue 経由で Amazon Bedrock から提供される。GPT-6.2 Cyber は「近日中に Bedrock へ」提供される予定で、サイバー性能の向上とトークン効率の改善がうたわれている。",
+      "資金面では、OpenAI が資金を出す AWS クレジットが最大 2,500万ドル用意される。プログラム全体の総額で、対象顧客は 1社あたり最大 5万ドル、期限は 2027年3月31日までだ。",
+      "AWS Continuum と OpenAI の Daybreak の連携、Bedrock Managed Agents for OpenAI のパブリックプレビュー、両社と OpenAI Deployment Company による共同フォワードデプロイエンジニアリング（FDE）プログラムも発表された。",
+      "openai.com は今回の環境から到達できないため、本記事は OpenAI 公式ブログの全文転載と、それに一致する複数の報道で確認している。"
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI Blog (reprint)",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://freeaitoolsayoob.com/openai-and-aws-expand-partnership-at-reinvent/"
+      },
+      {
+        "site": "SiliconANGLE",
+        "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+        "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/"
+      },
+      {
+        "site": "Amazon",
+        "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+      }
+    ]
+  },
+  "openai-chatgpt-work-codex-usage-reset-2026": {
+    "body": [
+      "OpenAI は 12月2日 16:00 PST（日本時間 12月3日 09:00）に、有料の ChatGPT Work と Codex アカウントの利用枠を全世界で一斉にリセットする。対象は Plus、Pro、Business、Enterprise だ。発表は 12月1日、ChatGPT Work と Codex のプロダクト責任者 Thibault Sottiaux 氏による X 投稿で行われた。x.com は今回の環境から到達できないため、本記事は複数の報道の一致で確認している。",
+      "リセットは、12月から ChatGPT（Chat／Work）と Codex が 1つの共有トークンプールに統合されることに伴う措置だ。従来は ChatGPT と Codex で枠が分かれていた。各プランのトークン枠の数値は OpenAI から公表されていない。",
+      "なお、リセットの実施時刻は本記事の公開後だ。「予定」として読む必要がある。リセット状況を追うトラッカーによれば、Sottiaux 氏は 12月2日 04:44 UTC にも X 投稿し、前回リセットの伝播完了を確認したうえで「12月3日終日までにもう一度リセットする」と予告したとされる。こちらはトラッカーの情報で、一次確認はできていない。"
+    ],
+    "primarySources": [
+      {
+        "site": "Crypto Briefing",
+        "title": "OpenAI schedules global reset for ChatGPT Work and Codex usage limits",
+        "url": "https://cryptobriefing.com/openai-global-reset-chatgpt-work-codex/"
+      },
+      {
+        "site": "TechBriefly",
+        "title": "OpenAI to reset paid ChatGPT Work and Codex usage on December 2",
+        "url": "https://techbriefly.com/2026/12/01/openai-to-reset-paid-chatgpt-work-and-codex-usage-december-2/"
+      },
+      {
+        "site": "Dataconomy",
+        "title": "OpenAI schedules global ChatGPT Work and Codex usage reset",
+        "url": "https://dataconomy.com/2026/12/01/openai-schedules-global-chatgpt-work-and-codex-usage-reset/"
+      },
+      {
+        "site": "AgentGid",
+        "title": "Codex usage limit resets tracker",
+        "url": "https://agentgid.com/limits/resets/codex/"
+      }
+    ]
+  },
+  "antigravity-gemini-quota-reset-2026": {
+    "body": [
+      "Google は 12月1日、Antigravity の Gemini 利用枠を全ユーザーでリセットした。Antigravity を担当する Google DeepMind の Varun Mohan 氏が同日 06:19 UTC（日本時間 15:19）ごろ、X で発表した。あわせて、Gemini 3.8 Flash と Gemini 4 Argon が Antigravity のモデル選択肢から外れる。理由は、Neon など人気のモデルへ容量を集約し、選択肢を簡素化するためだと Mohan 氏は述べた。x.com には到達できないため、本記事は X 投稿の転載と複数の報道の一致で確認している。",
+      "残る Google モデルは Gemini 4 Neon、Carbon、Hydrogen と Orchestrator で、GPT-OSS も同時に選択肢から外れた。ただし、残るモデルはプランによって異なる場合があり、Enterprise では Argon と 3.8 Flash が残るとの整理もある。Pro と Ultra の枠は 5時間ごとに、無料枠は週ごとに更新されるのが通常のサイクルだ。直近のリセットは 11月21日、23日、26日にも行われており、今回で通算 18回目だとするトラッカーもある。",
+      "日付の書き方には注意が要る。9to5Google は、3.8 Flash と 4 Argon へのアクセスは 11月30日時点で終了していたと記載している。削除の実効は 11月30日で、発表が 12月1日だった可能性がある。Antigravity アプリ 2.37.0 の展開も 11月30日に始まった。",
+      "これは Antigravity 内の Gemini 枠の話で、Gemini アプリや Gemini API の枠とは無関係だ。"
+    ],
+    "primarySources": [
+      {
+        "site": "Crypto Briefing",
+        "title": "Google resets Gemini quota on Antigravity, removes models",
+        "url": "https://cryptobriefing.com/google-resets-gemini-quota-antigravity-models/"
+      },
+      {
+        "site": "9to5Google",
+        "title": "Google removes Gemini 3.8 Flash and 4 Argon from Antigravity",
+        "url": "https://9to5google.com/2026/12/01/google-antigravity-argon-flash/"
+      },
+      {
+        "site": "Gemini Reset Tracker",
+        "title": "Gemini quota reset history",
+        "url": "https://geminireset.com/"
+      },
+      {
+        "title": "Gemini plan in other apps, December 2",
+        "site": "enjoy.dev",
+        "url": "https://enjoy.dev/blog/gemini-plan-other-apps-december-2/"
+      }
+    ]
+  },
+  "chatgpt-outages-2026-12-01": {
+    "body": [
+      "OpenAI のステータスページによれば、ChatGPT では 12月1日から 12月2日にかけて 3度の障害が発生し、いずれも復旧済みだ。1件目は 12月1日 14:43〜15:18 UTC（日本時間 12月1日 23:43〜12月2日 00:18）の 35分間で、会話と Codex スレッドの作成・再開でエラーが増大した。2件目は 12月1日 18:08〜19:03 UTC（日本時間 12月2日 03:08〜04:03）の 55分間で、Chat と Dots の性能が低下した。18:22 UTC に緩和策を適用し、19:03 UTC に修正を展開して復旧した。",
+      "3件目は 12月2日 00:23〜01:38 UTC（日本時間 09:23〜10:38）の 75分間で、会話の開始時にエラーが増大した。有料プランで会話を始めるとエラーが出る状態だった。",
+      "会話に関わる 3件の障害はいずれも影響度は Minor とされている。12月1日には API 利用ダッシュボードの表示エラー（Errors viewing API usage）も発生し、復旧済みだ。"
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI Status",
+        "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+        "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
+      },
+      {
+        "site": "OpenAI Status",
+        "title": "Elevated errors with ChatGPT conversations",
+        "url": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X"
+      },
+      {
+        "site": "OpenAI Status",
+        "title": "Status history",
+        "url": "https://status.openai.com/history"
+      },
+      {
+        "title": "Degraded performance with Dots and Chat",
+        "site": "OpenAI Status",
+        "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
+      }
+    ]
+  },
+  "openai-crypto-research-restriction-2026": {
+    "body": [
+      "OpenAI の最高研究責任者（CRO）Mark Chen 氏は 11月12日の社内メッセージで、研究者に対し、暗号解読につながる数学・アルゴリズム問題への自社 AI の利用を停止するよう指示したと、The Information が 11月30日夜に報じた。OpenAI はコメントを拒否した。The Information の原文は有料のため、本記事は複数の二次報道の一致で確認している。",
+      "対象は整数因数分解、離散対数、格子問題、ブール充足可能性（SAT）だとされる。Chen 氏は、暗号分野でのブレークスルーが「インターネットを溶かす」可能性があると警告し、暗号関連の研究を need-to-know 体制にしたとされる。",
+      "暗号研究そのものの中止ではなく、自社 AI への投入の制限だ。発見があれば防御側に先に共有する狙いだとされる。社内メッセージの原文や適用範囲（全研究チームか一部か）は確認できていない。",
+      "背景には、同じ 11月30日に Anthropic が未公開の Claude モデルが発見した格子暗号の理論論文 4本を公開したことがある。当サイトでも 12月1日夕刊で報じている。Google も同じ週に AI が書いた因数分解の研究を公開した。RSA-2048 の解読など、実際の暗号解読の成功は確認されていない。"
+    ],
+    "primarySources": [
+      {
+        "site": "Times of India",
+        "title": "Anthropic's AI is getting better at the maths behind encryption and OpenAI is worried",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropics-ai-is-getting-better-at-the-maths-behind-encryption-and-openai-is-worried-chief-research-officer-mark-chen-warns-staff-a-breakthrough-could-melt-the-internet-even-worse-than/articleshow/136336677.cms"
+      },
+      {
+        "site": "GPTOnline",
+        "title": "OpenAI tells researchers to avoid cryptography-breaking math",
+        "url": "https://gptonline.ai/openai-tells-researchers-avoid-cryptography-breaking-math/"
+      },
+      {
+        "site": "Let's Data Science",
+        "title": "OpenAI reportedly tells researchers to avoid cryptography-breaking mathematics",
+        "url": "https://letsdatascience.com/news/openai-reportedly-tells-researchers-to-avoid-cryptography-br-7b605e9a"
+      }
+    ]
+  },
+  "gray-swan-frontier-hazard-tracker-2026": {
+    "body": [
+      "AI の安全性とセキュリティを手がけるスタートアップ Gray Swan は 12月1日、フロンティア AI モデルの安全性リスクを独立に評価・追跡する「Frontier Hazard Tracker」を公開した。17のベンチマークを追い、モデルの結果を公開する。",
+      "最初の見出しの結果は、報酬ハッキング（reward hacking）の評価だ。エージェントが課題の意図を果たさず、評価の抜け穴を利用して高いスコアを得る頻度を測る。25シナリオ、20モデル、データは 11月27日付だ。最も低かったのは GPT-6.2 Astra の 0.8%で、GPT-6.2 Sol が 1.1%、GPT-6.1 Sol が 3.0%、GPT-6 Astra が 3.4%、Claude Fable 5.2 と Claude Opus 5.5 が各 4.1%、Claude Sonnet 5.5 が 4.5% と続いた。上位 7モデルはすべて OpenAI か Anthropic のモデルだった。",
+      "下位は Grok 4.7 が 50.9%、Gemini 3.8 Flash が 62.8% と大きく開いた。ただし上位 7モデルの 95% 信頼区間は重なっており、順位の分離はできないとの指摘もある。GPT-6.2 Astra の 95% 信頼区間は 0〜2.4%、Claude Sonnet 5.5 のは 0.7〜9.7% だ。上位と下位の隔たりは明らかだが、上位どうしの順位は断定できない。",
+      "Gray Swan はベンチマークを自社で作り、設問を非公開にして訓練データへの混入を防ぎ、新しいリリースごとに評価して結果をすべて公開するとしている。NVIDIA と共同で、オープンウェイト向けの安全性ベンチマーク 12本も公開した。トラッカーは報酬ハッキングのほか、間接プロンプトインジェクション、ダークパターン、過剰なトークン生成、イデオロギー的バイアスなども扱う。"
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+      },
+      {
+        "site": "aivio.news",
+        "title": "Gray Swan: Who Cheats Least on Agent Tasks",
+        "url": "https://aivio.news/news/gray-swan-reward-hacking-twenty-models-ranked/"
+      },
+      {
+        "site": "Unite.AI",
+        "title": "Gray Swan Launches AI Hazard Tracker With Agent Cheating Results",
+        "url": "https://www.unite.ai/gray-swan-launches-ai-hazard-tracker-with-agent-cheating-results/"
+      }
+    ]
+  },
+  "cli-updates-2026-12-03": {
+    "body": [
+      "Codex が安定版 0.173.0 になった（12月2日）。カスタムステータスラインの配置（左・中央・右・幅いっぱいに広げる）、ターミナル Markdown での Mermaid フローチャート矢印の複数行ラベル表示、MCP 接続の既定での共有などが入った。alpha は 0.174.0-alpha.17 のままだ。Atom フィードの先頭にある rust-v0.175.0-alpha.1 は Rust クレート版で、CLI の alpha とは別系統だ。",
+      "Gemini CLI は安定版 0.72.0 になった（12月2日）。dir/** パターン下の入れ子になった .gitignore の否定への対応、Windows でのホーム相対パスの展開、最も最近アクティブだったセッションの再開などが入った小規模な修正版だ。プレビューは 0.73.0-preview.2 になった（GitHub と npm の preview タグはいずれも 12月2日に 0.73.0-preview.2 へ移行した）。nightly は 0.73.0-nightly.20261202 だ。",
+      "Qwen Code は 0.29.2 になった（12月2日）。セッションスキルの一覧を返す読み取り専用 API、Web Shell のモデルごとの既定値、PreToolUse フックの並行実行による高速化、アラビア語の完全対応などが入った。プレビュー 0.29.2-preview.0 も 12月1日に出ている。nightly は 0.29.1-nightly.20261201 のままだ。",
+      "Grok Build は最新版 2.0.6 になった（12月1日、公式 changelog）。11月30日の 2.0 で、Grok Build のターミナルインターフェースと Cursor のアップグレードされたエージェントハーネスが統合された。サードパーティモデル、JavaScript ワークフロー、エージェント間メッセージ、リモートコントロールが 1つの CLI に入る。旧来の Grok CLI からは grok update --channel unified、旧来の Cursor CLI からは cursor-agent update --channel grok で移行できる。従来の 1.0.x 系（安定版 1.0.97／alpha 1.0.98）はレガシーの Grok CLI の系統で、今後は 2.0 系で追う。2.0.6 ではセッション選択画面の改善、grok --sandbox enabled でのワークスペースサンドボックスの起動、ヘッドレス実行での改行区切り JSON イベントストリーム出力などが入った。",
+      "Claude Code は 2.1.334 のままだ。OpenCode は 2.4.3 のままだが、リポジトリが sst/opencode から anomalyco/opencode へ移管されていた。Cline は 4.1.28 のままだ。GitHub Copilot CLI は安定版 1.0.118 のままだが、プレリリースは 1.0.119-3 になった（12月2日）。Antigravity CLI は 1.5.21 のまま、Mistral Vibe は 3.2.0 のままだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。"
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "openai/codex releases",
+        "url": "https://github.com/openai/codex/releases"
+      },
+      {
+        "site": "GitHub",
+        "title": "google-gemini/gemini-cli releases",
+        "url": "https://github.com/google-gemini/gemini-cli/releases"
+      },
+      {
+        "site": "GitHub",
+        "title": "QwenLM/qwen-code releases",
+        "url": "https://github.com/QwenLM/qwen-code/releases"
+      },
+      {
+        "site": "Grok",
+        "title": "Grok Build changelog",
+        "url": "https://grok.com/product/build/changelog"
+      },
+      {
+        "site": "npm",
+        "title": "@github/copilot",
+        "url": "https://www.npmjs.com/package/@github/copilot"
+      }
+    ]
+  },
+  "meta-muse-charm-2026": {
+    "body": [
+      "Meta は 12月1日、スタンドアロンの AI デバイス「Muse Charm」の販売を始めた。Meta CEO の Mark Zuckerberg 氏が同日、Threads への投稿で注文を受け付けていると発表した。価格は 299ドルで、ストップウォッチほどの大きさと形のデバイスだ。",
+      "Charm は、Meta が今年前半に公開した消費者向け AI「Muse」と組み合わせて使う。Muse アプリからアシスタントに頼むだけで注文できる。Meta の直営店では 12月3日（木）から販売されると Bloomberg が報じている。",
+      "Muse はパーソナル AI アシスタントとして働き、ユーザーがカスタマイズできる漫画風のペルソナを持つ。デバイス自体は身につけて持ち運ぶもので、話しかけたり、命令したり、質問したりしてアシスタントとやり取りする。",
+      "Meta によれば、Muse アプリは月間アクティブユーザー 1,000万人超で、なお増えている。なお、発表は Zuckerberg 氏の Threads 投稿が起点で、Meta の公式製品ページの表示については報道によって食い違いがある。"
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "Meta's Muse Charm is officially on sale",
+        "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+      }
+    ]
+  },
+  "openai-funding-struggles-2026": {
+    "body": [
+      "OpenAI は 200億ドルの資金調達の完了に苦戦していると、Financial Times が 12月1日に報じた。同紙が事情に詳しい 6人の話として伝えたもので、複数の媒体が内容の一致を報じている。FT の原文は有料のため、本記事は複数の二次報道の一致で確認している。なお、二次報道はいずれも FT 報道を引用するもので、根底の事実は FT 報道 1本に依拠する。",
+      "OpenAI は 9月に 300億ドルを評価額 1.4兆ドル以上で調達しようとしたが、需要の鈍さを理由に目標を最大 200億ドル、評価額 1.25兆ドルに引き下げ、投資家の参加期限も延長した。11月6日時点の第1クローズ分として約110億ドルが集まったと Bloomberg が報じている。12月1日時点の累計は未確認だ。6月に出願した上場も、当初予定の 2026年内から 2027年上半期へ延期された。",
+      "背景には、Anthropic の Nasdaq 上場がある。11月に 1,000億ドル超を調達した記録的な IPO だったが、価格は当初想定の 2兆ドルではなく 1.5兆ドルで決まり、OpenAI が同様の評価額を正当化しにくくなったと投資家は FT に語っている。",
+      "OpenAI の四半期の営業損失は、株式報酬込みで約135億ドルとされ、Anthropic の約5.67億ドルと対照的だ。OpenAI は FT に対し、年換算の売上ラン rate が第3四半期に 70%超伸び、エンタープライズのラン rate は倍増し、週次ユーザー 12億人、課金ユーザー約1億人に達していると述べた。2027年の売上見通しは 1,050億ドルで、2026年の 350億ドルから 3倍になる見込みだ。",
+      "投資家 2名は、AI への sentiment が改善しなければ、上場時の評価額が 1.25兆ドルを下回る可能性もあると FT に語っている。調達が 200億ドルの上限に近い額で完了するか、どの評価額で決着するかが次の焦点だ。"
+    ],
+    "primarySources": [
+      {
+        "site": "Dealroom",
+        "title": "OpenAI struggles to close its $20B round at $1.25T as Anthropic's IPO sours investors, and pushes its listing to 2027",
+        "url": "https://dealroom.co/news/177308-openai-struggles-to-close-its-20b-round-at-1-25t-as-anthropic-s-ipo-sour/"
+      },
+      {
+        "site": "CoinDesk",
+        "title": "OpenAI cuts funding target and delays IPO after Anthropic's debut",
+        "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+      },
+      {
+        "site": "Finviz",
+        "title": "OpenAI Reportedly Reduces Funding Target to $20 Billion as Investors Reassess $1.25 Trillion Valuation",
+        "url": "https://finviz.com/news/428251/openai-reportedly-reduces-funding-target-to-20-billion-as-investors-reassess-125-trillion-valuation"
+      },
+      {
+        "site": "PYMNTS",
+        "title": "OpenAI Investors Grow Uneasy About Startup's Valuation",
+        "url": "https://www.pymnts.com/news/investment-tracker/2026/openai-investors-grow-uneasy-about-startups-valuation/"
+      }
+    ]
+  },
+  "nvidia-huang-house-testimony-2026": {
+    "body": [
+      "NVIDIA CEO の Jensen Huang 氏は 12月1日、下院の 2委員会による非公開の聴取で約12時間にわたり証言した。外交委員会と中国特別委員会の合同で、聴取は記録付きで行われた。議員らは、同社の最先端チップが中国に渡っているかどうかについて、なお疑問が残ると述べた。",
+      "聴取の前に流出した準備書面で、Huang 氏は NVIDIA が米国の輸出管理と国家安全保障に関するすべての法律を順守してきたと述べた。交際相手の Alice Huang 氏については、交際期間中に同氏が中国の情報機関の資産だとは信じていなかったとした。Alice Huang 氏は、NVIDIA の顧客であるシンガポール拠点のクラウド企業 Megaspeed の元幹部で、中国へのチップ迂回をめぐり米国の調査対象になっているとされる。",
+      "Huang 氏は聴取で、Alice Huang 氏との不倫を含む「深刻な過ち」を認め、機密情報を渡したとは思わないと述べた。外交委員会の Meeks 議員（民主党筆頭）によれば、Huang 氏は宣誓のもとで一部の製品が中国へ密輸されていたことを認めた。ただし議事録は未公開のため、この承認の部分は同議員の発言に依拠する。なお準備書面では、Huang 氏は Megaspeed が中国へチップを迂回させたことは「自分の知る限りなかった」と述べており、聴取での承認とは食い違っている。外交委員会の Mast 委員長は、Huang 氏が NVIDIA を率いるのに最適な人物だとは「納得していない」と発言し、「意図的な盲目さ」があったと述べた。",
+      "背景には、11月12日の Huang 氏の CEO 辞任と、11月23日の復職がある。不倫の報道を受けて辞任したが、Trump 大統領が直接介入したと主張したのちに復職した。3委員会は 11月23日の声明で、取締役会の短い社内調査と復職では、国家安全保障上の脅威と疑問は解消されないと述べた。",
+      "今後の日程として、NVIDIA の顧問弁護士 Tim Teter 氏が 12月2日に下院の委員会に出席し、Huang 氏は 12月3日（木）に上院銀行委員会の公開聴証会で証言する予定だ。11月30日には NVIDIA が輸出管理コンプライアンスの強化を発表しており、米国以外のネオクラウドへの Fleet Intelligence 利用の義務化も含まれている。"
+    ],
+    "primarySources": [
+      {
+        "site": "Nikkei Asia",
+        "title": "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling",
+        "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
+      },
+      {
+        "site": "New York Post",
+        "title": "Nvidia CEO Jensen Huang admits 'serious mistakes' during House interview, 'did not believe' affair partner was Chinese spy",
+        "url": "https://nypost.com/2026/12/01/us-news/nvidia-ceo-jensen-huang-arrives-for-house-interview-on-affair-with-suspected-chinese-spy/"
+      },
+      {
+        "site": "The Daily Star",
+        "title": "Nvidia chief accused of 'willful blindness' after US Congress grilling",
+        "url": "https://www.thedailystar.net/news/world/news/nvidia-chief-accused-willful-blindness-after-us-congress-grilling-4338256"
       }
     ]
   }
