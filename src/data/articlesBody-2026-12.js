@@ -3250,6 +3250,666 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://kiro.dev/docs/upgrade-guides/migrating-from-q/"
       }
     ]
+  },
+  "google-gemini-4-live-translate-2026": {
+    "body": [
+      "Google は 12月2日、リアルタイム音声モデル Gemini 4 Live と Gemini 4 Live Translate を発表した。Gemini 4 Live は初回音声までの遅延を 0.39秒に短縮し、Gemini 3.8 Live の 3倍以上高速になった。高思考モードでは Tau Voice v2 のスコアが 79.6%で、前世代の 65.1% から上がった。Live Translate は 70言語超の同時通訳で、翻訳開始までの待ち時間を 3秒超から 2秒未満へほぼ半減した。",
+      "Gemini 4 Live は速度と思考の両立が特徴だ。開発者は thinking_level で思考レベルを調整でき、単純な応答は速く、複雑な作業では思考を上げる。複数ステップのツール呼び出しが必要な場合も、モデルはまず応答して会話を続けながら裏で作業を進める。Google によれば、高思考モードでは速度と推論品質のパレートフロンティアに位置するという。なお、これらの数値は Google の自社発表値で、独立した検証は確認できていない。",
+      "開発者向けには Google AI Studio と Gemini Live API で 2,000超のプリセット音声が使える。ブランドの声を再現するカスタム音声複製は Gemini API の Tier 3 プロジェクト向けで、口頭の同意確認と安全策を伴う。Gemini アプリでは米国・英国・インド・インドネシア・韓国・ブラジルの現地アクセントの新しい声も選べる。プロアクティブ動画では、カメラや画面の変化を検知してモデルが自発的に発話する。AI Studio のトグルと Gemini Live API のプレビューで利用でき、視覚障害者向けの Aira Explorer アプリで試験運用されている。",
+      "Live Translate の評価では、FLORAS、ACL 60/60、MCIF から集めた 12言語ペア・1,500発話で他社のストリーミング翻訳モデルと比較した。Google によれば、開始までの待ち時間は 1.83秒で評価モデル中最速、話者との声の一致度は最高、翻訳品質は最上位に近い。S2S AutoMQM による翻訳品質は 0.54 から 0.64 に上がった。ただし The Decoder の比較では、翻訳品質と声の自然さでは Qwen 3.8 LiveTranslate がわずかに上回り、翻訳中の遅れも前世代より長いという。開始の速さと継続中の遅れは別物で、用途によって評価は変わる。",
+      "提供範囲は広い。Gemini 4 Live は Gemini アプリと Antigravity ですでに利用でき、Search Live には今後数週間で展開する。Gemini 4 Live Translate は Google 翻訳アプリ（Android／iOS、全世界）と Google Meet で展開中だ。両モデルとも 12月10日発売の Gemini 搭載スマートグラスに搭載される。企業向けは Gemini for business 経由の API で近日提供される。料金は前世代から据え置きで、Gemini 4 Live は音声入力が 100万トークンあたり 3ドル、音声出力が 12ドル。Live Translate は音声入力 3.50ドル、音声出力 21ドルで、合計で 1分あたり約 0.0368ドルになる。",
+      "安全性では、すべての音声ストリームに SynthID の透かしが入り、AI 生成の音声だと検出できる。詳細な評価と安全策はモデルカードに記載されている。Gemini 4 Live は Antigravity のネイティブ音声モードの中核にもなり、開発者は音声だけで複数ファイルの作業開始やデバッグ、定型作業の口頭承認ができる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Gemini 4 Live と前世代の比較（Google の自社発表値）",
+        "headers": [
+          "項目",
+          "Gemini 4 Live",
+          "Gemini 3.8 Live"
+        ],
+        "rows": [
+          [
+            "初回音声までの遅延",
+            "0.39秒",
+            "1秒超"
+          ],
+          [
+            "Tau Voice v2（高思考）",
+            "79.6%",
+            "65.1%"
+          ],
+          [
+            "プリセット音声",
+            "2,000超",
+            "—"
+          ],
+          [
+            "音声入力（100万トークンあたり）",
+            "$3.00",
+            "$3.00（据え置き）"
+          ],
+          [
+            "音声出力（100万トークンあたり）",
+            "$12.00",
+            "$12.00（据え置き）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "Gemini 4 Live Translate と前世代の比較（Google の自社発表値）",
+        "headers": [
+          "項目",
+          "Live Translate",
+          "3.5 Live Translate"
+        ],
+        "rows": [
+          [
+            "翻訳開始までの待ち時間",
+            "1.83秒",
+            "3.20秒"
+          ],
+          [
+            "対応言語",
+            "70超",
+            "—"
+          ],
+          [
+            "S2S AutoMQM（翻訳品質）",
+            "0.64",
+            "0.54"
+          ],
+          [
+            "音声入力（100万トークンあたり）",
+            "$3.50",
+            "$3.50（据え置き）"
+          ],
+          [
+            "音声出力（100万トークンあたり）",
+            "$21.00",
+            "$21.00（据え置き）"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 0,
+        "alt": "Artificial Analysis による初回音声までの遅延の比較チャート。Gemini 4 Live は 0.39秒で、Gemini 3.8 Live の 1秒超から 3倍以上高速になったことを示す",
+        "caption": "出典：Google 公式ブログ「Introducing Gemini 4 Live and Gemini 4 Live Translate」— 初回音声までの遅延の比較",
+        "src": "articles/quote-google-gemini-4-live-ttfa.webp"
+      },
+      {
+        "afterParagraph": 0,
+        "alt": "Tau Voice v2 の精度比較チャート。Gemini 4 Live の高思考モードは 79.6%で、前世代の 65.1% を上回る",
+        "caption": "出典：Google 公式ブログ「Introducing Gemini 4 Live and Gemini 4 Live Translate」— Tau Voice v2 の精度比較",
+        "src": "articles/quote-google-gemini-4-live-tau-voice.webp"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      {
+        "site": "The Decoder",
+        "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+      }
+    ]
+  },
+  "openai-chatgpt-dots-plus-2026": {
+    "body": [
+      "OpenAI は 12月2日、常駐型パーソナルエージェント Dots を ChatGPT Plus に拡大した。Dots は 9月に Pro 中心で始まったが、Plus の月額 20ドルで利用できるようになり、参入価格が 5分の1になった。欧州経済領域（EEA）・英国・スイスでも Plus／Pro で使えるようになった。Plus への展開は段階的で、18歳以上が対象だ。",
+      "Dots は専用のクラウドコンピュータを持ち、会話の合間も動き続けるエージェントだ。ChatGPT や Codex との過去の会話から利用者の好みを学び、1万超のプラグインを使って予約や買い物、メールの下書き、価格変動の監視などをこなす。Plus では主に GPT-6.2 Sol が動かすと、OpenAI のシステムカードは説明している。",
+      "新機能も同時に発表した。Activity ビューでは進行中の作業を監視し、必要なら止められる。1Password や ChatGPT のパスワードマネージャに保存したログイン情報を使い、利用者の承認のもとでサイトへログインできる。米国の Plus／Pro 利用者は ChatGPT Wallet で購入もでき、カード情報は Dot にも事業者にも渡らない仕組みだ。Dots にはまもなく独自のメールアドレスも付き、転送したメールの読み取りや会議への参加もできるようになる。",
+      "企業向けでは、Enterprise ワークスペースで Dots が既定でオンになった。2027年1月13日までは追加料金なしで試せ、1月14日から課金が始まる。モバイルアプリも新デザインになり、Dot の専用タブとピン留めができる。ChatGPT の週次アクティブユーザーは 12億人、課金ユーザーは 1億人超だと OpenAI は発表した。なお、Dots へのテキスト送信は引き続き米国・カナダ・メキシコの一部の Pro 利用者に限られる。",
+      "注意点として、OpenAI の公式ブログ記事は本稿執筆時点で直接確認できておらず、内容は TechCrunch と TestingCatalog など複数媒体の報道で確認した。Plus の利用枠の数値や上限は公表されておらず、「一時的に拡張された利用枠」がいつまで続くかも示されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Dots の提供プラン（2026年12月2日から）",
+        "headers": [
+          "プラン",
+          "Dots の扱い"
+        ],
+        "rows": [
+          [
+            "Plus（月額 $20）",
+            "世界展開（段階的、18歳以上）"
+          ],
+          [
+            "Pro",
+            "EEA・英国・スイスでも利用可能に"
+          ],
+          [
+            "Business Standard／Premium",
+            "対象に"
+          ],
+          [
+            "Enterprise",
+            "既定でオン。2027年1月13日まで無料、1月14日から課金"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      },
+      {
+        "site": "TestingCatalog",
+        "title": "OpenAI brings dots to ChatGPT Plus and expands in Europe",
+        "url": "https://www.testingcatalog.com/openai-brings-dots-to-chatgpt-plus-and-expands-in-europe/"
+      }
+    ]
+  },
+  "discovery-loop-seed-1-2b-2026": {
+    "body": [
+      "元 Google チーフサイエンティストの Jeff Dean 氏が 8月に共同創業した AI 研究スタートアップ Discovery Loop は、12月2日、12億ドルのシードラウンドをクローズしたと発表した。Radical Ventures と Khosla Ventures が主導し、Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet が参加した。個人投資家は 200人超で、Geoffrey Hinton 氏、Yann LeCun 氏、John Hennessy 氏、Jennifer Doudna 氏、Fei-Fei Li 氏、Raquel Urtasun 氏、Vint Cerf 氏らが名を連ねる。",
+      "Discovery Loop は 8月に Dean 氏、Sanjay 氏、Oriol 氏、Quoc 氏の 4人で創業した。目的は、機械学習・科学・工学の重要な問題を解く AI を作ることだ。Public Benefit Corporation として設立され、科学と技術の恩恵をより早く世界へ届けることを掲げる。創業から 3か月で、従業員は 43人になった。創業直後は 24時間で数千件の応募があり、オフィスができる前から 400件超の対面面接をしたという。",
+      "技術面では、エージェントによるモデルの自己改善インフラを構築している。創業直後の数日で、独自のバージョン管理システム、分散ファイルシステム、クラスタースケジューリング、コーディングハーネスを整え、実験とコード変更の作成・実行を完全に制御できるようにした。Dean 氏によれば、この仕組みにより 1人あたりの生産性は他社の 10倍以上で、すでに 5,000回超の自動改善ループを回したという。ただし、これらの数値は同社の自社発表で、独立した検証は確認できていない。",
+      "調達額の大きさが目立つ。12億ドルという規模は、シードラウンドとしては異例の大きさで、研究開発に特化したスタートアップへの資金集中を示す。ただし、調達額の大きさが成果を保証するものではない。評価額や資金の使途の内訳は公表されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Discovery Loop のシードラウンド",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "調達額",
+            "$1.2B（12億ドル）"
+          ],
+          [
+            "主導",
+            "Radical Ventures、Khosla Ventures"
+          ],
+          [
+            "参加",
+            "Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet"
+          ],
+          [
+            "個人投資家",
+            "200人超"
+          ],
+          [
+            "従業員",
+            "43人"
+          ],
+          [
+            "創業",
+            "2026年8月"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Discovery Loop",
+        "title": "Our Seed Round",
+        "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+      }
+    ]
+  },
+  "ora-75m-agentready-2026": {
+    "body": [
+      "AI エージェントがウェブ上でタスクを完了できる基盤を作る Ora は 12月2日、計 7,500万ドルを調達してステルスを脱したと発表した。Sequoia と Index Ventures がシードラウンドを主導し、Bessemer Venture Partners がシリーズ A を主導した。評価額は 4億3,500万ドルと TechCrunch は報じている。共同創業者は、GPT Researcher を作り Tavily を共同創業した Assaf Elovic 氏と、MCP Apps を共同作成し W3C の Agentic Web ワーキンググループ議長を務める Liad Yosef 氏だ。",
+      "Ora の問題意識は、エージェントがウェブで止まることだ。エージェントは依頼を理解し、使うサービスを選べるが、会員登録フォームや日付選択、チェックアウトといった人向けの画面で止まる。Ora はこれを「エージェント体験（AX）」と呼び、企業がエージェント向けに製品を作り直さなくても済むよう、共通のルールと基盤を作るとしている。5年以内にエージェントのウェブ訪問は人の 1,000倍になると見込む。",
+      "中核は公開標準 AgentReady だ。Vercel、Stripe、Auth0、Mintlify、Tavily、Google、Elementor、MIT と共同で策定・維持している。Ora のランカーはサイトを AgentReady に照らして採点し、不足ごとの修正方法を返す。20万超の企業が使っているという。Google、Vercel、MongoDB、Mintlify、Telnyx、Elementor らが、Ora を使って自社製品でのエージェントの動きを確認している。Ora の実験室では、AgentReady だけで実際のタスクでエージェントを 25万回以上動かして計測したという。",
+      "Ora によれば、エージェント向けのインターフェースを用意したパートナーや顧客では、エージェントのタスク完了率が 170%上がり、コストは 95%下がったという。ただし、これらの数値は Ora の自社発表で、独立した検証は確認できていない。投資家には Andrew Ng 氏、Marc Benioff 氏、Dharmesh Shah 氏、Aravind Srinivas 氏らも名を連ねる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Ora の調達",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "調達総額",
+            "$75M"
+          ],
+          [
+            "シード",
+            "Sequoia、Index Ventures が主導"
+          ],
+          [
+            "シリーズ A",
+            "Bessemer Venture Partners が主導"
+          ],
+          [
+            "評価額",
+            "$4.35億（TechCrunch 報道）"
+          ],
+          [
+            "共同創業者",
+            "Assaf Elovic 氏、Liad Yosef 氏"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Ora",
+        "title": "We raised $75M to make the world ready for agents",
+        "url": "https://ora.ai/blog/we-raised-75m"
+      },
+      {
+        "site": "TechCrunch",
+        "title": "Sequoia, Index and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+        "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+      }
+    ]
+  },
+  "microsoft-365-copilot-standalone-2026": {
+    "body": [
+      "Microsoft は 12月1日から、Microsoft 365 Copilot を Microsoft 365 の契約なしで購入できるようにした。Microsoft の公式ブログが「Starting December 1, you can now purchase Copilot without a Microsoft 365 subscription」と明記した。これまで Copilot は Microsoft 365 の対象プランへの追加購入だったが、その前提が外れた。10月14日の Partner Center 告知どおりの変更だ。",
+      "料金は据え置きだ。Microsoft 365 Copilot は 1ユーザーあたり月額 30ドル、300ユーザーまでの Copilot Business は年額契約で月額 21ドル（月払いでは 25.20ドル）で買える。12月31日までは初年度を月額 18ドルとするプロモーション価格もある。従来の「(add-on)」版は新規販売を終え、既存契約は更新できる。従量課金の既定オンは 2027年第3四半期（1〜3月）に延期された。",
+      "内容は従来と同じ Copilot だ。OpenAI や Anthropic などのモデル、Excel・PowerPoint・Word での Copilot、Chat、Copilot Cowork、Code、Autopilot、企業向けセキュリティが入る。Google Workspace のデータとも、Drive、Sheets、Tasks、Calendar、Contacts のプラグインで連携できる。",
+      "ただし、組織データに根ざす Work IQ には引き続き Microsoft 365 ライセンスが必要だ。Work IQ はメール、会議、チャット、文書、Dynamics 365 の業務プロセス、Power BI の知見を Copilot の根拠にする。スタンドアロンの Copilot は Word・Excel・PowerPoint の機能をアシスタント内に持ち込むが、それらのアプリ自体のライセンスにはならない。Google Workspace の顧客が Work IQ と同じ組織コンテキストを得られるわけではない点にも注意が必要だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "スタンドアロン購入の料金（米ドル、1ユーザー月額）",
+        "headers": [
+          "提供形態",
+          "料金",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Microsoft 365 Copilot",
+            "$30",
+            "企業向け"
+          ],
+          [
+            "Microsoft 365 Copilot Business",
+            "$21（年額契約）",
+            "300ユーザーまで。月払いは $25.20"
+          ],
+          [
+            "同 Business（プロモーション）",
+            "$18（年額）",
+            "2026年12月31日まで"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft",
+        "title": "Expanding the availability of Copilot",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077"
+      },
+      {
+        "site": "GeekWire",
+        "title": "Copilot without M365, and more news you didn't hear (but maybe should have) at Microsoft Ignite",
+        "url": "https://www.geekwire.com/2026/copilot-without-m365-and-more-news-you-didnt-hear-but-maybe-should-have-at-microsoft-ignite/"
+      }
+    ]
+  },
+  "nvidia-huang-house-testimony-followup-2026": {
+    "body": [
+      "NVIDIA の Jensen Huang CEO の 12月1日の下院非公開聴取をめぐり、下院の委員長らが批判を強めた。外交委員長の Brian Mast 氏は Huang 氏の姿勢を「willful blindness（意図的な盲目）」と呼び、答えは「到底満足できるものではなかった」と述べた。中国特別委員会の委員長 John Moolenaar 氏も「国家安全保障上の信頼性に深刻な打撃を受けた」と語った。聴取は外交委員会と中国特別委員会の合同で約12時間に及んだ。本記事は 12月2日夕刊の証言記事の続報で、新たに報じられた反応と展開を扱う。",
+      "Huang 氏は準備書面で、Alice Huang 氏に NVIDIA の機密情報を渡したとは思わないと述べ、Megaspeed が AI チップを中国へ迂回したとは承知していないとした。米政府から彼女に関する防御ブリーフィングは受けていないとも述べた。ただ聴取では、Alice Huang 氏との関わりやチップ輸出の詳細について「覚えていない」「知らない」と繰り返し、議員が求める情報に答えなかったという。聴取の議事録は 12月3日にも公開される見込みだ。",
+      "展開もあった。米上院銀行委員会は 12月1日夜、Howard Lutnick 商務長官への召喚状発行を発表した。Lutnick 氏は 12月10日の証言で合意していたが、出席しない意向を示したためだという。共和党の John Kennedy 上院議員は、必要なら召喚状に賛成すると記者団に述べた。その後ホワイトハウスは 12月1日夜、Lutnick 氏が日程変更での証言に応じたと明らかにした。Reuters によれば、証言は 12月17日に非公開の記録付き面談で行われる。",
+      "Trump 大統領は 12月2日、Huang 氏が Alice Huang 氏をスパイだとは思わないと述べたことを大統領執務室で「大きな発言だ」と評し、Huang 氏の CEO 復帰に満足を示した。ホワイトハウスは、Huang 氏に聴取で行政特権を主張するよう指示してはいないとしている。一方、NVIDIA の法務責任者 Tim Teter 氏は 12月2日に同じ委員会で聴取を受ける予定だった。Huang 氏の上院銀行委員会での公開聴証会は 12月3日 10時（米東部時間、日本時間 12月4日 0時）に予定されている。",
+      "聴取は非公開で、議事録はまだ公開されていない。本記事の内容は AP 通信と Reuters の報道によるもので、議員の発言と準備書面の記述には食い違いが指摘されている。議事録の公開後に確認する必要がある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Huang 氏をめぐる今後の日程",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "12月1日（米時間）",
+            "下院 2委員会での非公開聴取（約12時間）"
+          ],
+          [
+            "12月1日夜（米時間）",
+            "上院銀行委員会が Lutnick 商務長官への召喚状発行を発表"
+          ],
+          [
+            "12月3日（米時間）10時",
+            "上院銀行委員会での Huang 氏公開聴証会（日本時間 12月4日 0時）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "The Week（AP）",
+        "title": "Nvidia's Jensen Huang wraps marathon 12-hour interview but leaves lawmakers frustrated",
+        "url": "https://www.theweek.in/wire-updates/international/2026/12/02/nvidia-s-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated.html"
+      },
+      {
+        "site": "Reuters",
+        "title": "Lutnick to testify before Senate Banking Committee on December 17",
+        "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+      }
+    ]
+  },
+  "deepseek-deepinfer-ascend-2026": {
+    "body": [
+      "DeepSeek は 12月1日、推論フレームワーク DeepInfer の Huawei Ascend 向け本番コードを公開した。DeepInfer は 10月に公開した推論フレームワークで、今回の公開は Ascend 950 向けに最適化した本番稼働中のコードだ。対象は DeepSeek V4.1 Flash で、Ascend 950DT システムで実際に大量のユーザー通信を処理しているという。コードは Apache License 2.0 で、リポジトリは deepseek-ai/DeepInfer だ。",
+      "公開された数値は Ascend 950DT-PC16 UBL128 でのものだ。平均入力長 9.8万トークンで、初回応答までの時間（TTFT）の中央値は 277ミリ秒、単一ストリームのデコードは毎秒 137.9トークン。プリフィルはキャッシュなしで 1カードあたり毎秒 2.6万トークン、キャッシュヒット時は毎秒 92.9万トークンで、平均キャッシュヒット率は 97.20%だという。オフピーク価格での 1カードあたりの収益は、DeepSeek の説明では 950DT で 17.6ドル、NVIDIA SM100 では 47.5ドルだ。中国メディアは 950DT の収益を 1枚あたり時間 118元とも報じている。ただし、これらはすべて DeepSeek の自社発表値で、独立した検証は確認できていない。2つの環境の構成は異なるため、単純な比較にはならないと DeepSeek 自身も断っている。",
+      "対象はあくまでオフライン推論だ。KV キャッシュの全体、推論の分離、レプリカ間の負荷分散など、オンラインサービスに必要な一部は未公開で、DeepSeek は社内基盤と強く結びついているためだと説明している。ビルドには Huawei の CANN 9.3 と Arm ベースの aarch64 ホストが必要で、NVIDIA 側は CUDA 13.2 以降が要る。",
+      "背景には、DeepSeek が 11月26〜27日に Ascend 950 向けライブラリを更新していた流れがある。今回の公開は、中国の国産コンピューティング基盤での推論が本番運用に耐えることを示す動きとして報じられている。DeepSeek は次に発表するモデルでも同等の更新を出すとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "DeepInfer の Ascend 950DT での公開値（DeepSeek の自社発表）",
+        "headers": [
+          "項目",
+          "値"
+        ],
+        "rows": [
+          [
+            "モデル",
+            "DeepSeek V4.1 Flash"
+          ],
+          [
+            "平均入力長",
+            "98,440トークン"
+          ],
+          [
+            "初回応答（TTFT）中央値",
+            "277ミリ秒"
+          ],
+          [
+            "単一ストリームのデコード",
+            "137.9トークン／秒"
+          ],
+          [
+            "プリフィル（キャッシュなし）",
+            "26,030トークン／秒／カード"
+          ],
+          [
+            "プリフィル（キャッシュあり）",
+            "929,600トークン／秒／カード"
+          ],
+          [
+            "オフピークの収益／カード・時間",
+            "118元（約 $17.6）。SM100 は $47.5"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "deepseek-ai/DeepInfer",
+        "url": "https://github.com/deepseek-ai/DeepInfer"
+      },
+      {
+        "site": "explainx.ai",
+        "title": "DeepInfer Ascend: DeepSeek Production Code GitHub",
+        "url": "https://explainx.ai/blog/deepseek-deepinfer-huawei-ascend-production-code-december-2026"
+      }
+    ]
+  },
+  "openclaw-google-ai-ultra-2026": {
+    "body": [
+      "OpenClaw は 12月2日、安定版 v2026.12.1 を公開した。3,184件のプルリクエストと 180人のコントリビューターによる大型リリースだ。目玉は、Google AI Ultra の契約者がサブスクリプションで Gemini モデルを使えるようになったことだ。Google の Logan Kilpatrick 氏が 11月20日に「12月2日に第一歩を踏み出す」と予告していた件の具体化で、12月3日未明（日本時間）の ClawCast でも同氏が登壇した。ただし、対象は AI Ultra の契約者だけで、AI Pro は対象外だ。",
+      "仕組みとしては、Gemini API キーと並んで、Google AI Ultra のプランでのサインインが 1つの Google カードにまとめられた。Ultra プランの 1日あたりの上限や対象外のときは、更新タイミングや API キーの案内とともにチャット内で通知が出る。Ultra プランでは使えない Fast モードの表示も止めた。なお、変更履歴に「Sign in with Google」という表現そのものはなく、Google AI Ultra プランでのサインインという形で実装されている。",
+      "機能面では、Code Mode と Tool Search が Labs から正式な設定項目へ移行し、Templates が Labs への参加なしで使えるようになった。Code Mode は複数ステップの作業をまとめて実行し、トークンを減らす。Tool Search は接続したアプリの説明を毎回すべて読み込まず、必要なものだけを探す。Templates はエージェントの指示・スキル・プラグイン・スケジュールを 1つの起点にまとめ、共有できる。",
+      "ほかにも、長時間コマンドの実行中にチャットを操作できる、読み取り専用ステップの後でフォールバックモデルがターンを終えられる、といった改善が入った。リリースは 12月2日 14時55分（日本時間）で、前回の夕刊の締め切り直前だったため本朝刊で扱う。なお、ClawCast 第19回で Kilpatrick 氏が何を語ったかの要約は、本稿執筆時点で確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "OpenClaw v2026.12.1 の規模",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "プルリクエスト",
+            "3,184件"
+          ],
+          [
+            "コントリビューター",
+            "180人"
+          ],
+          [
+            "直接コミット",
+            "280件"
+          ],
+          [
+            "公開日時",
+            "2026年12月2日 14:55（日本時間）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "OpenClaw v2026.12.1",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
+      }
+    ]
+  },
+  "copilot-studio-model-migration-2026": {
+    "body": [
+      "Microsoft 365 の管理者向け通知（Message Center MC1536101）によれば、Power Automate・Power Apps・Copilot Studio の AI プロンプトで使われていたモデルが 12月2日までに後継へ自動移行した。ティアごとに、Basic は GPT-6 Luna、Standard は ChatGPT-latest、Premium は GPT-6 Reasoning になる。退役するモデルには GPT-4.1、GPT-4.1 mini、GPT-5 の複数バージョン、Claude Sonnet 4.6、Claude Opus 4.6、Grok 4.1 Fast reasoning が含まれる。",
+      "移行は自動で、利用者が何もしなくても切り替わる。Microsoft は「移行後の応答は文言・書式・指示の従い方が変わり得る」と明記し、出力の構造や挙動に依存する処理の確認を求めている。JSON のフィールドや条件判定で使う固定の文言、テンプレート、日付・数値の書式など、出力の正確な形に依存するフローが影響を受けやすい。プロンプトでは、退役モデルを選び続けても移行は止まらない。",
+      "今回の移行は 3件の通知の最後の 1件だ。11月12日には Copilot Studio のエージェントが GPT Chat Latest へ移行し（MC1506318）、11月26日にはコンピュータ操作のツールが GPT-6 Sol へ移行した（MC1525997）。エージェント向けには退役モデルを 30日間使い続けられる設定があるが、コンピュータ操作では延長できない。通知自体は 11月3日付で、切り替え日が 12月2日だったため本朝刊で扱う。",
+      "なお、Message Center は管理者ログインが必要なため、本稿執筆時点で通知の原文は直接確認できておらず、内容は Microsoft Learn の公開ページと複数媒体の報道で確認した。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "AI プロンプトの移行先（12月2日まで）",
+        "headers": [
+          "ティア",
+          "移行先"
+        ],
+        "rows": [
+          [
+            "Basic",
+            "GPT-6 Luna"
+          ],
+          [
+            "Standard",
+            "ChatGPT-latest"
+          ],
+          [
+            "Premium",
+            "GPT-6 Reasoning"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Your AI Assistants",
+        "title": "Copilot Studio Model Changes: What to Test by 2 Dec 2026",
+        "url": "https://www.youraiassistants.uk/insights/microsoft-model-switch"
+      }
+    ]
+  },
+  "cli-updates-2026-12-03-morning": {
+    "body": [
+      "GitHub Copilot CLI が安定版 1.0.119 になった（12月2日）。設定で有効化する「Change session directory」ツールで、セッション中に作業ディレクトリを移動できるようになった。Program Resume Protocol（OSC 7577）対応のターミナルでは、再起動後に保存済みのローカルセッションを自動で再開する。プラグイン更新では変更のあったものだけを再インストールし、変わっていないものは再インストールしない。ACP モードでは --max-ai-credits の上限を守り、上限に達したらモデルのリクエストを止める。プレリリースは 1.0.120-0 になった。",
+      "Antigravity CLI が 1.5.22 になった（12月2日）。agy usage でチャットを始めずにクォータを確認できるようになり、スクリプト向けに agy usage --json もある。ファイル編集のバッチ適用がアトミックになり、Windows と SSH セッションの改善、多数の修正が入った。",
+      "Grok Build は 2.0.7 になった（12月2日、mise のバージョンレジストリによる）。変更内容の詳細は公式 changelog で確認できていない。2.0.6 は 12月1日のものだった。",
+      "Codex は安定版 0.173.0、Gemini CLI は安定版 0.72.0（プレビュー 0.73.0-preview.2）、Qwen Code は 0.29.2、Claude Code は 2.1.334、OpenCode は 2.4.3、Cline は 4.1.28、Mistral Vibe は 3.2.0 のままで、新版は確認できていない。OpenCode はリポジトリが sst/opencode から anomalyco/opencode へ移管されており、2.4.3 は移管先のリポジトリで 11月29日に出たものだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "CLI バージョン一覧（2026-12-03 時点）",
+        "headers": [
+          "ツール",
+          "安定版",
+          "プレビュー／その他"
+        ],
+        "rows": [
+          [
+            "Codex",
+            "0.173.0（変更なし）",
+            "alpha 0.175.0-alpha.10"
+          ],
+          [
+            "Gemini CLI",
+            "0.72.0（変更なし）",
+            "preview 0.73.0-preview.2"
+          ],
+          [
+            "Qwen Code",
+            "0.29.2（変更なし）",
+            "—"
+          ],
+          [
+            "Grok Build",
+            "2.0.7（12月2日）",
+            "—"
+          ],
+          [
+            "Claude Code",
+            "2.1.334（変更なし）",
+            "—"
+          ],
+          [
+            "OpenCode",
+            "2.4.3（変更なし）",
+            "リポジトリが anomalyco/opencode へ移管"
+          ],
+          [
+            "Cline",
+            "4.1.28（変更なし）",
+            "—"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.119（12月2日）",
+            "プレリリース 1.0.120-0"
+          ],
+          [
+            "Antigravity CLI",
+            "1.5.22（12月2日）",
+            "—"
+          ],
+          [
+            "Mistral Vibe",
+            "3.2.0（変更なし）",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "github/copilot-cli releases",
+        "url": "https://github.com/github/copilot-cli/releases"
+      },
+      {
+        "site": "npm",
+        "title": "@github/copilot",
+        "url": "https://registry.npmjs.org/@github/copilot"
+      },
+      {
+        "site": "npm",
+        "title": "@openai/codex",
+        "url": "https://registry.npmjs.org/@openai/codex"
+      },
+      {
+        "site": "npm",
+        "title": "@anthropic-ai/claude-code",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code"
+      },
+      {
+        "site": "GitHub",
+        "title": "anomalyco/opencode releases",
+        "url": "https://github.com/anomalyco/opencode/releases"
+      },
+      {
+        "site": "mise",
+        "title": "grok versions",
+        "url": "https://mise-tools.jdx.dev/tools/grok"
+      }
+    ]
+  },
+  "meta-ai-labels-realistic-content-2026": {
+    "body": [
+      "Meta は 12月2日、Instagram と Facebook で、AI で作られた現実的なコンテンツへの AI ラベル表示を義務付け、表示のない投稿をおすすめから除外すると発表した。写真・動画・音声のうち実写と見まがうものが対象で、表示のない投稿は Explore、Reels の提案、フィードのおすすめに表示されなくなる。繰り返し表示を怠るアカウントは、アカウント全体がおすすめの対象外になることもある。発表は Instagram の @creators アカウントへの投稿と、Transparency Center の AI 生成メディアに関するポリシーの更新で行われた。",
+      "判断の目安は「本物の写真・動画・音声と合理的に見間違えられるかどうか」だ。フォトリアルな画像・動画、現実的な音声が対象で、漫画やデジタルアート、アニメーションなど明らかに様式化されたものや、背景ぼかし・美顔フィルター・色補正といった軽微な AI 編集は対象外だ。ラベルが付いた AI コンテンツ自体はおすすめの対象のままで、ラベルは配信に影響しないとしている。",
+      "仕組みも変わる。Instagram は投稿前に、ファイルに C2PA や IPTC などの業界標準の AI 信号が含まれていれば投稿者に知らせ、AI ラベルを自動で付ける。最近導入した「Captured with a camera」ラベルは、カメラで撮影し軽微な編集だけをした投稿・リールに付き、撮影方法を確認できなかったものが AI で作られたとは限らないとしている。Facebook では「AI creator」の表示が「AI-generated Page」に変わり、AI 生成の人物を扱うページであることを示す。",
+      "検出は完璧ではないと Meta は認めており、誤って判定された場合は審査を請求できる。審査は数日以内に完了する見込みだという。表示がないと通知された投稿は、AI だと自己申告するか審査を請求すれば、おすすめの対象に戻れる。"
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      },
+      {
+        "site": "Engadget",
+        "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+        "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"
+      },
+      {
+        "site": "NetInfluencer",
+        "title": "Instagram Bars Unlabeled Realistic AI Content From Recommendations",
+        "url": "https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/"
+      },
+      {
+        "site": "Thurrott",
+        "title": "Instagram and Facebook Now Exclude Unlabeled \"Realistic\" AI Content From Recommendations",
+        "url": "https://www.thurrott.com/a-i/344433/instagram-and-facebook-now-exclude-unlabeled-realistic-ai-content-from-recommendations"
+      }
+    ]
+  },
+  "nextjs-16-5-2026": {
+    "body": [
+      "Vercel は 12月2日、Next.js 16.5 を公開した。Turbopack のビルド高速化が中心で、Vercel のダッシュボードでの計測ではコールド時のコンパイルが約 4.2倍速くなり（183秒から 44秒）、ピークメモリは 38%減、ディスクキャッシュは 14%小さくなった。フルビルドもコールドで約 2倍速い。",
+      "デプロイをまたぐキャッシュも改善した。「use cache: remote」を付けた関数は、コードと依存関係が変わっていなければ、前のデプロイのキャッシュ項目を再利用できる。従来はデプロイ ID がキャッシュキーに含まれ、デプロイのたびにキャッシュが実質リセットされていた。",
+      "そのほか、next build --analyze で本番ビルド中にバンドルレポートを出せるようになり、Turbopack のディスクキャッシュの自動クリーンアップ（ガベージコレクション）が既定で有効になった。リンク単位で prefetch=\"navigation\" を指定できるナビゲーションプリフェッチ、実験的な Go ルートハンドラー（route.go ファイルで TypeScript のルートと並べて書ける）、画像最適化の安全モード（実験的）も入った。",
+      "エージェント主導の開発に向け、next upgrade --ci で、リリース時にコーディングエージェントがアプリをアップグレードしてプルリクエストを出す GitHub Actions ワークフローを設定できる。アップグレードは npx next@canary upgrade --agent=latest か npm install next@latest で行う。"
+    ],
+    "primarySources": [
+      {
+        "site": "Next.js",
+        "title": "Next.js 16.5",
+        "url": "https://nextjs.org/blog/next-16-5"
+      }
+    ]
+  },
+  "grok-bot-small-business-connectors-2026": {
+    "body": [
+      "xAI は 12月2日、Grok Bot の中小企業向けツール連携を拡充したと発表した。新たに QuickBooks、Google Search Console、Google Analytics、Google Ads などが加わり、会計・給与、営業・見込み客、オンラインストア、成長の 4分野でビジネスツールと直接やり取りできる。",
+      "会計・給与では QuickBooks と Gusto で財務の把握、請求書の下書き、給与情報の扱いができる。営業・見込み客では GoHighLevel、HubSpot、Zoho、WhatsApp Business、Jobber で見込み客へのフォローや予約管理、オンラインストアでは Shopify で売上確認や注文管理、配送情報の更新、成長では Google の検索・広告ツールと TikTok Business で実績確認や施策検討ができる。",
+      "アプリは「Connect apps」から接続するか、Bot に頼んで接続する。xAI は、身近な仕事を 1つから始め、Bot に扱い方を教え、承認が必要な判断を指定するよう勧めている。Mac では最近、Mail、Messages、Notes など Apple のアプリとの連携も加わった。",
+      "中小企業向けの動きは各社で広がっている。OpenAI は ChatGPT for small business、Anthropic は Claude for Small Business を展開しており、いずれもコネクタや用意されたワークフローを備える。Grok Bot の拡充はその流れに沿ったものだ。"
+    ],
+    "primarySources": [
+      {
+        "site": "9to5Mac",
+        "title": "Grok Bot joins ChatGPT and Claude in targeting small business owners",
+        "url": "https://9to5mac.com/2026/12/02/grok-bot-joins-chatgpt-and-claude-in-targeting-small-business-owners/"
+      }
+    ]
   }
 };
 

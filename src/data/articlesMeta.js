@@ -19214,5 +19214,215 @@ export const ARTICLES_META = [
     ],
     "lastReviewed": "2026-12-02",
     "reviewCategory": "cli"
+  },
+  {
+    "id": "google-gemini-4-live-translate-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google、Gemini 4 Live と Live Translate を発表 — 初回音声 0.39秒、70言語超の通訳を 2秒未満で開始",
+    "excerpt": "Google は 12月2日、リアルタイム音声モデル Gemini 4 Live と Gemini 4 Live Translate を発表した。初回音声までの遅延は 0.39秒で Gemini 3.8 Live の 3倍以上高速。高思考モードでは Tau Voice v2 が 79.6%。Live Translate は 70言語超で翻訳開始まで 2秒未満。Gemini アプリ、Antigravity、Search Live、AI Studio、Gemini Live API で提供を開始し、12月10日発売のスマートグラスにも搭載する。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "音声"
+    ]
+  },
+  {
+    "id": "openai-chatgpt-dots-plus-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、Dots を ChatGPT Plus（月額 20ドル）に拡大 — 欧州でも利用可能に、Wallet 決済と Activity ビューも",
+    "excerpt": "OpenAI は 12月2日、常駐型パーソナルエージェント Dots を ChatGPT Plus に拡大した。9月の開始時は Pro 中心だったが、Plus の月額 20ドルで利用できる。欧州経済領域・英国・スイスでも Plus／Pro で使えるようになった。Activity ビュー、1Password などからのログイン代行、米国での ChatGPT Wallet による購入、モバイルアプリの新デザインも同時に発表した。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "discovery-loop-seed-1-2b-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Jeff Dean 氏の Discovery Loop、12億ドルのシードラウンドを調達 — 科学・工学の加速へ、従業員 43人",
+    "excerpt": "元 Google チーフサイエンティストの Jeff Dean 氏が 8月に共同創業した AI 研究スタートアップ Discovery Loop は、12億ドルのシードラウンドをクローズした。Radical Ventures と Khosla Ventures が主導し、Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet が参加。個人投資家は 200人超で、Geoffrey Hinton 氏らも名を連ねる。シードラウンドとしては異例の規模だ。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "資金調達",
+      "研究"
+    ]
+  },
+  {
+    "id": "ora-75m-agentready-2026",
+    "type": "news",
+    "category": "business",
+    "title": "エージェント向けウェブ基盤の Ora、7,500万ドルを調達しステルスを脱する — 公開標準 AgentReady を Vercel・Stripe らと策定",
+    "excerpt": "AI エージェントがウェブ上でタスクを完了できる基盤を作る Ora は、Sequoia と Index Ventures が主導したシードと Bessemer Venture Partners が主導したシリーズ A で計 7,500万ドルを調達し、ステルスを脱した。評価額は 4億3,500万ドルと報じられている。共同創業者は GPT Researcher と Tavily の Assaf Elovic 氏と、MCP Apps 共同作成者の Liad Yosef 氏。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "資金調達",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "microsoft-365-copilot-standalone-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Microsoft 365 Copilot が単体購入可能に — 12月1日から Microsoft 365 契約なしで買える、料金は据え置き",
+    "excerpt": "Microsoft は 12月1日から、Microsoft 365 Copilot を Microsoft 365 の契約なしで購入できるようにした。Microsoft 365 Copilot は 1ユーザー月額 30ドル、Copilot Business は年額契約で月額 21ドルで、料金は据え置き。Google Workspace のデータとも連携できるが、組織データに根ざす Work IQ には引き続き Microsoft 365 ライセンスが必要だ。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Microsoft",
+      "Copilot"
+    ]
+  },
+  {
+    "id": "nvidia-huang-house-testimony-followup-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Huang 氏証言の続報 — 下院委員長らが「意図的な盲目」と批判、米上院銀行委は Lutnick 商務長官に召喚状",
+    "excerpt": "NVIDIA の Huang CEO の 12月1日の下院非公開聴取をめぐり、委員長らが「意図的な盲目」と批判した。Huang 氏は機密情報の提供を否定したが、質問の多くに「覚えていない」「知らない」と答えた。米上院銀行委員会は 12月1日夜、Lutnick 商務長官への召喚状発行を発表。Huang 氏の公開聴証会は 12月3日 10時（米東部時間、日本時間 12月4日 0時）に予定されている。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "規制"
+    ]
+  },
+  {
+    "id": "deepseek-deepinfer-ascend-2026",
+    "type": "news",
+    "category": "product",
+    "title": "DeepSeek、DeepInfer の Ascend 向け本番コードを公開 — V4.1 Flash を Ascend 950 で稼働、初回応答 277ミリ秒",
+    "excerpt": "DeepSeek は 12月1日、推論フレームワーク DeepInfer の Huawei Ascend 向け本番コードを公開した。Ascend 950DT での DeepSeek V4.1 Flash の稼働で、平均 9.8万トークンの入力に対し初回応答の中央値は 277ミリ秒、単一ストリームの出力は毎秒 137.9トークン。オフピーク価格での 1カードあたりの収益は 118元（約 17.6ドル）としている。KV キャッシュや負荷分散などオンライン運用に必要な一部は未公開だ。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "DeepSeek",
+      "オープンソース",
+      "推論"
+    ]
+  },
+  {
+    "id": "openclaw-google-ai-ultra-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenClaw v2026.12.1 — Google AI Ultra のサブスクで Gemini が使えるように、Code Mode など 3機能が正式化",
+    "excerpt": "OpenClaw は 12月2日、安定版 v2026.12.1 を公開した。3,184件のプルリクエストと 180人のコントリビューターによる大型リリースで、Google AI Ultra の契約者がサブスクリプションで Gemini モデルを使えるようになった。Code Mode と Tool Search が Labs から正式機能になり、Templates も Labs なしで使える。Logan Kilpatrick 氏が予告していた「12月2日の第一歩」の具体化だ。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenClaw",
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "copilot-studio-model-migration-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Copilot Studio の AI プロンプト、12月2日に後継モデルへ自動移行 — GPT-4.1／Claude Sonnet 4.6 などが退役",
+    "excerpt": "Microsoft 365 の管理者向け通知によれば、Power Automate・Power Apps・Copilot Studio の AI プロンプトで使われていたモデルが 12月2日までに後継へ自動移行した。Basic は GPT-6 Luna、Standard は ChatGPT-latest、Premium は GPT-6 Reasoning になる。退役するモデルには GPT-4.1、GPT-5 系、Claude Sonnet 4.6、Claude Opus 4.6、Grok 4.1 Fast reasoning が含まれる。Microsoft は応答の文言や書式が変わり得るとして、出力に依存する処理の確認を求めている。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Microsoft",
+      "Copilot"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-03-morning",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI 更新まとめ 2026-12-03 — Copilot CLI 1.0.119、Antigravity CLI 1.5.22 に",
+    "excerpt": "GitHub Copilot CLI が安定版 1.0.119、Antigravity CLI が 1.5.22、Grok Build が 2.0.7 になった（いずれも 12月2日）。Codex は安定版 0.173.0、Gemini CLI は安定版 0.72.0、Qwen Code は 0.29.2、Grok Build は 2.0.6、Claude Code は 2.1.334、OpenCode は 2.4.3、Cline は 4.1.28、Mistral Vibe は 3.2.0 のままだ。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "CLI"
+    ]
+  },
+  {
+    "id": "meta-ai-labels-realistic-content-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Meta、表示されない現実的な AI コンテンツを Instagram・Facebook のおすすめから除外へ",
+    "excerpt": "Meta は 12月2日、Instagram と Facebook で、AI で作られた現実的なコンテンツへの AI ラベル表示を義務化し、表示のない投稿をおすすめから除外すると発表した。繰り返すアカウントはアカウント全体がおすすめ対象外になる。投稿前の AI 信号の通知や「Captured with a camera」ラベルも始まる。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Meta",
+      "規制"
+    ]
+  },
+  {
+    "id": "nextjs-16-5-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Next.js 16.5 公開 — Turbopack のコールドビルド約 4.2倍、Go ルートハンドラーも",
+    "excerpt": "Vercel は 12月2日、Next.js 16.5 を公開した。Turbopack のコールド時コンパイルが約 4.2倍速くなり、デプロイをまたぐキャッシュ再利用、next build --analyze でのバンドルレポート、next upgrade --ci によるエージェント主導アップグレード、実験的な Go ルートハンドラーが入った。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Next.js"
+    ]
+  },
+  {
+    "id": "grok-bot-small-business-connectors-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Grok Bot、中小企業向けコネクタを拡充 — QuickBooks や Shopify、Google 広告など",
+    "excerpt": "xAI は 12月2日、Grok Bot の中小企業向けツール連携を拡充した。QuickBooks、Google Search Console／Analytics／Ads、Gusto、HubSpot、Shopify、TikTok Business などが加わり、会計・給与、営業、オンラインストア、成長の 4分野でビジネスツールと直接やり取りできる。",
+    "date": "2026-12-03",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "2分",
+    "tags": [
+      "Grok",
+      "エージェント"
+    ]
   }
 ];
