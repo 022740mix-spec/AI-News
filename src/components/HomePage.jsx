@@ -61,7 +61,7 @@ function HomePage({ articles, onSelect, onSection }) {
 
   const WEEKDAYS_JA = ["日", "月", "火", "水", "木", "金", "土"];
   const formatEditionDate = (ymd) => {
-    const d = parseDate(ymd);
+    const d = new Date(parseDate(ymd));
     if (lang === "en") {
       return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
     }
