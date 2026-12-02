@@ -200,6 +200,14 @@
     <summary>NVIDIA CEO の Jensen Huang 氏は 12月1日、下院の 2委員会による非公開の聴取で約12時間にわたり証言した。交際相手の Alice Huang 氏に機密情報を渡したとは思わないと述べた一方で、一部の製品が中国へ密輸されていたことを認めたと Meeks 議員は述べた。外交委員会の Mast 委員長は Huang 氏が NVIDIA を率いるのに最適な人物だとは「納得していない」と発言した。Huang 氏は 12月3日に上院銀行委員会の公開聴証会で証言する予定だ。</summary>
   </entry>
   <entry>
+    <title>Claude、全有料プランに利用制限の無料フルリセット 1回分 — 期限は 12月10日 14:00 PT、@ClaudeDevs が発表</title>
+    <link rel="alternate" type="text/html" href="?a=claude-free-full-reset-2026"/>
+    <id>tag:ai-tool-news.jp,2026:claude-free-full-reset-2026</id>
+    <published>2026-12-02T15:00:00Z</published>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <summary>Anthropic は開発者向け公式 X アカウント @ClaudeDevs で、Pro、Max、Ultra、Team の全ユーザーに利用制限の無料フルリセット 1回分を付与したと発表した（11月10日）。全モデル・全制限が対象で、期限は 12月10日 14:00 PT（日本時間 12月11日 07:00）。Settings &gt; Usage または clau.de/reset の「Reset for free」から実行する。意図せず制限を多く消費する問題の修正と、前日の Fable リセットで救済しきれなかった層への対応が理由だ。</summary>
+  </entry>
+  <entry>
     <title>Gemini 4 Carbon／Argon、API 料金が 2倍に — 12月1日から入力 $4／出力 $20、Hydrogen・Neon は据え置き</title>
     <link rel="alternate" type="text/html" href="?a=gemini-4-carbon-argon-price-doubling-2026"/>
     <id>tag:ai-tool-news.jp,2026:gemini-4-carbon-argon-price-doubling-2026</id>

@@ -1371,6 +1371,62 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.thedailystar.net/news/world/news/nvidia-chief-accused-willful-blindness-after-us-congress-grilling-4338256"
       }
     ]
+  },
+  "claude-free-full-reset-2026": {
+    "body": [
+      "Anthropic の開発者向け公式 X アカウント @ClaudeDevs は 11月10日、Claude の有料プラン（Pro、Max、Ultra、Team）の全ユーザーに、利用制限の無料フルリセットを 1回分付与したと発表した。全モデルと全制限（5時間枠と週間枠の両方）が対象になる。使う期限は 12月10日 14:00 PT（日本時間 12月11日 07:00）で、Settings > Usage、または clau.de/reset から実行できる。",
+      "付与の理由として Anthropic は、意図したより多く制限を消費してしまう小さな問題をいくつか修正したことと、前日 11月9日に配った Fable リセットでは、全モデルの週間枠を使い切っていた人には効果が薄かったことを挙げている。問題の影響を受けていないユーザーも含め、対象プランの全員に配る。",
+      "使い方は、Settings > Usage の「Limit resets」にある「Reset for free」を押し、確認画面でもう一度押すだけだ。一度使うと取り消せない。Claude Code のターミナルや IDE からは実行できないが、利用制限はアカウント全体で共有されるため、Web、デスクトップ、モバイルのいずれかで実行すれば Claude Code 側にも効く。ヘルプセンターによると、課金済みの追加利用への返金はなく、利用クレジットの残高も変わらない。週間制限が戻る曜日・時刻も通常どおりで、早まるわけではない。",
+      "これは恒常的な枠の拡大ではなく、1回限りの付与だ。Free プランと Enterprise は発表の対象に含まれていない。前日の Fable リセット（Max、Ultra、Team の Premium シート等が対象で、期限は 2027年3月8日。Pro と Team の Standard シート分は 11月16日に終了）とは別物で、そちらは週間枠のうち Fable モデルで使った分だけが戻る。両方を持っている場合は、範囲の狭い Fable リセットから使う方が、フルリセットを温存できる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "2種類のリセットの違い（Anthropic の発表とヘルプセンターによる）",
+        "headers": [
+          "",
+          "フルリセット（11月10日）",
+          "Fable リセット（11月9日）"
+        ],
+        "rows": [
+          [
+            "対象",
+            "Pro、Max、Ultra、Team",
+            "Max、Ultra、Team の Premium シート等"
+          ],
+          [
+            "戻る範囲",
+            "全モデル・全制限（5時間枠と週間枠）",
+            "週間枠の Fable 利用分と 5時間枠"
+          ],
+          [
+            "期限",
+            "2026年12月10日 14:00 PT",
+            "2027年3月8日 23:59 PT（Pro 等は 11月16日に終了）"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "afterParagraph": 0,
+        "caption": "Anthropic の開発者向け公式アカウント @ClaudeDevs による発表ポスト",
+        "type": "x",
+        "url": "https://x.com/ClaudeDevs/status/2120275296637321476"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "X",
+        "title": "無料フルリセットの発表ポスト（@ClaudeDevs）",
+        "url": "https://x.com/ClaudeDevs/status/2120275296637321476"
+      },
+      {
+        "site": "Claude Help Center",
+        "title": "What is a limit reset?",
+        "url": "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset"
+      }
+    ]
   }
 };
 
