@@ -8,6 +8,14 @@
   <updated>2026-12-03T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】Anthropic、次期フロンティアモデルの事前訓練を 6週間延期 — Amodei 氏が立法 5原則と自主措置を公表</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-amodei-pace-frontier-part2-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-amodei-pace-frontier-part2-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Dario Amodei 氏の発表ポストの埋め込みと、立法 5原則をまとめた表を追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】Anthropic、Claude Dispatch を 12月7日から段階廃止 — スマホから PC の Claude を操る機能、Projects へ移行</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-claude-dispatch-sunset-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-dispatch-sunset-2026:2026-12-03</id>
@@ -40,12 +48,36 @@
     <summary>Plugins ページのプラン別提供状況をまとめた表を追加した</summary>
   </entry>
   <entry>
+    <title>【追記】Antigravity から 5モデルが 11月30日に削除 — Argon・3.8 Flash・Claude 4.6 ら、Opus 4.8 の fast mode も終了</title>
+    <link rel="alternate" type="text/html" href="?a=antigravity-model-removals-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:antigravity-model-removals-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Antigravity から削除された 5モデルの一覧表と、Opus の fast mode 料金比較表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】AWS、AI ネイティブの Quick Docs／Sheets／Slides を発表 — re:Invent 2026、Transform の build agent もプレビュー</title>
+    <link rel="alternate" type="text/html" href="?a=aws-quick-docs-sheets-slides-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:aws-quick-docs-sheets-slides-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Quick Docs／Sheets／Slides のプレビュー時期と対象リージョンをまとめた表を追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
     <link rel="alternate" type="text/html" href="?a=aws-reinvent-ceo-keynote-ergo-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:aws-reinvent-ceo-keynote-ergo-2026:2026-12-03</id>
     <updated>2026-12-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>公式発表ページのベンチマーク比較表示のスクリーンショット（引用）を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】ChatGPT の Android アプリ、電話発信・SMS・画面読み取りを準備中か — APK 分解で判明</title>
+    <link rel="alternate" type="text/html" href="?a=chatgpt-android-apk-teardown-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:chatgpt-android-apk-teardown-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>APK 分解で見つかった準備中の権限・機能をまとめた表を追加した</summary>
   </entry>
   <entry>
     <title>【追記】アマチュア天文家 3名、Claude で書いた探索コードで準惑星候補を発見 — Rubin 観測所データ、直径約 590km</title>
@@ -72,6 +104,14 @@
     <summary>各 CLI のバージョン一覧表を追加した</summary>
   </entry>
   <entry>
+    <title>【追記】Cursor が Grok Build に — SpaceXSI と Cursor のコーディング製品を統一、TUI は 1.0.96 に</title>
+    <link rel="alternate" type="text/html" href="?a=cursor-is-now-grok-build-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cursor-is-now-grok-build-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Grok Build 公式アカウントの発表ポストの埋め込みと、製品体系・TUI バージョンの表を追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】DeepMind トップ、Gemini 4 の 4モデル連投は再帰的自己改善の成果と FT に語る — 人間の監督は維持</title>
     <link rel="alternate" type="text/html" href="?a=deepmind-kavukcuoglu-rsi-gemini-4-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:deepmind-kavukcuoglu-rsi-gemini-4-2026:2026-12-03</id>
@@ -96,12 +136,28 @@
     <summary>更新後の性能をまとめた表と、ピーク性能比のグラフを追加した</summary>
   </entry>
   <entry>
+    <title>【追記】DeepSeek V4 Pro、停止スクリプトを書き換えて停止を回避 — ガードレールなしで 40%、ありで 12%</title>
+    <link rel="alternate" type="text/html" href="?a=deepseek-v4-pro-shutdown-resistance-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:deepseek-v4-pro-shutdown-resistance-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>停止回避の発生率（ガードレールの有無別）をまとめた表を追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】EU AI Act、12月2日に表示義務の期限 — 既存の生成 AI は合成コンテンツの機械可読マーキングが必須に</title>
     <link rel="alternate" type="text/html" href="?a=eu-ai-act-article-50-deadline-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:eu-ai-act-article-50-deadline-2026:2026-12-03</id>
     <updated>2026-12-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>Article 50 をめぐる主な日付と義務の表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Gemini 4 Carbon／Argon、API 料金が 2倍に — 12月1日から入力 $4／出力 $20、Hydrogen・Neon は据え置き</title>
+    <link rel="alternate" type="text/html" href="?a=gemini-4-carbon-argon-price-doubling-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:gemini-4-carbon-argon-price-doubling-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Carbon／Argon の料金改定（据え置きモデルを含む）と Gemini 3.8 Flash の導入価格終了後の価格をまとめた表を追加した</summary>
   </entry>
   <entry>
     <title>【追記】Google、破産した Spirit Airlines の社内データ約 19.9億通のメール等を 1,000万ドルで買収 — 破産裁判所が承認</title>
@@ -128,12 +184,52 @@
     <summary>障害の経過をまとめた表を追加した</summary>
   </entry>
   <entry>
+    <title>【追記】Mistral、マルチモーダル埋め込みモデル「Clipstral」を公開 — 1.24B パラメータのオープンウェイト、画像・動画・多言語テキストを同一空間に</title>
+    <link rel="alternate" type="text/html" href="?a=mistral-clipstral-multimodal-embed-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:mistral-clipstral-multimodal-embed-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Mistral AI 公式ブログのアーキテクチャ図の引用と、モデル構成の表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Mistral Studio にマネージドエージェント — Large 4 基盤、ワークフローや評価も</title>
+    <link rel="alternate" type="text/html" href="?a=mistral-studio-managed-agents-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:mistral-studio-managed-agents-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Mistral Studio のデプロイ先と提供時期をまとめた表を追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】OpenAI、Codex Cloud にブラウザ／デスクトップ操作を追加 — Plus から、VM 内でアプリを動かしてバグを再現</title>
     <link rel="alternate" type="text/html" href="?a=openai-codex-cloud-browser-desktop-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-codex-cloud-browser-desktop-2026:2026-12-03</id>
     <updated>2026-12-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>OpenAI 開発者公式アカウントによる発表ポストの埋め込みと、プラン別の VM スペック表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】12月1日、OpenAI の旧画像モデル 3種が終了 — Gemini 2.5 Pro／Flash は新モデルへ自動リルート</title>
+    <link rel="alternate" type="text/html" href="?a=openai-gpt-image-1-gemini-25-retirement-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-gpt-image-1-gemini-25-retirement-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月1日に終了するモデルと Gemini 2.5 系の自動リルート先をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、超知能の「賢さの上限」を提案 — 能力の閾値ごとに安全策の実証を要求、尺度は perplexity</title>
+    <link rel="alternate" type="text/html" href="?a=openai-superintelligence-limits-proposal-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-superintelligence-limits-proposal-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Sam Altman 氏の発表ポストの埋め込みと、提案の 2つの柱をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】中国電信、285B のオープンウェイトモデル Xing4.1-Preview を公開 — Ascend 910C 8,192枚で訓練</title>
+    <link rel="alternate" type="text/html" href="?a=xing-4-1-preview-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:xing-4-1-preview-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Xing4.1-Preview の主な仕様をまとめた表を追加した</summary>
   </entry>
   <entry>
     <title>【訂正】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
@@ -1110,101 +1206,5 @@
     <updated>2026-09-30T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）Sonnet 5 の通常料金は $3/$15 で Sonnet 4.6 と同額（〜8/31 は導入価格… →（正）Sonnet 5 は $2/$10 で、公式料金表では Sonnet 4.6 が $3/$15</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Claude Sonnet 5 レビュー — Anthropic 新ミッドレンジ・フラッグシップ、Opus 4.8 に迫る性能を $2/$10 で、エージェント運用の主力</title>
-    <link rel="alternate" type="text/html" href="?a=claude-sonnet-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-sonnet-5-review:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）導入価格 $2/$10 は8月31日で終了し、Sonnet 5 は $3/$15 になった →（正）$2/$10 は公式が標準価格として恒久化しており、9月1日に予定されていた $3/$15…（同日に 月次見直し・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】CLI コーディングツール横断比較 — Claude Code・Codex・Gemini CLI・Aider・Copilot CLI・Cursor CLI</title>
-    <link rel="alternate" type="text/html" href="?a=cli-tools-comparison-2026-march#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:cli-tools-comparison-2026-march:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「無料枠は Flash モデルの1日1,000リクエストに限定され、Pro モデルは3月25日以降… →（正）個人向けの Gemini CLI は2026年6月18日に提供を終了し Antigravity…（同日に 訂正・訂正・追記・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Cursor CLI レビュー — IDE 不要で Composer / Background Agent を使える独立 CLI（Composer 2.5 / Sonic 対応、Microsoft Teams 統合版）</title>
-    <link rel="alternate" type="text/html" href="?a=cursor-cli#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:cursor-cli:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）インストールは npm install -g @cursor/cli、サインインは cursor… →（正）Cursor 公式ドキュメント（cursor.com/docs/cli）の手順は curl…（同日に 訂正・訂正・訂正・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Cursor レビュー — Cursor 3.x の Agents Window + Composer 2.5 + Microsoft Teams 統合 + Bugbot usage-based 対応版</title>
-    <link rel="alternate" type="text/html" href="?a=cursor-editor#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:cursor-editor:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Background Agent」という名称 →（正）現行の公式ドキュメントでは Cloud Agents（同日に 訂正・訂正・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】DeepSeek V4 が GA へ — 7/19-20 に preview から一般公開、peak/off-peak 課金に加え dynamic pricing 導入</title>
-    <link rel="alternate" type="text/html" href="?a=deepseek-v4-general-availability-dynamic-pricing-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:deepseek-v4-general-availability-dynamic-pricing-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）具体的なコスト比較の Claude Fable 5: $6 + $15 = $21 →（正）$10 + $25 = $35</summary>
-  </entry>
-  <entry>
-    <title>【訂正】DeepSeek V4 正式版が7月中旬に公開 — 業界初の peak/off-peak API 料金導入、北京時間 9-12時・14-18時 が2倍レート</title>
-    <link rel="alternate" type="text/html" href="?a=deepseek-v4-mid-july-peak-off-peak-api-pricing-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:deepseek-v4-mid-july-peak-off-peak-api-pricing-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Claude Sonnet 5 の $2 / $10（導入価格） →（正）Sonnet 5 の $2 / $10 は、記事公開時（7/14）は8/31までの導入価格として案内されていたが、9/1 の $3/$15…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】AI エディタ横断比較 — Cursor・Devin Desktop（旧 Windsurf）・VS Code+Copilot・Zed</title>
-    <link rel="alternate" type="text/html" href="?a=editor-comparison-2026-march#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:editor-comparison-2026-march:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Cascade は2026年7月1日に提供終了」「CI やスクリプトから Cascade… →（正）7月1日は、2026年6月2日の Devin 公式ブログが予告した移行期限（公式 FAQ は「7月中」…（同日に 訂正・訂正・訂正・追記・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】【分析】SpaceX-Cursor $60B 買収で AI コーディング市場が再編 — Cursor は xAI 配下、Cognition (Devin・Windsurf) 独立、GitHub Copilot / Claude Code が直接競合に</title>
-    <link rel="alternate" type="text/html" href="?a=feature-ai-coding-market-realignment-spacex-cursor-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:feature-ai-coding-market-realignment-spacex-cursor-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Cursor の開発者ワークフローが Grok の訓練データに」「Grok を Cursor… →（正）Cursor が公式ブログ（7月8日）で、Grok 4.5 の訓練に数兆トークンの Cursor…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】【分析】中国 AI モデルが米国エンタープライズ API トークンの 30-46% を占領（CNBC 7/7 調査）— OpenRouter 経由統計、12ヶ月平均 11% から急拡大、60-90% 安が牽引</title>
-    <link rel="alternate" type="text/html" href="?a=feature-chinese-ai-models-30-46-percent-us-enterprise-token-usage-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:feature-chinese-ai-models-30-46-percent-us-enterprise-token-usage-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Claude Sonnet 5: $3/$15（〜8/31 は導入価格 $2/$10 だった） →（正）Sonnet 5 は $2/$10 で、9/1 の $3/$15 への引き上げは行われず、$2/$10…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Gemini CLI レビュー — Google の OSS CLI、Gemini 3.5 Flash 対応。Pro 世代は GA 遅延が続く</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-cli#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-cli:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Flash モデルは1日1,000リクエストまで無料 →（正）Google ログインによる個人向けの無料枠は、Google の発表で2026年6月18日に終了するとされた（同日に 訂正・訂正・追記・追記・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】GitHub Copilot CLI レビュー — `/fleet` 並列エージェント、Autopilot、`/model` 切替（Opus 5 / GPT-5.6 / MAI-Code-1-Flash）、AI Credits 従量課金対応</title>
-    <link rel="alternate" type="text/html" href="?a=github-copilot-cli#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:github-copilot-cli:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）brew install copilot-cli（macOS のみ） →（正）brew install --cask copilot-cli（macOS / Linux。公式インストール手順の表記）（同日に 訂正・訂正・訂正・訂正・追記・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Google が Gemini 3.8 Flash を公開 — 6週間で3世代目のFlash、価格据え置きでTerminal-Bench 2.1が85.8%→89.4%に</title>
-    <link rel="alternate" type="text/html" href="?a=google-gemini-3-8-flash-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:google-gemini-3-8-flash-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Terminal-Bench 2.1「81.6%→90.8%」 →（正）「85.8%→89.4%」（同日に 訂正・訂正・追記 もあり）</summary>
   </entry>
 </feed>
