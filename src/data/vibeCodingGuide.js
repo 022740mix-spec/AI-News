@@ -844,6 +844,31 @@ export const VIBE_CLAUDE_CODE = {
       section: "関連サービス",
       mean: "人に話しかけるように仕事を任せる、自律的に動くエージェントの別アプリ（2026-10-21 にリサーチプレビュー開始）。メールやカレンダー等の接続済みアプリを見て、対応が要るものを知らせ、下書きや下準備まで進め、送信・支払い・署名・削除の前には必ず確認を取る。対象は Pro / Max / Ultra（日本を含む5か国、順次招待制）で、Team / Enterprise ではまだ使えない。追加料金はなく、利用枠はプランと共有する。Claude Code とは別物で、コード作業ではなく日常業務の代行が役割。",
     },
+    {
+      word: "企業向けプラン: Team",
+      section: "企業利用",
+      mean: "Team は2席から。Standard $20/席/月（年払い）・$25（月払い）、Premium $100（年払い）・$125（月払い）で、席種の混在が可能。Claude Code は全有料プランに含まれ、利用量はチャットと共通プール。上限到達後は従量のクレジットで継続できる。",
+    },
+    {
+      word: "企業向けプラン: Enterprise",
+      section: "企業利用",
+      mean: "席料 $20/席/月（年払いのみ）＋全利用量を標準 API レートで従量課金する分離型。席料に利用量は含まれない。セルフサーブは20席から、営業経由は50席から。席に枠が含まれる他社の Enterprise とは料金構造が違う点に注意。",
+    },
+    {
+      word: "管理機能と監査",
+      section: "企業利用",
+      mean: "SSO（SAML / OIDC）は Team・Enterprise の両方で使える。一方、SCIM、カスタムロール、監査ログ（過去180日分をエクスポート可能）、Compliance API（会話や Claude Code のセッション内容を取得できる）は Enterprise のみで、Team には SCIM と監査ログは含まれない。",
+    },
+    {
+      word: "データの取り扱い",
+      section: "企業利用",
+      mean: "商用条件（Commercial Terms）で、Anthropic が顧客コンテンツをモデル学習に使わないことが明記されている。Enterprise では保持期間を組織が設定できる（最小30日）。ゼロリテンションは適格アカウントのみの提供で、一般には申し込めない。",
+    },
+    {
+      word: "導入形態",
+      section: "企業利用",
+      mean: "基本は claude.ai のクラウド。API 経由では Amazon Bedrock、Google Cloud の Agent Platform（Vertex AI）、Microsoft Foundry、Anthropic Console からも使える（この場合は Web版 Claude は含まれず従量課金）。Claude Code のセッション実行を自社インフラで動かす Self-hosted environments（Team / Enterprise 向け、パブリックベータ）もあるが、推論自体は Anthropic 側で行われる。モデルをオンプレミスで動かす提供形態は公式に確認できない。",
+    },
   ],
 };
 
@@ -2423,6 +2448,11 @@ export const TOOL_REFERENCES = [
         // ── デバッグ ──
         { word: "エラーの自動修正提案", section: "デバッグ", mean: "エディタ上のエラー（赤い波線）にカーソルを合わせると「Fix with AI」ボタンが出る。クリックすると Cursor の AI がエラーを分析して修正案を提示する。" },
         { word: "ターミナルエラーの AI 解析", section: "デバッグ", mean: "ターミナルでエラーが出たとき、エラーメッセージの横に「Ask AI」ボタンが表示される。クリックすると Chat が開いてエラーの原因と対処法を教えてくれる。" },
+        { word: "チーム向け: Teams", section: "企業利用", mean: "席課金で、Premium $30 / Super $100 / Ultra $200（/user/月）。個人プランと同じ週次プールが席ごとに付き、席段階の混在も可能。無料席（$0）はチームの利用枠を持たない。一元請求・管理、利用分析（Admin API の統計を含む）、チーム内マーケットプレイス、Bugbot のコードレビューが含まれる。" },
+        { word: "企業向け: Enterprise", section: "企業利用", mean: "料金は個別見積もり（Custom）。Teams の全内容に加え、全員で共有するプール型の利用量、請求書・発注書払い、SCIM、監査ログ、AI code tracking API、モデルアクセス制御などの細かい管理制御、CMEK（顧客管理の暗号鍵）、後述の Self-Hosted Machines が付く。" },
+        { word: "管理機能と監査", section: "企業利用", mean: "ロールは Member / Admin / Unpaid Admin（有料席を使わない管理専用）の3種。SAML 2.0 SSO は追加費用なしで Teams でも使える。SCIM 2.0 による自動プロビジョニングと監査ログは Enterprise のみで、Teams には公式に含まれない。" },
+        { word: "データの取り扱い", section: "企業利用", mean: "Privacy Mode で、コードが Grok Build やモデルプロバイダの学習に使われないことが保証される。Teams では全メンバーにデフォルトで有効で、管理者は組織全体に強制できる。大半のモデルはゼロデータリテンション（ZDR）契約の下で動作する。Teams / Enterprise には DPA（データ処理契約）が適用される。" },
+        { word: "導入形態", section: "企業利用", mean: "公式に「オンプレミス製品ではない」と明記されており、推論・計画のエージェントループは常に Grok Build のクラウドにある。Enterprise の Self-Hosted Machines では、ターミナル実行やファイル編集だけを自社ハードウェアで実行できる（接続は自社側からのアウトバウンド HTTPS のみ）。データレジデンシーは米国限定（Enterprise、対象モデルの料金に10%上乗せ）。" },
         // ── キーボードショートカット ──
         { word: "よく使うショートカットまとめ", section: "ショートカット", mean: "`Cmd+I`（Composer）/ `Cmd+L`（Chat）/ `Cmd+K`（インライン編集）/ `Ctrl+\\``（ターミナル）/ `Cmd+Shift+P`（コマンドパレット）。この5つを覚えればほぼ全操作ができる。" },
       ],
@@ -2504,6 +2534,11 @@ export const TOOL_REFERENCES = [
         { word: "段階的にタスクを分割する", section: "効果的な使い方", mean: "大きな機能を1つのタスクで投げるのではなく、「Step 1: データモデルを作成」→「Step 2: API エンドポイントを作成」→「Step 3: フロントを接続」のように分割すると成功率が上がる。" },
         { word: "==Codex が得意なこと==", section: "効果的な使い方", mean: "テスト作成、リファクタリング、ドキュメント生成、定型的な機能追加、コードレビュー、依存関係の更新。明確な仕様があるタスクほど精度が高い。" },
         { word: "==Codex が苦手なこと==", section: "効果的な使い方", mean: "複雑な設計判断、UI/UX のデザイン、ネットワーク制限のある環境での外部 API 連携テスト、曖昧な要件の解釈。これらは人間が設計を決めてから Codex に実装を任せる方がよい。" },
+        { word: "企業向けプラン: ChatGPT Business", section: "企業利用", mean: "Standard $20/user/月（年払い）・$25（月払い）、Premium $100（年払い）・$125（月払い）。どちらの席にも ChatGPT と Codex が含まれる。開始は有料席1つから可能（Help Center の現行表記）。席に含まれる枠を超えた分は、ワークスペースのクレジットを購入して延長する（Flexible pricing）。" },
+        { word: "企業向けプラン: ChatGPT Enterprise", section: "企業利用", mean: "料金は個別見積もりで、席単価も最低席数も公式には非公開。Standard 席（ChatGPT＋Codex）に加え、Codex 専用席（固定の席料なし、クレジット従量）がある。クレジットは契約レベルの共有プールで、全席がそこから消費する。" },
+        { word: "管理機能と監査", section: "企業利用", mean: "管理はワークスペース設定と Admin Console（admin.openai.com）。SSO（SAML / OIDC）は Business でも使えるが、SCIM は Enterprise / Edu のみで Business 単独には含まれない。監査ログや eDiscovery / DLP / SIEM 連携のための Compliance Platform も Enterprise / Edu が対象で、Business は対象外と公式に明記されている。" },
+        { word: "データの取り扱い", section: "企業利用", mean: "Business / Enterprise / Edu では、デフォルトで顧客データをモデル学習に使わないことが公式のコミットメント。保持期間のコントロールが明記されているのは Enterprise 等で、Business ではメンバー削除後もチャット等が無期限に保持される旨が公式記事にある。削除したチャットは原則30日以内にシステムから完全削除される。" },
+        { word: "導入形態", section: "企業利用", mean: "実行面は2系統。端末上で動く CLI / IDE 拡張 / デスクトップアプリと、OpenAI のクラウド上の分離サンドボックスでタスクを実行する Codex cloud。どちらもワークスペース契約の管理下で使う。Codex を Amazon Bedrock 経由で使う構成も公式にある。オンプレミス・閉域向けの提供は公式ページでは確認できなかった（不存在の明言もない）。" },
       ],
     },
   },
@@ -2543,15 +2578,21 @@ export const TOOL_REFERENCES = [
         // ── 比較 ──
         { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "どちらも Skills・Hooks・サブエージェントの概念を持つ CLI エージェント。Claude Code は単体ツールとして拡張の作り込みが深い。Antigravity CLI は Google のモデルとプラットフォーム（デスクトップアプリ、IDE 拡張、SDK）を横断する基盤の一部である点が違い。" },
         { word: "Gemini CLI との違い", section: "他ツールとの比較", mean: "Gemini CLI は OSS（Apache 2.0）の単体ツールで、現在は企業ライセンスと API キー向け。Antigravity CLI はクローズドソースで、個人利用はこちらが正規の後継。設計も単一セッション中心からマルチエージェント並列中心に変わっている。" },
+        { word: "企業利用のライセンス経路", section: "企業利用", mean: "組織で使う場合の公式経路は Gemini Enterprise で、Gemini Code Assist のライセンスには含まれない（Code Assist に含まれるのは Gemini CLI）。経路は2つ。席ライセンスなしの従量課金（Google Cloud の請求先に課金、利用者には IAM ロールが必要）と、Gemini Enterprise Standard / Plus の席ライセンス（第一者モデルの席クレジットは Standard $10/月、Plus $15/月でプール制）。Antigravity 専用の追加ライセンスは不要とされている。Gemini Enterprise 自体の席単価は公式ページで確認できなかった。" },
+        { word: "関連する Code Assist の料金", section: "企業利用", mean: "参考として、Gemini Code Assist（Gemini CLI を含む）の席単価は Standard $19/人/月（年払い）・$22.80（月払い）、Enterprise $45/人/月（年払い）・$54（月払い）。Antigravity CLI の企業経路とは別体系である点に注意。" },
+        { word: "管理機能", section: "企業利用", mean: "管理は Google Cloud コンソールと IAM で行う（管理者ロールと利用者ロールが用意されている）。認証は Google Cloud の SSO、Workforce Identity Federation、ADC に対応。第三者モデル（Claude 等）の有効化は管理者がコンソールで制御する。Gemini Enterprise ではリクエストと応答のログを監査用に記録する設定がある。" },
+        { word: "データの取り扱い", section: "企業利用", mean: "Google Cloud の約束として、顧客データを許可なくモデル学習に使わないことが Code Assist や Gemini Enterprise の公式文書に明記されている（広告への利用や第三者への販売もしない）。Antigravity CLI 固有の保持期間の細則は公式に乏しく、Google Cloud / Gemini Enterprise 共通の条件に依拠する形になる。" },
+        { word: "導入形態", section: "企業利用", mean: "CLI は開発者マシンに置くが、推論は組織の Google Cloud プロジェクト経由でクラウド側のモデルを使う。VPC Service Controls に対応する。データ所在地は global / us / eu の3択で、日本など国単位のリージョン指定はできない。オンプレミス型の提供は公式に確認できない。" },
       ],
     },
   },
   {
     id: "devin",
     label: "Devin",
-    title: "Devin 日常リファレンス",
-    lead: "Cognition のコーディングエージェント製品群。2026-06-02 にエディタの Windsurf が Devin Desktop へ改名され、製品は Devin Cloud / Devin Desktop / Devin CLI / Devin Review の4つに統一された。導入手順は公式 https://docs.devin.ai/ を参照。",
     ref: {
+      id: "ref-devin",
+      title: "Devin 日常リファレンス",
+      lead: "Cognition のコーディングエージェント製品群。2026-06-02 にエディタの Windsurf が Devin Desktop へ改名され、製品は Devin Cloud / Devin Desktop / Devin CLI / Devin Review の4つに統一された。導入手順は公式 https://docs.devin.ai/ を参照。",
       terms: [
         {
           word: "製品構成: Cloud / Desktop / CLI / Review",
@@ -2592,29 +2633,45 @@ export const TOOL_REFERENCES = [
           section: "連携",
           mean: "エージェントとエディタをつなぐ公開プロトコル。Devin Desktop は ACP 対応の他社エージェントを内蔵実行できる。",
         },
-      ],
-      sections: [
         {
-          title: "料金",
-          body: [
-            {
-              term: "プラン構成",
-              mean: "Free、Pro（月額 $20）、Max（月額 $200）、Teams、Enterprise（個別見積もり）。改名で料金は変わっていない。利用量は Devin Cloud / Desktop / CLI / Review で共通のクレジットから消費される。最新の枠と単価は公式の料金ページで確認すること。",
-            },
-          ],
+          word: "プラン構成",
+          section: "料金",
+          mean: "Free、Pro（月額 $20）、Max（月額 $200）、Teams、Enterprise（個別見積もり）。改名で料金は変わっていない。利用量は Devin Cloud / Desktop / CLI / Review で共通のクレジットから消費される。最新の枠と単価は公式の料金ページで確認すること。",
         },
         {
-          title: "実践Tips",
-          body: [
-            {
-              term: "Windsurf からの移行",
-              mean: "既存の Windsurf は通常のアップデートで Devin Desktop になる。再インストールや設定の作り直しは不要。ドキュメントや社内手順書の製品名は Devin Desktop に読み替える。",
-            },
-            {
-              term: "ローカルとクラウドの使い分け",
-              mean: "対話しながら進める作業は Desktop / CLI のローカルエージェント、任せて離れる作業は Devin Cloud、という分担が基本。Desktop から Cloud へ委任して Review で受け取る流れが製品群の想定導線。",
-            },
-          ],
+          word: "Windsurf からの移行",
+          section: "実践Tips",
+          mean: "既存の Windsurf は通常のアップデートで Devin Desktop になる。再インストールや設定の作り直しは不要。ドキュメントや社内手順書の製品名は Devin Desktop に読み替える。",
+        },
+        {
+          word: "ローカルとクラウドの使い分け",
+          section: "実践Tips",
+          mean: "対話しながら進める作業は Desktop / CLI のローカルエージェント、任せて離れる作業は Devin Cloud、という分担が基本。Desktop から Cloud へ委任して Review で受け取る流れが製品群の想定導線。",
+        },
+        {
+          word: "チーム向け: Teams",
+          section: "企業利用",
+          mean: "月額 $80 のフラット料金（席単価なし、上限100ユーザー）。月額分はチーム共有のクレジットプールに入り、超過分は管理者が随時トップアップする共有クレジットから引かれる。メンバー個別のクォータはない。SAML / OIDC の SSO と集中請求が含まれる。",
+        },
+        {
+          word: "企業向け: Enterprise",
+          section: "企業利用",
+          mean: "料金は非公開（個別相談）。課金単位は ACU（Agent Compute Unit: タスクの消費量をモデル横断で正規化した単位）で、単価は各社の注文書で定める。メンバー数は無制限で、予算（Budgets）によりアカウント全体・チーム・個人の上限を設定できる。ACU の単価や最低条件は公式に明記されていない。",
+        },
+        {
+          word: "管理機能と監査",
+          section: "企業利用",
+          mean: "SSO（SAML 2.0 / OIDC）は Teams でも使えるが、自動メンバーシップ、ロール割り当て、SCIM 2.0 は Enterprise のみ。Enterprise ではカスタムロール（細粒度の権限をユーザーや IdP グループに割り当てる）と、エクスポートと API を備えた監査ログが使える。",
+        },
+        {
+          word: "データの取り扱い",
+          section: "企業利用",
+          mean: "Enterprise では、明示的な事前の書面同意なしに顧客データを学習に使うことは決してないと公式に明記されている。SOC 2 Type II と ISO 27001 を取得。データは原則として顧客との関係が続く期間のみ保持される。一般の有料プランでは、設定から学習利用のオプトアウト（Disable training）が可能で、オプトアウト後はモデルプロバイダ側でもゼロデータリテンションになる。",
+        },
+        {
+          word: "導入形態",
+          section: "企業利用",
+          mean: "標準は Cognition のクラウドで動く Enterprise Cloud。専用形態の Customer Dedicated Deployment では、Cognition が用意するシングルテナント VPC に実行環境（Devbox）が置かれ、AWS PrivateLink 等で自社ネットワークと接続する。ただし推論・計画を行う Brain は常に Cognition のクラウドにあり、完全なオンプレミス型ではない。自社マシン上でコマンド実行だけを行う Devin Outposts もある。",
         },
       ],
     },
@@ -2667,6 +2724,10 @@ export const TOOL_REFERENCES = [
         { word: "右クリックメニューの AI アクション", section: "便利機能", mean: "エディタ上で右クリック → 「Copilot」メニューから、説明・修正・テスト生成・ドキュメント生成などにワンクリックでアクセスできる。ショートカットを覚えなくても使える。" },
         { word: "インライン Chat: `Ctrl+I`", section: "便利機能", mean: "コードの行の中で直接 AI に指示を出せる。Cmd+K（Cursor）に近い機能。選択範囲を変換したり、コメントからコードを生成したりできる。" },
         { word: "Copilot Workspace（プレビュー）", section: "便利機能", mean: "GitHub Issue から直接 Copilot にコードを書かせる機能（2026年時点プレビュー）。Issue の説明を読み取って、Plan → 実装 → PR まで自動化する。Codex の GitHub 版に近い。" },
+        { word: "企業向けプランと AI Credits", section: "企業利用", mean: "Business $19/席/月、Enterprise $39/席/月。席料には GitHub AI Credits の月次枠が含まれ（Business 1,900、Enterprise 3,900 クレジット/人）、枠は組織単位でプールされる。1クレジット = $0.01 で、Chat やエージェントの利用がトークン換算で消費される。コード補完はクレジットを消費せず無制限。超過分は従量課金となり、ユーザー別・コストセンター別に予算（budget）を設定できる。" },
+        { word: "管理機能と監査", section: "企業利用", mean: "組織・エンタープライズ単位のポリシー管理（エンタープライズ側の設定は組織側で上書きできない）、特定のファイルやパスを Copilot の文脈から外すコンテンツ除外、席の付与・解除や設定変更が残る監査ログが使える。SSO は GitHub Enterprise Cloud の SAML SSO として提供される。Business / Enterprise には IP 補償も含まれる。" },
+        { word: "データの取り扱い", section: "企業利用", mean: "GitHub は Copilot Business / Enterprise の顧客データを AI モデルの学習に使わないと明記しており、データは DPA で保護される。モデルプロバイダ側ともゼロデータリテンションの合意がある。保持期間の具体的な日数は Trust Center の管轄で、公式ドキュメントの本文では確認できなかった。" },
+        { word: "導入形態", section: "企業利用", mean: "クラウド提供が前提。Copilot Enterprise は GitHub Enterprise Cloud の企業向けで、==GitHub Enterprise Server では Copilot は利用できない==と公式に明記されている。オンプレミスで完結する選択肢はない。" },
       ],
     },
   },
@@ -2783,12 +2844,12 @@ export function filterToolReference(searchQuery, toolId) {
  */
 export const GUIDE_SECTION_META = {
   // ── ツール別リファレンス（TOOL_REFERENCES の id と一致させる） ──
-  "tool:claude-code": { lastReviewed: null, reviews: ["claude-code"] },
-  "tool:cursor": { lastReviewed: "2026-12-02", reviews: ["cursor-cli", "cursor-editor"] },
-  "tool:codex": { lastReviewed: "2026-12-02", reviews: ["openai-codex-agent"] },
+  "tool:claude-code": { lastReviewed: "2026-12-03", reviews: ["claude-code"] },
+  "tool:cursor": { lastReviewed: "2026-12-03", reviews: ["cursor-cli", "cursor-editor"] },
+  "tool:codex": { lastReviewed: "2026-12-03", reviews: ["openai-codex-agent"] },
   "tool:antigravity-cli": { lastReviewed: "2026-12-03", reviews: [] },
-  "tool:devin": { lastReviewed: "2026-12-02", reviews: ["windsurf"] },
-  "tool:copilot": { lastReviewed: "2026-12-02", reviews: ["github-copilot-cli"] },
+  "tool:devin": { lastReviewed: "2026-12-03", reviews: ["windsurf"] },
+  "tool:copilot": { lastReviewed: "2026-12-03", reviews: ["github-copilot-cli"] },
   "tool:cross-tool": { lastReviewed: "2026-12-02", reviews: ["cli-tools-comparison-2026-march"] },
 
   // ── ガイド本体 ──
@@ -2799,7 +2860,7 @@ export const GUIDE_SECTION_META = {
     lastReviewed: null,
     reviews: ["cli-tools-comparison-2026-march", "pricing-comparison-all-tools-2026-march"],
   },
-  VIBE_CLAUDE_CODE: { lastReviewed: "2026-12-02", reviews: ["claude-code"] },
+  VIBE_CLAUDE_CODE: { lastReviewed: "2026-12-03", reviews: ["claude-code"] },
   VIBE_BASIC_RULES: { lastReviewed: null, reviews: [] },
   VIBE_MEDIA_TAXONOMY: { lastReviewed: null, reviews: [] },
   VIBE_GUIDE_PITFALLS: { lastReviewed: null, reviews: [] },
