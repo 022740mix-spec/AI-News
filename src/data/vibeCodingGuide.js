@@ -2473,64 +2473,102 @@ export const TOOL_REFERENCES = [
     label: "Gemini CLI",
     ref: {
       id: "ref-gemini-cli",
-      title: "Gemini CLI 日常リファレンス",
-      lead: "Google DeepMind が提供する OSS の CLI コーディングツール。200 万トークンのコンテキストウィンドウが最大の特徴。公式は https://github.com/google-gemini/gemini-cli を参照。",
+      title: "Gemini CLI 日常リファレンス（個人向け提供は終了）",
+      lead: "Google が提供する OSS の CLI コーディングツール。==個人・無料・Google AI Pro / Ultra 向けの提供は 2026年6月18日に終了した==。現在使えるのは Gemini Code Assist Standard / Enterprise ライセンスの利用者と、有料の Gemini API キーで使う場合のみ。個人利用者の後継は Antigravity CLI（別タブ）。本リファレンスは継続利用者向けに、提供終了を明記したうえで残している。公式は https://github.com/google-gemini/gemini-cli を参照。",
       terms: [
         // ── 使い方の種類 ──
-        { word: "A. ターミナルから対話的に使う", section: "使い方の種類", mean: "ターミナルで `gemini` コマンドを実行して対話セッションを開始する。Claude Code と同じ感覚で使える。Google アカウントでログインするだけで無料枠が使える。" },
+        { word: "A. ターミナルから対話的に使う", section: "使い方の種類", mean: "ターミナルで `gemini` コマンドを実行して対話セッションを開始する。Claude Code と同じ感覚で使える。ただし現在は企業ライセンス（Gemini Code Assist Standard / Enterprise）か有料 API キーが前提で、個人の Google アカウントではログインしてもリクエストが処理されない。" },
         { word: "B. Cursor / VS Code のターミナルから使う", section: "使い方の種類", mean: "エディタの統合ターミナルから `gemini` を起動する。Claude Code や Codex と同じプロジェクトフォルダで併用も可能。" },
         // ── 基本操作 ──
-        { word: "起動: `gemini`", section: "基本操作", mean: "対話セッションを開始する。初回は Google アカウントでのログインが求められる。プロジェクトのフォルダに移動してから実行する。", code: "cd C:\\Users\\あなた\\Projects\\my-app\ngemini", codeLang: "bash" },
-        { word: "インストール", section: "基本操作", mean: "npm でグローバルインストールする。Node.js 18 以上が必要。パッケージ名は公式リポジトリで確認。", code: "npm install -g @anthropic-ai/claude-code  # Claude Code\nnpm install -g gemini-cli                  # Gemini CLI\n# パッケージ名は変更の可能性あり。公式を確認:\n# https://github.com/google-gemini/gemini-cli", codeLang: "bash" },
-        { word: "==大規模コンテキスト==", section: "基本操作", mean: "Gemini 系モデルは大規模なコンテキストウィンドウを持ち、大規模コードベースを一括で読み込める。数百ファイル規模のリポジトリでも全体を把握した上で回答できるのが他の CLI ツールとの最大の違い。具体的な上限はモデル世代ごとに変わるため、現行の値はレビュー（gemini-cli）を参照。" },
+        { word: "起動: `gemini`", section: "基本操作", mean: "対話セッションを開始する。初回は認証（企業ライセンスの Google アカウント、または API キー）が求められる。プロジェクトのフォルダに移動してから実行する。", code: "cd C:\\Users\\あなた\\Projects\\my-app\ngemini", codeLang: "bash" },
+        { word: "インストール", section: "基本操作", mean: "npm でグローバルインストールする。Node.js 20 以上が必要。", code: "npm install -g @google/gemini-cli", codeLang: "bash" },
+        { word: "==大規模コンテキスト==", section: "基本操作", mean: "Gemini 系モデルは 1M トークン級の大規模なコンテキストウィンドウを持ち、大規模コードベースを一括で読み込める。数百ファイル規模のリポジトリでも全体を把握した上で回答できるのが他の CLI ツールとの違い。具体的な上限はモデル世代ごとに変わるため、現行の値はレビュー（gemini-cli）を参照。" },
         // ── モデル選択 ──
         { word: "モデル: Pro 系（高精度）", section: "モデル選択", mean: "高精度モデル。大規模なコンテキストを活かした大規模コードベースの解析や複雑な推論に向く。現行のモデル名・コンテキスト上限・提供条件はレビュー（gemini-cli）を参照。" },
-        { word: "モデル: Flash 系（高速）", section: "モデル選択", mean: "高速モデル。軽い質問やシンプルなタスクに向く。コンテキストは Pro 系より小さいが、日常的な利用には十分。現行のモデル名と提供条件はレビュー（gemini-cli）を参照。" },
+        { word: "モデル: Flash 系（高速）", section: "モデル選択", mean: "高速モデル。軽い質問やシンプルなタスクに向く。現行のモデル名と提供条件はレビュー（gemini-cli）を参照。" },
         // ── 機能 ──
-        { word: "Plan Mode", section: "機能", mean: "コード変更前にエージェントが計画を提示し、ユーザーの承認を得てから実行する慎重なワークフロー。v0.35.0 で追加された。Claude Code の Plan Mode と同様の機能。" },
-        { word: "サブエージェント", section: "機能", mean: "タスクを分割して複数のサブエージェントに並列実行させる機能。v0.35.0 で大幅に強化された。ローカル実行、ツール分離、動的ツールフィルタリングに対応。" },
+        { word: "Plan Mode", section: "機能", mean: "コード変更前にエージェントが計画を提示し、ユーザーの承認を得てから実行する慎重なワークフロー。Claude Code の Plan Mode と同様の機能。" },
+        { word: "サブエージェント", section: "機能", mean: "タスクを分割して複数のサブエージェントに並列実行させる機能。ローカル実行、ツール分離、動的ツールフィルタリングに対応。" },
         { word: "ネイティブサンドボックス", section: "機能", mean: "Linux（bubblewrap/seccomp）、macOS（Seatbelt）、Windows の各プラットフォームでネイティブなサンドボックス分離を実現。ツール実行の安全性が高い。" },
         { word: "MCP 対応", section: "機能", mean: "Model Context Protocol に対応しており、サードパーティの MCP サーバーを接続して機能を拡張できる。Claude Code と同じ MCP サーバーを共有できる場合もある。" },
-        { word: "Vim モード", section: "機能", mean: "ターミナル内で Vim キーバインドが使える。Vim ユーザー向けのカスタマイズ。v0.35.0 で強化された。" },
+        { word: "Vim モード", section: "機能", mean: "ターミナル内で Vim キーバインドが使える。Vim ユーザー向けのカスタマイズ。" },
         // ── スラッシュコマンド ──
         { word: "操作: `/help`", section: "スラッシュコマンド", mean: "利用可能なコマンドの一覧と使い方を表示する。困ったらまずこれ。" },
         { word: "操作: `/clear`（`Ctrl+L`）", section: "スラッシュコマンド", mean: "ターミナル画面をクリアする。Claude Code の `/clear` と同じ。`Ctrl+L` でも同じ操作ができる。" },
         { word: "操作: `/compact`", section: "スラッシュコマンド", mean: "ツール出力（ディレクトリ一覧やファイル読み取り結果）を構造化されたコンパクト形式で表示する。長い出力が見やすくなる。" },
-        { word: "操作: `/model`", section: "スラッシュコマンド", mean: "使用するモデルを切り替える。Claude Code の `/model` と同じ役割。Flash（高速・無料枠あり）と Pro（高精度・有料）を切り替えられる。" },
+        { word: "操作: `/model`", section: "スラッシュコマンド", mean: "使用するモデルを切り替える。Claude Code の `/model` と同じ役割。利用できるモデルはライセンスと API キーの種類による。" },
         { word: "操作: `/stats`", section: "スラッシュコマンド", mean: "セッションの統計情報を表示。使用時間、ツール呼び出し回数、パフォーマンスメトリクスが見える。Claude Code の `/cost` + `/context` に相当する。" },
         { word: "操作: `/tools`", section: "スラッシュコマンド", mean: "現在利用可能なツールの一覧を表示。MCP サーバー経由で追加したツールも含まれる。" },
         { word: "操作: `/theme`", section: "スラッシュコマンド", mean: "CLI のビジュアルテーマを変更するダイアログを開く。" },
         { word: "操作: `/save`", section: "スラッシュコマンド", mean: "現在の会話履歴を保存する。タグを付けて後で参照できる。" },
         { word: "操作: `/chat share`", section: "スラッシュコマンド", mean: "現在の会話を Markdown または JSON ファイルにエクスポートする。`/chat share file.md` のように使う。", code: "/chat share conversation.md", codeLang: "text" },
-        { word: "操作: `/auth`", section: "スラッシュコマンド", mean: "認証方法を変更するダイアログを開く。Google アカウント認証と API キー認証を切り替えられる。" },
+        { word: "操作: `/auth`", section: "スラッシュコマンド", mean: "認証方法を変更するダイアログを開く。企業ライセンスの Google アカウント認証と API キー認証を切り替えられる。" },
         { word: "操作: `/bug`", section: "スラッシュコマンド", mean: "Gemini CLI の Issue を報告する。`/bug タイトル` と入力するとバグレポートが作成される。" },
         { word: "操作: `/init`", section: "スラッシュコマンド", mean: "現在のディレクトリを分析して GEMINI.md を自動生成する。Claude Code の `/init`（CLAUDE.md 生成）と同じ役割。" },
         { word: "操作: `/memory`", section: "スラッシュコマンド", mean: "GEMINI.md ファイルの管理コマンド。`/memory list` で読み込み中の GEMINI.md 一覧、`/memory reload` で再読み込み。Claude Code の `/memory` と同じ役割。" },
-        { word: "操作: `/yolo`", section: "スラッシュコマンド", mean: "全てのツール呼び出しを自動承認するモード。Claude Code の `--dangerously-skip-permissions`、Cursor の YOLO Mode に相当する。!!安全な環境以外では使わないこと!!。" },
+        { word: "操作: `/yolo`", section: "スラッシュコマンド", mean: "全てのツール呼び出しを自動承認するモード。Claude Code の `--dangerously-skip-permissions`、Grok Build の YOLO Mode に相当する。!!安全な環境以外では使わないこと!!。" },
         // ── 設定ファイル ──
-        { word: "設定: `GEMINI.md`", section: "設定", mean: "プロジェクトルートに置く指示書。Claude Code の `CLAUDE.md`、Cursor の `.cursor/rules` に相当する。`/init` で自動生成、`/memory` で管理できる。階層的に読み込まれ、プロジェクトルートとホームディレクトリの両方が対象。" },
+        { word: "設定: `GEMINI.md`", section: "設定", mean: "プロジェクトルートに置く指示書。Claude Code の `CLAUDE.md`、Grok Build の `.cursor/rules` に相当する。`/init` で自動生成、`/memory` で管理できる。階層的に読み込まれ、プロジェクトルートとホームディレクトリの両方が対象。後継の Antigravity CLI でもそのまま読み込まれる。" },
         { word: "設定: `~/.gemini/settings.json`", section: "設定", mean: "Gemini CLI のグローバル設定。テーマ、デフォルトモデル、キーバインドなどを指定する。" },
         { word: "設定: `~/.gemini/keybindings.json`", section: "設定", mean: "キーボードショートカットのカスタマイズファイル。デフォルトのキーバインドを変更・追加できる。" },
         // ── キーボードショートカット ──
         { word: "ショートカットまとめ", section: "ショートカット", mean: "`Ctrl+L`（画面クリア）/ `Esc` 2回（入力クリア or 巻き戻し）/ `Tab+Tab`（UI詳細度の切替）/ `Alt+Z`（アンドゥ）/ `Shift+Alt+Z`（リドゥ）。Esc 2回は Claude Code の `/rewind`（Esc-Esc）と同じ設計。" },
         // ── @ コマンドと ! コマンド ──
-        { word: "`@` コマンド = ファイル参照", section: "操作体系", mean: "`@ファイル名` でファイルをコンテキストに追加する。Cursor の `@file` と同じ仕組み。Claude Code でも `@ファイル名` で同様の操作ができる。" },
+        { word: "`@` コマンド = ファイル参照", section: "操作体系", mean: "`@ファイル名` でファイルをコンテキストに追加する。Grok Build の `@file` と同じ仕組み。Claude Code でも `@ファイル名` で同様の操作ができる。" },
         { word: "`!` コマンド = シェル実行", section: "操作体系", mean: "`!コマンド` でシェルコマンドを直接実行する。`!git status` のように使う。AI を介さずにターミナル操作したいときに便利。" },
         { word: "==`/` `@` `!` の違い==", section: "操作体系", mean: "`/` は CLI の操作コマンド（/clear, /model 等）。`@` はファイル参照（コンテキスト追加）。`!` はシェル直接実行。3つのプレフィックスで役割が分かれている。Claude Code は `/` のみで統一されているが、Gemini CLI は3種類ある。" },
         // ── Google Cloud 統合 ──
-        { word: "Google Cloud 統合", section: "Google Cloud 統合", mean: "Firebase、Vertex AI、Google Cloud のサービスとネイティブに統合されている。Google Cloud を使っている開発者にとっては AI ツールと既存インフラの連携がスムーズ。" },
+        { word: "Google Cloud 統合", section: "Google Cloud 統合", mean: "Firebase、Vertex AI、Google Cloud のサービスとネイティブに統合されている。Google Cloud を使っている開発者にとっては AI ツールと既存インフラの連携がスムーズ。継続利用の中心はこの企業向け文脈になっている。" },
         { word: "Firebase との連携", section: "Google Cloud 統合", mean: "Firebase プロジェクトの設定やデプロイを Gemini CLI から操作できる。Firebase Hosting、Cloud Functions との統合が想定されている。" },
         // ── 料金 ──
-        { word: "料金: 無料枠（Flash）", section: "料金", mean: "Gemini Flash モデルは 1 日 1,000 リクエストまで無料。Google アカウントがあれば利用可能。軽い使い方なら課金不要。" },
-        { word: "料金: Pro モデル（有料）", section: "料金", mean: "2026年3月25日より、Gemini Pro モデルは有料サブスクリプション限定になった。大規模コンテキストを活かした本格利用には課金が必要。" },
-        { word: "料金: API 従量課金", section: "料金", mean: "Google AI Studio / Vertex AI 経由の API 利用は従量課金。大量利用する場合はこちらが費用対効果が高い場合もある。" },
+        { word: "料金: 個人向けは提供終了", section: "料金", mean: "無料枠と Google AI Pro / Ultra での利用は 2026年6月18日に終了した。個人の Google アカウントでログインしてもリクエストは処理されない。==個人利用者の後継は Antigravity CLI==（別タブ）。" },
+        { word: "料金: 企業ライセンス", section: "料金", mean: "Gemini Code Assist Standard / Enterprise ライセンスでは継続利用でき、最新モデルへのアクセスも企業向けには継続提供される。組織で導入済みの場合はこちらが現在の前提。" },
+        { word: "料金: API 従量課金", section: "料金", mean: "有料の Gemini API キー（Google AI Studio / Vertex AI）を使えば引き続き利用可能で、その場合は API の従量課金になる。" },
         // ── 比較 ──
-        { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "Claude Code は 1M トークンコンテキストで MCP・Hooks・Skills など拡張機能が豊富。Gemini CLI は 200 万トークンコンテキストで大規模コードベースの一括読み込みに強い。拡張性の Claude Code、コンテキスト量の Gemini CLI。" },
-        { word: "Codex との違い", section: "他ツールとの比較", mean: "Codex はクラウドサンドボックスで動作し PR ワークフローに特化。Gemini CLI はローカルで動作し対話的な作業に向く。" },
+        { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "Claude Code は 1M トークンコンテキストで MCP・Hooks・Skills など拡張機能が豊富。Gemini CLI も 1M トークン級のコンテキストを持つが、個人向け提供が終了し、企業ライセンスと API キー利用が前提になった。個人が Google の CLI エージェントを使うなら後継の Antigravity CLI が対象になる。" },
+        { word: "Codex との違い", section: "他ツールとの比較", mean: "Codex はローカル実行とクラウド形態を持ち、ChatGPT のプランで使う。Gemini CLI はローカルで動作し対話的な作業に向くが、提供条件は企業ライセンスと API キーに限られる。" },
         // ── 実践Tips ──
-        { word: "大規模リポジトリでの使い方", section: "実践Tips", mean: "200 万トークンのコンテキストを活かして、プロジェクト全体を読み込ませてからアーキテクチャレベルの質問をする。「このプロジェクトの依存関係を分析して」のようなタスクが得意。" },
-        { word: "無料枠の使い分け", section: "実践Tips", mean: "Flash（無料）で日常的な質問、Pro（有料）で複雑な推論やコーディングタスク。無料枠がある間は Gemini CLI で軽い作業、重い作業は Claude Code、のような使い分けもできる。" },
-        { word: "OSS なのでカスタマイズ可能", section: "実践Tips", mean: "Gemini CLI はオープンソース（Apache 2.0）で公開されている。ソースコードを読んで動作を理解したり、カスタマイズしたりできる。" },
+        { word: "大規模リポジトリでの使い方", section: "実践Tips", mean: "1M トークン級のコンテキストを活かして、プロジェクト全体を読み込ませてからアーキテクチャレベルの質問をする。「このプロジェクトの依存関係を分析して」のようなタスクが得意。企業ライセンスで継続利用している場合の使い方。" },
+        { word: "Antigravity CLI への移行", section: "実践Tips", mean: "個人利用者は後継の Antigravity CLI（コマンド `agy`）へ移行する。GEMINI.md はそのまま使え、拡張機能は `agy plugin import gemini` で取り込める（旧コマンドはスキルへ変換され、MCP の定義は mcp_config.json へ移行される）。プロジェクトのスキルは `.gemini/skills/` から `.agents/skills/` への移し替えが必要。" },
+        { word: "OSS なのでカスタマイズ可能", section: "実践Tips", mean: "Gemini CLI はオープンソース（Apache 2.0）で公開されており、企業向けには引き続き保守されている。ソースコードを読んで動作を理解したり、カスタマイズしたりできる。" },
+      ],
+    },
+  },
+  {
+    id: "antigravity-cli",
+    label: "Antigravity CLI",
+    ref: {
+      id: "ref-antigravity-cli",
+      title: "Antigravity CLI 日常リファレンス",
+      lead: "Google Antigravity プラットフォームのターミナル版エージェント。コマンドは `agy`。Gemini CLI の後継として 2026年5月19日に発表され、個人・無料・Google AI Pro / Ultra の利用者はこちらへ移行した。Go 製で高速に動作し、デスクトップアプリ Antigravity 2.0 と同じエージェント基盤を共有する。複数のエージェントをバックグラウンドで並列実行できるのが特徴。クローズドソース。公式は https://antigravity.google/ を参照。",
+      terms: [
+        // ── 基本操作 ──
+        { word: "起動: `agy`", section: "基本操作", mean: "プロジェクトのフォルダに移動して `agy` を実行すると対話 TUI が起動する。初回はカラーテーマ、描画モード（全画面 / インライン）、ワークスペースの信頼確認がある。", code: "cd C:\\Users\\あなた\\Projects\\my-app\nagy", codeLang: "bash" },
+        { word: "インストール", section: "基本操作", mean: "公式インストーラーを実行する。バイナリは `~/.local/bin/agy` に置かれ、自動更新される。Windows には PowerShell 用のインストーラーがある。", code: "curl -fsSL https://antigravity.google/cli/install.sh | bash", codeLang: "bash" },
+        { word: "サインイン", section: "基本操作", mean: "個人の Google アカウント（Free / Google AI Pro / Ultra）、Gemini API キー、企業向けの Gemini Enterprise などで認証する。個人利用は Google アカウントでサインインするのが基本。" },
+        { word: "非対話: `agy -p`", section: "基本操作", mean: "`agy -p \"プロンプト\"` で対話 UI なしに1回実行して結果を表示する。スクリプトからの利用に向く。`-i` は初期プロンプト付きで対話セッションを始める。", code: "agy -p \"このリポジトリの構造を要約して\"", codeLang: "bash" },
+        // ── 実行モード ──
+        { word: "実行モード（auto / plan / default / accept-edits）", section: "実行モード", mean: "`Shift+Tab` で切り替える。auto ではワークスペース内の編集とサンドボックス内コマンドが自動実行される。plan は計画を提示してから進める慎重なモード。accept-edits は編集を自動承認する。タスクの性質に応じて使い分ける。" },
+        { word: "ターミナルサンドボックス", section: "実行モード", mean: "コマンド実行はターミナルサンドボックスの中で行われ、操作ごとに Allow / Ask / Deny のポリシーで制御できる。auto モードでもサンドボックスの範囲は守られる。" },
+        // ── スラッシュコマンド ──
+        { word: "操作: `/goal`", section: "スラッシュコマンド", mean: "タスクを完了まで自律的に実行させる。途中の入力を挟まずに走らせたいときに使う。「全テストをパスさせて」のような目標型の指示と組み合わせる。" },
+        { word: "操作: `/usage`", section: "スラッシュコマンド", mean: "現在のクレジット消費と利用枠の上限を表示する。枠の残りを意識しながら使うためのコマンド。" },
+        { word: "操作: `/diff`", section: "スラッシュコマンド", mean: "各ターンで行われた変更の差分ビューアを開く。`Ctrl+R` では計画などの成果物（アーティファクト）のレビュー画面を開ける。" },
+        { word: "操作: `/agents`", section: "スラッシュコマンド", mean: "バックグラウンドで動いているサブエージェントを切り替える。並列実行中の各エージェントの様子を確認する入口。" },
+        { word: "操作: `/schedule`", section: "スラッシュコマンド", mean: "指示を遅延実行したり、cron 形式で定期実行したりする。定期的な点検やレポート生成に向く。" },
+        { word: "操作: `/model`", section: "スラッシュコマンド", mean: "使用するモデルを切り替える。Gemini 系を中心に複数のモデルが選べる（提供モデルはプランと時期で変わる）。" },
+        // ── 機能 ──
+        { word: "サブエージェントと非同期実行", section: "機能", mean: "複数のエージェントをバックグラウンドで並列に走らせ、端末のセッションを占有せずに大規模なリファクタリングや調査を進められる。Gemini CLI から Antigravity CLI へ移行した最大の理由がこのマルチエージェント前提の設計。" },
+        { word: "引き継がれる仕組み（Skills / Hooks / Subagents / プラグイン）", section: "機能", mean: "Gemini CLI の Agent Skills、Hooks、Subagents、Extensions は Antigravity CLI に引き継がれた（Extensions はプラグインと呼ばれる）。GEMINI.md もそのまま読み込まれる。" },
+        { word: "デスクトップ版との基盤共有", section: "機能", mean: "Antigravity 2.0（デスクトップアプリ）と CLI は同じエージェント基盤（ハーネス）を共有する。基盤側の改善は両方に自動で反映される。IDE 拡張（VS Code など）も同じエコシステムに含まれる。" },
+        // ── 移行 ──
+        { word: "Gemini CLI からの移行", section: "移行", mean: "`agy plugin import gemini` で Gemini CLI の拡張機能を取り込める（旧来のコマンドはスキルへ変換され、MCP の定義は mcp_config.json へ移行される）。プロジェクトのスキルは `.gemini/skills/` から `.agents/skills/` への移し替えが必要。GEMINI.md は変更不要。" },
+        // ── 料金 ──
+        { word: "料金: 無料枠と Google AI プラン", section: "料金", mean: "無料でも使えるがレート制限がある。Google AI Pro / Ultra では枠が大きくなり、定期的に回復する仕組みになっている。具体的な枠の数値はプランや時期で変わるため、公式の料金ページと `/usage` で確認すること。" },
+        { word: "料金: 企業利用", section: "料金", mean: "組織利用は Google Cloud / Gemini Enterprise 経由になる。なお Gemini CLI 自体も Gemini Code Assist の企業ライセンスでは継続利用できるため、企業では両方が選択肢になる。" },
+        // ── 比較 ──
+        { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "どちらも Skills・Hooks・サブエージェントの概念を持つ CLI エージェント。Claude Code は単体ツールとして拡張の作り込みが深い。Antigravity CLI は Google のモデルとプラットフォーム（デスクトップアプリ、IDE 拡張、SDK）を横断する基盤の一部である点が違い。" },
+        { word: "Gemini CLI との違い", section: "他ツールとの比較", mean: "Gemini CLI は OSS（Apache 2.0）の単体ツールで、現在は企業ライセンスと API キー向け。Antigravity CLI はクローズドソースで、個人利用はこちらが正規の後継。設計も単一セッション中心からマルチエージェント並列中心に変わっている。" },
       ],
     },
   },
@@ -2630,7 +2668,7 @@ export const TOOL_REFERENCES = [
       lead: "「ファイルを検索したい」「テストを書きたい」など、やりたいことから各ツールの操作方法を引ける辞書。各ツールの方法を改行で区切って表示。",
       terms: [
         // ── ファイル操作 ──
-        { word: "ファイルを検索する", section: "ファイル操作", mean: "Claude Code: Read / Glob ツールで自動検索。指示に含めれば自動で探す。\nCursor: `Cmd+P` でファイル名検索、`@file` で AI に指定。\nCodex: 指示に含めればワークスペース内を検索。\nCopilot: `@workspace` で全体検索、`#file` で指定。\nGemini CLI: 指示に含めれば自動で探す。200万トークンなら全ファイル読み込みも可能。" },
+        { word: "ファイルを検索する", section: "ファイル操作", mean: "Claude Code: Read / Glob ツールで自動検索。指示に含めれば自動で探す。\nCursor: `Cmd+P` でファイル名検索、`@file` で AI に指定。\nCodex: 指示に含めればワークスペース内を検索。\nCopilot: `@workspace` で全体検索、`#file` で指定。\nGemini CLI: 指示に含めれば自動で探す。1Mトークン級のコンテキストで全ファイル読み込みも可能（個人向け提供は終了。後継は Antigravity CLI）。" },
         { word: "複数ファイルを同時に編集する", section: "ファイル操作", mean: "Claude Code: 自然言語で指示すれば複数ファイルを自律的に編集。\nCursor: Composer（`Cmd+I`）でマルチファイル編集。Agent モードで自律的に複数ファイルを変更。\nCodex: 指示に含めればワークスペース内で複数ファイルを変更。\nCopilot: Agent Mode で複数ファイル変更。\nGemini CLI: 自然言語で指示すれば複数ファイルを編集。" },
         { word: "変更を元に戻す", section: "ファイル操作", mean: "Claude Code: `git stash` や `git checkout -- ファイル名` で Git 経由で戻す。\nCursor: Composer の Accept / Reject ボタンで個別に取消。Git で `git stash` も可。\nCodex: ローカルでは Git で戻す。クラウド形態では PR をマージしなければ反映されず、PR を Close する。\nCopilot: Agent Mode の Accept / Discard で個別に取消。\nAider: `/undo` コマンドで直前の変更をロールバック。" },
         // ── テスト ──
@@ -2659,8 +2697,8 @@ export const TOOL_REFERENCES = [
         // ── デバッグ ──
         { word: "エラーの原因を調べる", section: "デバッグ", mean: "Claude Code: エラーメッセージを貼り付けるか、ログファイルを読ませて分析させる。\nCursor: エラーの赤い波線にカーソル → 「Fix with AI」。ターミナルエラーは「Ask AI」ボタン。\nCodex: タスクで「このエラーを修正して」と指示。\nCopilot: `@terminal このエラーの原因は？` で直近のターミナル出力を解析。\nGemini CLI: エラーメッセージを貼り付けて分析させる。" },
         // ── コード理解 ──
-        { word: "コードの意味を説明してもらう", section: "コード理解", mean: "Claude Code: 「このファイルを説明して」と指示。1M コンテキストで広範囲を把握。\nCursor: コードを選択 → `Cmd+L` → 「これを説明して」。\nCodex: 対話セッションで質問するか、`codex exec` で質問だけを実行。\nCopilot: コードを選択 → 右クリック → 「Explain」。`@workspace` でプロジェクト全体の説明も。\nGemini CLI: 200 万トークンで大規模コードベースの全体像を説明させるのに強い。" },
-        { word: "プロジェクト全体の構造を把握する", section: "コード理解", mean: "Claude Code: 起動時に自動でプロジェクト構造を読み取る。\nCursor: `@codebase このプロジェクトの構造を説明して` で全体把握。\nCopilot: `@workspace` で全体を文脈に含める。\nGemini CLI: 200 万トークンのコンテキストで全ファイルを一括読み込み。大規模プロジェクトでの全体把握に最も強い。" },
+        { word: "コードの意味を説明してもらう", section: "コード理解", mean: "Claude Code: 「このファイルを説明して」と指示。1M コンテキストで広範囲を把握。\nCursor: コードを選択 → `Cmd+L` → 「これを説明して」。\nCodex: 対話セッションで質問するか、`codex exec` で質問だけを実行。\nCopilot: コードを選択 → 右クリック → 「Explain」。`@workspace` でプロジェクト全体の説明も。\nGemini CLI: 1M トークン級のコンテキストで大規模コードベースの全体像を説明させるのに強い。" },
+        { word: "プロジェクト全体の構造を把握する", section: "コード理解", mean: "Claude Code: 起動時に自動でプロジェクト構造を読み取る。\nCursor: `@codebase このプロジェクトの構造を説明して` で全体把握。\nCopilot: `@workspace` で全体を文脈に含める。\nGemini CLI: 1M トークン級のコンテキストで全ファイルを一括読み込み。大規模プロジェクトでの全体把握に強い。" },
         // ── 外部連携 ──
         { word: "外部ツール・API と連携する", section: "外部連携", mean: "Claude Code: MCP サーバーで DB・ブラウザ・SaaS API と連携。Hooks で前後処理。\nCursor: MCP サーバー対応。拡張機能でも連携可能。\nCodex: MCP サーバーで外部ツールと連携。コマンドのネットワークは既定オフで、必要に応じて設定で有効化。\nCopilot: VS Code 拡張機能エコシステムで幅広い連携。\nGemini CLI: MCP 対応。Google Cloud サービスとネイティブ統合。" },
       ],
@@ -2737,7 +2775,8 @@ export const GUIDE_SECTION_META = {
   "tool:claude-code": { lastReviewed: null, reviews: ["claude-code"] },
   "tool:cursor": { lastReviewed: null, reviews: ["cursor-cli", "cursor-editor"] },
   "tool:codex": { lastReviewed: "2026-12-02", reviews: ["openai-codex-agent"] },
-  "tool:gemini-cli": { lastReviewed: null, reviews: ["gemini-cli"] },
+  "tool:gemini-cli": { lastReviewed: "2026-12-02", reviews: ["gemini-cli"] },
+  "tool:antigravity-cli": { lastReviewed: "2026-12-02", reviews: [] },
   "tool:copilot": { lastReviewed: null, reviews: ["github-copilot-cli"] },
   // Power Apps は対応するレビュー記事が無い。価格を8種類抱えており、
   // 突き合わせ先が無いまま古びる。レビューを作るか、価格の記述を
