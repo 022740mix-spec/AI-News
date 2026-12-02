@@ -97,8 +97,11 @@ export function readInitialRouteState() {
     siteSection === "guide" && VALID_GUIDE_TABS.includes(tab)
       ? tab
       : "setup";
+  // 廃止したタブへの旧リンクの移行先（後継ツールに寄せる）
+  const LEGACY_TOOL_TABS = { "gemini-cli": "antigravity-cli" };
+  const requestedToolTab = tab ? (LEGACY_TOOL_TABS[tab] ?? tab) : null;
   const toolTab = siteSection === "tools"
-    ? (tab && TOOL_REFERENCES.some(t => t.id === tab) ? tab : "claude-code")
+    ? (requestedToolTab && TOOL_REFERENCES.some(t => t.id === requestedToolTab) ? requestedToolTab : "claude-code")
     : "claude-code";
   const tag = u.searchParams.get("tag");
   const query =
