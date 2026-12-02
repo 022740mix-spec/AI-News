@@ -5,8 +5,32 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-02T15:00:00Z</updated>
+  <updated>2026-12-03T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
+    <link rel="alternate" type="text/html" href="?a=aws-reinvent-ceo-keynote-ergo-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:aws-reinvent-ceo-keynote-ergo-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>公式発表ページのベンチマーク比較表示のスクリーンショット（引用）を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】CLI 更新まとめ 2026-12-02 — Copilot CLI 1.0.118 安定版、Antigravity 1.5.21、Grok Build 1.0.97／1.0.98、Mistral Vibe 3.2.0</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-12-02#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cli-updates-2026-12-02:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>各 CLI のバージョン一覧表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】EU AI Act、12月2日に表示義務の期限 — 既存の生成 AI は合成コンテンツの機械可読マーキングが必須に</title>
+    <link rel="alternate" type="text/html" href="?a=eu-ai-act-article-50-deadline-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:eu-ai-act-article-50-deadline-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Article 50 をめぐる主な日付と義務の表を追加した</summary>
+  </entry>
   <entry>
     <title>【訂正】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
     <link rel="alternate" type="text/html" href="?a=aws-reinvent-ceo-keynote-ergo-2026#article-history"/>
@@ -1182,29 +1206,5 @@
     <updated>2026-09-30T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）「Cursor の実開発ワークフローデータで追加訓練したコーディング特化型」「実際の開発者が書き… →（正）Cursor の公式ブログ（7月8日）は、数兆トークンの Cursor データを訓練に含めつつ…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Grok V9-Medium — 6/16 の消費者公開は確認できず（TechTimes は6/29に公開予定の窓が発売のないまま過ぎたと報道）、V9 基盤とされるモデルは 7/8 に Grok 4.5 として公開（Cursor の訓練データは Cursor が説明）</title>
-    <link rel="alternate" type="text/html" href="?a=xai-grok-v9-medium-consumer-release-cursor-data-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:xai-grok-v9-medium-consumer-release-cursor-data-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Grok V9-Medium が2026年6月16日に X と SuperGrok で消費者向けに公開された」 →（正）公開は公式資料で確認できず、行われなかったとみられる（同日に 訂正・訂正・訂正 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Cursor が iOS アプリを公開 — Always-on クラウドエージェント + PC 上のエージェントリモート操作、音声入力対応、Composer 2.5 は7/5まで -75%</title>
-    <link rel="alternate" type="text/html" href="?a=cursor-ios-app-launch-cloud-agents-remote-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:cursor-ios-app-launch-cloud-agents-remote-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Cursor は7月8日に Grok 4.5 を公開し、公式ブログで「Composer 2.5 は引き続き提供し、この規模のモデルを今後も出す」と述べている</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic が Claude Opus 5.5 を公開 — 単価は20%減、ただし「同じ effort でより多く考える」と公式が明記</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-claude-opus-5-5-release-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-opus-5-5-release-2026:2026-09-28</id>
-    <updated>2026-09-28T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>公式発表が「数週間のうちに続く」としていた Sonnet 5.5 が、9月28日に公開されました（Sonnet 5.5 の記事）</summary>
   </entry>
 </feed>
