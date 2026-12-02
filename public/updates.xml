@@ -360,12 +360,44 @@
     <summary>（誤）対象顧客に最大 2,500万ドルの AWS クレジットを出す →（正）対象顧客に総額で最大 2,500万ドルの AWS クレジットを出す（1社あたり最大 5万ドル、2027年3月31日まで）（同日に 追記 もあり）</summary>
   </entry>
   <entry>
+    <title>【追記】Aider レビュー — マルチモデル対応のOSS CLIツール</title>
+    <link rel="alternate" type="text/html" href="?a=aider#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:aider:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の公開状況を確認しました</summary>
+  </entry>
+  <entry>
     <title>【追記】【期限迫る】Claude 旧モデルの1Mコンテキストβが4月30日で終了 — Sonnet 4.5/4は200Kに制限、4.6へ移行を</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-1m-context-beta-deadline-april30-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:anthropic-1m-context-beta-deadline-april30-2026:2026-12-02</id>
     <updated>2026-12-02T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>同じ発表を扱った重複記事「Anthropic、Sonnet 4.5/4 の1Mコンテキストベータを4月30日で廃止 — Opus 4.6・Sonnet 4.6 では標準料金でGA」…</summary>
+  </entry>
+  <entry>
+    <title>【追記】Aqua Voice — Mac/Windows 向けAIディクテーション（フローティングUI）</title>
+    <link rel="alternate" type="text/html" href="?a=aqua-voice-review#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:aqua-voice-review:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の提供状況を確認しました</summary>
+  </entry>
+  <entry>
+    <title>【追記】Cline レビュー — 承認フロー付きのOSS AIエージェント</title>
+    <link rel="alternate" type="text/html" href="?a=cline#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cline:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の公開状況を確認しました</summary>
+  </entry>
+  <entry>
+    <title>【追記】CodeBuff レビュー — ターミナル特化の新興CLIエージェント</title>
+    <link rel="alternate" type="text/html" href="?a=codebuff#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:codebuff:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>【重要】Codebuff は 2026-12-01 にサービスを終了しました</summary>
   </entry>
   <entry>
     <title>【追記】EU AI Act、12月2日に表示義務の期限 — 既存の生成 AI は合成コンテンツの機械可読マーキングが必須に</title>
@@ -384,12 +416,52 @@
     <summary>同じ発表を扱った重複記事「OpenAI、敵対的蒸留への対策を公開 — GPT-6.2 で推論の抽出成功率を 54.0% から 0.2% に」（2026-11-24掲載）を本記事に統合した</summary>
   </entry>
   <entry>
+    <title>【追記】PearAI — コミュニティドリブンのOSSエディタ</title>
+    <link rel="alternate" type="text/html" href="?a=pearai#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:pearai:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の開発・提供状況を確認しました。エディタ本体（pearai-app）の最後の更新は 2025年5月で、拡張機能側のリポジトリも 2026年6月以降コミットがありません</summary>
+  </entry>
+  <entry>
+    <title>【追記】Trae — ByteDance発のAIエディタ、Builder Modeが話題</title>
+    <link rel="alternate" type="text/html" href="?a=trae#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:trae:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の公式情報と照合しました</summary>
+  </entry>
+  <entry>
     <title>【追記】バージニア州とオレゴン州が SpaceX を提訴 — Grok が同意のない性的画像を生成したと主張</title>
     <link rel="alternate" type="text/html" href="?a=virginia-oregon-sue-spacex-grok-deepfakes-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:virginia-oregon-sue-spacex-grok-deepfakes-2026:2026-12-02</id>
     <updated>2026-12-02T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>同じ提訴を扱った重複記事「米2州が SpaceX を提訴 — Grok の性的深偽と児童性的虐待素材をめぐり」（2026-11-28掲載）を本記事に統合した</summary>
+  </entry>
+  <entry>
+    <title>【追記】VS Code + Copilot — 定番エディタのAI進化</title>
+    <link rel="alternate" type="text/html" href="?a=vscode#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:vscode:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の状況を追記します</summary>
+  </entry>
+  <entry>
+    <title>【追記】Warp AI レビュー — AI内蔵のRust製モダンターミナル</title>
+    <link rel="alternate" type="text/html" href="?a=warp-ai#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:warp-ai:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の公式情報と照合しました</summary>
+  </entry>
+  <entry>
+    <title>【追記】Zed AI — Rust製の超高速AIエディタ</title>
+    <link rel="alternate" type="text/html" href="?a=zed-ai#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:zed-ai:2026-12-02</id>
+    <updated>2026-12-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2026年12月2日時点の公式情報と照合しました。Zed は 2026年に正式版 1.0 に到達し、週次リリースが続いています（2026-11-25 に 1.31.0）</summary>
   </entry>
   <entry>
     <title>【追記】Anthropic が Stainless を買収 — OpenAI と Google も使う SDK 自動生成基盤を取り込み、ホスト製品は 2026年9月に終了</title>
@@ -1134,77 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>プレビュー以降の経過を、DeepSeek API の公式変更履歴と料金ページから補う</summary>
-  </entry>
-  <entry>
-    <title>【追記】Devin レビュー — Cognition 発、ソフトウェアエンジニアリング特化のAIエージェント</title>
-    <link rel="alternate" type="text/html" href="?a=devin-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:devin-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>料金の記述を現行に合わせた。旧記述は「チームプラン $500/月〜、個人開発者には高価格」だった（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】【分析】米司法省がOpenAI著作権訴訟に「AI学習はフェアユース」と意見書 — 政府が私人間訴訟に立場表明した初めての例</title>
-    <link rel="alternate" type="text/html" href="?a=doj-statement-of-interest-openai-nyt-fair-use-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:doj-statement-of-interest-openai-nyt-fair-use-2026:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>本文の段落9は、意見書の原本に直接到達できなかったことを前提に、複数の報道の一致から内容を確認したと書いていた</summary>
-  </entry>
-  <entry>
-    <title>【追記】ERNIE 4.5 レビュー — Baidu の基盤モデル、中国最大の検索エンジンが支える実用力</title>
-    <link rel="alternate" type="text/html" href="?a=ernie-4-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:ernie-4-5-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>ERNIE はその後2世代進んでいる</summary>
-  </entry>
-  <entry>
-    <title>【追記】GenSpark レビュー — 目的別エージェントの集合体、スライド・議事録・検索を一箇所に</title>
-    <link rel="alternate" type="text/html" href="?a=genspark-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:genspark-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>料金の記述を現行に合わせた。旧記述は「基本機能は無料で、各エージェントの利用に課金のハードルがない」だった（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】GPT Image 1.5 レビュー — ChatGPT 統合で最も手軽、テキスト描画精度が秀逸</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-image-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-image-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>本レビューの GPT Image 1.5 は現行世代ではなくなった</summary>
-  </entry>
-  <entry>
-    <title>【追記】Kling AI レビュー — 快手発の動画生成、無料枠の太さとリップシンクが魅力</title>
-    <link rel="alternate" type="text/html" href="?a=kling-ai-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:kling-ai-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>モデルの世代が進んでいる</summary>
-  </entry>
-  <entry>
-    <title>【追記】Nano Banana 2 レビュー — Google 発、Flash 級の速度で Pro 品質の画像生成</title>
-    <link rel="alternate" type="text/html" href="?a=nano-banana-2-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:nano-banana-2-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>API の提供状況が変わった</summary>
-  </entry>
-  <entry>
-    <title>【追記】NotebookLM レビュー — Google発、アップロード資料に基づくAIリサーチ＆ポッドキャスト生成</title>
-    <link rel="alternate" type="text/html" href="?a=notebooklm-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:notebooklm-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>NotebookLM は2026年7月16日に「Gemini Notebook」へ改称された（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Perplexity AI レビュー — リファレンス重視のAI検索、全回答にソース引用を徹底</title>
-    <link rel="alternate" type="text/html" href="?a=perplexity-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:perplexity-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Perplexity は検索の外へ広がっている（同日に 追記・追記 もあり）</summary>
   </entry>
 </feed>

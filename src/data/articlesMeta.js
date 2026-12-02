@@ -2736,7 +2736,7 @@ export const ARTICLES_META = [
       "Windows",
       "開発ツール"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 4,
       "使いやすさ": 5,
@@ -3293,7 +3293,7 @@ export const ARTICLES_META = [
       "オープンソース",
       "無料"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 4,
       "使いやすさ": 3,
@@ -3318,7 +3318,7 @@ export const ARTICLES_META = [
       "CLI",
       "新興"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 3,
       "使いやすさ": 4,
@@ -3370,7 +3370,7 @@ export const ARTICLES_META = [
       "オープンソース",
       "プライバシー"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 3,
       "使いやすさ": 3,
@@ -3395,7 +3395,7 @@ export const ARTICLES_META = [
       "CLI",
       "ターミナル"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 2,
       "使いやすさ": 4,
@@ -3475,7 +3475,7 @@ export const ARTICLES_META = [
       "高速",
       "Rust"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 3,
       "使いやすさ": 4,
@@ -3501,7 +3501,7 @@ export const ARTICLES_META = [
       "定番",
       "無料"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 4,
       "使いやすさ": 5,
@@ -3552,7 +3552,7 @@ export const ARTICLES_META = [
       "エディタ",
       "オープンソース"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 2,
       "使いやすさ": 3,
@@ -3578,7 +3578,7 @@ export const ARTICLES_META = [
       "無料",
       "中国AI"
     ],
-    "lastReviewed": "2026-03-28",
+    "lastReviewed": "2026-12-02",
     "ratings": {
       "AI品質": 3,
       "使いやすさ": 4,
