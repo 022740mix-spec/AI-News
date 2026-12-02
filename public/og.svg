@@ -6,6 +6,9 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#g)"/>
-  <text x="80" y="280" fill="#fafafa" font-family="system-ui,sans-serif" font-size="72" font-weight="700">AI Tool News</text>
-  <text x="80" y="380" fill="#a1a1aa" font-family="system-ui,sans-serif" font-size="34">モデル · CLI · エディタ · 動画 · 運用</text>
+  <rect x="80" y="148" width="72" height="10" rx="5" fill="#ef4444"/>
+  <text x="80" y="292" fill="#fafafa" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="96" font-weight="700" letter-spacing="1">AI Tool News</text>
+  <text x="80" y="376" fill="#e4e4e7" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="42" font-weight="600">AI開発ツールニュース</text>
+  <text x="80" y="456" fill="#a1a1aa" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="30">モデル · CLI · エディタ · 動画生成 · データ · 音声 · 画像 · 運用</text>
+  <text x="80" y="558" fill="#71717a" font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24">最新AIツールのニュースと比較情報を、朝刊・夕刊で毎日お届け</text>
 </svg>
