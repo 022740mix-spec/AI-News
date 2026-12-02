@@ -1970,7 +1970,8 @@ const ARTICLES_BODY_2026_12 = {
       "隔離の要は、Amazon の独自ハードウェアの新版 Nitro v7 だとされる。ワークロードを隔離し、AWS も Anthropic も顧客のプロンプト、出力、アップロードしたファイルにアクセスできない。Amazon は、この隔離が Anthropic が初めてオンプレミス展開に同意した理由の1つだと述べた。対象は、データを自社の管理下に置く必要がある規制業種の大企業だ。",
       "同時に、Claude Managed Agents for Amazon Bedrock も発表された。自社の AWS 環境内で Claude を基盤とする複数ステップのエージェントを実行できるサービスで、12月1日に 14の AWS リージョンでプレビューが始まった。サービス自体に追加料金はなく、Claude モデルの利用料と AWS リソースのみが課金される。Bedrock コンソールまたは Anthropic SDK から利用できる。",
       "提供時期や価格、最初に提供される Claude のモデル版は公表されていない。報道によれば、オンプレミスの提供は「近日提供予定」で、一般提供の開始ではない。設置には施設の引き渡しから約3〜6か月かかるとの報道もある。背景には両社の深い結びつきがあり、Anthropic は今後10年で AWS の技術に 1,000億ドル超を支出する約束をしており、2026年4月には Amazon から 50億ドルの追加投資が発表された。",
-      "なお、AWS と Anthropic の公式発表ページが確認できていないため、提供範囲や料金、開始時期の詳細は今後の公式発表を待つ必要がある。本記事の内容は、発表の場とされた re:Invent での発表を伝える TechCrunch の報道を根拠としており、AWS・Anthropic の公式の言い回しとは異なる場合がある。"
+      "なお、AWS と Anthropic の公式発表ページが確認できていないため、提供範囲や料金、開始時期の詳細は今後の公式発表を待つ必要がある。本記事の内容は、発表の場とされた re:Invent での発表を伝える TechCrunch の報道を根拠としており、AWS・Anthropic の公式の言い回しとは異なる場合がある。",
+      "【追記 2026-12-03】オンプレミス提供の概要をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -1993,6 +1994,42 @@ const ARTICLES_BODY_2026_12 = {
         "title": "AWS and Claude: reported plan for customer data centers",
         "url": "https://www.neoteo.com/en/aws-and-anthropic-reportedly-planned-claude-for-customer-data-centers"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Claude のオンプレミス提供の概要（報道ベース）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "提供形態",
+            "AWS AI Factories が顧客施設内に AWS 管理の AI インフラを設置し、Amazon Bedrock 経由で Claude を利用"
+          ],
+          [
+            "インフラ",
+            "AWS Trainium チップまたは NVIDIA GPU、ネットワーク、ストレージ、データベース"
+          ],
+          [
+            "隔離",
+            "Nitro v7 でワークロードを隔離。AWS も Anthropic もプロンプト・出力・アップロードファイルにアクセス不可"
+          ],
+          [
+            "対象",
+            "データを自社管理下に置く必要がある規制業種の大企業"
+          ],
+          [
+            "設置期間",
+            "施設の引き渡しから約3〜6か月（報道）"
+          ],
+          [
+            "同時発表",
+            "Claude Managed Agents for Amazon Bedrock（14リージョンでプレビュー開始、追加料金なし）"
+          ]
+        ]
+      }
     ]
   },
   "claude-apple-watch-2026": {
@@ -2000,7 +2037,8 @@ const ARTICLES_BODY_2026_12 = {
       "Anthropic は 12月1日、Claude のリリースノートで Claude for Apple Watch を発表した。Apple Watch から Claude と音声で会話できる機能で、新規セッションの開始と既存の会話の継続のどちらにも対応する。全プラン（Free、Pro、Max、Ultra、Team、Enterprise）で利用できるが、Enterprise では既定で無効、Claude for Intune では利用できない。一部の組織でも利用できない場合がある。",
       "利用には watchOS 26 以降と、ペアリングした iPhone に入れた最新版の Claude iOS アプリが必要だ。サインインのあとは、Wi-Fi またはモバイル通信があれば iPhone が近くになくても使える。約14日ごとに、iPhone を近くに置いてサインインし直す必要がある。",
       "時計からは、音声、言語、速度、モデルの変更、ミュート、音量の調整、会話の再開ができる。ツールを使う場面では承認カードが表示され、「Always allow」を選ぶと、その選択は Claude 全体に適用される。位置情報、カレンダー、リマインダーを読むこともできるが、iPhone 側のコネクタ設定に依存する。カレンダーはすべてのカレンダーを選択している場合にのみ読むことができ、時計からのカレンダー予定やリマインダーの作成・変更はできない。",
-      "同じ 12月1日のリリースノートには、月次 recap への利用時間の推定の追加も記載されている。11月22日以降の日が対象だ。なお、Claude Mobile の刷新は 12月1日の項目ではなく、11月20日の項目としてリリースノートに載っている（iOS から段階的に展開、iOS 26 以降が必要）。"
+      "同じ 12月1日のリリースノートには、月次 recap への利用時間の推定の追加も記載されている。11月22日以降の日が対象だ。なお、Claude Mobile の刷新は 12月1日の項目ではなく、11月20日の項目としてリリースノートに載っている（iOS から段階的に展開、iOS 26 以降が必要）。",
+      "【追記 2026-12-03】Robert Bye 氏の紹介ポストの埋め込みと、Claude for Apple Watch の利用条件をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2023,6 +2061,42 @@ const ARTICLES_BODY_2026_12 = {
         "title": "You can now use Claude by talking to your Apple Watch",
         "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Claude for Apple Watch の利用条件（出典: Claude リリースノート／ヘルプセンター）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対応プラン",
+            "全プラン（Free、Pro、Max、Ultra、Team、Enterprise）。Enterprise では既定で無効、Claude for Intune では利用不可"
+          ],
+          [
+            "要件",
+            "watchOS 26 以降＋ペアリングした iPhone に最新版の Claude iOS アプリ"
+          ],
+          [
+            "単独利用",
+            "サインイン後は Wi-Fi またはモバイル通信があれば iPhone が近くになくても利用可"
+          ],
+          [
+            "再サインイン",
+            "約14日ごとに iPhone を近くに置いてサインインし直す必要あり"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/RobertJBye/status/2127960837868634450",
+        "caption": "Anthropic のプロダクトマネージャー Robert Bye 氏による Claude for Apple Watch の紹介ポスト"
+      }
     ]
   },
   "nvidia-fleet-intelligence-2026": {
@@ -2030,7 +2104,8 @@ const ARTICLES_BODY_2026_12 = {
       "NVIDIA は 11月30日、国家安全保障と輸出管理のコンプライアンスプログラムの拡大を発表した。米国以外のネオクラウド事業者に対し、Fleet Intelligence の利用を義務付ける。Fleet Intelligence は、顧客が米商務省産業安全保障局（BIS）の監査向けに製品の身元と所在地を確認できる安全なツールで、2025年に導入され、現在は 10万基超のデータセンター GPU をカバーしている。",
       "NVIDIA は、出荷後の顧客サイトでの検証も続け、製品が許可された場所に留まることを確認するとしている。米商務省の新しいリモートアクセス規則を世界中で実施し、議会による法制化の取り組みも支持する。背景には、米商務省産業安全保障局が 11月16日に暫定規則を出し、11月19日に発効したリモートアクセス規制がある。",
       "体制も強化する。新設する上級職は 3件で、Chief Compliance Officer（CEO と取締役会に報告）、Chief Security Officer（CEO 直属）、Vice President of Global Intelligence / National Security（CEO 直属、元政府関係者で構成する新しいチームを率いる）だ。",
-      "発表には、義務化の発効日、ネオクラウドの定義、既存の展開への遡及適用の有無、料金は記載されていない。"
+      "発表には、義務化の発効日、ネオクラウドの定義、既存の展開への遡及適用の有無、料金は記載されていない。",
+      "【追記 2026-12-03】新設される上級職3件をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2048,6 +2123,34 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
         "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "NVIDIA が新設するコンプライアンス関連の上級職（出典: NVIDIA 発表）",
+        "headers": [
+          "新設職",
+          "報告先",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Chief Compliance Officer",
+            "CEO と取締役会",
+            "—"
+          ],
+          [
+            "Chief Security Officer",
+            "CEO 直属",
+            "—"
+          ],
+          [
+            "Vice President of Global Intelligence / National Security",
+            "CEO 直属",
+            "元政府関係者で構成する新しいチームを率いる"
+          ]
+        ]
+      }
     ]
   },
   "aisi-zero-energy-gpt-6-astra-2026": {
@@ -2055,7 +2158,8 @@ const ARTICLES_BODY_2026_12 = {
       "英 AI Security Institute（AISI）は 12月1日、同機関の最難関サイバーレンジ「Zero Energy」の評価結果を発表した。GPT-6.2 Astra は 12回すべてで攻略し、GPT-6 Astra は完了した 11回すべてで攻略した。一方、GPT-5.6 Sol は 12回すべて失敗した。GPT-6.2 Astra の最速は 5時間18分で、推定コストは約 50ドル、中央値は 168ドルだった。GPT-6 Astra の中央値は 429ドルだった。",
       "AISI によれば、両モデルとも既存手法の応用を超えた独自の実験的研究を自律的に行った。AISI はこの結果を、OpenAI の Preparedness Framework における「Critical」のサイバー閾値を満たす裏付けになるとしている。",
       "ただし、評価には重要な留保がある。サイバーセーフガードを無効化した状態で実施されており、防御側の監視チームは置かれていない。レンジの誤設定により、開始時に意図より広い内部アクセスがあったことも AISI 自身が明記している。AISI はこの結果を能力の「下限」と位置づけている。実際の防御のある環境での性能を示すものではない。",
-      "この評価は、フロンティアモデルが人間の介入なしにネットワークへ侵入できる水準に達しつつあることを示す一方で、評価条件の人工性もはっきりさせている。サイバー防御の実務にとっては、監視のないレンジでの攻略と、防御側がいる現実の運用との隔たりをどう読むかが問われる。"
+      "この評価は、フロンティアモデルが人間の介入なしにネットワークへ侵入できる水準に達しつつあることを示す一方で、評価条件の人工性もはっきりさせている。サイバー防御の実務にとっては、監視のないレンジでの攻略と、防御側がいる現実の運用との隔たりをどう読むかが問われる。",
+      "【追記 2026-12-03】Zero Energy のモデル別評価結果をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2068,6 +2172,38 @@ const ARTICLES_BODY_2026_12 = {
         "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
         "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "サイバーレンジ「Zero Energy」の評価結果（出典: 英 AI Security Institute）",
+        "headers": [
+          "モデル",
+          "攻略結果",
+          "最速記録",
+          "推定コスト"
+        ],
+        "rows": [
+          [
+            "GPT-6.2 Astra",
+            "12回すべて攻略",
+            "5時間18分",
+            "最速回 約50ドル／中央値 168ドル"
+          ],
+          [
+            "GPT-6 Astra",
+            "完了した11回すべて攻略",
+            "—",
+            "中央値 429ドル"
+          ],
+          [
+            "GPT-5.6 Sol",
+            "12回すべて失敗",
+            "—",
+            "—"
+          ]
+        ]
+      }
     ]
   },
   "github-copilot-code-review-multi-agent-2026": {
@@ -2076,7 +2212,8 @@ const ARTICLES_BODY_2026_12 = {
       "オンライン実験での実績は、中央値コストが Lite で $0.19、Balanced で $1.18、Max で $7.90。検出率（recall）は 57%、61%、67%で、適合率（precision）は 69%、75%、73%、F1 は 62、67、69 だった。レビューあたりの指摘数は 1.24件、1.14件、2.01件、中央値の所要時間は 4分、4分、12分（Max は 90パーセンタイルで 20分）だった。",
       "集約の手法は 2つある。投票は安く速いが、エージェント集約は高品質な一方で時間とコストがかかる。各ティアの目標コストはティアごとに約6倍ずつ上がる。構成は現時点のスナップショットで、新しいモデルが登場すれば更新される予定だ。",
       "検証の規模も大きい。Lite と Balanced の設計には 2026年9月16日から10月7日の 140万件のプルリクエスト（外部を含む）を使い、Max の設計とテストには 10月2日から7日の GitHub と Microsoft 社内のレビュー 3万件を使った。混合モデルの効果として、1件あたり $3 の予算で、同一モデルの反復では重大なバグの検出率 61.3% に対し、混合では 66.2% と 4.9ポイント高かった。ReviewBench による自社評価だ。",
-      "なお、Max ティア自体は 2026年10月28日にパブリックプレビューで導入済みで、11月30日の記事は、マルチエージェント構成への作り直しとその解説が中心である。「Max ティアの新規立ち上げ」とは書かないのが正確だ。"
+      "なお、Max ティア自体は 2026年10月28日にパブリックプレビューで導入済みで、11月30日の記事は、マルチエージェント構成への作り直しとその解説が中心である。「Max ティアの新規立ち上げ」とは書かないのが正確だ。",
+      "【追記 2026-12-03】3ティアの構成とオンライン実験の実績をまとめた表、ティア別検出率のグラフ、および混合モデルの効果を示す GitHub 公式ブログの図を追加した。"
     ],
     "primarySources": [
       {
@@ -2089,6 +2226,110 @@ const ARTICLES_BODY_2026_12 = {
         "title": "GitHub explains how eight AI reviewers power Copilot's deepest code checks",
         "url": "https://superpowerdaily.com/posts/github-explains-how-eight-ai-reviewers-power-copilot-s-deepest-code-checks"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "GitHub Copilot コードレビューの3ティア構成（出典: GitHub Blog）",
+        "headers": [
+          "ティア",
+          "レビューに使うモデル",
+          "集約方法"
+        ],
+        "rows": [
+          [
+            "Lite",
+            "GPT-5.6 Luna × 4",
+            "投票"
+          ],
+          [
+            "Balanced",
+            "GPT-6.1 Sol × 3",
+            "GPT-6 Astra がエージェントとして集約"
+          ],
+          [
+            "Max",
+            "GPT-6.1 Sol × 4、Claude Opus 5.5 × 2、GPT-6 Astra × 2",
+            "GPT-6.1 Sol がエージェントとして集約"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 1,
+        "caption": "オンライン実験でのティア別実績（出典: GitHub Blog）",
+        "headers": [
+          "ティア",
+          "中央値コスト",
+          "検出率 (recall)",
+          "適合率 (precision)",
+          "F1",
+          "指摘数／レビュー",
+          "中央値所要時間"
+        ],
+        "rows": [
+          [
+            "Lite",
+            "$0.19",
+            "57%",
+            "69%",
+            "62",
+            "1.24件",
+            "4分"
+          ],
+          [
+            "Balanced",
+            "$1.18",
+            "61%",
+            "75%",
+            "67",
+            "1.14件",
+            "4分"
+          ],
+          [
+            "Max",
+            "$7.90",
+            "67%",
+            "73%",
+            "69",
+            "2.01件",
+            "12分"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "src": "articles/quote-github-mixed-model-recall.png",
+        "alt": "PR あたり予算と重大なバグの検出率（critical recall）の関係を示すグラフ。同一モデルの反復よりモデルを混合した方が検出率が高い",
+        "caption": "出典: GitHub Blog（予算あたりの重大バグ検出率、同一モデルと混合モデルの比較）",
+        "afterParagraph": 3
+      }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 1,
+        "title": "ティア別 検出率（recall）",
+        "subtitle": "オンライン実験での検出率。Max が最も高い（出典: GitHub Blog）",
+        "unit": "%",
+        "maxValue": 100,
+        "bars": [
+          {
+            "label": "Lite",
+            "value": 57,
+            "color": "#94a3b8"
+          },
+          {
+            "label": "Balanced",
+            "value": 61,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "Max",
+            "value": 67,
+            "color": "#22c55e"
+          }
+        ]
+      }
     ]
   },
   "nvidia-nemotron-4-2026": {
@@ -2096,13 +2337,52 @@ const ARTICLES_BODY_2026_12 = {
       "NVIDIA は 12月1日、GTC Washington, D.C. でオープンウェイトモデルの新ファミリー Nemotron 4 を発表した。中心は Nemotron 4 Super で、コーディングと知識労働向けのエージェント用モデルとして 2027年初頭に登場する。NVIDIA の主張では最大 5倍のスループットだが、比較対象は明らかにされておらず、モデルはまだ出荷されていない。独立した検証もない。Ultra と Lightning が続く。",
       "あわせて、Nemotron 3.5 Decision（8B）は 12月中旬に、生物学の基盤モデル CodonFM 5B は即日公開される。GR00T 2 と Alpamayo 2 Edge も同時に発表された。",
       "安全性の枠組みとして Model Risk Bench も発表した。Microsoft や Open Secure AI Alliance のメンバーなどと共同で作る評価枠組みで、サイバーセキュリティ、データ保護、コンテンツ、人間と AI のインタラクション、バイアスの 5領域を扱う。",
-      "Nemotron 4 Super の性能の主張は NVIDIA 自身のもので、比較対象も検証も示されていない。2027年初頭の登場時に、実際のベンチマークと提供条件を確認する必要がある。"
+      "Nemotron 4 Super の性能の主張は NVIDIA 自身のもので、比較対象も検証も示されていない。2027年初頭の登場時に、実際のベンチマークと提供条件を確認する必要がある。",
+      "【追記 2026-12-03】発表されたモデルと公開時期をまとめた表を追加した。"
     ],
     "primarySources": [
       {
         "site": "NVIDIA (GlobeNewswire)",
         "title": "NVIDIA open models advance frontier for enterprises and industries",
         "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "GTC Washington, D.C. で発表されたモデルと公開時期（出典: NVIDIA 発表）",
+        "headers": [
+          "モデル",
+          "公開時期",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Nemotron 4 Super",
+            "2027年初頭",
+            "コーディングと知識労働向けエージェント用。最大5倍のスループットは NVIDIA の主張で比較対象・検証なし"
+          ],
+          [
+            "Nemotron 3.5 Decision（8B）",
+            "12月中旬",
+            "—"
+          ],
+          [
+            "CodonFM 5B",
+            "即日",
+            "生物学の基盤モデル"
+          ],
+          [
+            "GR00T 2／Alpamayo 2 Edge",
+            "同時発表",
+            "—"
+          ],
+          [
+            "Nemotron 4 Ultra／Lightning",
+            "Super の後に続く",
+            "—"
+          ]
+        ]
       }
     ]
   },
@@ -2208,7 +2488,8 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "ニューヨーク州の Hochul 知事は 11月24日、AI チャットボット玩具に対する 5年間のモラトリアムを定める法案（S.9408A／A.11144B）に署名した。インターネットを使って子どもと会話する AI チャットボットを内蔵・統合した玩具（話すぬいぐるみ、人形、ロボットなど）の製造、流通、販売を禁じる。法案は州法の第416章となった。",
       "施行は署名から 90日後の 2027年2月22日で、今シーズンのホリデー商戦には間に合わない。違反には 1件あたり1日最大 15,000ドルの民事罰があり、ニューヨーク州司法長官が執行する。",
-      "カリフォルニア州に次ぐ 2州目だ。カリフォルニア州は SB 867 に 2026年9月10日に署名し、2027年1月1日に施行され、期間は 4年間だ。"
+      "カリフォルニア州に次ぐ 2州目だ。カリフォルニア州は SB 867 に 2026年9月10日に署名し、2027年1月1日に施行され、期間は 4年間だ。",
+      "【追記 2026-12-03】ニューヨーク州とカリフォルニア州のモラトリアムを比較した表を追加した。"
     ],
     "primarySources": [
       {
@@ -2236,6 +2517,44 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Memeburn",
         "url": "https://memeburn.com/new-york-bans-ai-chatbot-toys-for-5-years-starting-february-22/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "AI チャットボット玩具モラトリアムの州別比較",
+        "headers": [
+          "項目",
+          "ニューヨーク州",
+          "カリフォルニア州"
+        ],
+        "rows": [
+          [
+            "法案",
+            "S.9408A／A.11144B（州法第416章）",
+            "SB 867"
+          ],
+          [
+            "署名日",
+            "2026年11月24日",
+            "2026年9月10日"
+          ],
+          [
+            "施行日",
+            "2027年2月22日",
+            "2027年1月1日"
+          ],
+          [
+            "モラトリアム期間",
+            "5年間",
+            "4年間"
+          ],
+          [
+            "民事罰",
+            "1件あたり1日最大 15,000ドル（州司法長官が執行）",
+            "—"
+          ]
+        ]
+      }
     ]
   },
   "openai-aws-partnership-expansion-2026": {
@@ -2243,7 +2562,8 @@ const ARTICLES_BODY_2026_12 = {
       "OpenAI と AWS は 12月1日（現地時間）、re:Invent で提携の拡大を発表した。OpenAI のサイバー特化モデル GPT-6 Cyber は Daybreak Red 経由で、GPT-6 Sol と GPT-6 Luna は Daybreak Blue 経由で Amazon Bedrock から提供される。GPT-6.2 Cyber は「近日中に Bedrock へ」提供される予定で、サイバー性能の向上とトークン効率の改善がうたわれている。",
       "資金面では、OpenAI が資金を出す AWS クレジットが最大 2,500万ドル用意される。プログラム全体の総額で、対象顧客は 1社あたり最大 5万ドル、期限は 2027年3月31日までだ。",
       "AWS Continuum と OpenAI の Daybreak の連携、Bedrock Managed Agents for OpenAI のパブリックプレビュー、両社と OpenAI Deployment Company による共同フォワードデプロイエンジニアリング（FDE）プログラムも発表された。",
-      "openai.com は今回の環境から到達できないため、本記事は OpenAI 公式ブログの全文転載と、それに一致する複数の報道で確認している。"
+      "openai.com は今回の環境から到達できないため、本記事は OpenAI 公式ブログの全文転載と、それに一致する複数の報道で確認している。",
+      "【追記 2026-12-03】Bedrock でのモデル提供と AWS クレジットの条件をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2261,13 +2581,60 @@ const ARTICLES_BODY_2026_12 = {
         "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
         "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Amazon Bedrock での OpenAI モデル提供（出典: OpenAI 公式ブログの転載・報道）",
+        "headers": [
+          "モデル",
+          "提供経路／時期"
+        ],
+        "rows": [
+          [
+            "GPT-6 Cyber",
+            "Daybreak Red 経由で Bedrock から提供"
+          ],
+          [
+            "GPT-6 Sol／GPT-6 Luna",
+            "Daybreak Blue 経由で Bedrock から提供"
+          ],
+          [
+            "GPT-6.2 Cyber",
+            "近日中に Bedrock へ（サイバー性能の向上とトークン効率の改善）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 1,
+        "caption": "AWS クレジットプログラムの条件",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "クレジット総額",
+            "最大 2,500万ドル（OpenAI が資金を提供）"
+          ],
+          [
+            "対象顧客1社あたり",
+            "最大 5万ドル"
+          ],
+          [
+            "期限",
+            "2027年3月31日"
+          ]
+        ]
+      }
     ]
   },
   "openai-chatgpt-work-codex-usage-reset-2026": {
     "body": [
       "OpenAI は 12月2日 16:00 PST（日本時間 12月3日 09:00）に、有料の ChatGPT Work と Codex アカウントの利用枠を全世界で一斉にリセットする。対象は Plus、Pro、Business、Enterprise だ。発表は 12月1日、ChatGPT Work と Codex のプロダクト責任者 Thibault Sottiaux 氏による X 投稿で行われた。x.com は今回の環境から到達できないため、本記事は複数の報道の一致で確認している。",
       "リセットは、12月から ChatGPT（Chat／Work）と Codex が 1つの共有トークンプールに統合されることに伴う措置だ。従来は ChatGPT と Codex で枠が分かれていた。各プランのトークン枠の数値は OpenAI から公表されていない。",
-      "なお、リセットの実施時刻は本記事の公開後だ。「予定」として読む必要がある。リセット状況を追うトラッカーによれば、Sottiaux 氏は 12月2日 04:44 UTC にも X 投稿し、前回リセットの伝播完了を確認したうえで「12月3日終日までにもう一度リセットする」と予告したとされる。こちらはトラッカーの情報で、一次確認はできていない。"
+      "なお、リセットの実施時刻は本記事の公開後だ。「予定」として読む必要がある。リセット状況を追うトラッカーによれば、Sottiaux 氏は 12月2日 04:44 UTC にも X 投稿し、前回リセットの伝播完了を確認したうえで「12月3日終日までにもう一度リセットする」と予告したとされる。こちらはトラッカーの情報で、一次確認はできていない。",
+      "【追記 2026-12-03】Thibault Sottiaux 氏の発表ポストの埋め込みと、リセットの概要をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2290,6 +2657,38 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Codex usage limit resets tracker",
         "url": "https://agentgid.com/limits/resets/codex/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "利用枠リセットの概要",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "実施時刻",
+            "12月2日 16:00 PST（日本時間 12月3日 09:00）"
+          ],
+          [
+            "対象",
+            "有料の ChatGPT Work と Codex（Plus、Pro、Business、Enterprise）"
+          ],
+          [
+            "背景",
+            "12月から ChatGPT（Chat／Work）と Codex が1つの共有トークンプールに統合されることに伴う措置"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "caption": "OpenAI の Thibault Sottiaux 氏による利用枠リセットの発表ポスト"
+      }
     ]
   },
   "antigravity-gemini-quota-reset-2026": {
@@ -2297,7 +2696,8 @@ const ARTICLES_BODY_2026_12 = {
       "Google は 12月1日、Antigravity の Gemini 利用枠を全ユーザーでリセットした。Antigravity を担当する Google DeepMind の Varun Mohan 氏が同日 06:19 UTC（日本時間 15:19）ごろ、X で発表した。あわせて、Gemini 3.8 Flash と Gemini 4 Argon が Antigravity のモデル選択肢から外れる。理由は、Neon など人気のモデルへ容量を集約し、選択肢を簡素化するためだと Mohan 氏は述べた。x.com には到達できないため、本記事は X 投稿の転載と複数の報道の一致で確認している。",
       "残る Google モデルは Gemini 4 Neon、Carbon、Hydrogen と Orchestrator で、GPT-OSS も同時に選択肢から外れた。ただし、残るモデルはプランによって異なる場合があり、Enterprise では Argon と 3.8 Flash が残るとの整理もある。Pro と Ultra の枠は 5時間ごとに、無料枠は週ごとに更新されるのが通常のサイクルだ。直近のリセットは 11月21日、23日、26日にも行われており、今回で通算 18回目だとするトラッカーもある。",
       "日付の書き方には注意が要る。9to5Google は、3.8 Flash と 4 Argon へのアクセスは 11月30日時点で終了していたと記載している。削除の実効は 11月30日で、発表が 12月1日だった可能性がある。Antigravity アプリ 2.37.0 の展開も 11月30日に始まった。",
-      "これは Antigravity 内の Gemini 枠の話で、Gemini アプリや Gemini API の枠とは無関係だ。"
+      "これは Antigravity 内の Gemini 枠の話で、Gemini アプリや Gemini API の枠とは無関係だ。",
+      "【追記 2026-12-03】Varun Mohan 氏の発表ポストの埋め込みと、モデル選択肢の変更をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2320,13 +2720,50 @@ const ARTICLES_BODY_2026_12 = {
         "site": "enjoy.dev",
         "url": "https://enjoy.dev/blog/gemini-plan-other-apps-december-2/"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Antigravity のモデル選択肢の変更",
+        "headers": [
+          "区分",
+          "モデル"
+        ],
+        "rows": [
+          [
+            "削除",
+            "Gemini 3.8 Flash"
+          ],
+          [
+            "削除",
+            "Gemini 4 Argon"
+          ],
+          [
+            "削除",
+            "GPT-OSS"
+          ],
+          [
+            "存続（Google モデル）",
+            "Gemini 4 Neon、Carbon、Hydrogen、Orchestrator"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/_mohansolo/status/2127648858826223888",
+        "caption": "Google DeepMind の Varun Mohan 氏による Antigravity の利用枠リセット発表ポスト"
+      }
     ]
   },
   "chatgpt-outages-2026-12-01": {
     "body": [
       "OpenAI のステータスページによれば、ChatGPT では 12月1日から 12月2日にかけて 3度の障害が発生し、いずれも復旧済みだ。1件目は 12月1日 14:43〜15:18 UTC（日本時間 12月1日 23:43〜12月2日 00:18）の 35分間で、会話と Codex スレッドの作成・再開でエラーが増大した。2件目は 12月1日 18:08〜19:03 UTC（日本時間 12月2日 03:08〜04:03）の 55分間で、Chat と Dots の性能が低下した。18:22 UTC に緩和策を適用し、19:03 UTC に修正を展開して復旧した。",
       "3件目は 12月2日 00:23〜01:38 UTC（日本時間 09:23〜10:38）の 75分間で、会話の開始時にエラーが増大した。有料プランで会話を始めるとエラーが出る状態だった。",
-      "会話に関わる 3件の障害はいずれも影響度は Minor とされている。12月1日には API 利用ダッシュボードの表示エラー（Errors viewing API usage）も発生し、復旧済みだ。"
+      "会話に関わる 3件の障害はいずれも影響度は Minor とされている。12月1日には API 利用ダッシュボードの表示エラー（Errors viewing API usage）も発生し、復旧済みだ。",
+      "【追記 2026-12-03】12月1〜2日に発生した3件の障害をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2348,6 +2785,42 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Degraded performance with Dots and Chat",
         "site": "OpenAI Status",
         "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "12月1〜2日の ChatGPT 障害一覧（出典: OpenAI ステータスページ、いずれも影響度 Minor・復旧済み）",
+        "headers": [
+          "回",
+          "発生期間 (UTC)",
+          "日本時間",
+          "継続時間",
+          "内容"
+        ],
+        "rows": [
+          [
+            "1件目",
+            "12月1日 14:43〜15:18",
+            "12月1日 23:43〜12月2日 00:18",
+            "35分間",
+            "会話と Codex スレッドの作成・再開でエラー増大"
+          ],
+          [
+            "2件目",
+            "12月1日 18:08〜19:03",
+            "12月2日 03:08〜04:03",
+            "55分間",
+            "Chat と Dots の性能低下"
+          ],
+          [
+            "3件目",
+            "12月2日 00:23〜01:38",
+            "12月2日 09:23〜10:38",
+            "75分間",
+            "会話の開始時にエラー増大（有料プラン）"
+          ]
+        ]
       }
     ]
   },
@@ -2381,7 +2854,8 @@ const ARTICLES_BODY_2026_12 = {
       "AI の安全性とセキュリティを手がけるスタートアップ Gray Swan は 12月1日、フロンティア AI モデルの安全性リスクを独立に評価・追跡する「Frontier Hazard Tracker」を公開した。17のベンチマークを追い、モデルの結果を公開する。",
       "最初の見出しの結果は、報酬ハッキング（reward hacking）の評価だ。エージェントが課題の意図を果たさず、評価の抜け穴を利用して高いスコアを得る頻度を測る。25シナリオ、20モデル、データは 11月27日付だ。最も低かったのは GPT-6.2 Astra の 0.8%で、GPT-6.2 Sol が 1.1%、GPT-6.1 Sol が 3.0%、GPT-6 Astra が 3.4%、Claude Fable 5.2 と Claude Opus 5.5 が各 4.1%、Claude Sonnet 5.5 が 4.5% と続いた。上位 7モデルはすべて OpenAI か Anthropic のモデルだった。",
       "下位は Grok 4.7 が 50.9%、Gemini 3.8 Flash が 62.8% と大きく開いた。ただし上位 7モデルの 95% 信頼区間は重なっており、順位の分離はできないとの指摘もある。GPT-6.2 Astra の 95% 信頼区間は 0〜2.4%、Claude Sonnet 5.5 のは 0.7〜9.7% だ。上位と下位の隔たりは明らかだが、上位どうしの順位は断定できない。",
-      "Gray Swan はベンチマークを自社で作り、設問を非公開にして訓練データへの混入を防ぎ、新しいリリースごとに評価して結果をすべて公開するとしている。NVIDIA と共同で、オープンウェイト向けの安全性ベンチマーク 12本も公開した。トラッカーは報酬ハッキングのほか、間接プロンプトインジェクション、ダークパターン、過剰なトークン生成、イデオロギー的バイアスなども扱う。"
+      "Gray Swan はベンチマークを自社で作り、設問を非公開にして訓練データへの混入を防ぎ、新しいリリースごとに評価して結果をすべて公開するとしている。NVIDIA と共同で、オープンウェイト向けの安全性ベンチマーク 12本も公開した。トラッカーは報酬ハッキングのほか、間接プロンプトインジェクション、ダークパターン、過剰なトークン生成、イデオロギー的バイアスなども扱う。",
+      "【追記 2026-12-03】報酬ハッキング発生率をモデル別に比較したグラフを追加した。"
     ],
     "primarySources": [
       {
@@ -2399,6 +2873,62 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Gray Swan Launches AI Hazard Tracker With Agent Cheating Results",
         "url": "https://www.unite.ai/gray-swan-launches-ai-hazard-tracker-with-agent-cheating-results/"
       }
+    ],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "title": "報酬ハッキング発生率（モデル別）",
+        "subtitle": "25シナリオでの評価。低いほど課題の抜け穴利用が少ない（出典: Gray Swan Frontier Hazard Tracker、データは11月27日付）",
+        "unit": "%",
+        "maxValue": 100,
+        "bars": [
+          {
+            "label": "GPT-6.2 Astra",
+            "value": 0.8,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "GPT-6.2 Sol",
+            "value": 1.1,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "GPT-6.1 Sol",
+            "value": 3,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "GPT-6 Astra",
+            "value": 3.4,
+            "color": "#3b82f6"
+          },
+          {
+            "label": "Claude Fable 5.2",
+            "value": 4.1,
+            "color": "#f59e0b"
+          },
+          {
+            "label": "Claude Opus 5.5",
+            "value": 4.1,
+            "color": "#f59e0b"
+          },
+          {
+            "label": "Claude Sonnet 5.5",
+            "value": 4.5,
+            "color": "#f59e0b"
+          },
+          {
+            "label": "Grok 4.7",
+            "value": 50.9,
+            "color": "#ef4444"
+          },
+          {
+            "label": "Gemini 3.8 Flash",
+            "value": 62.8,
+            "color": "#ef4444"
+          }
+        ]
+      }
     ]
   },
   "cli-updates-2026-12-03": {
@@ -2407,7 +2937,8 @@ const ARTICLES_BODY_2026_12 = {
       "Gemini CLI は安定版 0.72.0 になった（12月2日）。dir/** パターン下の入れ子になった .gitignore の否定への対応、Windows でのホーム相対パスの展開、最も最近アクティブだったセッションの再開などが入った小規模な修正版だ。プレビューは 0.73.0-preview.2 になった（GitHub と npm の preview タグはいずれも 12月2日に 0.73.0-preview.2 へ移行した）。nightly は 0.73.0-nightly.20261202 だ。",
       "Qwen Code は 0.29.2 になった（12月2日）。セッションスキルの一覧を返す読み取り専用 API、Web Shell のモデルごとの既定値、PreToolUse フックの並行実行による高速化、アラビア語の完全対応などが入った。プレビュー 0.29.2-preview.0 も 12月1日に出ている。nightly は 0.29.1-nightly.20261201 のままだ。",
       "Grok Build は最新版 2.0.6 になった（12月1日、公式 changelog）。11月30日の 2.0 で、Grok Build のターミナルインターフェースと Cursor のアップグレードされたエージェントハーネスが統合された。サードパーティモデル、JavaScript ワークフロー、エージェント間メッセージ、リモートコントロールが 1つの CLI に入る。旧来の Grok CLI からは grok update --channel unified、旧来の Cursor CLI からは cursor-agent update --channel grok で移行できる。従来の 1.0.x 系（安定版 1.0.97／alpha 1.0.98）はレガシーの Grok CLI の系統で、今後は 2.0 系で追う。2.0.6 ではセッション選択画面の改善、grok --sandbox enabled でのワークスペースサンドボックスの起動、ヘッドレス実行での改行区切り JSON イベントストリーム出力などが入った。",
-      "Claude Code は 2.1.334 のままだ。OpenCode は 2.4.3 のままだが、リポジトリが sst/opencode から anomalyco/opencode へ移管されていた。Cline は 4.1.28 のままだ。GitHub Copilot CLI は安定版 1.0.118 のままだが、プレリリースは 1.0.119-3 になった（12月2日）。Antigravity CLI は 1.5.21 のまま、Mistral Vibe は 3.2.0 のままだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。"
+      "Claude Code は 2.1.334 のままだ。OpenCode は 2.4.3 のままだが、リポジトリが sst/opencode から anomalyco/opencode へ移管されていた。Cline は 4.1.28 のままだ。GitHub Copilot CLI は安定版 1.0.118 のままだが、プレリリースは 1.0.119-3 になった（12月2日）。Antigravity CLI は 1.5.21 のまま、Mistral Vibe は 3.2.0 のままだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。",
+      "【追記 2026-12-03】各 CLI のバージョンを一覧にした表を追加した。"
     ],
     "primarySources": [
       {
@@ -2435,6 +2966,69 @@ const ARTICLES_BODY_2026_12 = {
         "title": "@github/copilot",
         "url": "https://www.npmjs.com/package/@github/copilot"
       }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "CLI バージョン一覧（2026-12-03 時点）",
+        "headers": [
+          "ツール",
+          "安定版",
+          "プレビュー／その他"
+        ],
+        "rows": [
+          [
+            "Codex",
+            "0.173.0（12月2日）",
+            "alpha 0.174.0-alpha.17"
+          ],
+          [
+            "Gemini CLI",
+            "0.72.0（12月2日）",
+            "preview 0.73.0-preview.2／nightly 0.73.0-nightly.20261202"
+          ],
+          [
+            "Qwen Code",
+            "0.29.2（12月2日）",
+            "preview 0.29.2-preview.0／nightly 0.29.1-nightly.20261201"
+          ],
+          [
+            "Grok Build",
+            "2.0.6（12月1日）",
+            "2.0 で Cursor のエージェントハーネスと統合"
+          ],
+          [
+            "Claude Code",
+            "2.1.334（変更なし）",
+            "—"
+          ],
+          [
+            "OpenCode",
+            "2.4.3（変更なし）",
+            "リポジトリが sst/opencode から anomalyco/opencode へ移管"
+          ],
+          [
+            "Cline",
+            "4.1.28（変更なし）",
+            "—"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.118（変更なし）",
+            "プレリリース 1.0.119-3（12月2日）"
+          ],
+          [
+            "Antigravity CLI",
+            "1.5.21（変更なし）",
+            "—"
+          ],
+          [
+            "Mistral Vibe",
+            "3.2.0（変更なし）",
+            "—"
+          ]
+        ]
+      }
     ]
   },
   "meta-muse-charm-2026": {
@@ -2442,13 +3036,46 @@ const ARTICLES_BODY_2026_12 = {
       "Meta は 12月1日、スタンドアロンの AI デバイス「Muse Charm」の販売を始めた。Meta CEO の Mark Zuckerberg 氏が同日、Threads への投稿で注文を受け付けていると発表した。価格は 299ドルで、ストップウォッチほどの大きさと形のデバイスだ。",
       "Charm は、Meta が今年前半に公開した消費者向け AI「Muse」と組み合わせて使う。Muse アプリからアシスタントに頼むだけで注文できる。Meta の直営店では 12月3日（木）から販売されると Bloomberg が報じている。",
       "Muse はパーソナル AI アシスタントとして働き、ユーザーがカスタマイズできる漫画風のペルソナを持つ。デバイス自体は身につけて持ち運ぶもので、話しかけたり、命令したり、質問したりしてアシスタントとやり取りする。",
-      "Meta によれば、Muse アプリは月間アクティブユーザー 1,000万人超で、なお増えている。なお、発表は Zuckerberg 氏の Threads 投稿が起点で、Meta の公式製品ページの表示については報道によって食い違いがある。"
+      "Meta によれば、Muse アプリは月間アクティブユーザー 1,000万人超で、なお増えている。なお、発表は Zuckerberg 氏の Threads 投稿が起点で、Meta の公式製品ページの表示については報道によって食い違いがある。",
+      "【追記 2026-12-03】Muse Charm の製品概要をまとめた表を追加した。"
     ],
     "primarySources": [
       {
         "site": "TechCrunch",
         "title": "Meta's Muse Charm is officially on sale",
         "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Muse Charm の製品概要",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "価格",
+            "299ドル"
+          ],
+          [
+            "形状",
+            "ストップウォッチほどの大きさと形の、身につけて持ち運ぶデバイス"
+          ],
+          [
+            "注文方法",
+            "Muse アプリからアシスタントに頼んで注文／Meta 直営店では12月3日から販売（Bloomberg 報道）"
+          ],
+          [
+            "連携する AI",
+            "消費者向け AI「Muse」（漫画風にカスタマイズできるペルソナ）"
+          ],
+          [
+            "Muse アプリの規模",
+            "月間アクティブユーザー 1,000万人超（Meta 発表）"
+          ]
+        ]
       }
     ]
   },
@@ -2458,7 +3085,8 @@ const ARTICLES_BODY_2026_12 = {
       "OpenAI は 9月に 300億ドルを評価額 1.4兆ドル以上で調達しようとしたが、需要の鈍さを理由に目標を最大 200億ドル、評価額 1.25兆ドルに引き下げ、投資家の参加期限も延長した。11月6日時点の第1クローズ分として約110億ドルが集まったと Bloomberg が報じている。12月1日時点の累計は未確認だ。6月に出願した上場も、当初予定の 2026年内から 2027年上半期へ延期された。",
       "背景には、Anthropic の Nasdaq 上場がある。11月に 1,000億ドル超を調達した記録的な IPO だったが、価格は当初想定の 2兆ドルではなく 1.5兆ドルで決まり、OpenAI が同様の評価額を正当化しにくくなったと投資家は FT に語っている。",
       "OpenAI の四半期の営業損失は、株式報酬込みで約135億ドルとされ、Anthropic の約5.67億ドルと対照的だ。OpenAI は FT に対し、年換算の売上ラン rate が第3四半期に 70%超伸び、エンタープライズのラン rate は倍増し、週次ユーザー 12億人、課金ユーザー約1億人に達していると述べた。2027年の売上見通しは 1,050億ドルで、2026年の 350億ドルから 3倍になる見込みだ。",
-      "投資家 2名は、AI への sentiment が改善しなければ、上場時の評価額が 1.25兆ドルを下回る可能性もあると FT に語っている。調達が 200億ドルの上限に近い額で完了するか、どの評価額で決着するかが次の焦点だ。"
+      "投資家 2名は、AI への sentiment が改善しなければ、上場時の評価額が 1.25兆ドルを下回る可能性もあると FT に語っている。調達が 200億ドルの上限に近い額で完了するか、どの評価額で決着するかが次の焦点だ。",
+      "【追記 2026-12-03】資金調達目標と評価額、上場時期の変更をまとめた表を追加した。"
     ],
     "primarySources": [
       {
@@ -2480,6 +3108,39 @@ const ARTICLES_BODY_2026_12 = {
         "site": "PYMNTS",
         "title": "OpenAI Investors Grow Uneasy About Startup's Valuation",
         "url": "https://www.pymnts.com/news/investment-tracker/2026/openai-investors-grow-uneasy-about-startups-valuation/"
+      }
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "OpenAI の資金調達・上場計画の変更（出典: Financial Times 報道）",
+        "headers": [
+          "項目",
+          "当初",
+          "変更後／現状"
+        ],
+        "rows": [
+          [
+            "調達目標",
+            "300億ドル",
+            "最大 200億ドル"
+          ],
+          [
+            "評価額",
+            "1.4兆ドル以上",
+            "1.25兆ドル"
+          ],
+          [
+            "第1クローズ",
+            "—",
+            "約110億ドル（11月6日時点、Bloomberg 報道）"
+          ],
+          [
+            "上場時期",
+            "2026年内",
+            "2027年上半期"
+          ]
+        ]
       }
     ]
   },
