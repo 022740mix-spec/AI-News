@@ -2326,11 +2326,11 @@ export const TOOL_REFERENCES = [
   },
   {
     id: "cursor",
-    label: "Cursor",
+    label: "Grok Build",
     ref: {
       id: "ref-cursor",
-      title: "Cursor 日常リファレンス",
-      lead: "VS Code ベースの AI ネイティブエディタ。コードを書きながら AI に指示を出す操作が中心。公式は https://docs.cursor.com/ を参照。",
+      title: "Grok Build 日常リファレンス（旧Cursor）",
+      lead: "VS Code ベースの AI ネイティブエディタ。2026年11月30日に Cursor から Grok Build に改名された（中核の操作・ショートカットは継続）。コードを書きながら AI に指示を出す操作が中心。公式は https://docs.cursor.com/ を参照。",
       terms: [
         { word: "A. Cursor の AI 機能だけ使う", section: "使い方の種類", mean: "非エンジニアに多い使い方。自分ではコードを書かず、Cursor に内蔵された AI チャット（Composer / Chat パネル / インライン）で日本語の指示を出して全部やってもらう。Agent モード以外にも Normal モードや Ask モードがある。" },
         { word: "B. AI 機能＋自分でもコードを書く", section: "使い方の種類", mean: "エンジニア向け。Tab 補完で AI が次のコードを予測表示し、Cmd+K で選択範囲を AI に修正させながら自分もコードを書く。" },
