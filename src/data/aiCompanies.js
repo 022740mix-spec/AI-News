@@ -57,7 +57,7 @@ const _AI_COMPANIES_UNSORTED = [
       listed: false,
       detail: "未上場。Amazon 等が出資（注・持分比率は各社開示参照）",
     },
-    products: ["Claude", "Claude API", "Claude Code", "Agent Skills"],
+    products: ["Claude", "Claude API", "Claude Code", "Claude Duet", "Agent Skills"],
     officialUrl: "https://www.anthropic.com/",
     notes: [
       "Public Benefit Corporation（公益性企業）形態",
