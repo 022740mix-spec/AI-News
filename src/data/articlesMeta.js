@@ -19237,5 +19237,21 @@ export const ARTICLES_META = [
       "輸出規制",
       "Jensen Huang"
     ]
+  },
+  {
+    "id": "claude-free-full-reset-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude、全有料プランに利用制限の無料フルリセット 1回分 — 期限は 12月10日 14:00 PT、@ClaudeDevs が発表",
+    "excerpt": "Anthropic は開発者向け公式 X アカウント @ClaudeDevs で、**Pro、Max、Ultra、Team の全ユーザー**に**利用制限の無料フルリセット 1回分**を付与したと発表した（11月10日）。**全モデル・全制限**が対象で、期限は **12月10日 14:00 PT（日本時間 12月11日 07:00）**。Settings > Usage または clau.de/reset の「Reset for free」から実行する。意図せず制限を多く消費する問題の修正と、前日の Fable リセットで救済しきれなかった層への対応が理由だ。",
+    "date": "2026-12-02",
+    "newsDate": "2026-11-10",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ]
   }
 ];
