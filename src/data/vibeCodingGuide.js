@@ -2508,72 +2508,6 @@ export const TOOL_REFERENCES = [
     },
   },
   {
-    id: "gemini-cli",
-    label: "Gemini CLI",
-    ref: {
-      id: "ref-gemini-cli",
-      title: "Gemini CLI 日常リファレンス（個人向け提供は終了）",
-      lead: "Google が提供する OSS の CLI コーディングツール。==個人・無料・Google AI Pro / Ultra 向けの提供は 2026年6月18日に終了した==。現在使えるのは Gemini Code Assist Standard / Enterprise ライセンスの利用者と、有料の Gemini API キーで使う場合のみ。個人利用者の後継は Antigravity CLI（別タブ）。本リファレンスは継続利用者向けに、提供終了を明記したうえで残している。公式は https://github.com/google-gemini/gemini-cli を参照。",
-      terms: [
-        // ── 使い方の種類 ──
-        { word: "A. ターミナルから対話的に使う", section: "使い方の種類", mean: "ターミナルで `gemini` コマンドを実行して対話セッションを開始する。Claude Code と同じ感覚で使える。ただし現在は企業ライセンス（Gemini Code Assist Standard / Enterprise）か有料 API キーが前提で、個人の Google アカウントではログインしてもリクエストが処理されない。" },
-        { word: "B. Cursor / VS Code のターミナルから使う", section: "使い方の種類", mean: "エディタの統合ターミナルから `gemini` を起動する。Claude Code や Codex と同じプロジェクトフォルダで併用も可能。" },
-        // ── 基本操作 ──
-        { word: "起動: `gemini`", section: "基本操作", mean: "対話セッションを開始する。初回は認証（企業ライセンスの Google アカウント、または API キー）が求められる。プロジェクトのフォルダに移動してから実行する。", code: "cd C:\\Users\\あなた\\Projects\\my-app\ngemini", codeLang: "bash" },
-        { word: "インストール", section: "基本操作", mean: "npm でグローバルインストールする。Node.js 20 以上が必要。", code: "npm install -g @google/gemini-cli", codeLang: "bash" },
-        { word: "==大規模コンテキスト==", section: "基本操作", mean: "Gemini 系モデルは 1M トークン級の大規模なコンテキストウィンドウを持ち、大規模コードベースを一括で読み込める。数百ファイル規模のリポジトリでも全体を把握した上で回答できるのが他の CLI ツールとの違い。具体的な上限はモデル世代ごとに変わるため、現行の値はレビュー（gemini-cli）を参照。" },
-        // ── モデル選択 ──
-        { word: "モデル: Pro 系（高精度）", section: "モデル選択", mean: "高精度モデル。大規模なコンテキストを活かした大規模コードベースの解析や複雑な推論に向く。現行のモデル名・コンテキスト上限・提供条件はレビュー（gemini-cli）を参照。" },
-        { word: "モデル: Flash 系（高速）", section: "モデル選択", mean: "高速モデル。軽い質問やシンプルなタスクに向く。現行のモデル名と提供条件はレビュー（gemini-cli）を参照。" },
-        // ── 機能 ──
-        { word: "Plan Mode", section: "機能", mean: "コード変更前にエージェントが計画を提示し、ユーザーの承認を得てから実行する慎重なワークフロー。Claude Code の Plan Mode と同様の機能。" },
-        { word: "サブエージェント", section: "機能", mean: "タスクを分割して複数のサブエージェントに並列実行させる機能。ローカル実行、ツール分離、動的ツールフィルタリングに対応。" },
-        { word: "ネイティブサンドボックス", section: "機能", mean: "Linux（bubblewrap/seccomp）、macOS（Seatbelt）、Windows の各プラットフォームでネイティブなサンドボックス分離を実現。ツール実行の安全性が高い。" },
-        { word: "MCP 対応", section: "機能", mean: "Model Context Protocol に対応しており、サードパーティの MCP サーバーを接続して機能を拡張できる。Claude Code と同じ MCP サーバーを共有できる場合もある。" },
-        { word: "Vim モード", section: "機能", mean: "ターミナル内で Vim キーバインドが使える。Vim ユーザー向けのカスタマイズ。" },
-        // ── スラッシュコマンド ──
-        { word: "操作: `/help`", section: "スラッシュコマンド", mean: "利用可能なコマンドの一覧と使い方を表示する。困ったらまずこれ。" },
-        { word: "操作: `/clear`（`Ctrl+L`）", section: "スラッシュコマンド", mean: "ターミナル画面をクリアする。Claude Code の `/clear` と同じ。`Ctrl+L` でも同じ操作ができる。" },
-        { word: "操作: `/compact`", section: "スラッシュコマンド", mean: "ツール出力（ディレクトリ一覧やファイル読み取り結果）を構造化されたコンパクト形式で表示する。長い出力が見やすくなる。" },
-        { word: "操作: `/model`", section: "スラッシュコマンド", mean: "使用するモデルを切り替える。Claude Code の `/model` と同じ役割。利用できるモデルはライセンスと API キーの種類による。" },
-        { word: "操作: `/stats`", section: "スラッシュコマンド", mean: "セッションの統計情報を表示。使用時間、ツール呼び出し回数、パフォーマンスメトリクスが見える。Claude Code の `/cost` + `/context` に相当する。" },
-        { word: "操作: `/tools`", section: "スラッシュコマンド", mean: "現在利用可能なツールの一覧を表示。MCP サーバー経由で追加したツールも含まれる。" },
-        { word: "操作: `/theme`", section: "スラッシュコマンド", mean: "CLI のビジュアルテーマを変更するダイアログを開く。" },
-        { word: "操作: `/save`", section: "スラッシュコマンド", mean: "現在の会話履歴を保存する。タグを付けて後で参照できる。" },
-        { word: "操作: `/chat share`", section: "スラッシュコマンド", mean: "現在の会話を Markdown または JSON ファイルにエクスポートする。`/chat share file.md` のように使う。", code: "/chat share conversation.md", codeLang: "text" },
-        { word: "操作: `/auth`", section: "スラッシュコマンド", mean: "認証方法を変更するダイアログを開く。企業ライセンスの Google アカウント認証と API キー認証を切り替えられる。" },
-        { word: "操作: `/bug`", section: "スラッシュコマンド", mean: "Gemini CLI の Issue を報告する。`/bug タイトル` と入力するとバグレポートが作成される。" },
-        { word: "操作: `/init`", section: "スラッシュコマンド", mean: "現在のディレクトリを分析して GEMINI.md を自動生成する。Claude Code の `/init`（CLAUDE.md 生成）と同じ役割。" },
-        { word: "操作: `/memory`", section: "スラッシュコマンド", mean: "GEMINI.md ファイルの管理コマンド。`/memory list` で読み込み中の GEMINI.md 一覧、`/memory reload` で再読み込み。Claude Code の `/memory` と同じ役割。" },
-        { word: "操作: `/yolo`", section: "スラッシュコマンド", mean: "全てのツール呼び出しを自動承認するモード。Claude Code の `--dangerously-skip-permissions`、Grok Build の YOLO Mode に相当する。!!安全な環境以外では使わないこと!!。" },
-        // ── 設定ファイル ──
-        { word: "設定: `GEMINI.md`", section: "設定", mean: "プロジェクトルートに置く指示書。Claude Code の `CLAUDE.md`、Grok Build の `.cursor/rules` に相当する。`/init` で自動生成、`/memory` で管理できる。階層的に読み込まれ、プロジェクトルートとホームディレクトリの両方が対象。後継の Antigravity CLI でもそのまま読み込まれる。" },
-        { word: "設定: `~/.gemini/settings.json`", section: "設定", mean: "Gemini CLI のグローバル設定。テーマ、デフォルトモデル、キーバインドなどを指定する。" },
-        { word: "設定: `~/.gemini/keybindings.json`", section: "設定", mean: "キーボードショートカットのカスタマイズファイル。デフォルトのキーバインドを変更・追加できる。" },
-        // ── キーボードショートカット ──
-        { word: "ショートカットまとめ", section: "ショートカット", mean: "`Ctrl+L`（画面クリア）/ `Esc` 2回（入力クリア or 巻き戻し）/ `Tab+Tab`（UI詳細度の切替）/ `Alt+Z`（アンドゥ）/ `Shift+Alt+Z`（リドゥ）。Esc 2回は Claude Code の `/rewind`（Esc-Esc）と同じ設計。" },
-        // ── @ コマンドと ! コマンド ──
-        { word: "`@` コマンド = ファイル参照", section: "操作体系", mean: "`@ファイル名` でファイルをコンテキストに追加する。Grok Build の `@file` と同じ仕組み。Claude Code でも `@ファイル名` で同様の操作ができる。" },
-        { word: "`!` コマンド = シェル実行", section: "操作体系", mean: "`!コマンド` でシェルコマンドを直接実行する。`!git status` のように使う。AI を介さずにターミナル操作したいときに便利。" },
-        { word: "==`/` `@` `!` の違い==", section: "操作体系", mean: "`/` は CLI の操作コマンド（/clear, /model 等）。`@` はファイル参照（コンテキスト追加）。`!` はシェル直接実行。3つのプレフィックスで役割が分かれている。Claude Code は `/` のみで統一されているが、Gemini CLI は3種類ある。" },
-        // ── Google Cloud 統合 ──
-        { word: "Google Cloud 統合", section: "Google Cloud 統合", mean: "Firebase、Vertex AI、Google Cloud のサービスとネイティブに統合されている。Google Cloud を使っている開発者にとっては AI ツールと既存インフラの連携がスムーズ。継続利用の中心はこの企業向け文脈になっている。" },
-        { word: "Firebase との連携", section: "Google Cloud 統合", mean: "Firebase プロジェクトの設定やデプロイを Gemini CLI から操作できる。Firebase Hosting、Cloud Functions との統合が想定されている。" },
-        // ── 料金 ──
-        { word: "料金: 個人向けは提供終了", section: "料金", mean: "無料枠と Google AI Pro / Ultra での利用は 2026年6月18日に終了した。個人の Google アカウントでログインしてもリクエストは処理されない。==個人利用者の後継は Antigravity CLI==（別タブ）。" },
-        { word: "料金: 企業ライセンス", section: "料金", mean: "Gemini Code Assist Standard / Enterprise ライセンスでは継続利用でき、最新モデルへのアクセスも企業向けには継続提供される。組織で導入済みの場合はこちらが現在の前提。" },
-        { word: "料金: API 従量課金", section: "料金", mean: "有料の Gemini API キー（Google AI Studio / Vertex AI）を使えば引き続き利用可能で、その場合は API の従量課金になる。" },
-        // ── 比較 ──
-        { word: "==Claude Code との違い==", section: "他ツールとの比較", mean: "Claude Code は 1M トークンコンテキストで MCP・Hooks・Skills など拡張機能が豊富。Gemini CLI も 1M トークン級のコンテキストを持つが、個人向け提供が終了し、企業ライセンスと API キー利用が前提になった。個人が Google の CLI エージェントを使うなら後継の Antigravity CLI が対象になる。" },
-        { word: "Codex との違い", section: "他ツールとの比較", mean: "Codex はローカル実行とクラウド形態を持ち、ChatGPT のプランで使う。Gemini CLI はローカルで動作し対話的な作業に向くが、提供条件は企業ライセンスと API キーに限られる。" },
-        // ── 実践Tips ──
-        { word: "大規模リポジトリでの使い方", section: "実践Tips", mean: "1M トークン級のコンテキストを活かして、プロジェクト全体を読み込ませてからアーキテクチャレベルの質問をする。「このプロジェクトの依存関係を分析して」のようなタスクが得意。企業ライセンスで継続利用している場合の使い方。" },
-        { word: "Antigravity CLI への移行", section: "実践Tips", mean: "個人利用者は後継の Antigravity CLI（コマンド `agy`）へ移行する。GEMINI.md はそのまま使え、拡張機能は `agy plugin import gemini` で取り込める（旧コマンドはスキルへ変換され、MCP の定義は mcp_config.json へ移行される）。プロジェクトのスキルは `.gemini/skills/` から `.agents/skills/` への移し替えが必要。" },
-        { word: "OSS なのでカスタマイズ可能", section: "実践Tips", mean: "Gemini CLI はオープンソース（Apache 2.0）で公開されており、企業向けには引き続き保守されている。ソースコードを読んで動作を理解したり、カスタマイズしたりできる。" },
-      ],
-    },
-  },
-  {
     id: "antigravity-cli",
     label: "Antigravity CLI",
     ref: {
@@ -2601,6 +2535,7 @@ export const TOOL_REFERENCES = [
         { word: "引き継がれる仕組み（Skills / Hooks / Subagents / プラグイン）", section: "機能", mean: "Gemini CLI の Agent Skills、Hooks、Subagents、Extensions は Antigravity CLI に引き継がれた（Extensions はプラグインと呼ばれる）。GEMINI.md もそのまま読み込まれる。" },
         { word: "デスクトップ版との基盤共有", section: "機能", mean: "Antigravity 2.0（デスクトップアプリ）と CLI は同じエージェント基盤（ハーネス）を共有する。基盤側の改善は両方に自動で反映される。IDE 拡張（VS Code など）も同じエコシステムに含まれる。" },
         // ── 移行 ──
+        { word: "Gemini CLI の現在位置づけ", section: "移行", mean: "Gemini CLI の個人・無料・Google AI Pro / Ultra 向けの提供は 2026年6月18日に終了した。現在も使えるのは Gemini Code Assist Standard / Enterprise ライセンスの利用者と、有料の Gemini API キーで使う場合のみ。本サイトのツール別リファレンスでは、旧 Gemini CLI の独立タブを廃し、後継である本タブに統合した（個人利用者の移行先は Antigravity CLI、企業ライセンス利用者は Code Assist の枠組みで継続利用できる）。" },
         { word: "Gemini CLI からの移行", section: "移行", mean: "`agy plugin import gemini` で Gemini CLI の拡張機能を取り込める（旧来のコマンドはスキルへ変換され、MCP の定義は mcp_config.json へ移行される）。プロジェクトのスキルは `.gemini/skills/` から `.agents/skills/` への移し替えが必要。GEMINI.md は変更不要。" },
         // ── 料金 ──
         { word: "料金: 無料枠と Google AI プラン", section: "料金", mean: "無料でも使えるがレート制限がある。Google AI Pro / Ultra では枠が大きくなり、定期的に回復する仕組みになっている。具体的な枠の数値はプランや時期で変わるため、公式の料金ページと `/usage` で確認すること。" },
@@ -2736,42 +2671,6 @@ export const TOOL_REFERENCES = [
     },
   },
   {
-    id: "power-apps",
-    label: "Power Apps",
-    ref: {
-      id: "ref-power-apps",
-      title: "Power Apps / Microsoft バックエンド 日常リファレンス",
-      lead: "Microsoft のノーコード/ローコード開発基盤。Canvas・Model-driven・Custom Pages・Power Pages・Vibe Coding の5つの開発手法がある。公式は https://learn.microsoft.com/en-us/power-apps/ を参照。",
-      terms: [
-        // ── 開発手法 ──
-        { word: "Canvas Apps（キャンバスアプリ）", section: "開発手法", mean: "空白のキャンバスに UI をドラッグ&ドロップで配置する。ロジックは Power Fx（Excel に似た数式言語）で記述。300以上のコネクタでデータソースに接続可能。最も利用者が多い手法。" },
-        { word: "Model-driven Apps（モデル駆動型）", section: "開発手法", mean: "Dataverse のデータモデル（テーブル・列・リレーション）を定義すると UI が自動生成される。「データが先、UIは後」の設計思想。CRM・ERP のような基幹アプリに向く。==Dataverse が必須==。" },
-        { word: "Custom Pages（カスタムページ）", section: "開発手法", mean: "Model-driven Apps の中に Canvas ベースのページを埋め込む。PCF（React コンポーネント）も使える。Model-driven の構造化と Canvas の柔軟な UI を組み合わせたい場合に使う。" },
-        { word: "Power Pages（パワーページ）", section: "開発手法", mean: "外部ユーザー（顧客・パートナー）向けの Web ポータル。Dataverse のデータを外部に公開するユースケース（サポートポータル、申請フォーム等）に特化。" },
-        { word: "Vibe Coding（AI 生成）", section: "開発手法", mean: "vibe.powerapps.com で自然言語からアプリを自動生成。「営業の日報管理アプリを作って」のような指示で、データモデル・UI・ロジックを AI が一括生成する。2026年時点では英語のみ、リージョン限定。プロトタイプ向け。" },
-        { word: "==PCF（Power Apps Component Framework）==", section: "開発手法", mean: "React / TypeScript でカスタムコンポーネントを開発し、Model-driven Apps や Canvas Apps に埋め込む仕組み。`pac pcf init --framework React` でプロジェクトを初期化。==フルページの SPA 置き換えには不向き==、コンポーネント単位の設計。Canvas では React 16、Model-driven では React 17 に制限あり。" },
-        { word: "==Power Apps Code Apps（新機能）==", section: "開発手法", mean: "React・Vue・Angular でスタンドアロンの SPA を作り、Power Apps SDK 経由で Dataverse と1,500以上のコネクタに直接アクセスする新しい手法。認証は SDK が自動処理。バイブコーディングで作ったフロントエンドを Microsoft バックエンドに接続する最短経路。", code: "# Power Apps Code Apps のセットアップ\nnpm create power-apps-code-app@latest my-app\ncd my-app\nnpm install\nnpm run dev", codeLang: "bash" },
-        // ── Dataverse ──
-        { word: "Dataverse（データバース）", section: "Dataverse", mean: "Microsoft のビジネスデータプラットフォーム。テーブル・列・リレーションを GUI で定義し、REST API（OData）で操作。Entra ID 認証が標準統合されている。Power Apps / Dynamics 365 の標準バックエンド。" },
-        { word: "Dataverse Web API", section: "Dataverse", mean: "Dataverse のデータを REST API（OData v4）で操作する。CRUD、クエリ（$filter, $select, $expand）、関数・アクションの実行が可能。MSAL でトークンを取得してヘッダーに付与する。" },
-        { word: "Dataverse のライセンス", section: "Dataverse", mean: "Power Apps Premium（$20/ユーザー/月）が必要。2000人超の組織は Enterprise Premium（$12/ユーザー/月）が利用可能。Per App プラン（$5/月）は2026年1月に廃止済み。デフォルト DB 容量は45GB（2026年4月改定）。" },
-        // ── 認証 ──
-        { word: "Entra ID（エントラ ID）", section: "認証", mean: "Microsoft の ID プラットフォーム（旧 Azure AD）。M365 E3 以上に含まれる。Power Apps・Dataverse・Azure のすべてで共通の認証基盤。OAuth 2.0 / OpenID Connect に対応。" },
-        { word: "MSAL.js（Microsoft Authentication Library）", section: "認証", mean: "React / Next.js から Entra ID 認証を行うためのライブラリ。Authorization Code Flow with PKCE でトークンを取得し、Dataverse API や Azure サービスにアクセスする。", code: "npm install @azure/msal-browser @azure/msal-react", codeLang: "bash" },
-        // ── バックエンドの選択肢 ──
-        { word: "==Dataverse vs PostgreSQL の判断==", section: "バックエンド選択", mean: "Dataverse: ノーコード/ローコード向け、Power Apps 統合が最強、ライセンス費用が高い。PostgreSQL（Azure DB / Supabase）: 開発者向け、SQL の自由度が高い、Dataverse より安い。E3 の Entra ID 認証だけ借りて PostgreSQL を使う構成がコスト最適な場合が多い。" },
-        { word: "Azure Database for PostgreSQL", section: "バックエンド選択", mean: "Microsoft のマネージド PostgreSQL。Entra ID 認証をネイティブサポート（パスワード不要）。Burstable B1ms で月額約$13〜。エンタープライズのコンプライアンス要件に対応。" },
-        { word: "Supabase + Entra ID", section: "バックエンド選択", mean: "Supabase Auth に Entra ID を OAuth プロバイダーとして登録し、Microsoft アカウントでログインできるようにする構成。Pro $25/月で PostgreSQL + Auth + Realtime + Edge Functions が使える。Dataverse のライセンスが不要な分コストが下がる。" },
-        // ── 実践Tips ──
-        { word: "Power Fx", section: "実践Tips", mean: "Power Apps の数式言語。Excel の数式に似ており、非エンジニアでも書ける。Canvas Apps のロジック（ボタン操作、条件分岐、データフィルタ）で使う。" },
-        { word: "Power Automate との連携", section: "実践Tips", mean: "Power Automate はワークフロー自動化ツール。SharePoint にファイルがアップロードされたら自動で Dataverse に格納する、Teamsに通知するなど、ノーコードでバックエンド処理を組める。" },
-        { word: "SharePoint のデータを AI で使う", section: "実践Tips", mean: "SharePoint の PDF を AI（RAG等）で活用するには、PDF → Markdown / JSON への変換が必要。Azure AI Document Intelligence や Power Automate でフローを組む。元の PDF は SharePoint に残し、AI 用の変換データを別途管理する二重管理が実運用では避けられない。" },
-        { word: "==Claude Code と Power Apps の接点==", section: "実践Tips", mean: "Claude Code で React フロントエンドをバイブコーディングで高速に作り、バックエンドに Power Apps Code Apps 経由で Dataverse を使う構成が可能。また、PCF コンポーネントの React コードを Claude Code で生成し、Power Apps に組み込むワークフローも有効。認証まわりの MSAL 設定や Dataverse API の呼び出しコードも Claude Code で生成できる。" },
-        { word: "M365 ライセンスと Power Apps の関係", section: "実践Tips", mean: "E3（$39/月）: Entra ID + 標準コネクタのみの Power Apps。E5（$60/月）: E3 + セキュリティ強化。E7（$99/月）: E5 + Copilot + Agent 365。Power Apps Premium（$20/月追加）: Dataverse + プレミアムコネクタ。詳細は M365 E7 記事を参照。" },
-      ],
-    },
-  },
-  {
     id: "cross-tool",
     label: "逆引き辞書",
     ref: {
@@ -2887,14 +2786,9 @@ export const GUIDE_SECTION_META = {
   "tool:claude-code": { lastReviewed: null, reviews: ["claude-code"] },
   "tool:cursor": { lastReviewed: "2026-12-02", reviews: ["cursor-cli", "cursor-editor"] },
   "tool:codex": { lastReviewed: "2026-12-02", reviews: ["openai-codex-agent"] },
-  "tool:gemini-cli": { lastReviewed: "2026-12-02", reviews: ["gemini-cli"] },
-  "tool:antigravity-cli": { lastReviewed: "2026-12-02", reviews: [] },
+  "tool:antigravity-cli": { lastReviewed: "2026-12-03", reviews: [] },
   "tool:devin": { lastReviewed: "2026-12-02", reviews: ["windsurf"] },
   "tool:copilot": { lastReviewed: "2026-12-02", reviews: ["github-copilot-cli"] },
-  // Power Apps は対応するレビュー記事が無い。価格を8種類抱えており、
-  // 突き合わせ先が無いまま古びる。レビューを作るか、価格の記述を
-  // 落とすかの判断が要る。
-  "tool:power-apps": { lastReviewed: null, reviews: [] },
   "tool:cross-tool": { lastReviewed: "2026-12-02", reviews: ["cli-tools-comparison-2026-march"] },
 
   // ── ガイド本体 ──
