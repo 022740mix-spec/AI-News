@@ -8,12 +8,60 @@
   <updated>2026-12-03T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】Anthropic、Claude Dispatch を 12月7日から段階廃止 — スマホから PC の Claude を操る機能、Projects へ移行</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-claude-dispatch-sunset-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-dispatch-sunset-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Dispatch からの移行方法をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Anthropic、未公開モデルでサーバーファームウェアの 18年物脆弱性を発見 — CVE-2026-97631、CVSS 9.5 を修正</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-edk-ii-cve-2026-97631-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-edk-ii-cve-2026-97631-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropic 公式リサーチ記事から、脆弱性の攻撃面と影響を示す図を引用した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Anthropic、未公開 Claude が見つけた格子暗号への理論的量子攻撃を公開 — ML-KEM・ML-DSA に実用的な脅威なし</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-lattice-ml-kem-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-lattice-ml-kem-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropic 公式アカウントによる発表ポストの埋め込みを追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Anthropic、Claude のプラグインを 1ページに統合 — Free でも利用可、Team は 11月30日から段階的に</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-plugins-unification-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-plugins-unification-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Plugins ページのプラン別提供状況をまとめた表を追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
     <link rel="alternate" type="text/html" href="?a=aws-reinvent-ceo-keynote-ergo-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:aws-reinvent-ceo-keynote-ergo-2026:2026-12-03</id>
     <updated>2026-12-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>公式発表ページのベンチマーク比較表示のスクリーンショット（引用）を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】アマチュア天文家 3名、Claude で書いた探索コードで準惑星候補を発見 — Rubin 観測所データ、直径約 590km</title>
+    <link rel="alternate" type="text/html" href="?a=claude-dwarf-planet-candidate-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:claude-dwarf-planet-candidate-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>発見者のブログから大きさ比較図を引用し、天体の主な性質をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】CLI ツール更新まとめ 2026-12-01 — Claude Code 2.1.333 が REVIEW.md 対応、他ツールは新版なし</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-12-01#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cli-updates-2026-12-01:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>各 CLI ツールのバージョン状況をまとめた表を追加した</summary>
   </entry>
   <entry>
     <title>【追記】CLI 更新まとめ 2026-12-02 — Copilot CLI 1.0.118 安定版、Antigravity 1.5.21、Grok Build 1.0.97／1.0.98、Mistral Vibe 3.2.0</title>
@@ -24,12 +72,68 @@
     <summary>各 CLI のバージョン一覧表を追加した</summary>
   </entry>
   <entry>
+    <title>【追記】DeepMind トップ、Gemini 4 の 4モデル連投は再帰的自己改善の成果と FT に語る — 人間の監督は維持</title>
+    <link rel="alternate" type="text/html" href="?a=deepmind-kavukcuoglu-rsi-gemini-4-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:deepmind-kavukcuoglu-rsi-gemini-4-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Gemini 4 の 4モデルの投入時期をまとめた表と、AI 記述コードの割合の変化を示すグラフを追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Gemini 4 Argon と自律実験室 Maria、新しい化学プロセスを 31日で発見 — 骨格編集による炭素—炭素結合</title>
+    <link rel="alternate" type="text/html" href="?a=deepmind-molecule-one-gemini-argon-chemistry-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:deepmind-molecule-one-gemini-argon-chemistry-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>実験キャンペーンの経過と結果をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】DeepSeek、Ascend 950 向けライブラリを更新 — FlashMLA は 425 TFLOPS・ピーク比 98.5%、数値は自己申告</title>
+    <link rel="alternate" type="text/html" href="?a=deepseek-ascend-libraries-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:deepseek-ascend-libraries-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>更新後の性能をまとめた表と、ピーク性能比のグラフを追加した</summary>
+  </entry>
+  <entry>
     <title>【追記】EU AI Act、12月2日に表示義務の期限 — 既存の生成 AI は合成コンテンツの機械可読マーキングが必須に</title>
     <link rel="alternate" type="text/html" href="?a=eu-ai-act-article-50-deadline-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:eu-ai-act-article-50-deadline-2026:2026-12-03</id>
     <updated>2026-12-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>Article 50 をめぐる主な日付と義務の表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Google、破産した Spirit Airlines の社内データ約 19.9億通のメール等を 1,000万ドルで買収 — 破産裁判所が承認</title>
+    <link rel="alternate" type="text/html" href="?a=google-spirit-airlines-data-purchase-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:google-spirit-airlines-data-purchase-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>買収対象データの規模と取引条件をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Meta、Muse Spark Open を公開 — 816B パラメータの MoE、1M コンテキスト、米国製オープンウェイトで最強をうたう</title>
+    <link rel="alternate" type="text/html" href="?a=meta-muse-spark-open-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:meta-muse-spark-open-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>モデルの主な仕様をまとめた表と、公式ベンチマークのグラフを追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Microsoft 365、11月12日の大規模障害の最終報告 — 原因は 4要因の重なり、23時間50分で影響終了</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-365-outage-final-report-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:microsoft-365-outage-final-report-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>障害の経過をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、Codex Cloud にブラウザ／デスクトップ操作を追加 — Plus から、VM 内でアプリを動かしてバグを再現</title>
+    <link rel="alternate" type="text/html" href="?a=openai-codex-cloud-browser-desktop-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-codex-cloud-browser-desktop-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>OpenAI 開発者公式アカウントによる発表ポストの埋め込みと、プラン別の VM スペック表を追加した</summary>
   </entry>
   <entry>
     <title>【訂正】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
@@ -1102,109 +1206,5 @@
     <updated>2026-09-30T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）Terminal-Bench 2.1「81.6%→90.8%」 →（正）「85.8%→89.4%」（同日に 訂正・訂正・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】GPT-5.6 Sol / Terra / Luna レビュー — 一般公開版（7/9 GA）、TerminalBench 2.1 で 91.91% SOTA、Cerebras で 750 tokens/秒、ChatGPT Work の駆動モデルに</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-5-6-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-5-6-review:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Goal mode の GA と Appshots の追加は8月14日 →（正）Codex の公式 changelog では、Goal mode が実験的機能から外れ、macOS の Appshots…（同日に 訂正・訂正・訂正・訂正・訂正・追記・追記・追記・月次見直し・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Meta が Muse Code を投入 — Muse Spark 1.2 駆動のターミナル型エージェント、worktree 分離と再生可能なイベントログで監査性を前面に</title>
-    <link rel="alternate" type="text/html" href="?a=meta-muse-code-muse-spark-1-2-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:meta-muse-code-muse-spark-1-2-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Claude Sonnet 5: $3 / $15 →（正）Sonnet 5 は $2 / $10（比較表の Sonnet 5 の行）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Meta が Muse Spark 1.1 をリリース — Meta 初の有料モデル、$1.25/$4.25、Llama 系無料 OSS 路線からの戦略転換</title>
-    <link rel="alternate" type="text/html" href="?a=meta-muse-spark-1-1-first-paid-model-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:meta-muse-spark-1-1-first-paid-model-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Claude Sonnet 5: $3/$15（〜8/31 は導入価格 $2/$10 だった） →（正）Sonnet 5 は $2/$10 で、9/1 の $3/$15 への引き上げは行われず、$2/$10…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Moonshot AI が Kimi K3 を公開 — 世界最大 2.8T パラメータのオープンウェイトモデル、7/27 に重み公開、agent 系ベンチで 6/16 首位・BrowseComp 91.2</title>
-    <link rel="alternate" type="text/html" href="?a=moonshot-kimi-k3-2-8t-open-weights-modified-mit-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:moonshot-kimi-k3-2-8t-open-weights-modified-mit-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）比較対象の Claude Sonnet 5: $3 / $15（〜8/31 は導入価格 $2/$10… →（正）Sonnet 5 は $2 / $10 で、9/1 の $3/$15 への引き上げは行われず…（同日に 訂正 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Kimi K3 レビュー — オープンウェイト最高性能。データ主権とフロンティア性能を両立できる数少ない選択肢</title>
-    <link rel="alternate" type="text/html" href="?a=moonshot-kimi-k3-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:moonshot-kimi-k3-review:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Claude Fable 5 の cache-hit は $0.60 で、Kimi K3 の… →（正）Fable 5 の cache read は $1 / MTok（公式料金表。入力 $10 の…（同日に 訂正 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】OpenAI Codex レビュー — クラウド版 + Codex CLI、GPT-5.6 Sol / Terra / Luna 対応、Free / Go プランでも利用可に</title>
-    <link rel="alternate" type="text/html" href="?a=openai-codex-agent#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-codex-agent:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）-p フラグでパイプ・スクリプト利用、codex --headless でヘッドレス（CI 用） →（正）非対話実行は codex exec（同日に 訂正・訂正・訂正・訂正・訂正・追記・追記・月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】GPT-5.6 Sol / Terra / Luna が一般公開開始（7/9）— 約20組織限定プレビューから解放、ChatGPT・API・Codex で即日利用可能</title>
-    <link rel="alternate" type="text/html" href="?a=openai-gpt-5-6-general-availability-july-9-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-gpt-5-6-general-availability-july-9-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「コーディング特化なら Grok 4.5（Cursor データで訓練済）」 →（正）Cursor の公式ブログ（7月8日）は、Cursor データを訓練に含めたことと…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】【週刊まとめ】AI開発ツール — 2026年6月15日〜21日</title>
-    <link rel="alternate" type="text/html" href="?a=overview-2026-week-jun15#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:overview-2026-week-jun15:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Grok V9-Medium が X と SuperGrok で消費者公開、Cursor… →（正）6月16日の報道は V9-Medium の公開を予定として書いており、実際の公開は確認できない</summary>
-  </entry>
-  <entry>
-    <title>【訂正】AI 開発ツール料金プラン横断比較 — CLI・エディタ・モデル API</title>
-    <link rel="alternate" type="text/html" href="?a=pricing-comparison-all-tools-2026-march#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:pricing-comparison-all-tools-2026-march:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）$3/$15、8月31日で導入価格 $2/$10 が終了 →（正）$2/$10（同日に 月次見直し もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】SpaceX が Cursor（Anysphere）を $60B で買収 — IPO 翌週、史上最大の VC バック買収、Q3 2026 close 予定</title>
-    <link rel="alternate" type="text/html" href="?a=spacex-cursor-60b-acquisition-anysphere-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:spacex-cursor-60b-acquisition-anysphere-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「買収するオプション行使を発表」 →（正）6月16日の8-Kは合併契約（Agreement and Plan of Merger）の締結を記載しており、オプション行使の記載はない（4月21日に SpaceX…（同日に 訂正・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Windsurf（現 Devin Desktop）— Cognition が運営する AI エディタ</title>
-    <link rel="alternate" type="text/html" href="?a=windsurf#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:windsurf:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Cascade は2026年7月1日に提供終了」「CI パイプラインやスクリプトから… →（正）7月1日は、2026年6月2日の Devin 公式ブログが予告した Cascade の移行期限（公式…（同日に 訂正 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】xAI Grok 4.5 を公開（7/9）— Musk「Opus クラスだが高速・低コスト」、$2/$6、Cursor 訓練データ、SuperGrok Heavy $300/月経由</title>
-    <link rel="alternate" type="text/html" href="?a=xai-grok-4-5-public-launch-opus-class-july-9-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:xai-grok-4-5-public-launch-opus-class-july-9-2026:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Claude Sonnet 5 は $3/$15（〜8/31 は導入価格 $2/$10）、8/31… →（正）Sonnet 5 は $2/$10 で、9/1 の $3/$15 への引き上げは行われず…（同日に 訂正 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Grok 4.5 レビュー — 「Opus クラス」は言い過ぎ。ただしトークン効率4.2倍が実効コストを塗り替える</title>
-    <link rel="alternate" type="text/html" href="?a=xai-grok-4-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:xai-grok-4-5-review:2026-09-30</id>
-    <updated>2026-09-30T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）「Cursor の実開発ワークフローデータで追加訓練したコーディング特化型」「実際の開発者が書き… →（正）Cursor の公式ブログ（7月8日）は、数兆トークンの Cursor データを訓練に含めつつ…</summary>
   </entry>
 </feed>
