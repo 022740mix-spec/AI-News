@@ -3762,8 +3762,9 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "GitHub Copilot CLI が安定版 1.0.119 になった（12月2日）。設定で有効化する「Change session directory」ツールで、セッション中に作業ディレクトリを移動できるようになった。Program Resume Protocol（OSC 7577）対応のターミナルでは、再起動後に保存済みのローカルセッションを自動で再開する。プラグイン更新では変更のあったものだけを再インストールし、変わっていないものは再インストールしない。ACP モードでは --max-ai-credits の上限を守り、上限に達したらモデルのリクエストを止める。プレリリースは 1.0.120-0 になった。",
       "Antigravity CLI が 1.5.22 になった（12月2日）。agy usage でチャットを始めずにクォータを確認できるようになり、スクリプト向けに agy usage --json もある。ファイル編集のバッチ適用がアトミックになり、Windows と SSH セッションの改善、多数の修正が入った。",
-      "Grok Build は 2.0.7 になった（12月2日、mise のバージョンレジストリによる）。変更内容の詳細は公式 changelog で確認できていない。2.0.6 は 12月1日のものだった。",
-      "Codex は安定版 0.173.0、Gemini CLI は安定版 0.72.0（プレビュー 0.73.0-preview.2）、Qwen Code は 0.29.2、Claude Code は 2.1.334、OpenCode は 2.4.3、Cline は 4.1.28、Mistral Vibe は 3.2.0 のままで、新版は確認できていない。OpenCode はリポジトリが sst/opencode から anomalyco/opencode へ移管されており、2.4.3 は移管先のリポジトリで 11月29日に出たものだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。"
+      "Grok Build は 2.0.7 になった（12月2日、mise のバージョンレジストリによる）。公式 changelog によると、ヘッドレスモードの起動が速くなり（MCP サーバーの接続を待たずに開始する）、SSH 越しや tmux 内でも MCP サインイン URL をコピーしやすくなった。プラグインの marketplace 一覧を JSON で出すと gitUrl や gitRef が含まれるようになり、`grok update` は更新できない場合に理由を説明するようになった。2.0.6 は 12月1日のものだった。",
+      "Codex は安定版 0.173.0、Gemini CLI は安定版 0.72.0（プレビュー 0.73.0-preview.2）、Qwen Code は 0.29.2、Claude Code は 2.1.334、OpenCode は 2.4.3、Cline は 4.1.28、Mistral Vibe は 3.2.0 のままで、新版は確認できていない。OpenCode はリポジトリが sst/opencode から anomalyco/opencode へ移管されており、2.4.3 は移管先のリポジトリで 11月29日に出たものだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。",
+      "【追記 2026-12-03】Grok Build 2.0.7 の変更内容を公式 changelog で確認できたため追記した。Copilot CLI 1.0.119 と Antigravity CLI 1.5.22 の変更内容は、公式リリースノートと一致することを確認した。"
     ],
     "tables": [
       {
@@ -3858,6 +3859,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "mise",
         "title": "grok versions",
         "url": "https://mise-tools.jdx.dev/tools/grok"
+      },
+      {
+        "title": "Grok Build changelog",
+        "site": "Grok",
+        "url": "https://grok.com/product/build/changelog"
       }
     ]
   },
@@ -4778,12 +4784,18 @@ const ARTICLES_BODY_2026_12 = {
   "cli-updates-2026-12-03-afternoon": {
     "body": [
       "Claude Code が 2.1.335 になった（日本時間 12月3日 09:17）。朝刊時点の 2.1.334 からの更新だ。Qwen Code も 0.29.3 になった（日本時間 12月3日 13:28）。OpenCode も 2.4.4 になった（日本時間 12月3日 09:37）。",
+      "Claude Code 2.1.335 の主な変更は次のとおり。有料プランで、ターミナルからリモート MCP サーバーを claude.ai コネクタとして追加できる `claude mcp add --web` が加わった。`/model` や `/effort` などの引数に Tab 補完が付き、フルスクリーン表示では返信中のファイルパスをクリックして該当行をチャット横に開けるようになった。Linux で `/desktop` が使えるようになり、旧モデル向けに書かれたエージェント・ハーネスコードを検出して修正案を出す `/claude-api harness-audit` も追加された。macOS の computer use では安全ルールが強化され、拒否される操作が増えるなどの挙動変更も含まれる。",
+      "Qwen Code 0.29.3 は Web Shell の改善が中心で、ストリーミング状態行に見積もりツールチップやクリック可能な停止ボタンが付き、中国語ローカライズの欠落が補完された。exec ツールのソースは、エスケープされた JSON ではなくシンタックスハイライト付きのコードブロックで表示される。公式に「既知の破壊的変更なし」と明記されている。",
+      "OpenCode 2.4.4 では、`session.http.request` フックを使うプラグインがモデルの HTTP リクエストに直接応答できるようになった。設定を別ウィンドウにポップアウト表示できるようになり、テーマはスウォッチ式のピッカーで選べる。セッション ID やディープリンクでセッションへ直接移動できる。モデルの推奨 API はデフォルトで有効になり、長いシェル出力は先頭と末尾の両方を残すようになった。",
       "Codex は安定版 0.173.0 のままだが、alpha は 0.175.0-alpha.16 になった（日本時間 12月3日 15:01）。朝刊時点の alpha.10 からの更新だ。GitHub Copilot CLI は安定版 1.0.119 のままで、プレリリースが 1.0.120-2 になった（朝刊時点は 1.0.120-0）。",
-      "Gemini CLI は安定版 0.72.0、プレビュー 0.73.0-preview.2 のまま。Grok Build は 2.0.7、Antigravity CLI は 1.5.22、Mistral Vibe は 3.2.0、Cline は 4.1.28 のままで、新版は確認できていない。"
+      "Codex の alpha 0.175.0-alpha.16 については、公式のリリースノートに変更内容の記載がなく、確認できていない。朝刊時点の alpha.10 も同様で、どちらもタイトルだけの alpha リリースになっている。",
+      "GitHub Copilot CLI のプレリリース 1.0.120-2 は修正が中心で、プラグイン再読み込みとディレクトリ変更が重なった際の MCP ポリシー警告の重複が直り、プラン変更に起因する認可エラーからは再サインインなしで自動復旧するようになった。一方で、クラシックな対話トランスクリプトに戻す選択肢は削除され、`CONCISE_TRANSCRIPT=false` を指定しても常に簡潔トランスクリプトになる。",
+      "Gemini CLI は安定版 0.72.0、プレビュー 0.73.0-preview.2 のまま。Grok Build は 2.0.7、Antigravity CLI は 1.5.22、Mistral Vibe は 3.2.0、Cline は 4.1.28 のままで、新版は確認できていない。",
+      "【追記 2026-12-03】各バージョンの変更内容を公式のリリースノートで確認し、本文に追記した。Codex の alpha 2版は公式に変更内容の記載がなく、その旨を明記した。"
     ],
     "tables": [
       {
-        "afterParagraph": 2,
+        "afterParagraph": 7,
         "caption": "CLI バージョン一覧（2026-12-03 夕刊時点）",
         "headers": [
           "ツール",
@@ -4869,6 +4881,16 @@ const ARTICLES_BODY_2026_12 = {
         "site": "npm",
         "title": "@github/copilot",
         "url": "https://registry.npmjs.org/@github/copilot"
+      },
+      {
+        "title": "github/copilot-cli releases",
+        "site": "GitHub",
+        "url": "https://github.com/github/copilot-cli/releases"
+      },
+      {
+        "title": "openai/codex releases",
+        "site": "GitHub",
+        "url": "https://github.com/openai/codex/releases"
       }
     ]
   }
