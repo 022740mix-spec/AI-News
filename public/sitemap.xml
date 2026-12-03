@@ -541,12 +541,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=claude-code-auto-memory-disable-2026</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=anthropic-ipo-october-2026</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -749,18 +743,6 @@
     <lastmod>2026-03-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=mico-kubectl-ai</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=fish-ai-terminal-shell</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=cursor-2-4-subagents</loc>
@@ -4357,12 +4339,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=primeintellect-deepseek-v4-1-flash-substitution-2026</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=claroc-ghostshares-2-grok-build-2026</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -4742,12 +4718,6 @@
   </url>
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=anthropic-claude-artifacts-install-as-app-2026</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=zai-glm-5-4-2026</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

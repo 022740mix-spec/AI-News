@@ -521,6 +521,13 @@ export const VIBE_CLAUDE_CODE = {
       section: "設定ファイル",
       mean: "ローカル環境固有の設定。.gitignore に入れて個人の API キーやパスを管理する。",
     },
+    {
+      word: "自動メモリ（Auto Memory）の無効化",
+      section: "設定ファイル",
+      mean: "自動メモリは、セッションを通じてプロジェクト固有の知識を ~/.claude/projects/ 配下に自動記録する機能で、既定では有効。無効化は3通りある。プロジェクト単位では .claude/settings.json に、全プロジェクト共通では ~/.claude/settings.json に autoMemoryEnabled: false を書く。環境変数 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 は最優先で適用され、他の設定を上書きする。セッション内では /memory コマンドからも切り替えられる。無効にしても手動でメモリに記録する機能は使える。v2.1.59 以降で利用可能。",
+      code: "// .claude/settings.json\n{ \"autoMemoryEnabled\": false }",
+      codeLang: "json",
+    },
     // ── Hooks（自動化） ──
     {
       word: "Hooks とは",
@@ -1875,6 +1882,14 @@ export const GLOSSARY_BY_GENRE = [
       {
         word: "Ollama",
         mean: "ローカル環境で LLM を簡単に実行できるオープンソースツール。`ollama run gemma4` のようにコマンド一つでモデルをダウンロード・起動できる。GPU がなくても CPU で動作し、API サーバーとしても使える。プライバシーを保ちたい場合やオフライン環境での利用に適している。",
+      },
+      {
+        word: "fish-ai",
+        mean: "Fish シェル向けの AI 補助プラグイン（Realiserad/fish-ai 等）。自然言語とシェルコマンドの往復、コマンド修正などを LLM で補強する。設定ファイルでプロバイダや API キーを指定し、端末マシンからベンダ API に直接出る構成が一般的で、クラウド上でセッションを完結させるターミナル製品とは対照的に、ローカル環境に閉じたスタックを好む人向け。プロンプトに環境変数やパスが混入しないか、履歴・ログの保存先は必ず確認し、提案コマンドをそのまま実行しないこと。",
+      },
+      {
+        word: "kubectl 向け AI アシスト（Mico / kubectl-ai）",
+        mean: "自然言語から kubectl コマンドやマニフェスト案を出す OSS の補助ツール。Google の kubectl-ai や Mico など複数実装があり、モデルサポートや配布形態（Krew プラグイン等）が異なる。AI が提案した YAML をそのまま apply せず、kubectl apply --dry-run=server、diff、変更対象 namespace の再確認、承認ゲートを挟むのが前提。本番クラスタでは RBAC を最小化し、エージェント用クレデンシャルにクラスタ管理者を渡さない。採用時はライセンス、通信先（クラウド LLM へプロンプトが出るか）、ログ保管を確認する。",
       },
     ],
   },

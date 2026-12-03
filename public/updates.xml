@@ -360,12 +360,28 @@
     <summary>Sam Altman 氏の発表ポストの埋め込みと、提案の 2つの柱をまとめた表を追加した</summary>
   </entry>
   <entry>
+    <title>【追記】Prime Intellect、DeepSeek V4.1 Flash のすり替えを開示 — 拒否機能を除去したモデルが約53時間稼働</title>
+    <link rel="alternate" type="text/html" href="?a=prime-intellect-deepseek-v4-1-flash-substitution-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:prime-intellect-deepseek-v4-1-flash-substitution-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>同じ事案を扱った重複記事「Prime Intellect、DeepSeek V4.1 Flash が拒否を除去した重みに差し替えられたと公表」（2026-11-22掲載）を本記事に統合した</summary>
+  </entry>
+  <entry>
     <title>【追記】中国電信、285B のオープンウェイトモデル Xing4.1-Preview を公開 — Ascend 910C 8,192枚で訓練</title>
     <link rel="alternate" type="text/html" href="?a=xing-4-1-preview-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:xing-4-1-preview-2026:2026-12-03</id>
     <updated>2026-12-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>Xing4.1-Preview の主な仕様をまとめた表を追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Z.ai が GLM-5.4 を公開 — 28層を2回通す Loop Transformer、750B規模でビジョンを追加</title>
+    <link rel="alternate" type="text/html" href="?a=zai-glm-5-4-loop-transformer-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:zai-glm-5-4-loop-transformer-2026:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>同じ発表を扱った重複記事「Z.ai、750BパラメータのGLM-5.4を発表 — 2〜3T級に匹敵と主張、APIはComing Soon」（2026-11-25掲載）を本記事に統合した</summary>
   </entry>
   <entry>
     <title>【訂正】AWS、オープンウェイト推論モデル「Amazon Ergo」を発表 — re:Invent CEO 基調講演、Trainium3SR・Greenlight・OpenAI 提携も</title>
@@ -1190,21 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>提供状況の更新</summary>
-  </entry>
-  <entry>
-    <title>【追記】Cline レビュー — 承認フロー付きのOSS AIエージェント</title>
-    <link rel="alternate" type="text/html" href="?a=cline#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:cline:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>2026年10月3日時点の公式サイトでは、Cline は VS Code 拡張に加えて CLI（スクリプト・cron・CI から実行）、デスクトップアプリ（エディタ不要。macOS /…</summary>
-  </entry>
-  <entry>
-    <title>【追記】CodeBuff レビュー — ターミナル特化の新興CLIエージェント</title>
-    <link rel="alternate" type="text/html" href="?a=codebuff#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:codebuff:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>2026年10月3日時点の公式料金ページでは、本文の「月額 $20 のサブスクリプション」は掲載されておらず、サブスクリプションは $100 / $200 / $500（月額。利用量はそれぞれ 1×…</summary>
   </entry>
 </feed>

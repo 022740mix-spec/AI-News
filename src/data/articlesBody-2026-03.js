@@ -818,20 +818,6 @@ const ARTICLES_BODY_2026_03 = {
       }
     ]
   },
-  "claude-code-auto-memory-disable-2026": {
-    "body": [
-      "Claude Code の自動メモリ（Auto Memory）は、セッションを通じてプロジェクト固有の知識を ~/.claude/projects/ 配下に自動記録する機能。デフォルトで有効だが、不要な情報が蓄積されるケースや、メモリの内容をコントロールしたいユーザーから無効化オプションの要望が出ていた。",
-      "無効化は3つの方法で可能。プロジェクト単位では .claude/settings.json に { \"autoMemoryEnabled\": false } を追加する。全プロジェクト共通では ~/.claude/settings.json に同じ設定を書く。環境変数 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 は最優先で適用され、他の設定を上書きする。",
-      "セッション内からも /memory コマンドで auto memory のトグルが可能。自動メモリを無効にしても手動でメモリに記録する機能は引き続き使える。v2.1.59 以降で利用可能。"
-    ],
-    "primarySources": [
-      {
-        "title": "How Claude remembers your project - Claude Code Docs",
-        "site": "Anthropic",
-        "url": "https://code.claude.com/docs/en/memory"
-      }
-    ]
-  },
   "anthropic-ipo-october-2026": {
     "body": [
       "Bloomberg は3月27日、Anthropic が早ければ2026年10月の新規株式公開（IPO）を検討していると報じた。調達額は600億ドル（約9兆円）超を見込み、Goldman Sachs、JPMorgan、Morgan Stanley といった大手金融機関と初期段階の協議を進めているとされる。",
@@ -3026,46 +3012,6 @@ const ARTICLES_BODY_2026_03 = {
         "title": "Anthropic — News & announcements",
         "site": "Anthropic",
         "url": "https://www.anthropic.com/news"
-      }
-    ]
-  },
-  "mico-kubectl-ai": {
-    "body": [
-      "Kubernetes 運用では `kubectl` の打ち間違い・意図と逆のリソース名・危険な delete がすぐ現場トラブルになります。OSS の **Mico** は、その補助として自然言語からコマンドやマニフェスト案を出すタイプのツールの一例です（名称・機能はリポジトリ README を正としてください）。",
-      "**AI が提案した YAML をそのまま apply しない**こと。`kubectl apply --dry-run=server`、`diff`、変更対象namespaceの再確認、承認ゲートを挟む運用が必須です。本番クラスタでは RBAC を最小化し、エージェント用クレデンシャルにクラスタ管理者を渡さないのが鉄則です。",
-      "同種ツールとして Google の **kubectl-ai** など別実装もあり、モデルサポート・配布形態（Krew プラグイン等）が異なります。採用時はライセンス・通信先（クラウド LLM へプロンプトが出るか）・ログ保管を DD で確認します。",
-      "本稿はツール紹介と注意喚起であり、特定環境での合否判断やセキュリティ監査の代替ではありません。"
-    ],
-    "primarySources": [
-      {
-        "title": "tahtaciburak/mico",
-        "site": "GitHub",
-        "url": "https://github.com/tahtaciburak/mico"
-      },
-      {
-        "title": "GoogleCloudPlatform/kubectl-ai",
-        "site": "GitHub",
-        "url": "https://github.com/GoogleCloudPlatform/kubectl-ai"
-      }
-    ]
-  },
-  "fish-ai-terminal-shell": {
-    "body": [
-      "**fish-ai**（例: Realiserad/fish-ai）は Fish 向けプラグインで、自然言語とシェルコマンドの往復、コマンド修正、fuzzy 補完風の挙動などを LLM で補強する構成です。多くの場合、設定ファイルでプロバイダや API キーを指定し、**端末マシンからベンダ API に直接出る**形になります（詳細は README を確認）。",
-      "クラウド上でセッションを完結させるターミナル製品とは対照的に、**fish-ai はローカル環境に閉じたスタック**を好む人向けです。オフライン要件や社内プロキシ、エアギャップなどでは後者が使えない一方、前者は「自分のシェルに足す」だけで試せる利点があります。",
-      "どちらの構成でも、**(1) プロンプトに環境変数やパスが混入しないか、(2) 履歴・ログの保存先、(3) サブスクリプションとデータ利用条項**を必ず読みます。シェル補助は実行権限に直結するため、**提案コマンドをそのまま実行しない**習慣づけが重要です。",
-      "Fish 以外のシェルでは同種の試み（ラッパー、別プロセスのエージェント）を組み合わせることになり、体験の統一度は下がりがちです。チームで標準シェルを揃えるか、CI では POSIX sh 固定にするかは別途方針が必要です。"
-    ],
-    "primarySources": [
-      {
-        "title": "realiserad/fish-ai",
-        "site": "GitHub",
-        "url": "https://github.com/realiserad/fish-ai"
-      },
-      {
-        "title": "Fish shell — documentation",
-        "site": "fishshell.com",
-        "url": "https://fishshell.com/docs/current/"
       }
     ]
   },

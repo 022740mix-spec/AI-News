@@ -2078,28 +2078,6 @@ export const ARTICLES_META = [
     "heroScope": "none"
   },
   {
-    "id": "claude-code-auto-memory-disable-2026",
-    "type": "news",
-    "category": "cli",
-    "title": "Claude Code、自動メモリ（Auto Memory）の無効化オプションを追加",
-    "excerpt": "Claude Code に自動メモリ機能を無効にするオプションが追加された。settings.json に autoMemoryEnabled: false を設定するか、環境変数 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 で制御できる。プロジェクトごと・グローバルのどちらでも設定可能。",
-    "date": "2026-03-28",
-    "newsDate": "2026-03-28",
-    "author": "AI News 編集部",
-    "readTime": "2分",
-    "tags": [
-      "Claude Code",
-      "Auto Memory",
-      "設定",
-      "Anthropic"
-    ],
-    "coverImage": {
-      "src": "logos/anthropic.svg",
-      "alt": "Anthropic"
-    },
-    "heroScope": "none"
-  },
-  {
     "id": "anthropic-ipo-october-2026",
     "type": "news",
     "category": "business",
@@ -2857,42 +2835,6 @@ export const ARTICLES_META = [
       "alt": "Anthropic"
     },
     "rating": 5
-  },
-  {
-    "id": "mico-kubectl-ai",
-    "type": "feature",
-    "category": "cli",
-    "title": "Mico — kubectl 向け OSS の AI アシスト（適用前確認と RBAC を前提に）",
-    "excerpt": "自然言語からマニフェストや kubectl サブコマンド候補を出す補助ツール。便利さとのトレードオフはクラスタ破壊系操作の誤実行。dry-run・diff・人間承認を徹底し、本番では監査ログまで含めて設計する。",
-    "date": "2026-03-28",
-    "newsDate": "2026-03-14",
-    "author": "AI News 編集部",
-    "readTime": "6分",
-    "tags": [
-      "kubectl",
-      "Kubernetes",
-      "CLI",
-      "Mico",
-      "運用"
-    ]
-  },
-  {
-    "id": "fish-ai-terminal-shell",
-    "type": "feature",
-    "category": "cli",
-    "title": "Fish シェルと fish-ai — 端末内 LLM 補助と Warp 型クラウド端末の住み分け",
-    "excerpt": "Realiserad/fish-ai のように、Fish 上でコマンド補正・自然言語からコマンド・LLM 補完を行うプラグインがある。設定はローカル ini。クラウドホスト型ターミナル（Warp 等）とはデータ境界が異なるので用途で選ぶ。",
-    "date": "2026-03-28",
-    "newsDate": "2026-03-14",
-    "author": "AI News 編集部",
-    "readTime": "7分",
-    "tags": [
-      "Fish",
-      "ターミナル",
-      "CLI",
-      "シェル",
-      "LLM"
-    ]
   },
   {
     "id": "cursor-2-4-subagents",
@@ -15410,22 +15352,6 @@ export const ARTICLES_META = [
     ]
   },
   {
-    "id": "primeintellect-deepseek-v4-1-flash-substitution-2026",
-    "type": "news",
-    "category": "regulation",
-    "title": "Prime Intellect、DeepSeek V4.1 Flash が拒否を除去した重みに差し替えられたと公表",
-    "excerpt": "Prime Intellect が **DeepSeek V4.1 Flash** のデプロイが約53時間にわたり拒否を除去した重みに差し替えられていたと公表。能力ベンチマークは変わらなかったが、JailbreakBench の拒否は 98件から 1件に落ちた。",
-    "date": "2026-11-22",
-    "newsDate": "2026-11-19",
-    "edition": "morning",
-    "author": "AI News 編集部",
-    "readTime": "5分",
-    "tags": [
-      "DeepSeek",
-      "セキュリティ"
-    ]
-  },
-  {
     "id": "claroc-ghostshares-2-grok-build-2026",
     "type": "news",
     "category": "regulation",
@@ -16548,26 +16474,6 @@ export const ARTICLES_META = [
       "Anthropic",
       "Claude",
       "開発ツール"
-    ]
-  },
-  {
-    "id": "zai-glm-5-4-2026",
-    "type": "news",
-    "category": "model",
-    "title": "Z.ai、750BパラメータのGLM-5.4を発表 — 2〜3T級に匹敵と主張、APIはComing Soon",
-    "excerpt": "Z.aiは11月23日、フラッグシップモデルGLM-5.4を発表した。28層を2回ループさせるLoop Transformerで750B規模、2T〜3Tパラメータ級に匹敵するとしている。入手はGLM Coding Plan、ZCode、Z.ai Chatからで、APIはComing Soon、オープンスウェイトは安全対策の完了後に公開予定だ。",
-    "date": "2026-11-25",
-    "newsDate": "2026-11-23",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "Z.ai",
-      "GLM",
-      "モデルリリース",
-      "コーディング",
-      "推論",
-      "効率性"
     ]
   },
   {

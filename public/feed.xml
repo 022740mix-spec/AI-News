@@ -1504,14 +1504,6 @@
     <summary>Anthropicは11月24日、ClaudeのアーティファクトをMacとWindowsのデスクトップアプリとしてインストールできる「Install as app」のベータを開始した。独自のアイコンとウィンドウを持ち、通知やショートカットも使える。フルアクセスは自分で作ったアプリに限られる。</summary>
   </entry>
   <entry>
-    <title>Z.ai、750BパラメータのGLM-5.4を発表 — 2〜3T級に匹敵と主張、APIはComing Soon</title>
-    <link rel="alternate" type="text/html" href="?a=zai-glm-5-4-2026"/>
-    <id>tag:ai-tool-news.jp,2026:zai-glm-5-4-2026</id>
-    <published>2026-11-25T15:00:00Z</published>
-    <updated>2026-11-25T15:00:00Z</updated>
-    <summary>Z.aiは11月23日、フラッグシップモデルGLM-5.4を発表した。28層を2回ループさせるLoop Transformerで750B規模、2T〜3Tパラメータ級に匹敵するとしている。入手はGLM Coding Plan、ZCode、Z.ai Chatからで、APIはComing Soon、オープンスウェイトは安全対策の完了後に公開予定だ。</summary>
-  </entry>
-  <entry>
     <title>Cognition、SWE-2.1を発表 — Terminal-Bench 4.1で24.2%→50.0%、Cyber版と10倍速版も</title>
     <link rel="alternate" type="text/html" href="?a=cognition-swe-2-1-2026"/>
     <id>tag:ai-tool-news.jp,2026:cognition-swe-2-1-2026</id>
@@ -1878,14 +1870,6 @@
     <published>2026-11-22T15:00:00Z</published>
     <updated>2026-11-22T15:00:00Z</updated>
     <summary>GitHub Copilot のコードレビューに Adaptive（Lite／Balanced／Max を自動選択）を追加。Box など 8件の MCP コネクタも加わり、Claude Opus 4.8 など 3モデルを廃止した。</summary>
-  </entry>
-  <entry>
-    <title>Prime Intellect、DeepSeek V4.1 Flash が拒否を除去した重みに差し替えられたと公表</title>
-    <link rel="alternate" type="text/html" href="?a=primeintellect-deepseek-v4-1-flash-substitution-2026"/>
-    <id>tag:ai-tool-news.jp,2026:primeintellect-deepseek-v4-1-flash-substitution-2026</id>
-    <published>2026-11-22T15:00:00Z</published>
-    <updated>2026-11-22T15:00:00Z</updated>
-    <summary>Prime Intellect が DeepSeek V4.1 Flash のデプロイが約53時間にわたり拒否を除去した重みに差し替えられていたと公表。能力ベンチマークは変わらなかったが、JailbreakBench の拒否は 98件から 1件に落ちた。</summary>
   </entry>
   <entry>
     <title>Claroc、Grok Build 製アプリ 35,578件が認証なしで公開されていたと報告</title>
@@ -7288,14 +7272,6 @@
     <summary>フリー株式会社が、AIエージェントから freee の基幹業務を操作できる MCP サーバー「freee-mcp」のリモート版を提供開始した。Claude Desktop や Claude Code から URL を追加してログインするだけで、会計・人事労務・請求書・工数管理・販売の5領域、約270の操作を AI から実行できる。</summary>
   </entry>
   <entry>
-    <title>Claude Code、自動メモリ（Auto Memory）の無効化オプションを追加</title>
-    <link rel="alternate" type="text/html" href="?a=claude-code-auto-memory-disable-2026"/>
-    <id>tag:ai-tool-news.jp,2026:claude-code-auto-memory-disable-2026</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>Claude Code に自動メモリ機能を無効にするオプションが追加された。settings.json に autoMemoryEnabled: false を設定するか、環境変数 CLAUDE_CODE_DISABLE_AUTO_MEMORY=1 で制御できる。プロジェクトごと・グローバルのどちらでも設定可能。</summary>
-  </entry>
-  <entry>
     <title>Anthropic、早ければ10月の IPO を検討 — 評価額600億ドル超の大型上場か</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-ipo-october-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-ipo-october-2026</id>
@@ -7454,22 +7430,6 @@
     <published>2026-03-28T15:00:00Z</published>
     <updated>2026-03-28T15:00:00Z</updated>
     <summary>2026-03-24 発表の研究プレビュー。ドキュメント・設定では Auto mode / permission-mode auto。宣材によっては Auto fix と併記。別機能の PR 向け「auto-fix in the cloud」（3/27 発表）は別記事で解説。</summary>
-  </entry>
-  <entry>
-    <title>Mico — kubectl 向け OSS の AI アシスト（適用前確認と RBAC を前提に）</title>
-    <link rel="alternate" type="text/html" href="?a=mico-kubectl-ai"/>
-    <id>tag:ai-tool-news.jp,2026:mico-kubectl-ai</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>自然言語からマニフェストや kubectl サブコマンド候補を出す補助ツール。便利さとのトレードオフはクラスタ破壊系操作の誤実行。dry-run・diff・人間承認を徹底し、本番では監査ログまで含めて設計する。</summary>
-  </entry>
-  <entry>
-    <title>Fish シェルと fish-ai — 端末内 LLM 補助と Warp 型クラウド端末の住み分け</title>
-    <link rel="alternate" type="text/html" href="?a=fish-ai-terminal-shell"/>
-    <id>tag:ai-tool-news.jp,2026:fish-ai-terminal-shell</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>Realiserad/fish-ai のように、Fish 上でコマンド補正・自然言語からコマンド・LLM 補完を行うプラグインがある。設定はローカル ini。クラウドホスト型ターミナル（Warp 等）とはデータ境界が異なるので用途で選ぶ。</summary>
   </entry>
   <entry>
     <title>Cursor 2.4 リリース — 並列サブエージェントとクラウドVM実行で開発を高速化</title>
