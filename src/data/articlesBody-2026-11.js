@@ -8307,20 +8307,6 @@ const ARTICLES_BODY_2026_11 = {
       }
     ]
   },
-  "anthropic-enterprise-frontier-safeguards-beta-2026": {
-    "body": [
-      "Anthropicは11月23日、Enterprise Frontier Safeguards（EFS）を公開ベータで提供開始した。企業の入出力をAnthropicもクラウド事業者も保持しないゼロデータ保持（ZDR）と、複数リクエストにまたがる悪用パターンの自動監視を両立させる仕組みだ。9月の発表から、Fortune 100の4分の1を含む100社超の顧客とプライベートベータで開発を進め、Bridgewater、Salesforce、Stripeが評価に参加した。",
-      "従来のZDRはリクエスト単位のリアルタイム分類で守るが、巧妙な攻撃は複数クエリにまたがる。9月の脅威情報レポートの例では、AIエージェントが約50組織への攻撃を並列のエージェント群に分割し、収集した認証情報をセッション間で保存して再開していた。EFSは自動安全監視の層を追加し、顧客が管理するストレージ上のデータを分析してこうしたパターンを検出する。リスクが見つかると、入出力そのものを含まないSafety Caseを顧客チームのレビュー用に作る。",
-      "仕組みは顧客が自分のストレージ（Amazon S3またはGoogle Cloud Storage）に入出力を置き、Anthropicもクラウド事業者もコピーを保持しない。人的レビューはなく、学習にも使わない。Claude Platform、Claude Platform on AWS、Amazon Bedrock、Claude on Google Cloudで利用でき、Microsoft Foundryは近日対応。EFS自体は無料で、API価格やレート制限は変わらないが、ストレージ費用は顧客負担だ。対象は適格な組織のみで、開始方法は対象顧客に通知される。"
-    ],
-    "primarySources": [
-      {
-        "site": "Anthropic",
-        "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-        "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-      }
-    ]
-  },
   "ant-ling-3-2-air-2026": {
     "body": [
       "Ant GroupのinclusionAIは11月23日、オープンスウェイトモデルLing-3.2-airをHugging Faceに公開した。総パラメータ124B・アクティブ5.5Bのハイブリッド線形MoEで、MITライセンス。画像・動画のネイティブ入力に対応し、13個のFP8 safetensorsシャード、約129GB。業務ワークフロー自動化と専門文書の推論を狙い、前身のLing-3.0-flash-VLからAutomationBench-AAが15.7%から61%へ、GDP.pdfの全合格率は8.4%から16%へ上がったとしている。",
@@ -8553,7 +8539,7 @@ const ARTICLES_BODY_2026_11 = {
       "**OpenAI** は11月25日、「**Private Inference**」の試験を少数の顧客と始めた。Sam Altman CEO が X で発表したと、The Decoder が報じた。企業のプロンプトとモデルの応答を、処理のあいだも OpenAI 自身が見ることのできない形で守る仕組みで、機密コンピューティング（confidential computing）と検証可能な厳格な管理を組み合わせる。Private Inference は、9月29日の DevDay で発表した企業向けのプライバシー施策「Private Intelligence」の一部である。",
       "OpenAI の Private Intelligence のページによれば、Private Inference は現在アルファ版で、API プレビューとして提供される。プロンプトと応答を、モデルが処理するあいだ保護するよう設計されている。同じ施策には、対象の API ワークフローでプロンプトと応答を処理後に保持しない Zero Data Retention（ZDR）と、顧客データを保持せずに不正利用を点検する Private Safety Processing（PSP）がある。ZDR と PSP は9月22日ごろから段階的に提供が始まっていた。",
       "当面の対象は企業の顧客で、関心のある企業は OpenAI のフォームから登録する。OpenAI は、対応するモデルや料金、一般提供の時期をまだ公表していない。Private Inference を担当する Shekar 氏は X で、この試験を「すべての人に向けたプライベートな知能への第一歩」と述べ、提供を広げるための機密コンピューティングの計算資源を確保しているとした。",
-      "文脈として、**Anthropic** も11月23日に、企業の入出力を Anthropic もクラウド事業者も保持しない Enterprise Frontier Safeguards（EFS）の公開ベータを始めている（[こちらの記事](?a=anthropic-enterprise-frontier-safeguards-beta-2026)）。両社とも、機密性の高い業務への導入を広げるために、データへのアクセスを技術的に遮断する方向に進んでいる。ただし Private Inference の検証可能性の具体的な仕組みや、どのモデルが対象になるかは、OpenAI の公開資料からはまだ分からない。"
+      "文脈として、**Anthropic** も11月23日に、企業の入出力を Anthropic もクラウド事業者も保持しない Enterprise Frontier Safeguards（EFS）の公開ベータを始めている（[こちらの記事](?a=anthropic-enterprise-frontier-safeguards-2026)）。両社とも、機密性の高い業務への導入を広げるために、データへのアクセスを技術的に遮断する方向に進んでいる。ただし Private Inference の検証可能性の具体的な仕組みや、どのモデルが対象になるかは、OpenAI の公開資料からはまだ分からない。"
     ],
     "primarySources": [
       {

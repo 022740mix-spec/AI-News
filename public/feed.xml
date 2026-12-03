@@ -1520,14 +1520,6 @@
     <summary>Cognitionは11月24日、コーディングエージェントモデルSWE-2.1を発表した。Terminal-Bench 4.1は24.2%から50.0%へ、FrontierCode 2.0は24.1から41.3へ改善したとしている。防御向けのSWE-2.1 Cyberと、Cerebras提携の10倍速をうたうSWE-2.1 Ultrafastも同時発表された。</summary>
   </entry>
   <entry>
-    <title>Anthropic、Enterprise Frontier Safeguardsを公開ベータに — ゼロデータ保持と悪用監視を両立</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-enterprise-frontier-safeguards-beta-2026"/>
-    <id>tag:ai-tool-news.jp,2026:anthropic-enterprise-frontier-safeguards-beta-2026</id>
-    <published>2026-11-25T15:00:00Z</published>
-    <updated>2026-11-25T15:00:00Z</updated>
-    <summary>Anthropicは11月23日、Enterprise Frontier Safeguards（EFS）を公開ベータで提供開始した。企業の入出力をAnthropicもクラウド事業者も保持しないゼロデータ保持と、複数リクエストにまたがる悪用パターンの自動監視を両立させる。9月の発表から、Fortune 100の4分の1を含む100社超とプライベートベータで開発を進めた。</summary>
-  </entry>
-  <entry>
     <title>Ant Group、124Bのオープンウェイト「Ling-3.2-air」を公開 — 業務自動化で前身の4倍近く</title>
     <link rel="alternate" type="text/html" href="?a=ant-ling-3-2-air-2026"/>
     <id>tag:ai-tool-news.jp,2026:ant-ling-3-2-air-2026</id>
@@ -3102,14 +3094,6 @@
     <published>2026-10-24T15:00:00Z</published>
     <updated>2026-10-24T15:00:00Z</updated>
     <summary>GitLab は10月21日、19.5.1・19.4.3・19.3.6・19.2.9・19.1.9・19.0.10・18.11.13 の緊急パッチを公開した。12件の脆弱性を含み、そのうち CVE-2026-110264 は重大度 Critical（CVSS v3.1 で 10.0）。正規表現のコンパイル時の整数オーバーフローにより、認証のないユーザーが GitLab サーバー上で任意のコードを実行し得る。GitLab.com と GitLab Dedicated は修正済みだという。</summary>
-  </entry>
-  <entry>
-    <title>Apache HTTP Server 2.4.69 を公開 — 20件の脆弱性を修正、中程度の2件を含む（10/1）</title>
-    <link rel="alternate" type="text/html" href="?a=apache-httpd-2-4-69-release-2026-10-01"/>
-    <id>tag:ai-tool-news.jp,2026:apache-httpd-2-4-69-release-2026-10-01</id>
-    <published>2026-10-24T15:00:00Z</published>
-    <updated>2026-10-24T15:00:00Z</updated>
-    <summary>Apache HTTP Server 2.4.69 が10月1日に公開された。修正は20件（中程度5件、低15件）。中程度のうち、mod_dav の共有ロックのバッファの溢れは子プロセスをクラッシュさせ得る。mod_http2 の解放後使用は、2.4.17 から 2.4.68 の版に影響する。サーバーの利用者は、2.4.69 への更新を勧められている。</summary>
   </entry>
   <entry>
     <title>Claude Code 2.1.310、Monitor ツールが Bedrock・Vertex・Foundry でも使える、ゲートウェイが拒否する beta 値や途中のシステムメッセージを外して再試行</title>
@@ -7352,14 +7336,6 @@
     <summary>Anthropic と米国防総省の法廷闘争、OpenAI Sora をめぐる提携解消、EU AI Act の施行開始など、2026年第1四半期の規制・訴訟動向を整理した。</summary>
   </entry>
   <entry>
-    <title>【ガイド】メディア生成ツール早見の見方 — 画像・動画・音楽</title>
-    <link rel="alternate" type="text/html" href="?a=guide-media-generative-tools-2026"/>
-    <id>tag:ai-tool-news.jp,2026:guide-media-generative-tools-2026</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>ガイドの「メディア生成」タブに載せた代表ツールの位置づけと、権利・料金を確認するときの注意を短くまとめる。開発の道具選びはバイブコーディングタブ。</summary>
-  </entry>
-  <entry>
     <title>Anthropic「Mythos」草稿漏えい報道 — Opus 超えの新ティア「Capybara」が注目集める</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-mythos-leak"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-mythos-leak</id>
@@ -7440,14 +7416,6 @@
     <summary>OSS の Whisper と OpenAI Speech-to-Text API（whisper-1 / gpt-4o-transcribe 系）は別ライン。コンシューマー製品とクラウド STT API の選び方、レイテンシ・コスト・プライバシーの論点を整理する。</summary>
   </entry>
   <entry>
-    <title>生成音楽のフロンティア — Suno・Udio・Lyria・Stable Audio 周辺の整理（2026年初頭）</title>
-    <link rel="alternate" type="text/html" href="?a=ai-music-generation-frontier-early-2026"/>
-    <id>tag:ai-tool-news.jp,2026:ai-music-generation-frontier-early-2026</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>創作者ツールとライセンス・レーベル動向が高速な領域。評価額やバージョン番号は報道・公式ヘルプを正とし、数値ヒャールには要注意。企業利用では権利表記と学習オプトアウトの有無を別途確認。</summary>
-  </entry>
-  <entry>
     <title>画像生成AIの地形図（2026年初頭）— GPT Image・MJ・Flux・Imagen から Nano Banana 2 まで</title>
     <link rel="alternate" type="text/html" href="?a=ai-image-generators-landscape-early-2026"/>
     <id>tag:ai-tool-news.jp,2026:ai-image-generators-landscape-early-2026</id>
@@ -7462,22 +7430,6 @@
     <published>2026-03-28T15:00:00Z</published>
     <updated>2026-03-28T15:00:00Z</updated>
     <summary>2026年2月26日、Google DeepMind が画像生成モデル Nano Banana 2（技術名 Gemini 3.1 Flash Image）を発表。Pro 寄りの品質と Flash 級の速度、最大5キャラクターの一貫性などが売り。Flow の既定モデルでもあるため「動画AI」と混同されやすい点を整理する。</summary>
-  </entry>
-  <entry>
-    <title>動画生成モデルの地形図 — Veo・Runway・Kling などとマルチモデル・パイプライン</title>
-    <link rel="alternate" type="text/html" href="?a=ai-video-generators-landscape-2026"/>
-    <id>tag:ai-tool-news.jp,2026:ai-video-generators-landscape-2026</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>テキスト→動画、参照映像、ネイティブ音声、4K／長尺、物理シミュレーション寄りの品質競争が続く。単体ベンダー鎖国より、用途別に複数モデルを束ねる構成が増えている。</summary>
-  </entry>
-  <entry>
-    <title>生成動画とコンプライアンス — ディープフェイク規制・開示・C2PA の実務</title>
-    <link rel="alternate" type="text/html" href="?a=ai-video-deepfake-compliance-2026"/>
-    <id>tag:ai-tool-news.jp,2026:ai-video-deepfake-compliance-2026</id>
-    <published>2026-03-28T15:00:00Z</published>
-    <updated>2026-03-28T15:00:00Z</updated>
-    <summary>生成・編集が容易になるほど、開示義務・本人同意・選挙広告・著名人の類似が論点になる。制作フローにメタデータ署名と人間確認ゲートを組み込む話に整理する。</summary>
   </entry>
   <entry>
     <title>報道: OpenAI が Sora の提供終了を表明 — 計算・戦略・ガードレールの文脈</title>

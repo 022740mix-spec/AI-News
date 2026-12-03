@@ -2119,7 +2119,7 @@ const ARTICLES_BODY_2026_03 = {
     "body": [
       "**3月17日（火）** — OpenAI が GPT-5.4 mini と nano を同時にリリースした。mini は無料層と Codex での利用を想定した軽量モデルで、nano は API 専用の超低コスト・高速推論モデル。並列エージェントの末端ノードに低コストモデルを配置する設計が現実的になり、エージェント運用のコスト構造が変わりうる（[→ 詳細記事](?a=gpt-54-mini-nano-2026)）。",
       "**18日（水）** — Windsurf（旧 Codeium）のレビューが更新された。Cascade フローによる段階的な差分プレビューが強み。運営元は Devin を開発する Cognition で、同社ブランドへの統合方針が長期的な論点になる（[→ 詳細記事](?a=windsurf)）。",
-      "**19日（木）** — OpenAI が Python ツール企業 Astral の買収を発表した。uv（月間1.26億DL のパッケージマネージャ）・Ruff（Rust 製リンター）・ty（型チェッカー）を Codex に統合し、Python 開発の環境構築からコード品質管理までを一気通貫で押さえる戦略。OSS の中立性への懸念も出ている。同日、生成音楽ツール（Suno・Udio・Lyria 等）の権利関係と製品比較を整理した特集も掲載された（[Astral 買収](?a=openai-acquires-astral-2026)、[生成音楽の整理](?a=ai-music-generation-frontier-early-2026)）。",
+      "**19日（木）** — OpenAI が Python ツール企業 Astral の買収を発表した。uv（月間1.26億DL のパッケージマネージャ）・Ruff（Rust 製リンター）・ty（型チェッカー）を Codex に統合し、Python 開発の環境構築からコード品質管理までを一気通貫で押さえる戦略。OSS の中立性への懸念も出ている。同日、生成音楽ツール（Suno・Udio・Lyria 等）の権利関係と製品比較を整理した特集も掲載された（[Astral 買収](?a=openai-acquires-astral-2026)、生成音楽の整理）。",
       "**22日（日）** — OpenAI Codex のエージェント機能をレビューした。クラウドサンドボックスでの並列実行と PR 自動作成のワークフローは、Claude Code のローカル実行とは対照的なアプローチ。o4-mini ベースで動作し、複数タスクを同時に投げられる点がチーム開発に向く（[→ 詳細記事](?a=openai-codex-agent)）。",
       "---",
       "**編集履歴**",
@@ -2141,15 +2141,6 @@ const ARTICLES_BODY_2026_03 = {
         "site": "Astral",
         "url": "https://astral.sh/blog/openai"
       }
-    ]
-  },
-  "guide-media-generative-tools-2026": {
-    "body": [
-      "このサイトの **ガイド** は、用途ごとにタブを分けている。**バイブコーディング** は IDE・CLI・リポジトリを前提にした組み合わせと運用の話。**メディア生成** は画像・動画・音楽・音声合成など、生成系プロダクトの代表例をジャンル別に並べた早見だ。",
-      "**メディア早見の位置づけ** — 表は公開情報ベースのサンプルであり、各社の最新機能・価格・提供地域を代替しない。**料金・利用条件・学習データ方針・商用利用**は、必ず公式の約款とヘルプで確認する。",
-      "**権利と運用** — 生成物の著作権・肖像・ソフト利用許諾・社内ルールは案件により重い。外部公開の前に権利整理が後追いになりやすいので、本早見は**ツールを知るための出発点**と捉え、法務・契約・ブランド規程の代替にはしない。",
-      "**開き方** — ブラウザではナビの「ガイド」→ **メディア生成** タブ。URL は同一サイト内で `?view=guide&tab=media` でもよい。",
-      "段階の道筋、組み合わせ表、音声・スラッシュ・スキル、コードのハマりどころは **バイブコーディング** タブにまとめてある。やりたい作業に合わせてタブを選ぶとよい。"
     ]
   },
   "anthropic-mythos-leak": {
@@ -2768,39 +2759,13 @@ const ARTICLES_BODY_2026_03 = {
       }
     ]
   },
-  "ai-music-generation-frontier-early-2026": {
-    "body": [
-      "生成音楽は、品質よりも**権利と配信パイプライン**の話が速い分野です。スタートアップの評価額報道は桁や通貨の取り違えが起きやすいので、必ず原報を読みます。",
-      "Suno はヘルプ上 v5 系の説明があり、2026年時点ではさらに次版が進行している可能性があります。細部はアプリ内と help を正にしてください。",
-      "Udio と大手レーベル側の和解・ライセンス型への話は 2025 年末前後の報道が多く、**利用規約と曲の帰属**はプロダクト更新で変わり得ます。",
-      "Google 側は Lyria などブランドが複数接続先（消費者アプリ、API、Vertex 等）を持つ構成で、発表時点の The Keyword・開発者ブログを軸に追うのが安全です。",
-      "Stable Audio など別系統は「いつ発表された製品か」を公式 post の年と突き合わせ、古い記事の断定をそのまま写さないことが重要です。企業の広告 BGM 用途は別途ポリシー確認が必要です。"
-    ],
-    "primarySources": [
-      {
-        "title": "Suno — Help / Changelog",
-        "site": "Suno",
-        "url": "https://help.suno.com/"
-      },
-      {
-        "title": "Lyria — Google The Keyword 例（製品発表の確認用）",
-        "site": "Google",
-        "url": "https://blog.google/"
-      },
-      {
-        "title": "Reuters — Suno／生成音楽（報道の例・日付は記事ごと確認）",
-        "site": "Reuters",
-        "url": "https://www.reuters.com/technology/"
-      }
-    ]
-  },
   "ai-image-generators-landscape-early-2026": {
     "body": [
       "2026年初頭の画像生成は、単純な「きれいさ」より **指示への追従**（空間関係・構図・オブジェクト数）と用途別の最適化が際立っている。ベンダーによって版数表記・API 名・消費者アプリ名が一致しないため、契約や本番組み込みではリリースノートと pricing を直接確認すること。",
       "**選び方の軸**: 画像生成モデルの選定は「何を作るか」で決まる。(1) マーケティング素材やSNS投稿 → GPT Image（ChatGPT 経由で手軽）または Midjourney（アート性が高い）。(2) 製品写真やフォトリアル → Flux 2（品質と速度のバランス）。(3) ロゴ・アイコン・ブランド素材 → Recraft（SVG 出力対応）。(4) 企業の商用利用で著作権リスクを最小化 → Adobe Firefly（著作権補償付き）。(5) 自社サーバーで完結させたい → Stable Diffusion（オープンウェイト、ローカル実行可能）。(6) Google Cloud 上で大量処理 → Imagen 4。",
       "**主要モデルの特徴**: **GPT Image 1.5**（OpenAI）は画像内テキストの精度とプロンプト追従で評価が高い。ChatGPT 経由での利用が中心で、API からも呼び出し可能。**Midjourney V8** はアート性と美的コントロールに強く、クリエイティブ用途で根強い支持がある。**Flux 2**（Black Forest Labs）はフォトリアル系でレイテンシと品質のバランスが良い。**Ideogram 3.0** は画像内の文字・タイポグラフィ生成に特化。**Adobe Firefly Image 3** は Creative Cloud 統合と著作権補償（商用利用時の IP 保護）が最大の差別化要素。",
       "**エンタープライズと規制**: 商用利用では著作権・肖像権のリスク管理が重要。Adobe Firefly は学習データの著作権を明示し、商用利用への補償を提供している点で法務部門の承認が得やすい。Google Imagen 4 は Vertex AI 上で安全フィルタと監査ログが標準搭載される。Stable Diffusion はオープンウェイトだが、生成物の責任はユーザー側にある点を理解しておく必要がある。",
-      "**Google 周りの整理**: **Imagen 4**（Cloud / 開発者向けドキュメント側）と、別稿で扱う [Nano Banana 2](?a=google-nano-banana-2-gemini-flash-image-2026)（Gemini 3.1 Flash Image）が表裏で混同されやすい。後者は動画ツール Flow の既定「画像」モデルでもあり、動画生成そのもの（Veo 等）とは別ライン。動画の比較は[動画まとめ](?a=ai-video-generators-landscape-2026)を参照。",
+      "**Google 周りの整理**: **Imagen 4**（Cloud / 開発者向けドキュメント側）と、別稿で扱う [Nano Banana 2](?a=google-nano-banana-2-gemini-flash-image-2026)（Gemini 3.1 Flash Image）が表裏で混同されやすい。後者は動画ツール Flow の既定「画像」モデルでもあり、動画生成そのもの（Veo 等）とは別ライン。",
       "**編集履歴**",
       "【訂正 2026-09-02】一次ソースのうち `https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen` が到達できなくなっていた（HTTP 404）ため削除した。移転先を探したが見つからなかった。**記事の事実関係そのものは、残る 7 件の一次ソースで裏付けられている。** 削除した URL をここに記録しておくのは、読者が元の記事を自分で探せるようにするためである。"
     ],
@@ -2933,47 +2898,6 @@ const ARTICLES_BODY_2026_03 = {
         "title": "Google launches Nano Banana 2 model with faster image generation",
         "site": "TechCrunch",
         "url": "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/"
-      }
-    ]
-  },
-  "ai-video-generators-landscape-2026": {
-    "body": [
-      "2025〜2026 年のトレンドは「1クリックで完結」より、**企画→キーフレーム→動画→音声→後処理**を API でつなぐパイプライン設計に寄っています。",
-      "Google の Veo 系、Runway、中国勢の Kling、開放系の Hunyuan／ByteDance 系列など、**アクセス経路（消費者アプリ／API／パートナー）**が異なるため、同じモデル名でも到達点が違います。",
-      "選定チェックリストの例: 最大化解像度と尺、商用ライセンス、参照映像の扱い、音声同梱の有無、ウォーターマーク、推論コスト、地域制限、コンテンツポリシー。",
-      "速報的な「サービス終了」や価格改定は二次報道だけで確定せず、**公式チャンジログ or pricing** を毎回見に行く運用が安全です。",
-      "本サイト別稿ではフロンティア間の料金の軸比較と、Sora 終了報道の整理も参照してください。"
-    ],
-    "primarySources": [
-      {
-        "title": "Gemini API — Video / pricing（構成は公式で要確認）",
-        "site": "Google AI Developers",
-        "url": "https://ai.google.dev/gemini-api/docs/pricing"
-      },
-      {
-        "title": "Runway API — Pricing",
-        "site": "Runway",
-        "url": "https://docs.dev.runwayml.com/guides/pricing/"
-      }
-    ]
-  },
-  "ai-video-deepfake-compliance-2026": {
-    "body": [
-      "各国・各州で「疑似実在映像」の定義と禁止対象が異なり、プラットフォームポリシーと二重管理がかかる場面があります。クロスボーダー配信では最悪ケースの規制に寄せた設計が無難です。",
-      "C2PA Content Credentials は改ざん検知に近い**出所のくすみ**を残す仕組みで、撮影・編集・生成の各段でプロビナンスを積むイメージです。導入にはワークフローと保存形式の合意が必要です。",
-      "社内利用でも「社外配布物だけチェック」では足りず、**個人情報・労務・パートナー契約**側の「AI 生成可否」条項が先に絡むことがあります。",
-      "技術だけでは止められないため、**人間の承認ステップ・版管理・監査ログ**をセットで設計します。"
-    ],
-    "primarySources": [
-      {
-        "title": "C2PA — Overview",
-        "site": "C2PA",
-        "url": "https://c2pa.org/"
-      },
-      {
-        "title": "OWASP — LLM Applications",
-        "site": "OWASP",
-        "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
       }
     ]
   },

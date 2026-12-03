@@ -2571,22 +2571,6 @@ const ARTICLES_BODY_2026_10 = {
       }
     ]
   },
-  "apache-httpd-2-4-69-release-2026-10-01": {
-    "body": [
-      "Apache HTTP Server は2026年10月1日、バージョン 2.4.69 を公開した。公式のセキュリティ情報のページには、この版で修正された脆弱性が20件（中程度5件、低15件）と書かれている。",
-      "**中程度の脆弱性の例（公式の記述）。** CVE-2026-42528 は、mod_dav の共有ロックに関わる計算のバグで、WebDAV のロックを作る権限を持つ攻撃者が、サーバーの子プロセスをクラッシュさせ得る。この問題は、2.4.67 以前に影響する。CVE-2026-57941 は、mod_http2 の解放後使用（use-after-free）で、2.4.17 から 2.4.68 の版に影響する。",
-      "**対応。** 公式は、2.4.69 への更新を勧めている。上記の版を使っている場合は、影響を受けるモジュール（mod_dav、mod_http2）を使っているかを確認する。",
-      "**確認できていないこと。** 公式の告知からは、悪用の有無は確認できない。残りの18件の内容は、公式の一覧で確認する。",
-      "**このサイトへの影響。** AI News は Apache HTTP Server を使っていない。GitHub Pages で配信している。"
-    ],
-    "primarySources": [
-      {
-        "title": "Apache HTTP Server 2.4 Vulnerabilities（2.4.69、2026-10-01）",
-        "site": "Apache HTTP Server 公式（httpd.apache.org）",
-        "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
-      }
-    ]
-  },
   "claude-code-2-1-310-monitor-tool-bedrock-vertex-gateway-retry-2026": {
     "body": [
       "anthropics/claude-code の CHANGELOG.md は、最新版を 2.1.310 としている。npm レジストリでは `latest` と `next` が 2.1.310 を指し、公開時刻は 2026年10月23日 21:20 UTC だった（`stable` は 2.1.308 のまま）。直前の 2.1.306〜2.1.309 の次にあたる。以下は変更履歴の記載に基づく整理で、実際の挙動は検証していない。",
@@ -2653,7 +2637,7 @@ const ARTICLES_BODY_2026_10 = {
       "この記事はニュースのまとめではなく、サイト自身の公開データから計算した「計器」である。1週間を見渡して初めて出る数字を、解釈を添えて示す。数字は `node scripts/weekly-metrics.mjs` の出力（集計日2026年10月26日）と、サイトの記事データの集計に基づく。外部サイトの情報は使っていない。前週分の計器記事そのものは、集計の対象から除いている。",
       "## 公開本数 — 20本、前週の13本から増",
       "10月19日〜25日の公開は**20本**（前週13本）。種別は news 20 のみで、feature（特集・分析）とレビューは0本だった。分野は product 13 / cli 7。出来事から掲載までの中央値は1日である（前週は2日）。日別では10月22日が7本と突出し、23日が4本、24日が5本、20日が2本、21日と25日が各1本だった。19日は0本である。",
-      "出来事の日と掲載日が3日以上ずれた記事は6本あった。最大は[Qwen Code v0.25.0](?a=qwen-code-0-25-0-late-agent-results-2026-10-05)（出来事は10月5日、掲載は23日）と[Apache HTTP Server 2.4.69](?a=apache-httpd-2-4-69-release-2026-10-01)（出来事は10月1日、掲載は24日）で、いずれも18日以上あとに拾っている。本数が前週より増えた一部は、過去の公開をあとから記事にした分である。",
+      "出来事の日と掲載日が3日以上ずれた記事は6本あった。最大は[Qwen Code v0.25.0](?a=qwen-code-0-25-0-late-agent-results-2026-10-05)（出来事は10月5日、掲載は23日）とApache HTTP Server 2.4.69（出来事は10月1日、掲載は24日）で、いずれも18日以上あとに拾っている。本数が前週より増えた一部は、過去の公開をあとから記事にした分である。",
       "## 題材の内訳 — 11本が AI 以外のソフトウェアのセキュリティ情報",
       "題材で数えると、20本の内訳は次のとおりである。Anthropic 関連が6本（Claude Code の版が[2.1.303〜2.1.304](?a=claude-code-2-1-303-304-auto-mode-setup-resume-warning-worktree-2026)・[2.1.305](?a=claude-code-2-1-305-nested-user-namespaces-tool-search-retry-allowedmcpservers-2026)・[2.1.306〜2.1.309](?a=claude-code-2-1-306-to-309-sandbox-startup-files-safety-event-api-version-2026)・[2.1.310](?a=claude-code-2-1-310-monitor-tool-bedrock-vertex-gateway-retry-2026)の4本、[Claude API の新バージョン 2026-10-21](?a=anthropic-api-version-2026-10-21-breaking-changes-2026)と[Claude Duet](?a=anthropic-claude-duet-research-preview-2026)が各1本）。他社の CLI が3本（[Gemini CLI 0.65.0](?a=gemini-cli-0-65-otlp-headers-untrusted-folders-session-fixes-2026)、[Codex CLI 0.164.0](?a=codex-cli-0-164-presets-inline-args-enterprise-mcp-2026)、Qwen Code）。残る**11本が、AI を主題にしないソフトウェアの脆弱性や事故の記事**だった。",
       "その11本は、[PHP](?a=php-critical-security-release-2026-10-21)、[Java](?a=java-cve-2026-91403-compromised-ca-certificates-2026-10-21)、[Next.js](?a=nextjs-security-update-2026-10-14)、[Node.js](?a=nodejs-security-release-2026-10-21)、[eMudhra の中間 CA](?a=emudhra-intermediate-ca-weak-keys-revoked-2026-10-18)、[Railway](?a=railway-environment-variables-incident-2026-10-21)、[LiteLLM](?a=litellm-1-107-0-quarantined-pypi-2026-10-21)、[Ruby](?a=ruby-4-0-9-3-4-12-3-3-13-regexp-fixes-2026-10-23)、[RubyGems](?a=rubygems-org-advisories-2026-10-07-10-21)、[GitLab](?a=gitlab-critical-patch-release-2026-10-21)、Apache である。このうち LiteLLM は AI 関連のパッケージだが、記事の主題は PyPI での隔離である。PHP・Node.js・Java・GitLab の公開が10月21日前後に重なったことも、件数に出ている。",

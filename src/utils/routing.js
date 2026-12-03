@@ -66,6 +66,7 @@ export function readInitialRouteState() {
     "openai-adversarial-distillation-2026": "openai-adversarial-distillation-gpt-6-2-2026",
     "oregon-virginia-sue-spacex-grok-deepfakes-2026": "virginia-oregon-sue-spacex-grok-deepfakes-2026",
     "anthropic-1m-context-beta-retirement-2026": "anthropic-1m-context-beta-deadline-april30-2026",
+    "anthropic-enterprise-frontier-safeguards-beta-2026": "anthropic-enterprise-frontier-safeguards-2026",
   };
   const u = new URL(window.location.href);
   let aid = u.searchParams.get("a");
