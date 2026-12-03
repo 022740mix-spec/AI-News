@@ -822,13 +822,19 @@ const ARTICLES_BODY_2026_03 = {
     "body": [
       "Bloomberg は3月27日、Anthropic が早ければ2026年10月の新規株式公開（IPO）を検討していると報じた。調達額は600億ドル（約9兆円）超を見込み、Goldman Sachs、JPMorgan、Morgan Stanley といった大手金融機関と初期段階の協議を進めているとされる。",
       "Anthropic は2月に300億ドルの大型資金調達を完了し、評価額は約3,800億ドルに達した。推定の年間経常収益（ARR）は2026年初頭時点で約140億ドルとされる。IPO が実現すれば、近年の テック IPO の中でも最大級の規模になる。",
-      "一方で、正式な申請はまだ行われておらず、市場環境や規制動向によってスケジュールは変動する可能性がある。OpenAI も2026年中の上場を準備しているとの報道があり、AI 企業の IPO ラッシュが注目されている。"
+      "一方で、正式な申請はまだ行われておらず、市場環境や規制動向によってスケジュールは変動する可能性がある。OpenAI も2026年中の上場を準備しているとの報道があり、AI 企業の IPO ラッシュが注目されている。",
+      "その後の経過は一次情報で確認できる。Anthropic は2026年6月1日に SEC へ Form S-1 のドラフト登録書を非公開提出したことを公式発表し、同年10月26日に公開 Form S-1 を提出して Nasdaq Global Select Market への上場（ティッカー ANT）を申請した。S-1 が開示した2026年上半期の売上高は162億8,600万ドル（前年同期11億6,300万ドル）だった。同年11月18日に登録が有効化され公開価格は83ドルに決定、11月19日に取引を開始した。11月20日公表の公式クロージング発表によれば、引受人の追加購入オプション全額行使を含めた発行・売出は合計11億2,700万株、総調達額は約935億ドル（うち Anthropic の受領分は約916億ドル）で、主幹事は Goldman Sachs と Morgan Stanley が務めた。"
     ],
     "primarySources": [
       {
         "title": "Claude AI Maker Anthropic Considers IPO as Soon as October",
         "site": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-03-27/claude-ai-maker-anthropic-said-to-weigh-ipo-as-soon-as-october"
+      },
+      {
+        "title": "Anthropic announces closing of initial public offering",
+        "site": "Anthropic",
+        "url": "https://www.anthropic.com/news/ipo-close"
       }
     ]
   },
@@ -2893,7 +2899,8 @@ const ARTICLES_BODY_2026_03 = {
       "報道で繰り返される観点は、(1) 大規模推論のコストと経済性、(2) ロボティクスや世界モデル等への投資シフト、(3) 深偽・キャラクター利用をめぐる炎上とモデレーションコスト、などです。いずれも**仮説の列挙**であり単独原因として断定しない方が安全です。",
       "利用者向けメッセージが X などで引用された、とも各紙は伝えていますが、スクリーンショット単体の解釈には注意が必要です。",
       "クリエイター向けには、既存クリップのエクスポートや権利帰属、代替パイプライン（別稿のフロンティア比較）を早めに確認する動きが想定されます。",
-      "本サイトでは規模の大きい話題のため速報枠で掲載するが、数値・内部事情の噂は掲げない方針とする。"
+      "本サイトでは規模の大きい話題のため速報枠で掲載するが、数値・内部事情の噂は掲げない方針とする。",
+      "OpenAI 公式ヘルプ「What to know about the Sora discontinuation」によれば、Sora の Web・アプリ体験は2026年4月26日に終了し、Sora API は2026年9月24日に終了した。また OpenAI の開発者向け Deprecations によれば、Videos API と Sora 2 モデル（sora-2、sora-2-pro 等）の廃止は2026年3月24日に開発者へ通知され、代替モデルは提示されていない。作成済みコンテンツは sora.chatgpt.com/sunset からエクスポートでき、終了後は最終エクスポート期間の経過後に Sora 関連データが完全に削除される、と公式ヘルプは案内している。なお、openai.com 上に終了を告知する公式ブログ記事は確認できず、終了理由についても公式ヘルプには説明がない。"
     ],
     "primarySources": [
       {
@@ -2915,6 +2922,16 @@ const ARTICLES_BODY_2026_03 = {
         "title": "OpenAI — News / Product blog（公式確認用）",
         "site": "OpenAI",
         "url": "https://openai.com/news/"
+      },
+      {
+        "title": "What to know about the Sora discontinuation",
+        "site": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+      },
+      {
+        "title": "API Deprecations",
+        "site": "OpenAI Developers",
+        "url": "https://developers.openai.com/api/docs/deprecations"
       }
     ]
   },
@@ -3019,7 +3036,8 @@ const ARTICLES_BODY_2026_03 = {
     "body": [
       "Anysphere社は2026年3月、Cursor 2.4をリリースし、並列サブエージェント機能を正式導入しました。親エージェントがタスクを分解し、複数のサブエージェントがそれぞれ独立したコンテキストで同時に作業を進めます。",
       "サブエージェントはクラウドVM上で実行されるため、ローカルマシンに負荷をかけずに10〜20のエージェントを同時に稼働させることが可能です。テストでは、8,000行のNext.jsアプリのルーター移行がシリアル実行の17分から並列実行で9分に短縮されました。",
-      "あわせて「BugBot」も発表されました。PRレベルの自動コードレビューを行い、バグの早期発見を支援します。カスタムプロンプト、ツールアクセス制御、モデル選択などサブエージェントの柔軟なカスタマイズも可能です。"
+      "あわせて「BugBot」も発表されました。PRレベルの自動コードレビューを行い、バグの早期発見を支援します。カスタムプロンプト、ツールアクセス制御、モデル選択などサブエージェントの柔軟なカスタマイズも可能です。",
+      "Cursor 公式 changelog（2.4「Subagents, Skills, and Image Generation」）によれば、2.4 の変更は Subagents だけではない。Skills では SKILL.md にカスタムコマンド・スクリプト・指示を定義でき、エディタと CLI のエージェントが自動で発見・適用するほかスラッシュコマンドからも呼び出せる。画像生成では Google Nano Banana Pro を使い、生成画像はインラインプレビューされ、デフォルトでプロジェクトの assets/ フォルダに保存される。Enterprise 向けの Cursor Blame は git blame を拡張し、AI生成と人間の編集を行単位で区別して生成時の会話へリンクする。また、エージェントが明確化の質問を投げる Q&A ツールが全会話で使えるようになり、回答待ちの間もファイル読み取りや編集を継続できる、と公式 changelog は説明している。"
     ],
     "primarySources": [
       {
@@ -3121,7 +3139,8 @@ const ARTICLES_BODY_2026_03 = {
       "OpenAIは2026年3月5日、GPT-5.4をリリースしました。推論、コーディング、エージェントワークフローを1つのモデルに統合した「ワンモデル」アプローチが特徴です。",
       "GPT-5.3-Codex（2月5日リリース）で達成した業界トップクラスのSWE-Bench Pro・Terminal-Benchスコアを継承しつつ、汎用的な推論タスクでも大幅に性能向上。速度は前世代比25%改善されています。",
       "Codexプラットフォームにはファーストクラスのプラグイン対応、マルチエージェントワークフロー、画像処理の改善、TUIのプロンプトリコール・ファイルウォッチ機能なども追加されました。",
-      "なお3月11日付でGPT-5.1モデル（Instant/Thinking/Pro）はChatGPTから廃止されています。GPT-5.4はChatGPT Pro/Team/Enterpriseプランで利用可能です。"
+      "なお3月11日付でGPT-5.1モデル（Instant/Thinking/Pro）はChatGPTから廃止されています。GPT-5.4はChatGPT Pro/Team/Enterpriseプランで利用可能です。",
+      "OpenAI 公式発表「Introducing GPT-5.4」によれば、GPT-5.4 のスコアは GDPval 83.0%（GPT-5.2 は70.9%）、SWE-Bench Pro (Public) 57.7%、Terminal-Bench 2.0 75.1%、OSWorld-Verified 75.0%（人間ベースライン72.4%を超過）、BrowseComp 82.7%、GPQA Diamond 92.8%だった。API 料金は100万トークン当たり入力 $2.50・キャッシュ入力 $0.25・出力 $15 で、上位の GPT-5.4 Pro は入力 $30・出力 $180。提供形態は、ChatGPT の GPT-5.4 Thinking が Plus／Team／Pro 向け、Pro 版が Pro／Enterprise 向けで、API では gpt-5.4／gpt-5.4-pro として提供され、Codex／API では最大100万トークンのコンテキストとネイティブな computer-use に対応する、と公式発表は説明している。"
     ],
     "primarySources": [
       {
