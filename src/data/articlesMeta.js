@@ -19500,5 +19500,263 @@ export const ARTICLES_META = [
       "Copilot"
     ],
     "roundup": true
+  },
+  {
+    "id": "nvidia-huang-senate-hearing-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Huang 氏、上院公聴会でチップ密輸を初めて認める — 両党が「国家安全保障を危険にさらした」と追及",
+    "excerpt": "NVIDIA の Jensen Huang 氏は 12月3日の上院銀行委員会の公開聴証会で、これまで否定してきたチップの中国への転用について、質疑で初めて認めた。Megaspeed をめぐる政府調査の存在を 2024年に知ったことや、直属の上級幹部との不倫も明らかにし、両党の議員から激しい批判を受けた。聴証会後、同日中に委員長から記録保全命令が出された。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "NVIDIA",
+      "Jensen Huang",
+      "Megaspeed",
+      "輸出規制",
+      "密輸"
+    ]
+  },
+  {
+    "id": "cognition-78b-valuation-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Cognition（Devin）が780億ドル評価で30億ドル超を調達 — 480億ドルからわずか3か月で6割上昇",
+    "excerpt": "Cognition（Devin）が 12月3日、30億ドル超の資金調達を **780億ドル** の評価額で実施したと発表した。9月8日のシリーズ E（20億ドル超・480億ドル評価）からわずか 3か月で評価額は**約63%** 上昇した。収益ラン rate は約9億ドルから 14億ドル超へ拡大している。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Cognition",
+      "Devin",
+      "資金調達",
+      "評価額"
+    ]
+  },
+  {
+    "id": "minimax-m4-2026",
+    "type": "news",
+    "category": "model",
+    "title": "MiniMax がフラッグシップ M4 を公開 — 2.74兆パラメータで中国製アクセラレータに最適化、重みは未公開",
+    "excerpt": "MiniMax が 12月3日、フラッグシップモデル M4 を公開した。**2.74兆パラメータ**のネイティブマルチモーダル MoE で、中国製アクセラレータでの効率的な学習・推論をうたう。ただし重みは未公開で、安全性評価の完了後、数週間以内の公開を目指すとしている。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "MiniMax",
+      "モデルリリース",
+      "ベンチマーク",
+      "中国AI"
+    ]
+  },
+  {
+    "id": "deepmind-cohen-lenstra-gemini-4-2026",
+    "type": "news",
+    "category": "research",
+    "title": "DeepMind、Gemini 4 エージェントが 1984 年の Cohen–Lenstra 予想の証明を主張 — 査読なし、Lean 検証コードは未公開",
+    "excerpt": "Google DeepMind と数学者の Carlo Pagano 氏が、1984年の Cohen–Lenstra 予想の 5-torsion の場合の証明を**主張**するプレプリント 2本を公開した。証明は Gemini 4 の社内版で動くマルチエージェントシステム Cogentic が生成したという。ただし査読なし、arXiv 未掲載で、Lean 4 の検証コードもまだ公開されていない。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Gemini",
+      "数学",
+      "研究"
+    ]
+  },
+  {
+    "id": "us-baaja-signed-data-center-costs-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "トランプ大統領、許認可改革法 BAAJA に署名 — AI データセンターに送電網コストの自己負担を義務化",
+    "excerpt": "トランプ大統領は 12月3日、**Bipartisan American Affordability and Jobs Act（BAAJA）** に署名し、同法が成立した。連邦許認可の迅速化と環境レビューの縮小が主眼の約 500ページの包括法で、AI に関連する核心はデータセンター条項にある。データセンター開発者に発電・送電へのコスト負担を義務化し、他の小売顧客への転嫁を禁じる。ホワイトハウスはこれを「Ratepayer Protection Pledge（料金支払者保護の誓約）の法制化」と説明している。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "アメリカ",
+      "データセンター",
+      "規制",
+      "AI インフラ",
+      "BAAJA"
+    ]
+  },
+  {
+    "id": "mistral-crashtral-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Mistral、車の衝突変形を数秒で予測する物理基盤モデル Crashtral を発表 — オープンウェイトは 2027年1月",
+    "excerpt": "Mistral AI は 12月3日、初の物理基盤モデル「**Mistral Crash Dynamics**」（通称 **Crashtral**）を発表した。車両の前面衝突で車体構造がどう変形するかを数秒で予測し、従来は数時間から最大 24時間かかった有限要素シミュレーションの設計探索を補助する。オープンウェイトは 2027年1月に Hugging Face で公開される予定だ。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Mistral AI",
+      "自動車",
+      "オープンウェイト",
+      "物理AI"
+    ]
+  },
+  {
+    "id": "salesforce-openai-chatgptforce-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Salesforce と OpenAI、ChatGPTforce を発表 — CRM を ChatGPT に組み込み、Dots が Slack でも常駐",
+    "excerpt": "Salesforce と OpenAI は 12月2日、提携の拡大「**ChatGPTforce**」を発表した。Salesforce の顧客データ、業務ワークフロー、権限を ChatGPT に直接組み込むもので、**週次ユーザー 12億人超**の ChatGPT に CRM を持ち込む。常駐型エージェント Dots が Slack でも 24時間体制で継続業務を担う。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Salesforce",
+      "OpenAI",
+      "ChatGPT",
+      "Slack",
+      "MCP"
+    ]
+  },
+  {
+    "id": "stepfun-step-5-2026",
+    "type": "news",
+    "category": "model",
+    "title": "StepFun、フラッグシップ Step 5 を公開 — Intelligence Index 40、重みは後日公開へ",
+    "excerpt": "StepFun（上海）は 12月1日、新フラッグシップモデル **Step 5** を公開した。9月20日の Step 5 Preview から約 10週間での正式版で、長期的なエージェント業務を想定する。**Artificial Analysis Intelligence Index は 40**で、Preview の 29から 11ポイント上昇した。正式版は API 提供のみで重みはクローズドだが、「オープンウェイトは近日公開」としている。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "StepFun",
+      "MoE",
+      "エージェント",
+      "ベンチマーク",
+      "中国"
+    ]
+  },
+  {
+    "id": "ai2-dr-tulu-2-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Ai2、オープンな深層調査エージェント DR Tulu 2 を公開 — 45.4億パラメータで 100倍のモデルに 0.9ポイント差と主張",
+    "excerpt": "Allen Institute for AI（Ai2）は 12月1日、オープンな深層調査エージェント DR Tulu 2 を公開した。45.4億パラメータの DR-Tulu2-4B は強化学習のみで訓練され、10件の深層調査ベンチマークの平均は 49.3。約100倍のパラメータを持つ Qwen3.5-397B の 50.2 とは 0.9ポイント差だ。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Ai2",
+      "Deep Research",
+      "ベンチマーク",
+      "オープンウェイト"
+    ]
+  },
+  {
+    "id": "ai2-molmoweb-2-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Ai2、オープンな視覚ウェブエージェント MolmoWeb 2 を公開 — 27B が Online-Mind2Web で 75.3%（自社評価）",
+    "excerpt": "Allen Institute for AI（Ai2）は 12月2日、オープンな視覚ウェブエージェント MolmoWeb 2 を公開した。27B モデルは Online-Mind2Web で 75.3%（Ai2 の自社評価）を記録し、Claude Opus 4.6 の 65.8% を上回った。ただし判定には OpenAI の非公開モデル GPT-6 Luna が使われており、ジャッジ依存のブレが大きい点に注意が必要だ。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Ai2",
+      "ブラウザ自動化",
+      "ベンチマーク",
+      "オープンウェイト"
+    ]
+  },
+  {
+    "id": "bernie-sanders-ai-national-emergency-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Sanders 上院議員、AI を「国家非常事態」と宣言 — 先進 AI の一時停止と超知能の恒久禁止を要求",
+    "excerpt": "バーニー・サンダース上院議員（無所属・バーモント州）は 12月2日、上院本会議場での演説で AI を「国家非常事態」と宣言し、先進 AI の一時停止と超知能の恒久的な禁止を求めた。今後数週間で同僚議員と協力し、法案成立を目指すとした。非常事態権限の発動ではなく、法案成立を求める政治的アピールである。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "規制",
+      "米国",
+      "AI安全性"
+    ]
+  },
+  {
+    "id": "github-copilot-connectors-17-services-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Copilot に17の新コネクタ追加 — Azure DevOps や Cypress、Trello などと連携、パブリックプレビューで提供",
+    "excerpt": "GitHub は 12月3日、GitHub Copilot に17の新しいコネクタを追加したと Changelog で発表した。GitHub が検証した MCP サーバーで、すべてパブリックプレビューとして全 Copilot プランが対象。Azure DevOps、Trello、Cypress などと連携できる。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "GitHub Copilot",
+      "MCP",
+      "Connectors"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-04-morning",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI 更新まとめ 2026-12-04 朝刊 — Claude Code 2.1.336、Copilot CLI 1.0.120 安定版、Antigravity CLI 1.5.23、Mistral Vibe 3.2.1 に",
+    "excerpt": "Claude Code が 2.1.336、GitHub Copilot CLI が安定版 1.0.120、Antigravity CLI が 1.5.23、Mistral Vibe が 3.2.1、Grok Build が 2.0.9 になった（いずれも日本時間 12月3日〜4日）。Codex は alpha が 0.175.0-alpha.26 に進んだが、変更内容の記載はない。Qwen Code、OpenCode、Gemini CLI、Cline に新版はない。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "CLI",
+      "Claude Code",
+      "Codex",
+      "Copilot",
+      "Grok Build",
+      "Antigravity",
+      "Mistral"
+    ]
+  },
+  {
+    "id": "berkeley-frontiercs-2-opus-55-2026",
+    "type": "news",
+    "category": "research",
+    "title": "バークレー、研究開発ベンチマーク FrontierCS 2 を公開 — Opus 5.5 が 48課題中 28件で首位",
+    "excerpt": "UC Berkeley の BAIR が 12月2日、計算機科学の研究開発ベンチマーク FrontierCS 2 を公開した。48本の論文の核心コードを削除し、エージェントに著者より良い実装を書き直させるもので、Claude Opus 5.5 が 28件（58%）で首位。FCI では上位 3モデルが 0.6ポイント差の接戦だ。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "ベンチマーク",
+      "エージェント",
+      "Claude",
+      "UC Berkeley"
+    ]
   }
 ];
