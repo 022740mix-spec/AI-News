@@ -2480,23 +2480,6 @@ export const ARTICLES_META = [
     }
   },
   {
-    "id": "guide-media-generative-tools-2026",
-    "type": "feature",
-    "category": "media",
-    "title": "【ガイド】メディア生成ツール早見の見方 — 画像・動画・音楽",
-    "excerpt": "ガイドの「メディア生成」タブに載せた代表ツールの位置づけと、権利・料金を確認するときの注意を短くまとめる。開発の道具選びはバイブコーディングタブ。",
-    "date": "2026-03-28",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "ガイド",
-      "メディア生成",
-      "画像生成",
-      "動画生成",
-      "音楽生成"
-    ]
-  },
-  {
     "id": "anthropic-mythos-leak",
     "type": "feature",
     "category": "model",
@@ -2770,25 +2753,6 @@ export const ARTICLES_META = [
     }
   },
   {
-    "id": "ai-music-generation-frontier-early-2026",
-    "type": "feature",
-    "category": "media",
-    "title": "生成音楽のフロンティア — Suno・Udio・Lyria・Stable Audio 周辺の整理（2026年初頭）",
-    "excerpt": "創作者ツールとライセンス・レーベル動向が高速な領域。評価額やバージョン番号は報道・公式ヘルプを正とし、数値ヒャールには要注意。企業利用では権利表記と学習オプトアウトの有無を別途確認。",
-    "date": "2026-03-28",
-    "newsDate": "2026-03-19",
-    "author": "AI News 編集部",
-    "readTime": "9分",
-    "tags": [
-      "音声",
-      "音楽生成",
-      "著作権",
-      "Suno",
-      "Lyria",
-      "規制"
-    ]
-  },
-  {
     "id": "ai-image-generators-landscape-early-2026",
     "type": "feature",
     "category": "media",
@@ -2825,42 +2789,6 @@ export const ARTICLES_META = [
       "Flow",
       "マルチモーダル",
       "SynthID"
-    ]
-  },
-  {
-    "id": "ai-video-generators-landscape-2026",
-    "type": "feature",
-    "category": "media",
-    "title": "動画生成モデルの地形図 — Veo・Runway・Kling などとマルチモデル・パイプライン",
-    "excerpt": "テキスト→動画、参照映像、ネイティブ音声、4K／長尺、物理シミュレーション寄りの品質競争が続く。単体ベンダー鎖国より、用途別に複数モデルを束ねる構成が増えている。",
-    "date": "2026-03-28",
-    "newsDate": "2026-03-08",
-    "author": "AI News 編集部",
-    "readTime": "8分",
-    "tags": [
-      "動画生成",
-      "Veo",
-      "Runway",
-      "Kling",
-      "パイプライン"
-    ]
-  },
-  {
-    "id": "ai-video-deepfake-compliance-2026",
-    "type": "feature",
-    "category": "media",
-    "title": "生成動画とコンプライアンス — ディープフェイク規制・開示・C2PA の実務",
-    "excerpt": "生成・編集が容易になるほど、開示義務・本人同意・選挙広告・著名人の類似が論点になる。制作フローにメタデータ署名と人間確認ゲートを組み込む話に整理する。",
-    "date": "2026-03-28",
-    "newsDate": "2026-03-08",
-    "author": "AI News 編集部",
-    "readTime": "7分",
-    "tags": [
-      "動画生成",
-      "ディープフェイク",
-      "C2PA",
-      "ガバナンス",
-      "法律"
     ]
   },
   {
@@ -12736,23 +12664,6 @@ export const ARTICLES_META = [
     ]
   },
   {
-    "id": "apache-httpd-2-4-69-release-2026-10-01",
-    "type": "news",
-    "category": "product",
-    "title": "Apache HTTP Server 2.4.69 を公開 — 20件の脆弱性を修正、中程度の2件を含む（10/1）",
-    "excerpt": "Apache HTTP Server 2.4.69 が10月1日に公開された。修正は20件（中程度5件、低15件）。中程度のうち、mod_dav の共有ロックのバッファの溢れは子プロセスをクラッシュさせ得る。mod_http2 の解放後使用は、2.4.17 から 2.4.68 の版に影響する。サーバーの利用者は、2.4.69 への更新を勧められている。",
-    "date": "2026-10-24",
-    "newsDate": "2026-10-01",
-    "edition": "morning",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "Apache",
-      "セキュリティ",
-      "Web サーバー"
-    ]
-  },
-  {
     "id": "claude-code-2-1-310-monitor-tool-bedrock-vertex-gateway-retry-2026",
     "type": "news",
     "category": "cli",
@@ -16676,26 +16587,6 @@ export const ARTICLES_META = [
       "コーディング",
       "ベンチマーク",
       "エージェント"
-    ]
-  },
-  {
-    "id": "anthropic-enterprise-frontier-safeguards-beta-2026",
-    "type": "news",
-    "category": "product",
-    "title": "Anthropic、Enterprise Frontier Safeguardsを公開ベータに — ゼロデータ保持と悪用監視を両立",
-    "excerpt": "Anthropicは11月23日、Enterprise Frontier Safeguards（EFS）を公開ベータで提供開始した。企業の入出力をAnthropicもクラウド事業者も保持しないゼロデータ保持と、複数リクエストにまたがる悪用パターンの自動監視を両立させる。9月の発表から、Fortune 100の4分の1を含む100社超とプライベートベータで開発を進めた。",
-    "date": "2026-11-25",
-    "newsDate": "2026-11-23",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "エンタープライズ",
-      "プライバシー",
-      "AI安全性",
-      "ガバナンス"
     ]
   },
   {

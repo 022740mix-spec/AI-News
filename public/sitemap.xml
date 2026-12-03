@@ -649,12 +649,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=guide-media-generative-tools-2026</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=anthropic-mythos-leak</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -727,12 +721,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=ai-music-generation-frontier-early-2026</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=ai-image-generators-landscape-early-2026</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -740,18 +728,6 @@
   </url>
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=google-nano-banana-2-gemini-flash-image-2026</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=ai-video-generators-landscape-2026</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=ai-video-deepfake-compliance-2026</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -3493,12 +3469,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=apache-httpd-2-4-69-release-2026-10-01</loc>
-    <lastmod>2026-10-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=claude-code-2-1-310-monitor-tool-bedrock-vertex-gateway-retry-2026</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -4784,12 +4754,6 @@
   </url>
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=cognition-swe-2-1-2026</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://022740mix-spec.github.io/AI-News/?a=anthropic-enterprise-frontier-safeguards-beta-2026</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
