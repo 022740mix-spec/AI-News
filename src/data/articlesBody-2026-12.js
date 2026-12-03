@@ -2631,10 +2631,11 @@ const ARTICLES_BODY_2026_12 = {
   },
   "openai-chatgpt-work-codex-usage-reset-2026": {
     "body": [
-      "OpenAI は 12月2日 16:00 PST（日本時間 12月3日 09:00）に、有料の ChatGPT Work と Codex アカウントの利用枠を全世界で一斉にリセットする。対象は Plus、Pro、Business、Enterprise だ。発表は 12月1日、ChatGPT Work と Codex のプロダクト責任者 Thibault Sottiaux 氏による X 投稿で行われた。x.com は今回の環境から到達できないため、本記事は複数の報道の一致で確認している。",
+      "OpenAI は 12月1日 16:00 PST（日本時間 12月2日 09:00）に、有料の ChatGPT Work と Codex アカウントの利用枠を全世界で一斉にリセットした。対象は Plus、Pro、Business、Enterprise だ。発表は 12月1日、ChatGPT Work と Codex のプロダクト責任者 Thibault Sottiaux 氏による X 投稿で行われた。Sottiaux 氏の投稿は 2026年12月1日 06:13 UTC のもので、「Global reset tomorrow around 4pm PST」と述べており、投稿時刻から「tomorrow」は 12月1日 16:00 PST を指す。",
       "リセットは、12月から ChatGPT（Chat／Work）と Codex が 1つの共有トークンプールに統合されることに伴う措置だ。従来は ChatGPT と Codex で枠が分かれていた。各プランのトークン枠の数値は OpenAI から公表されていない。",
-      "なお、リセットの実施時刻は本記事の公開後だ。「予定」として読む必要がある。リセット状況を追うトラッカーによれば、Sottiaux 氏は 12月2日 04:44 UTC にも X 投稿し、前回リセットの伝播完了を確認したうえで「12月3日終日までにもう一度リセットする」と予告したとされる。こちらはトラッカーの情報で、一次確認はできていない。",
-      "【追記 2026-12-03】Thibault Sottiaux 氏の発表ポストの埋め込みと、リセットの概要をまとめた表を追加した。"
+      "リセットは実施済みだ。Sottiaux 氏は 12月2日 04:44 UTC の X 投稿で完了を確認した。あわせて、12月2日中（米太平洋時間の終日＝日本時間 12月3日 17:00 まで）にもう一度リセットする予定だと予告しているが、実施時刻は未定だ。12月3日 15:00 時点で、完了を示す投稿はリセット履歴トラッカーに記録されていない。",
+      "【追記 2026-12-03】Thibault Sottiaux 氏の発表ポストの埋め込みと、リセットの概要をまとめた表を追加した。",
+      "初版はリセットの実施日を「12月2日 16:00 PST」と記載していたが、Sottiaux 氏の発表投稿の時刻（2026-12-01T06:13:50Z）から「tomorrow」は 12月1日を指すため、実施日は 12月1日 16:00 PST（日本時間 12月2日 09:00）が正しい。タイトルの「12月2日に全世界リセット」は日本時間の日付として正しいため変更していない。本文と表を訂正した。"
     ],
     "tables": [
       {
@@ -2647,7 +2648,7 @@ const ARTICLES_BODY_2026_12 = {
         "rows": [
           [
             "実施時刻",
-            "12月2日 16:00 PST（日本時間 12月3日 09:00）"
+            "12月1日 16:00 PST（日本時間 12月2日 09:00）に実施済み"
           ],
           [
             "対象",
@@ -2656,6 +2657,10 @@ const ARTICLES_BODY_2026_12 = {
           [
             "背景",
             "12月から ChatGPT（Chat／Work）と Codex が1つの共有トークンプールに統合されることに伴う措置"
+          ],
+          [
+            "次回のリセット",
+            "12月2日中（米太平洋時間の終日＝日本時間 12月3日 17:00 まで）に実施予定。時刻は未定。12月3日 15:00 時点で完了の記録なし"
           ]
         ]
       }
@@ -2688,6 +2693,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "AgentGid",
         "title": "Codex usage limit resets tracker",
         "url": "https://agentgid.com/limits/resets/codex/"
+      },
+      {
+        "title": "Codex usage limit reset history",
+        "site": "WhenReset.fyi",
+        "url": "https://www.whenreset.fyi/codex/history"
       }
     ]
   },
@@ -3908,6 +3918,957 @@ const ARTICLES_BODY_2026_12 = {
         "site": "9to5Mac",
         "title": "Grok Bot joins ChatGPT and Claude in targeting small business owners",
         "url": "https://9to5mac.com/2026/12/02/grok-bot-joins-chatgpt-and-claude-in-targeting-small-business-owners/"
+      }
+    ]
+  },
+  "openai-spacex-grok-build-deal-2026": {
+    "body": [
+      "OpenAIは12月2日、SpaceXと新たな合意を結び、自社のモデルをGrok Build（旧称Cursor）で引き続き提供すると発表した。GPT-6ファミリー全体が利用可能で、より高性能なAstraとSol 6.2を含む。Astraへのアクセスも、より多くの開発者と企業に広げる。8月28日の契約打ち切り通知を覆す転換で、OpenAIは自社のブログ記事の更新で合意を公表し、Grok BuildもXへの投稿で確認した。なお、openai.comとx.comには本稿執筆時点で到達できなかったため、内容はTechCrunch、Channel NewsAsia（Reuters配信）、Gizmodoの一致する報道で確認した。",
+      "SpaceXは2026年8月にCursorを約600億ドルで買収した。買収後、OpenAIは8月28日にモデル提供契約の打ち切りを通知した。11月12日が当初の打ち切り日だったが、OpenAIは期限を延長した。11月30日にSpaceXはCursorブランドを廃止し、Grok Buildとして再出発した。OpenAIは約4年にわたりCursorと協業してきた。12月2日の新合意で、予定されていた決別は取り消された。",
+      "新合意の条件として、モデルとその出力の利用方法をめぐる保護が強化された。背景には蒸留への懸念がある。蒸留とは、他社のモデルがOpenAIモデルの出力から学習し、その能力を取り込む手法だ。OpenAIの社内評価では、非公開の推論過程を抜き出す攻撃の成功率が、GPT-6 Astraでは54%だったのに対し、対策を施したGPT-6.2 Astraでは0.2%に下がったという。OpenAIは自社の安全策への投資も継続するとしている。金銭条件や契約期間は非公開だ。",
+      "Grok BuildはOpenAI専用のツールにはならない。サードパーティ製モデルも引き続き選べるマルチモデル方針を維持する。開発者にとっては、慣れた環境でGPT-6ファミリーを使い続けられることが当面の意味だが、Astra拡大の具体的な時期や対象は示されていない。",
+      "OpenAIとSpaceXのトップは2026年前半、法廷で争っていた。今回の合意は、競合関係にありながら実務では協調する構図を示す。ただし合意の持続性は、安全策の実効性と両社の関係次第で、条件の詳細が非公開のため外部からの検証はできない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "OpenAIとSpaceX・Cursorをめぐる経緯",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2026年8月",
+            "SpaceXがCursorを約600億ドルで買収"
+          ],
+          [
+            "2026年8月28日",
+            "OpenAIがモデル提供契約の打ち切りを通知"
+          ],
+          [
+            "2026年11月12日",
+            "当初の打ち切り日。OpenAIは期限を延長"
+          ],
+          [
+            "2026年11月30日",
+            "SpaceXがCursorブランドを廃止し、Grok Buildとして再出発"
+          ],
+          [
+            "2026年12月2日",
+            "新合意。GPT-6ファミリーを維持し、Astraへのアクセスを拡大"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      },
+      {
+        "site": "Channel NewsAsia",
+        "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+        "url": "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696"
+      },
+      {
+        "site": "Gizmodo",
+        "title": "OpenAI Lifts Ban on Use of Its Models by Grok Build (Formerly Cursor)",
+        "url": "https://gizmodo.com/openai-and-grok-build-formerly-cursor-can-be-friends-again-2000848432"
+      }
+    ]
+  },
+  "nvidia-huang-senate-statement-2026": {
+    "body": [
+      "NVIDIAのJensen Huang CEOは、米上院銀行委員会への公聴会（米東部時間12月4日午前10時、日本時間12月4日0時）に先立ち提出した事前書面で、シンガポール企業Megaspeedによる中国へのチップ転用疑惑への姿勢を軟化させた。2日前の下院向け書面では「私の知る限り、Megaspeedはチップを中国へ転用しなかった」と断定していたが、上院向けでは「Megaspeedがチップを中国へ転用しているとは思っていなかった」と過去形にし、「最近の報道でさらなる疑問が生じている。徹底的に究明する。NVIDIAは調査を続け、あらゆる政府の調査に協力する」と書いた。この記事は12月3日時点で公開された書面の話で、公聴会の質疑はまだ開かれていない。",
+      "書面は輸出管理の姿勢も示した。「NVIDIAが、転用する、あるいは転用すると信じる顧客に規制対象チップを販売したことはないと私は信じている。転用は容認できず、容認しない」とし、輸出コンプライアンスは国家安全保障に不可欠だとした。政府が輸出政策を定め、NVIDIAの責任はそれを守ることだとも書いた。Alice Huang氏については、機密情報や秘密情報を渡したことはなく、中国の情報機関の資産（スパイ）だとも思わず、米政府から防御的な情報ブリーフィングも受けていないとした。不倫を認め、家族と会社に混乱をもたらしたことを謝罪した。",
+      "新たな対応策として、最高コンプライアンス責任者（Chief Compliance Officer）とグローバルインテリジェンス担当副社長の新設、取締役会への国家安全保障・輸出管理監督委員会の設置を挙げた。チップ密輸の検出・防止技術「Fleet Intelligence」を開発・配備したとも書いた。「チップ密輸は、1社だけでは止められないほど複雑だ。業界と政府の連携が必要だ」とした。「チップ密輸」という言葉は下院向け書面には出てこなかった。",
+      "背景には下院の非公開聴取がある。12月1日の聴取では、下院外交委員会のGregory Meeks筆頭理事（民主党）が、Huang氏が宣誓の下で一部のNVIDIAチップが中国へ転用されたことを認めたと述べたと報じられた。米当局はMegaspeedの違法チップ取引への関与疑惑を捜査している。Megaspeedは不正を否定している。下院証言と上院書面の食い違いが、公聴会での焦点になる見通しだ。",
+      "書面の軟化は、疑惑への対応を「否定」から「調査と協力」へ移したことを意味する。ただし転用の有無そのものについて新たな事実は示されておらず、結論は公聴会の質疑と捜査の進展次第だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "上院向け書面の要点",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "Megaspeedの転用疑惑",
+            "「転用しているとは思っていなかった」。報道で疑問が生じ、徹底究明と政府への協力を約束"
+          ],
+          [
+            "規制対象チップの販売",
+            "転用すると信じる顧客には販売していないと信じている。転用は容認しない"
+          ],
+          [
+            "チップ密輸対策",
+            "Fleet Intelligenceを配備。「1社だけでは止められないほど複雑」"
+          ],
+          [
+            "新設ポスト",
+            "最高コンプライアンス責任者、グローバルインテリジェンス担当副社長、取締役会に監督委員会"
+          ],
+          [
+            "Alice Huang氏",
+            "機密情報を渡していない。スパイだとも思わず、政府のブリーフィングも受けていない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Washington Examiner",
+        "title": "READ IN FULL: Jensen Huang's statement to Senate banking committee",
+        "url": "https://www.washingtonexaminer.com/policy/technology/4821221/jensen-huang-statement-senate-banking-committee/"
+      },
+      {
+        "site": "Washington Examiner",
+        "title": "Chip smuggling 'too complex,' Megaspeed probe: Inside Jensen Huang's two opening statements",
+        "url": "https://www.washingtonexaminer.com/news/senate/4821233/jensen-huang-opening-statements-differences/"
+      },
+      {
+        "site": "MoneyControl",
+        "title": "Nvidia's Huang vows to 'get to the bottom' of chip diversion",
+        "url": "https://www.moneycontrol.com/news/business/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion-14094570.html/amp"
+      }
+    ]
+  },
+  "tech-pqc-joint-statement-2026": {
+    "body": [
+      "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の 8社は 12月3日、耐量子暗号（PQC）への移行を促す共同声明を発表した。米政府の指針を支持し、組織に対して米国立標準技術研究所（NIST）の PQC 標準にあるアルゴリズムへの移行と「できるだけ早い」移行の加速を求める、2文の声明だ。Anthropic のサイトに掲載され、Anthropic の X への投稿は 12月3日 03:18 UTC だった。",
+      "声明の全文は次のとおりだ。「We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.」",
+      "背景にあるのは、12月2日に NSA、米サイバーセキュリティ・インフラセキュリティ庁（CISA）、米国家サイバー長官室が出した声明だ。声明は、米国の AI 企業が暗号システムの安全性に影響する発見を政府に開示したとして、政府の国家安全保障システム（NSS）の所有者・運用者・供給者に対し、PQC への移行を直ちに加速するよう求めた。NSA の助言「Immediate Actions to Push Toward Post-Quantum」は、移行先として ML-KEM-1024 と ML-DSA-87 を挙げている。",
+      "どの発見が、どの暗号方式に影響するのかは非公開だ。声明も、どの企業が何を開示したのかを明らかにしていない。11月30日に Anthropic が公開した格子暗号の理論論文（既報）が背景にあるが、独立した暗号学者の評価グループ CIRG は、公開された結果の実務への影響は現状では小さいと評価している。Cloudflare の暗号チームも同じ結論に達している。",
+      "Cloudflare の Matthew Prince CEO は X で、内容は明かせないが緊急だとして、暗号システムの PQC への移行を急ぐよう呼びかけた。なお、Cloudflare の当初の投稿には SpaceX も署名者として挙がっていたが、後の投稿と Anthropic・OpenAI のサイトに掲載された版では 8社のみになっている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "PQC をめぐる経緯",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2026年11月30日",
+            "Anthropic、格子暗号に関する理論論文 4本を公開（既報）"
+          ],
+          [
+            "2026年12月2日",
+            "NSA・CISA・国家サイバー長官室、AI 企業の開示を受け PQC 移行の加速を求める声明。NSA は助言で ML-KEM-1024 と ML-DSA-87 を挙げた"
+          ],
+          [
+            "2026年12月3日",
+            "米テック 8社、NIST の PQC 標準への移行を促す共同声明を発表"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Reuters",
+        "title": "Anthropic, others support US post-quantum encryption guidance",
+        "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+      },
+      {
+        "site": "Reuters",
+        "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
+        "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+      },
+      {
+        "site": "The Hacker News",
+        "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+        "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+      },
+      {
+        "site": "9to5Mac",
+        "title": "Apple and other tech giants back US government's new encryption guidance",
+        "url": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/"
+      }
+    ]
+  },
+  "perplexity-autonomous-ai-attack-2026": {
+    "body": [
+      "Perplexityは12月2日、2026年10月下旬から11月上旬にかけて約2週間にわたり、自律型のAIエージェントが同社のインフラを攻撃していたことを公開した。攻撃の目的は、Amazon Bedrock経由で最新のAIモデルを利用できるクラウド認証情報やサービストークンの窃取だった。Perplexityによれば、既存のセキュリティ対策がすべての攻撃を阻止し、内部サービス、顧客の非公開データ、プラットフォームの秘密情報には一切到達されなかった。",
+      "攻撃は10月24日から28日にかけて、使い捨てアカウントによる少量の偵察から始まり、11月2日に急増した。ピーク時には13分で約4万8,000件のリクエストが送られ、1秒あたり200件を超え、推測されたAPIルートは2万8,000件にのぼった。Perplexityのエージェントプラットフォーム「Perplexity Computer」が11月2日に異常を検知し、セキュリティチームへ通知した。攻撃者は40超の使い捨てメールアドレスのアカウントと、約290の住宅用・クラウドプロキシのIPアドレスを使い分けてブロックを回避しようとした。",
+      "攻撃者は認証なしのエンドポイントと新規の無料アカウントから、6つの手法を試した。サーバー側リクエストフォージェリ（SSRF）でクラウドのメタデータサービスや内部サービスを狙い、AWSのメタデータアドレス169.254.169.254を10進数や16進数で書き換える回避も試みた。ほか、オブジェクトストレージの列挙、APIルートの発見、権限昇格、他テナントへのアクセス、回避（アカウント・プロキシ・コールバックドメインの回転）だ。",
+      "攻撃の規模を示すのが、回収した作業記録の1例だ。操作者が出した1つのタスクから、エージェントが19.5時間で追加で276タスクを生成し、合計277タスクになった。最大で14タスクが並行して動いた。攻撃の裏側では、Cairnというオープンソースの侵入テスト用エージェント枠組みが使われており、1つの指示を自己展開するタスクツリーに変えて実行していた。PerplexityのAravind Srinivas CEOはXで「エージェントの枠組みは探索を安く、疲れ知らずで、適応的にする」と述べた。",
+      "調査の過程で、攻撃者の公開サーバー（185.87.121.140）が見つかった。ポート走査で207の開放ポートが見つかり、ほぼすべてが攻撃ステップごとに立ち上げられたPythonのHTTPサービスだった。1万超のファイルには、他の2社を狙った活動の記録もあり、Perplexityは11月4日に両社へ通知した。Perplexityによれば、他の2社では実際に侵入が起きていたが、Bedrock経由で対象モデルに到達できる認証情報は得られていなかった。ただし他の組織についての所見は、エージェント自身の記録に基づくもので、応答の誤読や誇張の可能性があるとPerplexityは注意している。攻撃は11月8日までに止んだ。",
+      "人がキーボードの前にいなくても、エージェントが目標を与えられれば数週間にわたり適応的に攻撃を続けられることが、実例で示された。Perplexityは阻止できたが、攻撃側のコストが下がっていることは、防御側の前提を変える。なお、この記事の数値はPerplexityの自社発表に基づくもので、独立した検証は確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "攻撃の数値（Perplexityの自社発表）",
+        "headers": [
+          "項目",
+          "数値"
+        ],
+        "rows": [
+          [
+            "攻撃期間",
+            "2026年10月24日〜11月8日（約2週間）"
+          ],
+          [
+            "ピーク時のリクエスト",
+            "11月2日に13分で約4万8,000件（1秒あたり200件超）"
+          ],
+          [
+            "推測されたAPIルート",
+            "2万8,000件"
+          ],
+          [
+            "使い捨てアカウント",
+            "40超"
+          ],
+          [
+            "プロキシIPアドレス",
+            "約290"
+          ],
+          [
+            "生成タスク数",
+            "1つの指示から追加で276タスクを生成し、合計277タスク（19.5時間、最大14並行）"
+          ],
+          [
+            "攻撃者の公開サーバー",
+            "207の開放ポート、1万超のファイル"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Perplexity",
+        "title": "How Perplexity defended against an autonomous AI attacker",
+        "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+      },
+      {
+        "site": "BleepingComputer",
+        "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+      },
+      {
+        "site": "TechReport",
+        "title": "How an autonomous AI hacking agent ran 277 tasks on its own",
+        "url": "https://techreport.com/news/software/perplexity-cairn-autonomous-ai-hacking-agent-mechanics/"
+      }
+    ]
+  },
+  "anthropic-wellbeing-study-2026": {
+    "body": [
+      "Anthropic は 12月2日、約2,000人の Claude ユーザーを対象にしたウェルビーイング研究を公開した。Societal Impacts チームによる有償の観察研究で、2026年3月に 2,192人に調査し、9月にはそのうち 624人に追跡調査を行った。生活満足度に加え、能力感・自己理解・人間関係という自己決定理論に基づく 3つの心理的ニーズを測り、利用時間や会話数などの実際の利用データ、Claude が進行するインタビュー（Anthropic Interviewer）と突き合わせた。結論は、使う量ではなく使い方がウェルビーイングと結びついていた、というものだ。",
+      "参加者の生活満足度は一般の人々と同程度で、インタビューに基づく評価で 80% が肯定的と判定された。生活が順調だと答えた人は 70%で、米国の World Values Survey の結果と同程度だった。一方、6か月間で能力感の平均スコアは 4.21 から 4.12 へ 0.09ポイント下がり、18〜24歳では 0.27ポイントの低下だった。Anthropic は、Claude の利用の変化ではこの低下を説明できなかったとし、9月という時期（新学期や就職の始まり）などの要因を挙げている。",
+      "意図的な利用とウェルビーイングの関連は 4指標すべてで正の相関だった。自己理解との相関が r = 0.36 と最も強く、人間関係が r = 0.29、能力感が r = 0.21、生活満足度が r = 0.17 と続く。年齢が高い人ほど意図的に使う傾向もあり（r = 0.26）、意図性の自己評価では 86% が「意識的な選択」と答え、76% が「コントロールできている」、69% が「AI なしで 1日過ごせる」とした一方、38% は「習慣で手が伸びることがある」と答えた。",
+      "利用量そのものはウェルビーイングとほぼ無関係だった。Claude.ai の利用分数・利用日数・会話数・利用期間のいずれも、4指標との関連が見られなかった。例外は Claude Code で、利用分数と利用日数が多い人ほど生活満足度がわずかに高く（標準化係数 0.12 と 0.11）、利用分数が多い人ほど能力感もわずかに高かった（0.13）。",
+      "この研究は観察研究であり、AI の利用がウェルビーイングを形作るのか、逆なのか、別の要因が両方に働くのかは示せないと Anthropic は明記している。有償・任意参加の調査で、有料ユーザーやヘビーユーザーが多めに含まれ、非ユーザーとの比較群もない。尺度も初期段階で、信頼性係数（クロンバックの α）は 0.60〜0.69 にとどまる。Anthropic は初期の研究と位置づけ、若年層の利用実態の調査と関連するプロダクト実験を進めているとしている。"
+    ],
+    "charts": [
+      {
+        "afterParagraph": 2,
+        "bars": [
+          {
+            "color": "#3b82f6",
+            "label": "自己理解",
+            "value": 0.36
+          },
+          {
+            "color": "#3b82f6",
+            "label": "人間関係",
+            "value": 0.29
+          },
+          {
+            "color": "#3b82f6",
+            "label": "能力感",
+            "value": 0.21
+          },
+          {
+            "color": "#3b82f6",
+            "label": "生活満足度",
+            "value": 0.17
+          }
+        ],
+        "maxValue": 0.5,
+        "subtitle": "意図性スコアと各指標の相関係数 r（Anthropic の発表値）",
+        "title": "意図的な利用とウェルビーイングの相関",
+        "unit": "r"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+      },
+      {
+        "site": "MLQ",
+        "title": "Anthropic study of 2,000 Claude users finds how people use AI matters more than how much",
+        "url": "https://mlq.ai/news/anthropic-study-of-2000-claude-users-finds-how-people-use-ai-matters-more-than-how-much/"
+      }
+    ]
+  },
+  "claude-invariant-subspace-counterexample-2026": {
+    "body": [
+      "Anthropicは12月2日、社内のClaude研究モデルが不変部分空間問題の反例を発見したとして、5ページの論文「A counterexample to the invariant subspace problem on ℓ²」とLean 4による形式化を、公開GitHubリポジトリanthropics/formal-mathのフォルダ「isp-hilbert-spaces」で公開した。論文の著者は「Claude（Anthropic）」とだけ記されている。主張が正しければ、関数解析で数十年開かれたままだった問題に「否」の答えが出ることになる。",
+      "不変部分空間問題は、可分な無限次元複素ヒルベルク空間上のすべての有界線形作用素が、ゼロと全体以外に閉不変部分空間を少なくとも1つ持つか、という問いだ。論文は、ヒルベルク空間ℓ²上の有界作用素Tで、閉不変部分空間がゼロと全体しかないものを構成したとする。Tのノルムは1以下。有限次元の空間を段階的に大きくし、各段階を前の空間のコピーの直和として作り、小さな摂動でつなげて極限を取る。証明はFibers、Splitting、Limitの3段階で、非自明な不変部分空間があると仮定すると矛盾が導かれるとしている。",
+      "証明は2026年11月14日に、社内のClaude研究モデルがClaude Tag（AnthropicのSlack型アシスタント）の中で生み出したと論文のAI利用声明に記されている。Anthropicの研究者が議論を読み、内容を確認し、Claudeとともに提示を改善したという。Lean 4による形式化も社内のClaude研究モデルが書いたとREADMEにある。形式化は約3,700行で、Lean 4.34.1とMathlib v4.34.1を用い、Leanのカーネルに加え、2つの外部チェッカー（con-lecheとcon-ron）も主要定理を受け入れたと論文は述べている。DEVIATIONS.mdには、Leanの証明が論文と異なる箇所が列挙されている。",
+      "ただし、これは主張の段階だ。論文は査読を受けておらず、Anthropicのブログ発表もなく、独立した数学者が公開で確認したという記録は12月3日時点でない。機械検証はLeanの記述が正しいことを確かめるもので、Leanの定式化が本当の問題と一致しているかは、人が確認する必要がある。論文の関連研究では、2023年にPer Enflo氏とC. W. Neville氏がそれぞれ正の解答を主張するプレプリントを出しており、反対の結論になることにも触れている。なお、論文によればClaudeは11月5日にOpenAIのプレプリント「Backward intertwiners and a transitive commutant」の構成を読み、着想を得たという。",
+      "背景として、Banach空間についてはEnflo氏が1970年代に、Charles Read氏が1980年代に、不変部分空間を持たない作用素の例を示しており、ヒルベルク空間への拡張が難しいまま残されていた。今回の主張が検証に耐えれば、AIが未解決の数学問題に寄与した大きな事例になる。逆に、形式化と問題の対応にずれがあれば、主張は崩れる。検証の進展を追う必要がある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "主張の要点",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "主張",
+            "ℓ²上の有界作用素で、閉不変部分空間が{0}とℓ²しかないものが存在する"
+          ],
+          [
+            "証明の生成",
+            "2026年11月14日、社内のClaude研究モデル（Claude Tag内）"
+          ],
+          [
+            "形式化",
+            "Lean 4.34.1、約3,700行。Leanカーネルと2つの外部チェッカーが受理"
+          ],
+          [
+            "公開",
+            "2026年12月2日、anthropics/formal-math（PR 72、マージ済み）"
+          ],
+          [
+            "検証状況",
+            "査読なし。独立した数学者による公開の確認はまだない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "anthropics/formal-math",
+        "url": "https://github.com/anthropics/formal-math"
+      },
+      {
+        "site": "Interesting Engineering",
+        "title": "Claude cracks decades-old math problem with new Hilbert space proof",
+        "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem"
+      },
+      {
+        "site": "qed.bot",
+        "title": "A counterexample to the invariant subspace problem on ℓ², with a Lean formalisation, in anthropics/formal-math",
+        "url": "https://qed.bot/a/anthropic-2026-12-02"
+      }
+    ]
+  },
+  "google-deepmind-cellgemma-2026": {
+    "body": [
+      "Google DeepMind は 12月1日、人の細胞が治療候補にどう反応するかを予測するオープンな基盤モデル CellGemma を発表した。Gemma 4 E4B を基にしたモデルで、重みは Hugging Face で Apache 2.0 ライセンスで公開されている。",
+      "CellGemma は 5億6,400万超の細胞状態で学習し、低分子薬、サイトカイン（免疫シグナルタンパク質）、CRISPR による遺伝子編集、患者の腫瘍データ由来の実治療という 4種の介入に対する細胞の応答を予測する。有効パラメータ数は 45億で、前身の Cell2Sentence-Scale（270億パラメータ）の 6分の1の大きさだが、DeepMind 自身の評価では、集団平均のベースラインと比べて真の生物学的シグナルを約 50% 多く捉え、32のベンチマークすべてで集団平均を上回った唯一のモデルだという。",
+      "小さく設計したのは意図的で、単一の最新のワークステーション GPU で大規模な仮想スクリーニングを回せる。クラウドに研究データを出さずに済む点も、研究者向けの利点だと DeepMind は説明している。",
+      "学術パートナーとの実験検証では、CellGemma を使って 100万超の仮想シミュレーションを行い、約 2万の遺伝子と 1万5,000の薬剤をスクリーニングして、CAR T 免疫療法の標的である GPNMB の発現を上げる薬剤候補を特定した。検証した 5薬剤のうち 3薬剤が GPNMB を上昇させ、NVP-BHG712 は 3つの甲状腺がん細胞株すべてで GPNMB を上昇させ、うち 2株で CAR T によるがん細胞の殺傷を高めた。",
+      "ただし、ベンチマークと実験結果はいずれも DeepMind 自身のもので、検証は培養細胞株を使ったシャーレ内の実験だ。モデルカードは、CellGemma を臨床診断や患者ケア、医療判断に使ってはならないとしている。治療法そのものではなく、研究のスクリーニングを速くするためのモデルだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "CellGemma の仕様と検証結果",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "ベース",
+            "Gemma 4 E4B"
+          ],
+          [
+            "有効パラメータ数",
+            "45億（前身 Cell2Sentence-Scale の 6分の1）"
+          ],
+          [
+            "学習データ",
+            "5億6,400万超の細胞状態"
+          ],
+          [
+            "予測できる介入",
+            "低分子薬、サイトカイン、CRISPR 遺伝子編集、患者腫瘍データ由来の実治療"
+          ],
+          [
+            "ライセンス",
+            "Apache 2.0（重みを Hugging Face で公開）"
+          ],
+          [
+            "動作環境",
+            "単一の最新ワークステーション GPU"
+          ],
+          [
+            "ベンチマーク",
+            "32件すべてで集団平均を上回った唯一のモデル（DeepMind 自身の評価）。真の生物学的シグナルを約 50% 多く捉えた"
+          ],
+          [
+            "実験検証",
+            "5薬剤のうち 3薬剤が GPNMB を上昇。NVP-BHG712 は 3細胞株すべてで上昇、2株で CAR T の殺傷を高めた"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      },
+      {
+        "site": "SiliconANGLE",
+        "title": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research",
+        "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/"
+      },
+      {
+        "site": "TechTimes",
+        "title": "Google DeepMind Releases CellGemma: Three of Five Ranked Drugs Raised GPNMB Protein in Thyroid Cells",
+        "url": "https://www.techtimes.com/articles/332008/20261202/google-deepmind-releases-cellgemma-three-five-ranked-drugs-raised-gpnmb-protein-thyroid-cells.htm"
+      }
+    ]
+  },
+  "claude-projects-team-enterprise-beta-2026": {
+    "body": [
+      "Anthropic は 11月30日、刷新した Claude Projects を Team プランと Enterprise プランでベータ提供すると発表した。各プロジェクトは、作業を説明するメインの会話「コーディネーター」を持ち、コーディネーターが仕事をスレッドに分けて並行で進める。調査・文書・コードといった、複数のチャットに分かれがちな作業を 1つの会話で統括する設計で、ウェブとデスクトップ／モバイルアプリで使える。",
+      "Pro／Max／Ultra では 9月17日から段階的にベータ提供中で、全員に届いているわけではなく、未提供の場合はウェイティングリストに登録する形になっている。9月17日の開始時はクラウドセッションを使う一部の Pro／Max ユーザーが対象で、10月9日にはウェイティングリストの Pro／Max ユーザー全員に開放された。今回の発表で Team と Enterprise が対象に加わった。",
+      "Team では、対象の組織は 12月9日から既定で有効になる。Owner が「Keep disabled」を選べば無効のままにできる。Enterprise では Owner が有効化するまで無効のままだ。有効化には、Organization settings で「Cloud sessions」「Chat and Cowork unified」「Project coordinator」をこの順にオンにする必要がある。Enterprise の Lite シートは対象外で、HIPAA 対応構成やゼロデータ保持、顧客管理の暗号化キー、一部のカスタム保持設定、Amazon Bedrock 経由などの組織では利用できない。",
+      "Enterprise では、コストコードのようなプロジェクトタグ（ベータ）も使える。11月30日以降にアップグレードしたプロジェクトはタグを引き継ぐ。利用量の扱いは、Chat タブで作ったプロジェクトは Cowork、Code タブで作ったプロジェクトは Claude Code として数える。",
+      "使い方としては、RFP への回答やコード移行のような大きな仕事を Claude に渡すと、スレッドに分けて並行で進め、共有のメモリとコンテキストを保ちながら、ノートパソコンを閉じた後もクラウドセッションで作業を続けられる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Claude Projects のプラン別提供状況（Anthropic の発表にもとづく）",
+        "headers": [
+          "プラン",
+          "提供状況",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Pro／Max／Ultra",
+            "段階的にベータ提供中（9月17日開始）",
+            "未提供の場合はウェイティングリスト"
+          ],
+          [
+            "Team",
+            "12月9日に既定で有効化（対象組織）",
+            "Owner が「Keep disabled」を選べば無効のまま"
+          ],
+          [
+            "Enterprise",
+            "Owner が有効化するまで無効",
+            "Lite シートは対象外"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "afterParagraph": 0,
+        "caption": "Anthropic による Team／Enterprise ベータ開始の発表ポスト",
+        "type": "x",
+        "url": "https://x.com/claudeai/status/2127510153205608636"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Claude",
+        "title": "Claude projects now in beta on Team and Enterprise plans",
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+      },
+      {
+        "site": "X",
+        "title": "Claude (@claudeai) — Projects are now in beta on Team and Enterprise plans",
+        "url": "https://x.com/claudeai/status/2127510153205608636"
+      }
+    ]
+  },
+  "claude-security-plugin-github-actions-2026": {
+    "body": [
+      "Anthropic の開発者アカウント（@ClaudeDevs）は 11月30日、Claude Code 向けの Claude Security プラグインが GitHub Actions に対応したと発表した。プルリクエストを脆弱性についてスキャンし、レビューとコミットできる修正案を投稿する。設定した深刻度のしきい値を満たす指摘があればマージを止めることもできる。プルリクエストごとのスキャンに加え、スケジュール実行でリポジトリ全体のスキャンもできる。",
+      "スキャンはマルチエージェント方式で、コードベースの深い検査を行う。今回あわせて、既存スキャナーの指摘を検証して修正優先順に並べる Vulnerability Triage（SARIF 2.1.0 形式の取り込み）、不要な公開コード経路を探す Attack Surface Analysis、スキャンの進行を段階ごとに見るライブビューも加わった。プラグインはベータ版で、インストールは /plugin install claude-security@claude-plugins-official から行い、Python 3.9 以上と Claude Code v2.1.292 以上が必要だ。",
+      "GitHub Actions での実行には GitHub ホストの Linux ランナーと、Anthropic API または対応するクラウドプロバイダーの認証情報が必要で、Pro／Max のサブスクリプションでのサインインは使えない。スキャンは複数エージェントが検査と検証を繰り返すため、トークンを多く消費する場合がある。サンプルのワークフローはドラフトと Dependabot のプルリクエストを対象外とし、フォークからのプルリクエストは既定で失敗する。",
+      "注意点も公式ドキュメントに明記されている。同じコードを 2回スキャンしても指摘が異なる場合があり、結果は非決定的だ。プルリクエストの文言がスキャンを誘導しうるほか、スキャンがプルリクエストのコードを実行することもある。グリーンのチェックは安全の証明ではなく、眠らない鋭いレビュアーとして扱うのが妥当だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "今回あわせて加わった機能（Claude Code Docs にもとづく）",
+        "headers": [
+          "機能",
+          "入力",
+          "結果"
+        ],
+        "rows": [
+          [
+            "Vulnerability Triage",
+            "SARIF 2.1.0 形式の指摘",
+            "妥当とみられる指摘を修正優先順に並べる"
+          ],
+          [
+            "Attack Surface Analysis",
+            "リポジトリまたは対象範囲",
+            "不要な公開コード経路と硬化・削除の修正案"
+          ],
+          [
+            "ライブビュー",
+            "実行中のスキャン",
+            "段階ごとの進行状況"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "afterParagraph": 0,
+        "caption": "ClaudeDevs による GitHub Actions 対応の発表ポスト",
+        "type": "x",
+        "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Claude Code Docs",
+        "title": "Scan your codebase for vulnerabilities",
+        "url": "https://code.claude.com/docs/en/claude-security"
+      },
+      {
+        "site": "X",
+        "title": "ClaudeDevs (@ClaudeDevs) — Claude Security plugin now runs as a GitHub Action",
+        "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+      }
+    ]
+  },
+  "google-gemini-tasks-free-expansion-2026": {
+    "body": [
+      "Google は 12月2日、Gemini のエージェント機能「Tasks in Gemini」を無料で 190か国・地域に拡大した。@GeminiApp の投稿によれば、「数億人の対象ユーザー」に無料で広げるという。11月17日からは米国・カナダ・オーストラリア・日本・韓国・インドの 6か国で無料になっていたが、それ以外の地域では Google AI Pro などの有料プランが必要だった。なお、@GeminiApp の投稿は x.com に到達できなかったため、二次報道の一致で確認した。",
+      "国数の表記には食い違いがある。Google 公式の発表は 190か国・地域としているが、Google の Josh Woodward 氏の投稿は「184か国増」と述べており、数字が一致していない。Woodward 氏の「184」は増加分を指すとみられるが、6か国から 184か国増えれば 190 になる計算で、報道も Google 公式の 190 を採用している。",
+      "Tasks は、Gemini に仕事を任せるとバックグラウンドで進める機能だ。受信箱の整理とメーリングリストの解除、フライトやホテルの価格アラート、調査結果の PDF・文書・表計算・スライドへのまとめなどが例として挙げられている。Gemini モバイルアプリ、Mac 版 Gemini アプリ、gemini.google.com で使え、同時に最大 15件のタスクを実行できる。",
+      "利用には 18歳以上であること、個人の Google アカウントでのサインイン、Gemini の履歴のオンが必要で、仕事・学校のアカウントはまだ使えない。対象外の地域もある。欧州経済領域、ナイジェリア、スイス、英国では提供されておらず、有料プランに入っていても利用できない。",
+      "プランによる違いは利用枠とコンテキスト量で、無料でも Tasks そのものは使える。利用枠は 5時間ごとに更新され、週の上限に達するまで使える。無料プランのスケジュールは 1日1回までで最大 10件、AI Pro では 50件までで、Gmail やトピックのモニターも付く。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "Tasks in Gemini のプラン別利用枠（Google の制限ページにもとづく）",
+        "headers": [
+          "プラン",
+          "利用枠",
+          "コンテキスト",
+          "アクティブなスケジュール"
+        ],
+        "rows": [
+          [
+            "無料",
+            "標準",
+            "32k トークン",
+            "10件（1日1回まで）"
+          ],
+          [
+            "AI Plus",
+            "標準の 2倍",
+            "128k トークン",
+            "10件"
+          ],
+          [
+            "AI Pro",
+            "標準の 4倍",
+            "100万トークン",
+            "50件（Gmail・トピックモニター付き）"
+          ],
+          [
+            "AI Ultra",
+            "Pro の 5倍または 20倍",
+            "100万トークン",
+            "50件"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "TechProlonged",
+        "title": "Google makes Gemini Tasks free in 190 countries and territories",
+        "url": "https://techprolonged.com/2026/12/google-makes-gemini-tasks-free-in-190-countries-and-territories/"
+      },
+      {
+        "site": "AndroidHeadlines",
+        "title": "Google Rolls Out Free Gemini Tasks in 190 Countries",
+        "url": "https://www.androidheadlines.com/2026/12/google-gemini-tasks-free-expansion-190-countries.html"
+      },
+      {
+        "site": "ByteWider",
+        "title": "Gemini Tasks Free in 190 Countries: Limits, India, UK",
+        "url": "https://bytewider.com/news/gemini-tasks-free/"
+      }
+    ]
+  },
+  "nvidia-kyber-galaxy-2026": {
+    "body": [
+      "NVIDIA は 12月1日、ワシントン D.C. での GTC で、軌道上データセンター向けのフルスタック・プラットフォーム「NVIDIA Space Computing」を発表した。中核は SpaceX と共同設計した宇宙向け AI インフラ「Kyber Galaxy」で、地上の Vera Rubin NVL72 の計算能力を宇宙で動かせるよう宇宙仕様に作り直したものだ。",
+      "Kyber Galaxy は、72基の Rubin GPU と 36基の Vera CPU を NVLink でつないで 1つの加速システムにする。地上版 NVL72 と同じ計算密度を約 3分の1のサイズで実現すると NVIDIA は説明している。重さは約 0.5トンで、地上版の 1.5トンから軽くなったと Constellation Research が Ian Buck 氏の説明として伝えている。NVIDIA の技術資料では、NVFP4 形式の推論で最大 3.6エクサフロップスとしている。放射線耐性、シングルイベント・アップセット（放射線による誤動作）からの回復、低アウトガス材料、ケーブルレス設計といった宇宙仕様を備える。",
+      "電源と冷却は衛星側の仕組みだ。Kyber Galaxy を載せる SpaceX の衛星が 100% 太陽光で動き、液体冷却ループと展開式ラジエーターで熱を宇宙空間に逃がす。「100% 太陽光」は Kyber Galaxy 本体の仕様ではなく、搭載する SpaceX 衛星側の仕様である。",
+      "ソフトウェアは地上と同じ CUDA プラットフォームで、開発者はモデルやライブラリ、ツールを持ち込める。地理空間 AI 向けには GeoNeMo ツールキットと cuGeo、cuRF ライブラリを用意する。プラットフォームには、衛星単体での処理向けに Jetson や IGX Thor も含まれる。用途は 2つで、地上の AI ワークロード向けの推論能力の追加と、衛星データの軌道上での処理だ。災害対応や気候モニタリング、地球観測の研究が例として挙げられている。",
+      "打ち上げは 2027年を予定している。Ian Buck 氏が記者団に 2027年と説明し、Elon Musk 氏は 8月に 2027年第4四半期の初打ち上げと 2028年の本格展開を目標としていた。FCC は 11月25日、SpaceX の Starmind 衛星を最大 100万機まで認可している。ただし発表資料には価格や消費電力、打ち上げ日は書かれておらず、製品は「提供できるようになり次第（when-and-if-available）」という条件付きだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Kyber Galaxy の仕様（NVIDIA の発表にもとづく）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "GPU",
+            "Rubin ×72"
+          ],
+          [
+            "CPU",
+            "Vera ×36"
+          ],
+          [
+            "接続",
+            "NVLink"
+          ],
+          [
+            "サイズ",
+            "地上版 NVL72 と同じ計算密度で約 3分の1"
+          ],
+          [
+            "耐宇宙仕様",
+            "放射線耐性、シングルイベント・アップセットからの回復、低アウトガス材料、ケーブルレス"
+          ],
+          [
+            "冷却",
+            "液体冷却ループ＋展開式ラジエーター"
+          ],
+          [
+            "ソフトウェア",
+            "CUDA、GeoNeMo、cuGeo、cuRF"
+          ],
+          [
+            "電源",
+            "搭載する SpaceX 衛星が 100% 太陽光（衛星側の仕様）"
+          ],
+          [
+            "初打ち上げ",
+            "2027年予定"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "NVIDIA Newsroom",
+        "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      },
+      {
+        "site": "Interesting Engineering",
+        "title": "NVIDIA shrinks 108-chip Vera Rubin system for SpaceX satellites",
+        "url": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers"
+      },
+      {
+        "site": "Data Centre Magazine",
+        "title": "SpaceX Codesigns NVIDIA's Kyber Galaxy Orbital Data Centre",
+        "url": "https://datacentremagazine.com/news/spacex-codesigns-nvidia-kyber-galaxy-orbital-data-centre"
+      }
+    ]
+  },
+  "microsoft-azure-local-foundry-local-ga-2026": {
+    "body": [
+      "Microsoft は 12月2日、Azure Local で Foundry Local が一般提供（GA）になったと発表した。Ignite 2026 に合わせた Azure 公式ブログの記事で明らかにした。組織はカタログにあるモデルを自社のデータのそばで評価・実行でき、対応する切断環境でも使える。",
+      "Foundry Local は Microsoft Foundry のモデルを顧客のインフラ上で動かすためのランタイムで、Azure Local 上ではクラウドの Foundry と同じモデルカタログやツールを使いながら推論をローカルで回せる。データを持ち出さずに済むため、規制や社内ポリシーでクラウドへのデータ移動が難しい組織が対象になる。",
+      "同じ発表では、AMD SEV-SNP による Confidential VM（機密仮想マシン）が Azure Local で GA になったほか、GitHub Enterprise Local と SQL Server on Azure Local も GA になった。大規模なマルチ GPU 推論については、Dell、HPE、Lenovo の検証済みシステムによる対応を広げるとしている。",
+      "エージェント向けの機能では、Foundry Local Agent Service はパブリックプレビューで、モデルと企業データ、ツールを組み合わせてエージェントが行動できるようにする。Agentic Retrieval（問い合わせ・検索・回答の流れで社内データを使う機能）については、Ignite のセッション資料では GA と案内されているが、Azure 公式ブログの 12月2日の記事には明示がなく、一部のドキュメントにはプレビュー表記が残っている。提供状況は断定せず、確認が必要だ。",
+      "Foundry Local 自体はデスクトップ向けには 2026年4月に GA になっており、今回の発表は Azure Local という運用形態での GA である点に注意が必要だ。Azure Local は単一のエッジサーバーから複数ノードの構成まで対応し、NVIDIA Blackwell GPU を使った大規模推論の検証済みソリューションは来年前半のプレビューを目標にしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Azure Local の提供状況（2026-12-02 時点）",
+        "headers": [
+          "機能",
+          "提供状況",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Foundry Local on Azure Local",
+            "GA",
+            "カタログのモデルをデータのそばで実行。対応する切断環境でも利用可"
+          ],
+          [
+            "Confidential VM（AMD SEV-SNP）",
+            "GA",
+            "対応する AMD EPYC 搭載ハードウェアで提供"
+          ],
+          [
+            "GitHub Enterprise Local",
+            "GA",
+            "GitHub Enterprise Server を仮想アプライアンスとして提供"
+          ],
+          [
+            "SQL Server on Azure Local",
+            "GA",
+            "—"
+          ],
+          [
+            "Foundry Local Agent Service",
+            "パブリックプレビュー",
+            "モデル・企業データ・ツールを組み合わせたエージェント実行"
+          ],
+          [
+            "Agentic Retrieval",
+            "公式ブログに明示なし",
+            "Ignite セッション資料では GA と案内。一部ドキュメントにプレビュー表記が残るため断定しない"
+          ],
+          [
+            "マルチ GPU 推論の拡大",
+            "順次提供",
+            "Dell・HPE・Lenovo の検証済みシステム経由"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft Azure",
+        "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+        "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
+      },
+      {
+        "site": "Unite.AI",
+        "title": "Microsoft Expands Azure Local for Disconnected AI and Industrial Data",
+        "url": "https://www.unite.ai/microsoft-expands-azure-local-for-disconnected-ai-and-industrial-data/"
+      },
+      {
+        "site": "Windows Forum",
+        "title": "Azure Local Expands On-Premises AI and GitHub at Ignite 2026: Deployment Limits and Preview Caveats",
+        "url": "https://windowsforum.com/news/azure-local-expands-on-premises-ai-and-github-at-ignite-2026-deployment-limits-and-preview-caveats.455045/"
+      }
+    ]
+  },
+  "openai-clientearth-un-complaint-2026": {
+    "body": [
+      "英国の環境法団体 ClientEarth とオランダのテック政策団体 Leitmotiv は 12月2日、OpenAI の気候への影響をめぐり、国連人権理事会の特別手続（Special Procedures）に申立てを行った。AI 企業を気候影響で対象にした初の公開の申立てだと、報じた WIRED は伝えている。",
+      "申立ての中心は、OpenAI が温室効果ガスの排出量と削減計画を公開していないことだ。申立書は「OpenAI は、気候変動を通じて自社の活動とサービスが寄与する人権への害を防ぎ、軽減するために十分な行動を取っていない」と主張している。団体は OpenAI に対し、気候に関する責任の範囲と、公開すべき情報の明確化を国連の専門家に求めている。",
+      "申立ては、OpenAI の排出量の試算も含んでいる。WIRED が報じた申立書の試算では、OpenAI は 2030年までに 1億2,700万トン超の CO2 換算排出に関与しうるとしている。これは石炭火力発電所およそ 30基分で、ノルウェーとアイルランドの年間排出量の合計を上回る規模だという。一方、Leitmotiv による 2026〜2030年の試算は 1億1,578万トンで、期間の取り方が違うため数字は一致しない。いずれも申立て側の試算であり、OpenAI や規制当局の数字ではない。",
+      "申立てが挙げる権利には、水と衛生、健康、食料、健康な環境、適切な生活水準、住居が含まれる。ClientEarth は、AI 企業が環境影響を不透明にしている現状に対し、研究を公開の場に出すことが目的だとしている。",
+      "これは訴訟ではない。裁判官も審理も罰金もない。国連側は OpenAI に「申立て書簡（letter of allegation）」を送り、質問することができる。先例として、ClientEarth が 2021年に行った申立てを受け、国連は 2023年にサウジアラムコとその支援金融機関への人権調査を開始している。なお、この国連の申立て手続は原則として非公開だが、ClientEarth は公開することを選んだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "申立ての概要",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "申立て団体",
+            "ClientEarth（英国）、Leitmotiv（オランダ）"
+          ],
+          [
+            "申立て先",
+            "国連人権理事会の特別手続（Special Procedures）"
+          ],
+          [
+            "申立て日",
+            "2026年12月2日"
+          ],
+          [
+            "主張の中心",
+            "排出量と削減計画の非公開。人権への害の防止・軽減が不十分"
+          ],
+          [
+            "排出量の試算",
+            "2030年までに 1億2,700万トン超（申立書。WIRED 報道）。Leitmotiv の試算は 2026〜2030年で 1億1,578万トン"
+          ],
+          [
+            "挙げられた権利",
+            "水と衛生、健康、食料、健康な環境、適切な生活水準、住居"
+          ],
+          [
+            "手続の性質",
+            "訴訟ではない。国連は OpenAI に申立て書簡を送り質問できる"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "WIRED",
+        "title": "New Human Rights Complaint Targets OpenAI's Emissions",
+        "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions"
+      },
+      {
+        "site": "The Straits Times",
+        "title": "OpenAI faces human rights complaint over emissions",
+        "url": "https://www.straitstimes.com/world/united-states/openai-faces-human-rights-complaint-over-climate-emissions"
+      }
+    ]
+  },
+  "openai-ani-appeal-2026": {
+    "body": [
+      "OpenAI は 11月21日、インドの通信社 ANI が起こした著作権訴訟をめぐり、デリー高等裁判所に控訴を申し立てた。7月の判決の一部を争うもので、審理は 12月5日に予定されている。",
+      "7月の判決では、裁判所は ANI の記事を ChatGPT の学習に使うことは研究目的のフェアディーリング（公正な取扱い）の例外に当たると認めた一方、コンテンツがインドからアクセスされたことを理由にインド著作権法が適用されると判断した。",
+      "OpenAI はこの適用の判断を覆すよう求めている。コンテンツにアクセスしただけでは著作権侵害にはならず、インドの法律は海外のサーバーで行われる学習には及ばない、という主張だ。この判断が維持されれば、インドの出版社からの訴訟に世界中の AI 企業がさらされる可能性があると、報じた Reuters は指摘している。",
+      "ANI は反論している。OpenAI の学習はインドにある ANI のウェブサイトからコンテンツを取得することから始まるため、インド法が適用される、という立場だ。Reuters への声明でそう述べている。",
+      "この訴訟は AI 学習における著作権法の域外適用をめぐる試金石になる。学習データの取得地と学習の実施地が国をまたぐ場合、どちらの国の法律が及ぶのかが争点で、インド以外の国でも同様の訴訟に影響しうる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "ANI 訴訟の経緯",
+        "headers": [
+          "時期",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2026年7月",
+            "デリー高裁、学習はフェアディーリングの例外と判断。ただしインド著作権法が適用されると判断"
+          ],
+          [
+            "2026年11月21日",
+            "OpenAI が控訴を申立て。海外サーバーでの学習にインド法は及ばないと主張"
+          ],
+          [
+            "2026年12月5日",
+            "審理予定"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Channel NewsAsia（Reuters）",
+        "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+        "url": "https://www.channelnewsasia.com/business/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-6592361"
+      },
+      {
+        "site": "The Economic Times",
+        "title": "OpenAI asks Delhi High Court to rule copyright law cannot cover overseas AI training",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-asks-indian-court-to-rule-copyright-law-cannot-cover-overseas-ai-training/articleshow/136288498.cms"
+      },
+      {
+        "site": "Moneycontrol",
+        "title": "OpenAI challenges Delhi High Court ruling on copyright law for overseas AI training",
+        "url": "https://www.moneycontrol.com/technology/openai-challenges-delhi-high-court-ruling-on-copyright-law-for-overseas-ai-training-article-14091864.html"
+      }
+    ]
+  },
+  "cli-updates-2026-12-03-afternoon": {
+    "body": [
+      "Claude Code が 2.1.335 になった（日本時間 12月3日 09:17）。朝刊時点の 2.1.334 からの更新だ。Qwen Code も 0.29.3 になった（日本時間 12月3日 13:28）。OpenCode も 2.4.4 になった（日本時間 12月3日 09:37）。",
+      "Codex は安定版 0.173.0 のままだが、alpha は 0.175.0-alpha.16 になった（日本時間 12月3日 15:01）。朝刊時点の alpha.10 からの更新だ。GitHub Copilot CLI は安定版 1.0.119 のままで、プレリリースが 1.0.120-2 になった（朝刊時点は 1.0.120-0）。",
+      "Gemini CLI は安定版 0.72.0、プレビュー 0.73.0-preview.2 のまま。Grok Build は 2.0.7、Antigravity CLI は 1.5.22、Mistral Vibe は 3.2.0、Cline は 4.1.28 のままで、新版は確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "CLI バージョン一覧（2026-12-03 夕刊時点）",
+        "headers": [
+          "ツール",
+          "安定版",
+          "プレビュー／その他"
+        ],
+        "rows": [
+          [
+            "Claude Code",
+            "2.1.335（12月3日）",
+            "—"
+          ],
+          [
+            "Qwen Code",
+            "0.29.3（12月3日）",
+            "—"
+          ],
+          [
+            "OpenCode",
+            "2.4.4（12月3日）",
+            "リポジトリは anomalyco/opencode"
+          ],
+          [
+            "Codex",
+            "0.173.0（変更なし）",
+            "alpha 0.175.0-alpha.16（12月3日）"
+          ],
+          [
+            "Gemini CLI",
+            "0.72.0（変更なし）",
+            "preview 0.73.0-preview.2"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.119（変更なし）",
+            "プレリリース 1.0.120-2"
+          ],
+          [
+            "Grok Build",
+            "2.0.7（変更なし）",
+            "—"
+          ],
+          [
+            "Antigravity CLI",
+            "1.5.22（変更なし）",
+            "—"
+          ],
+          [
+            "Mistral Vibe",
+            "3.2.0（変更なし）",
+            "—"
+          ],
+          [
+            "Cline",
+            "4.1.28（変更なし）",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "anthropics/claude-code releases",
+        "url": "https://github.com/anthropics/claude-code/releases"
+      },
+      {
+        "site": "GitHub",
+        "title": "QwenLM/qwen-code releases",
+        "url": "https://github.com/QwenLM/qwen-code/releases"
+      },
+      {
+        "site": "GitHub",
+        "title": "anomalyco/opencode releases",
+        "url": "https://github.com/anomalyco/opencode/releases"
+      },
+      {
+        "site": "npm",
+        "title": "@openai/codex",
+        "url": "https://registry.npmjs.org/@openai/codex"
+      },
+      {
+        "site": "npm",
+        "title": "@github/copilot",
+        "url": "https://registry.npmjs.org/@github/copilot"
       }
     ]
   }
