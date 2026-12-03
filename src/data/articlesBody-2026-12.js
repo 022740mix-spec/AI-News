@@ -1115,13 +1115,19 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "OpenAI はヘルプセンターの記事で、12月から Plus／Pro／Business プランの利用枠を ChatGPT と Codex で共有すると発表した。ヘルプ記事は 10月末に公開された。ChatGPT のエージェント機能（Work）をメインの ChatGPT 体験に統合する動きに伴う変更だ。",
       "利用量はトークンで測られ、使うモデルとタスクによって消費量が変わる。高度なモデルや複雑なタスクほど枠を多く消費する。Instant チャットは枠を消費しない。Settings → Usage で合算の残量とリセット時刻を確認できる。枠を使い切ったら待つ・アップグレード・クレジット購入のいずれか。OpenAI は「ほとんどのユーザーは今より頻繁にリセット待ちになることはないと見込む」と述べているが、保証ではない。",
-      "12月の正確な開始日や各プランの枠の数値は公表されていない。一部のユーザーは 12月より前に変更を目にする場合があるという。"
+      "12月の正確な開始日や各プランの枠の数値は公表されていない。一部のユーザーは 12月より前に変更を目にする場合があるという。",
+      "2026年12月3日に OpenAI ヘルプセンターを再確認した。共通化を告知する記事自体は同日更新されているが、開始は依然「12月中」とのみ記され、正確な開始日と枠のトークン総量は公表されていない。一方、関連ヘルプ記事では制限の構造が具体化している。利用枠には5時間ウィンドウと週間ウィンドウの両方が適用され、Pro 100／Pro 200／Pro 500 には現時点で5時間制限がない。Plus と Business Standard については5時間あたりのローカルメッセージ数の目安がモデル別に示されており、GPT-6 Astra が5〜45件、GPT-6.1 Sol が15〜160件、GPT-6 Sol が15〜150件、GPT-6 Luna が350〜3,000件である。OpenAI はこれらを保証値ではなく推定レンジとし、枠は固定のメッセージ数には対応しないとしている。"
     ],
     "primarySources": [
       {
         "site": "OpenAI Help Center",
         "title": "Understanding ChatGPT and Codex usage limits",
         "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      },
+      {
+        "title": "Managing usage with GPT-6 Astra in Work and Codex",
+        "site": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
       }
     ]
   },
@@ -1131,7 +1137,8 @@ const ARTICLES_BODY_2026_12 = {
       "OpenAI Codex は安定版 0.172.0（11月24日）のままだ。プレリリースの rust-v0.174.0-alpha.10 が 11月30日に出たが、変更点の記載はない。alpha 版は 1日に複数本出る日常ビルドのため、単独での記事化はしない。",
       "Gemini CLI は安定版 0.71.1（11月24日）のまま、プレビュー版 0.72.0-preview.0 にも新版はない。nightly ビルドのみ 11月30日分（0.73.0-nightly.20261130）が公開されたが、日次ビルドのため単独での記事化はしない。Qwen Code 0.29.1（11月29日）、OpenCode 2.4.3（11月29日）、Cline 4.1.28（11月26日）、Antigravity CLI 1.5.20（11月29日）に新版はない。",
       "GitHub Copilot CLI は安定版 1.0.117（11月27日）のままだが、12月1日時点で最新のプレリリースは 1.0.118-3 だ。Cursor CLI は 2026.12.01 の日付版が確認できたが、変更内容の changelog はない。Cursor エディタも 3.32.24（11月30日）が確認されている。背景として、11月30日に Cursor は Grok Build に改名され、CLI は Grok Build 2.0 へ移行中だ。Grok Build 自体は安定版 1.0.96／alpha 1.0.97 のままで、1.0.98 との主張は公式 changelog で確認できていないため扱わない。",
-      "【追記 2026-12-03】各 CLI ツールのバージョン状況をまとめた表を追加した。"
+      "【追記 2026-12-03】各 CLI ツールのバージョン状況をまとめた表を追加した。",
+      "本記事で触れたプレリリース版（Codex rust-v0.174.0-alpha.10、GitHub Copilot CLI 1.0.118-3、Cursor CLI 2026.12.01、Cursor エディタ 3.32.24）については、公式に版別の変更内容（リリースノート／changelog）を確認できなかった。そのため、これらの版については変更内容を記載していない。安定版の新版が出た時点で、変更内容を確認して別途取り上げる。"
     ],
     "tables": [
       {
@@ -2948,7 +2955,8 @@ const ARTICLES_BODY_2026_12 = {
       "Qwen Code は 0.29.2 になった（12月2日）。セッションスキルの一覧を返す読み取り専用 API、Web Shell のモデルごとの既定値、PreToolUse フックの並行実行による高速化、アラビア語の完全対応などが入った。プレビュー 0.29.2-preview.0 も 12月1日に出ている。nightly は 0.29.1-nightly.20261201 のままだ。",
       "Grok Build は最新版 2.0.6 になった（12月1日、公式 changelog）。11月30日の 2.0 で、Grok Build のターミナルインターフェースと Cursor のアップグレードされたエージェントハーネスが統合された。サードパーティモデル、JavaScript ワークフロー、エージェント間メッセージ、リモートコントロールが 1つの CLI に入る。旧来の Grok CLI からは grok update --channel unified、旧来の Cursor CLI からは cursor-agent update --channel grok で移行できる。従来の 1.0.x 系（安定版 1.0.97／alpha 1.0.98）はレガシーの Grok CLI の系統で、今後は 2.0 系で追う。2.0.6 ではセッション選択画面の改善、grok --sandbox enabled でのワークスペースサンドボックスの起動、ヘッドレス実行での改行区切り JSON イベントストリーム出力などが入った。",
       "Claude Code は 2.1.334 のままだ。OpenCode は 2.4.3 のままだが、リポジトリが sst/opencode から anomalyco/opencode へ移管されていた。Cline は 4.1.28 のままだ。GitHub Copilot CLI は安定版 1.0.118 のままだが、プレリリースは 1.0.119-3 になった（12月2日）。Antigravity CLI は 1.5.21 のまま、Mistral Vibe は 3.2.0 のままだ。Cursor エディタの現行版番号は、公式 changelog が TUI のみを扱うため確認できていない。",
-      "【追記 2026-12-03】各 CLI のバージョンを一覧にした表を追加した。"
+      "【追記 2026-12-03】各 CLI のバージョンを一覧にした表を追加した。",
+      "GitHub Copilot CLI のプレリリース 1.0.119-3（12月2日）については、公式に版別の変更内容を確認できていないため、本記事では変更内容を記載していない。安定版に取り込まれた時点で、変更内容を確認して取り上げる。"
     ],
     "tables": [
       {

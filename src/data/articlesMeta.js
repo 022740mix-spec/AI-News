@@ -2018,7 +2018,7 @@ export const ARTICLES_META = [
     "type": "news",
     "category": "product",
     "title": "金融版 Claude Code「Dexter」が話題 — 200行のオープンソースで株式分析・投資判断を自動化",
-    "excerpt": "ターミナルで動作する自律型金融リサーチエージェント Dexter が GitHub で1.7万スターを獲得し話題に。約200行のコードで構築され、タスク計画・自己検証・リアルタイム市場データ分析を行う。Claude / Codex / ローカル LLM に対応。",
+    "excerpt": "ターミナルで動作する自律型金融リサーチエージェント Dexter が GitHub で2.8万スターを獲得し話題に。約200行のコードで構築され、タスク計画・自己検証・リアルタイム市場データ分析を行う。Claude / Codex / ローカル LLM に対応。",
     "date": "2026-03-28",
     "newsDate": "2026-03-28",
     "author": "AI News 編集部",
