@@ -2570,7 +2570,8 @@ const ARTICLES_BODY_2026_12 = {
       "資金面では、OpenAI が資金を出す AWS クレジットが最大 2,500万ドル用意される。プログラム全体の総額で、対象顧客は 1社あたり最大 5万ドル、期限は 2027年3月31日までだ。",
       "AWS Continuum と OpenAI の Daybreak の連携、Bedrock Managed Agents for OpenAI のパブリックプレビュー、両社と OpenAI Deployment Company による共同フォワードデプロイエンジニアリング（FDE）プログラムも発表された。",
       "openai.com は今回の環境から到達できないため、本記事は OpenAI 公式ブログの全文転載と、それに一致する複数の報道で確認している。",
-      "【追記 2026-12-03】Bedrock でのモデル提供と AWS クレジットの条件をまとめた表を追加した。"
+      "【追記 2026-12-03】Bedrock でのモデル提供と AWS クレジットの条件をまとめた表を追加した。",
+      "【追記 2026-12-04】OpenAI のモデルは AWS AI Factories を通じて顧客のデータセンター内でも利用できるようになった。AWS が 12月2日に発表したもので、Amazon Bedrock 経由で提供され、推論は顧客のセキュリティ境界内に留まる。AWS がデータセンター内に専用インフラを構築・運用し、開発者はクラウド版と同じ Bedrock API を使う。Anthropic の Claude も同じ枠組みで AI Factories 経由の提供が始まっている（既報）。対象モデルや地域、料金は公表されていない。"
     ],
     "tables": [
       {
@@ -2633,6 +2634,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Amazon",
         "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches",
         "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+      },
+      {
+        "title": "AWS and OpenAI partner to help enterprises scale AI securely",
+        "site": "About Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
       }
     ]
   },
@@ -2640,9 +2646,10 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "OpenAI は 12月1日 16:00 PST（日本時間 12月2日 09:00）に、有料の ChatGPT Work と Codex アカウントの利用枠を全世界で一斉にリセットした。対象は Plus、Pro、Business、Enterprise だ。発表は 12月1日、ChatGPT Work と Codex のプロダクト責任者 Thibault Sottiaux 氏による X 投稿で行われた。Sottiaux 氏の投稿は 2026年12月1日 06:13 UTC のもので、「Global reset tomorrow around 4pm PST」と述べており、投稿時刻から「tomorrow」は 12月1日 16:00 PST を指す。",
       "リセットは、12月から ChatGPT（Chat／Work）と Codex が 1つの共有トークンプールに統合されることに伴う措置だ。従来は ChatGPT と Codex で枠が分かれていた。各プランのトークン枠の数値は OpenAI から公表されていない。",
-      "リセットは実施済みだ。Sottiaux 氏は 12月2日 04:44 UTC の X 投稿で完了を確認した。あわせて、12月2日中（米太平洋時間の終日＝日本時間 12月3日 17:00 まで）にもう一度リセットする予定だと予告しているが、実施時刻は未定だ。12月3日 15:00 時点で、完了を示す投稿はリセット履歴トラッカーに記録されていない。",
+      "リセットは実施済みだ。Sottiaux 氏は 12月2日 04:44 UTC の X 投稿で完了を確認した。あわせて、12月2日中（米太平洋時間の終日＝日本時間 12月3日 17:00 まで）にもう一度リセットする予定だと予告しているが、実施時刻は未定だ。その後、Sottiaux 氏は 12月2日 23:47 PST（日本時間 12月3日 16:47）の X 投稿で「My dot just confirmed that the reset is done」と完了を確認した。予告された期限（日本時間 12月3日 17:00 まで）に収まった。x.com は今回の環境から到達できないため、投稿の原文は複数のリセット履歴トラッカーが引用する内容で確認している。完了時刻はトラッカー間で 20分ほどの食い違いがあるが、多数派は 07:47 UTC（日本時間 16:47）としている。",
       "【追記 2026-12-03】Thibault Sottiaux 氏の発表ポストの埋め込みと、リセットの概要をまとめた表を追加した。",
-      "初版はリセットの実施日を「12月2日 16:00 PST」と記載していたが、Sottiaux 氏の発表投稿の時刻（2026-12-01T06:13:50Z）から「tomorrow」は 12月1日を指すため、実施日は 12月1日 16:00 PST（日本時間 12月2日 09:00）が正しい。タイトルの「12月2日に全世界リセット」は日本時間の日付として正しいため変更していない。本文と表を訂正した。"
+      "初版はリセットの実施日を「12月2日 16:00 PST」と記載していたが、Sottiaux 氏の発表投稿の時刻（2026-12-01T06:13:50Z）から「tomorrow」は 12月1日を指すため、実施日は 12月1日 16:00 PST（日本時間 12月2日 09:00）が正しい。タイトルの「12月2日に全世界リセット」は日本時間の日付として正しいため変更していない。本文と表を訂正した。",
+      "【追記 2026-12-04】12月2日分のリセットは 12月3日 16:47 JST に完了したことを確認した。次回のリセット予定は発表されていない。"
     ],
     "tables": [
       {
@@ -2667,7 +2674,7 @@ const ARTICLES_BODY_2026_12 = {
           ],
           [
             "次回のリセット",
-            "12月2日中（米太平洋時間の終日＝日本時間 12月3日 17:00 まで）に実施予定。時刻は未定。12月3日 15:00 時点で完了の記録なし"
+            "12月2日分は 12月3日 16:47 JST に完了。次回の予定は発表されていない"
           ]
         ]
       }
@@ -2705,6 +2712,16 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Codex usage limit reset history",
         "site": "WhenReset.fyi",
         "url": "https://www.whenreset.fyi/codex/history"
+      },
+      {
+        "title": "My dot just confirmed that the reset is done",
+        "site": "X（@thsottiaux）",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043"
+      },
+      {
+        "title": "Codex usage limit reset tracker",
+        "site": "willcodexresets.com",
+        "url": "https://willcodexresets.com/"
       }
     ]
   },
@@ -4057,7 +4074,8 @@ const ARTICLES_BODY_2026_12 = {
       "声明の全文は次のとおりだ。「We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.」",
       "背景にあるのは、12月2日に NSA、米サイバーセキュリティ・インフラセキュリティ庁（CISA）、米国家サイバー長官室が出した声明だ。声明は、米国の AI 企業が暗号システムの安全性に影響する発見を政府に開示したとして、政府の国家安全保障システム（NSS）の所有者・運用者・供給者に対し、PQC への移行を直ちに加速するよう求めた。NSA の助言「Immediate Actions to Push Toward Post-Quantum」は、移行先として ML-KEM-1024 と ML-DSA-87 を挙げている。",
       "どの発見が、どの暗号方式に影響するのかは非公開だ。声明も、どの企業が何を開示したのかを明らかにしていない。11月30日に Anthropic が公開した格子暗号の理論論文（既報）が背景にあるが、独立した暗号学者の評価グループ CIRG は、公開された結果の実務への影響は現状では小さいと評価している。Cloudflare の暗号チームも同じ結論に達している。",
-      "Cloudflare の Matthew Prince CEO は X で、内容は明かせないが緊急だとして、暗号システムの PQC への移行を急ぐよう呼びかけた。なお、Cloudflare の当初の投稿には SpaceX も署名者として挙がっていたが、後の投稿と Anthropic・OpenAI のサイトに掲載された版では 8社のみになっている。"
+      "Cloudflare の Matthew Prince CEO は X で、内容は明かせないが緊急だとして、暗号システムの PQC への移行を急ぐよう呼びかけた。なお、Cloudflare の当初の投稿には SpaceX も署名者として挙がっていたが、後の投稿と Anthropic・OpenAI のサイトに掲載された版では 8社のみになっている。",
+      "【追記 2026-12-04】Cloudflare は 12月3日、完全なポスト量子暗号への移行期限を 2029年から 2027年へ前倒しすると発表した（同社のブログ「Project Quantum Leap」）。理由として AI による研究の加速と、12月2日の NSA・CISA・国家サイバー長官室の共同声明を挙げている。ブラウザ経由の接続の 73% はすでに PQC で暗号化されているという。2026年末までに主要なシステム基盤が PQC に対応し、2027年第1四半期にポスト量子の Merkle Tree 証明書の発行を開始、2027年第2四半期に PQC の JWT・TLS・SSH へ対応し、2027年末までに全製品と社内インフラを完全な PQC にする計画だ。"
     ],
     "tables": [
       {
@@ -4079,6 +4097,10 @@ const ARTICLES_BODY_2026_12 = {
           [
             "2026年12月3日",
             "米テック 8社、NIST の PQC 標準への移行を促す共同声明を発表"
+          ],
+          [
+            "2026年12月3日",
+            "Cloudflare、完全な PQC 移行の期限を 2029年から 2027年へ前倒し"
           ]
         ]
       }
@@ -4103,6 +4125,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "9to5Mac",
         "title": "Apple and other tech giants back US government's new encryption guidance",
         "url": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/"
+      },
+      {
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "site": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/project-quantum-leap"
       }
     ]
   },
@@ -4899,6 +4926,1000 @@ const ARTICLES_BODY_2026_12 = {
         "title": "openai/codex releases",
         "site": "GitHub",
         "url": "https://github.com/openai/codex/releases"
+      }
+    ]
+  },
+  "nvidia-huang-senate-hearing-2026": {
+    "body": [
+      "米上院銀行・住宅・都市問題委員会は 2026年12月3日 10:00 ET（日本時間 12月4日 00:00）、公開聴証会「Protecting America's AI Advantage: Oversight of US Export Controls」を開催した。NVIDIA の Jensen Huang 氏は唯一の証人として約3時間にわたり証言した。委員長は共和党の Tim Scott 氏、筆頭委員は民主党の Elizabeth Warren 氏。12月1日の下院 2委員会による約12時間の非公開聴取、12月2日の法務責任者 Tim Teter 氏の非公開聴取に続くもので、事前書面は本サイトの既報で扱った。本記事は質疑の新情報のみを扱う。",
+      "最大の新情報は、Huang 氏がこれまで公に否定してきたチップの中国への転用について、質疑で初めて認めたことだ。Scott 委員長に密輸が行われていると思うかと問われ、Huang 氏は「Regretfully, I do believe that computers are being smuggled with our chips in it.（残念ながら、我々のチップを搭載したコンピュータが密輸されていると思う）」と述べた。ただし「NVIDIA が転用すると信じる顧客に制限対象チップを売ったことはない」との立場は維持し、チップがコンピュータメーカーを経てデータセンターやクラウド事業者に渡る多段階のサプライチェーンの複雑さを理由に挙げた。",
+      "Megaspeed についても新情報が出た。Huang 氏は、Megaspeed をめぐる米政府の調査の存在を 2024年に初めて知ったと述べた。その後、Megaspeed がデータセンターの一部チップについて NVIDIA の調査を拒んだことが判明し、NVIDIA は 2025年6月に Megaspeed を販売停止（no-sell）リストに入れた。Megaspeed は不正を否定している。なお、Megaspeed が転用している可能性を知った時期については 2025年とする報道もあり、こちらは「調査の存在を知った時期」とは対象が異なるため、両者を混同してはならない。",
+      "質疑では、Huang 氏が no-sell リスト入りを知った時期や Alice Huang 氏と話したかどうかを問われ、「思い出せない」と繰り返した。Alice Huang 氏との関係は 2024年後半から 2025年後半〜2026年初頭まで続き、no-sell リスト入りを知った後も関係を続けていたことが明らかになった。Alice Huang 氏がシンガポール当局に拘束された際に同氏から何か知っているかと尋ねる電話を受け、法務責任者の Teter 氏に相談し、Teter 氏が米商務省に連絡したと信じると証言した。Teter 氏が商務省の Kessler 次官に連絡したこと自体は、2025年11月の Bloomberg 報道（匿名の関係者による）が伝えたもので、Huang 氏はこの日の証言で Kessler 次官への連絡を直接確認してはいない。Alice Huang 氏は NVIDIA への就職を希望し、Huang 氏が担当チームに面談させたが採用されなかった。",
+      "Huang 氏は、Alice Huang 氏とは別に、直属の部下である NVIDIA 上級幹部とも不倫関係にあったことを初めて公に認めた。これが社内行動規範違反であり、11月12日の辞任理由だと述べた。Kennedy 議員とのやり取りでは、Alice Huang 氏について「スパイだとは思わなかった。危険信号は上がらなかった」とも述べ、中国国家安全部（MSS）の存在を今は知っていると認めた。",
+      "両党の議員が Huang 氏の信用を激しく批判した。Warren 氏は「国民と投資家に嘘をついた」とし、Scott 委員長は「国家安全保障が危険にさらされた。あなたは浄化作業班の一員にも隠蔽班の一員にもなれる」と述べた。Catherine Cortez Masto 氏は「故意の盲目か、ただの無能か」と問い、Huang 氏の安保クリアランス（外国人との接触の報告義務）について、弁護士の助言で報告しなかったと述べた点も追及された。CNBC 報道（中国のチップが衛星の訓練に使われ、イランが米軍を標的に利用した）について問われ、Huang 氏は「Terrible, sir（ひどいことです）」と答え、経緯は「分からない。調べる」と述べた。",
+      "対応策として Huang 氏は、チップの密輸防止のため最高コンプライアンス責任者、最高セキュリティ責任者、グローバルインテリジェンス担当副社長の 3つの新ポストを設けたと述べた。汚職をめぐる追及では、NVIDIA がトランプ大統領のホワイトハウス舞踏室プロジェクトに 2,500万ドルを寄付したことを認めた。Meeks 下院議員の説明によれば、寄付の数か月後に政権は H200 の対中販売を認めた。Huang 氏は寄付と輸出の決定は無関係だと主張しており、寄付が決定に影響したことは公には立証されていない。トランプ大統領は辞任後に 2度 Huang 氏に電話し、最初は家族の様子を尋ねるためだったといい、復帰を取締役会に働きかけた。Huang 氏は見返りを期待されていないと信じると述べ、トランプ氏と Lutnick 商務長官が NVIDIA 株を持つことは知らなかったと述べた。聴証会の最中、トランプ氏は Truth Social に投稿し、Warren 氏を攻撃しつつ Huang 氏を擁護した。",
+      "聴証会後、同日中に Scott 委員長が NVIDIA に対し正式な記録保全命令を発出した。2023年1月1日以降の記録（Megaspeed、Supermicro、Jiangsu Lettall Electronic 関連各社、11月8日に発表した社内調査、2026年10月15日以降の取締役会議事録）の保全を求め、12月10日までに書面での保全実施の確認を求めた。委員会は Huang 氏にフォローアップ質問への回答期限として 1か月を与えた。NVIDIA は聴証後、Huang 氏と Teter 氏が今週の議会質疑に計 25時間対応したと発表し、証言を擁護した。議員らからは NVIDIA 取締役会と Lutnick 商務長官への召喚状発行を求める声が上がった。取締役会への召喚状は提案の段階だが、Lutnick 長官については、12月17日の公聴会に出席しなければ召喚状を出すことが委員会の採決で既に承認されている。召喚状そのものはこの時点では発行されていない。なお、NPR は司法省が NVIDIA に召喚状を送付したと報じているが、根拠は匿名の関係者 1名の話であり、単独ソースの匿名情報である点に注意が必要だ。NVIDIA 株は聴証会中に上下し、木曜午後の時点で 1.3%安だった。Reuters によれば同社の時価総額は今年の高値から 1兆ドル超下落している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "上院公聴会の質疑で明らかになった要点",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "チップ密輸の認定",
+            "「我々のチップを搭載したコンピュータが密輸されていると思う」と初めて認めた。ただし転用すると信じる顧客への販売は否定"
+          ],
+          [
+            "Megaspeed",
+            "政府調査の存在を 2024年に知った。調査拒否を受け 2025年6月に販売停止リスト入り"
+          ],
+          [
+            "Alice Huang 氏",
+            "2024年後半から 2025年後半〜2026年初頭まで関係。拘束時に何か知っているかと尋ねる電話を受け、法務責任者に相談"
+          ],
+          [
+            "直属上級幹部との不倫",
+            "初めて公に認めた。社内行動規範違反で 11月12日の辞任理由"
+          ],
+          [
+            "新設ポスト",
+            "最高コンプライアンス責任者、最高セキュリティ責任者、グローバルインテリジェンス担当副社長"
+          ],
+          [
+            "記録保全命令",
+            "Scott 委員長が同日中に発出。2023年1月以降の記録の保全を 12月10日までに書面で確認するよう求めた"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Reuters",
+        "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+        "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+      },
+      {
+        "site": "NPR",
+        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+        "url": "https://www.wkyufm.org/news/2026-12-03/what-we-learned-from-nvidia-ceo-jensen-huangs-senate-testimony"
+      },
+      {
+        "site": "USA Today",
+        "title": "Senators grill Jensen Huang on Nvidia chips reaching China: 6 takeaways",
+        "url": "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-senate-grilling-takeaways/93073167007/"
+      },
+      {
+        "site": "Channel NewsAsia",
+        "title": "Nvidia CEO acknowledges chip smuggling in public grilling at US Senate",
+        "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+      },
+      {
+        "site": "Al Jazeera",
+        "title": "Nvidia's Jensen Huang to face the US Senate: What to know, what's at stake",
+        "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
+      },
+      {
+        "site": "The Tribune",
+        "title": "Computers being smuggled with our chips: Jensen Huang at Senate hearing cites complex supply chain",
+        "url": "https://www.tribuneindia.com/news/usa-news/computers-being-smuggled-with-our-chips-jensen-huang-at-senate-hearing-cites-complex-supply-chain/"
+      },
+      {
+        "site": "Breitbart",
+        "title": "VIDEO — Sen. Kennedy Grills Jensen Huang, Who Admits He Failed to See 'Red Flags' from Suspected Chinese Spy",
+        "url": "https://www.breitbart.com/politics/2026/12/03/video-sen-kennedy-grills-jensen-huang-who-admits-he-failed-to-see-red-flags-suspected-chinese-spy-what-was-first-clue-sherlock/"
+      },
+      {
+        "site": "TSN",
+        "title": "Huang testimony",
+        "url": "https://tsnmedia.org/huang-testimony/"
+      }
+    ]
+  },
+  "cognition-78b-valuation-2026": {
+    "body": [
+      "AI コーディングエージェント Devin を手がける Cognition は 2026年12月3日、30億ドル超の新規資金調達を 780億ドルの評価額で実施したと発表した。調達を主導したのは Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenir の 5社。ラウンドの名称は、確認した発表では明らかにされていない。資金の使途としては、発表で「チームとして働くエージェント」と「ソフトウェアの安全確保」の 2つが優先事項として挙げられている。",
+      "わずか 3か月前の 2026年9月8日にはシリーズ E で 20億ドル超を調達し、評価額は 480億ドルだった。評価額は 480億ドルから 780億ドルへ約63%上昇したことになる。Cognition の評価額は 2026年を通じて急ピッチで上がり続けており、今回の調達はその流れをさらに加速させるものだ。",
+      "事業の伸びも評価額の上昇を裏付けている。収益ラン rate は約9億ドルから 14億ドル超へ拡大した。1日あたりの Devin によるマージ済みプルリクエスト数は 95%増えた。",
+      "製品面では、Devin Bots が最も成長の速い製品になっている。Devin Security 2.0 も投入され、セッションは最大で 40%コスト効率化された。約20%のセッションがセキュリティ関連で、Devin Security のスキャン数は 2か月で 5倍に増えた。",
+      "顧客事例として、Citi では 1万4,000人のエンジニアが Devin を利用し、技術ベンダー支出を 30%削減、ROI は 20倍超とされる。Gap はダウンタイム回避により数百万ドルの売上を回復したとしている。いずれも Cognition の発表による数値である。",
+      "今回の調達により、Cognition は AI コーディングエージェント市場での先行者としての地位をさらに固めた。ただし評価額の急上昇が事業の実態に見合うかどうかは、今後の収益の伸びと製品の定着が問われる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "9月のシリーズ E との比較（Cognition の発表値）",
+        "headers": [
+          "項目",
+          "2026年9月8日（シリーズ E）",
+          "2026年12月3日（今回）"
+        ],
+        "rows": [
+          [
+            "調達額",
+            "20億ドル超",
+            "30億ドル超"
+          ],
+          [
+            "評価額",
+            "480億ドル",
+            "780億ドル（約63%上昇）"
+          ],
+          [
+            "収益ラン rate",
+            "約9億ドル",
+            "14億ドル超"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Cognition",
+        "title": "Cognition at $78B",
+        "url": "https://cognition.com/blog/cognition-at-78b"
+      },
+      {
+        "site": "Reuters",
+        "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+        "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+      },
+      {
+        "site": "TechCrunch",
+        "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+      }
+    ]
+  },
+  "minimax-m4-2026": {
+    "body": [
+      "MiniMax は 2026年12月3日、新フラッグシップモデル MiniMax M4 を公開した。2.74兆パラメータのネイティブマルチモーダル MoE で、トークンあたり 66B パラメータが活性化し、コンテキストは 100万トークン。MiniMax API（モデル ID は MiniMax-M4）、M Plan、MiniMax Code で利用できる。価格は入力 100万トークンあたり 0.80ドル、出力 3.10ドル、キャッシュ読み取り 0.05ドル。",
+      "発表の軸は「計算制約下でのスケール」だ。Huawei Ascend 950DT など中国製アクセラレータを含む異種ハードウェアで効率的に学習・推論できる設計をうたう。MiniMax Sparse Attention 2（MSA2）と MFlashKV による KV キャッシュの SSD オフロードがその中核で、技術レポートによれば Ascend 950DT 1チップあたり 1,589トークン／秒（ユーザーあたり 100トークン／秒の動作点）を達成したという。",
+      "ただし「オープンウェイト」をうたう一方で、重み自体は未公開だ。重みはリポジトリで「近日公開」とされ、社内および第三者による安全性評価の完了後、数週間以内の公開を目指すとしている。公開の日付もライセンスも未定で、現時点では重みを実際に確認することはできない。",
+      "ベンチマークの数値は MiniMax の技術レポートに掲載されたもので、独立した再検証はない。FrontierCode-AA は Artificial Analysis、Vals Index は Vals による外部評価を MiniMax が引用したものだが、MiniMax 自身による測定・引用である点に変わりはない。FrontierCode-AA 2.0 は 33.0 で、Claude Fable 5.2 の 48.8、Opus 5.5 の 46.9、GPT-6.2 Sol と Gemini 4 Neon の 44.4 を下回る。Terminal Bench 4.1 は 56.6 で、Kimi K3.1 Pro の 68.2 が上回った。SWE-Marathon v1.2 は 44.0、Posttrain Bench v1.2 は 38.2、GDPx v1.0 は 5.3、OSWorld v2.1 は 80.0、Finance Agent v2 は 66.7 だった。独立評価の Vals Index v2.2 では 61.65%で、Kimi K3.1 Pro の 60.88%、DeepSeek V4.1 Flash の 59.66%、Amazon Ergo の 56.24% を上回ったが、Gemini 4 Neon の 69.23%、Claude Fable 5.2 の 70.06% には届かなかった。",
+      "比較表（MODEL_COMPARISON）への追加は行わない。Terminal Bench 4.1 と OSWorld v2.1 は、比較表の列の版と合わないためだ。FrontierCode-AA や SWE-Marathon なども比較表の列にはなく、版の違いがある数値は比較表の列に入れず、本記事の表と本文で版付きで示すのが既存の方針に沿う。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "主要ベンチマークの比較（MiniMax の技術レポート掲載値。独立した再検証なし。FrontierCode-AA と Vals Index は外部評価の引用）",
+        "headers": [
+          "ベンチマーク",
+          "MiniMax M4",
+          "比較（自社発表値）"
+        ],
+        "rows": [
+          [
+            "FrontierCode-AA 2.0",
+            "33.0",
+            "Claude Fable 5.2: 48.8、Opus 5.5: 46.9、GPT-6.2 Sol: 44.4、Gemini 4 Neon: 44.4、Kimi K3.1 Pro: 25.5、DeepSeek V4.1 Flash: 28.2"
+          ],
+          [
+            "Terminal Bench 4.1",
+            "56.6",
+            "Kimi K3.1 Pro: 68.2 が上回る"
+          ],
+          [
+            "SWE-Marathon v1.2",
+            "44.0",
+            "—"
+          ],
+          [
+            "OSWorld v2.1",
+            "80.0",
+            "—"
+          ],
+          [
+            "Vals Index v2.2",
+            "61.65%",
+            "Claude Fable 5.2: 70.06%、Gemini 4 Neon: 69.23%、Kimi K3.1 Pro: 60.88%、DeepSeek V4.1 Flash: 59.66%"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "MiniMax",
+        "title": "MiniMax API release notes — models",
+        "url": "https://platform.minimax.io/docs/release-notes/models"
+      },
+      {
+        "site": "Kingy",
+        "title": "MiniMax M4",
+        "url": "https://kingy.ai/blog/minimax-m4/"
+      }
+    ]
+  },
+  "deepmind-cohen-lenstra-gemini-4-2026": {
+    "body": [
+      "Google DeepMind と数学者の Carlo Pagano 氏は、1984年の Cohen–Lenstra 予想の 5-torsion の場合の証明を主張するプレプリント 2本を公開した。Google DeepMind の公開リポジトリ google-deepmind/superhuman の cohen_lenstra ディレクトリに掲載され、プレプリントの日付は 2026年12月3日。ブログ記事や記者発表はなく、リポジトリへの静かな掲載だった。",
+      "主論文は 191ページで、虚二次体の類群における 5-torsion の平均サイズが 2 であることの証明を主張する。Cohen と Lenstra が 1984年に予測した値と一致する。companion 論文は 70ページで、二次体の類群における 3-torsion の 2次モーメントの上限を主張し、実・虚の二次体で正の割合において 3 が類数を割ることが従うとされる。",
+      "証明は DeepMind の社内マルチエージェントシステム Cogentic（Gemini 4 の社内版で動作）が生成し、Pagano 氏が指揮した。Thang Luong 氏率いる DeepMind の「Discovery Strike」の取り組みの一環で、Aletheia 2（DeepMind の数学研究エージェントの後継）も一般化の開発を支援した。",
+      "ただし検証可能性には大きな留保がある。リポジトリによれば、両論文の主定理は Lean 4 で形式化・検証済みで、Lean の標準公理を超えるカスタム公理は使っていないとされる。しかし Lean 4 のコードはまだ公開されておらず、リポジトリは「近日追加」としている。外部の研究者は現時点では検証を実行できない。プレプリントは査読を受けておらず、arXiv にも未掲載だ。",
+      "したがって本件はあくまで「証明の主張」として扱うべきで、数学的な正しさが確立したわけではない。外部専門家の見解も現時点では確認できていない。12月2日に本サイトで掲載した Anthropic の不変部分空間問題の反例と同様、「主張」であることと検証コード未公開を明記したうえでの掲載となる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "公開されたプレプリント 2本の主張",
+        "headers": [
+          "論文",
+          "主張する内容"
+        ],
+        "rows": [
+          [
+            "主論文（191ページ）",
+            "虚二次体の類群における 5-torsion の平均サイズが 2 であることの証明。1984年の Cohen–Lenstra 予想と一致"
+          ],
+          [
+            "companion 論文（70ページ）",
+            "二次体の類群における 3-torsion の 2次モーメントの上限。実・虚の二次体で正の割合において 3 が類数を割ることが従うとされる"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google DeepMind",
+        "title": "google-deepmind/superhuman — cohen_lenstra",
+        "url": "https://github.com/google-deepmind/superhuman"
+      },
+      {
+        "site": "TradingView（Crypto Briefing）",
+        "title": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models",
+        "url": "https://www.tradingview.com/news/cryptobriefing:deb271bab094b:0-google-deepmind-claims-proof-of-cohen-lenstra-5-torsion-conjecture-using-gemini-4-models/"
+      },
+      {
+        "site": "MLQ.ai",
+        "title": "Google DeepMind claims Cohen-Lenstra 5-torsion proof with Gemini 4",
+        "url": "https://mlq.ai/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4/"
+      }
+    ]
+  },
+  "us-baaja-signed-data-center-costs-2026": {
+    "body": [
+      "トランプ大統領は 2026年12月3日、内務省での署名式で Bipartisan American Affordability and Jobs Act（BAAJA、超党派の手頃さと雇用法）に署名し、同法が成立した。連邦許認可の迅速化と環境レビューの縮小が主眼の包括法で、規模は約 500ページに及ぶ。",
+      "AI に関連する核心はデータセンター条項にある。データセンター開発者に対し、施設の電力に必要な発電・送電へのコスト負担を義務化し、他の小売顧客へのコスト転嫁を禁じる。ホワイトハウスはこの仕組みを「Ratepayer Protection Pledge（料金支払者保護の誓約）の法制化」と説明している。背景には、AI データセンターの電力需要の増加に伴う電気料金への懸念が政治問題化していたことがある。政権はデータセンター建設の加速が、AI の開発と展開に必要な計算能力を支えると位置づけている。",
+      "具体的な仕組みは次のとおりで、内容は法律事務所の分析による。連邦エネルギー規制委員会（FERC）に対し、90日以内にデータセンター向け送電料金の算定方法を改定するよう指示する。データセンターは既存送電網のコスト分担と、新規送電網投資のコストの両方を負担する。送電網が逼迫したときにサービス中断を受け入れる顧客向けの低コスト選択肢も設けられる（第2107条）。電力会社はデータセンター対応コストを他の小売顧客に転嫁できない。データセンターは建設開始前に、必要な送電網増強の資金保証を提供しなければならない。エネルギー省（DOE）には Data Center Community Assistance Program（データセンター地域支援プログラム）とツールキットの創設が指示される（第2117条）。",
+      "議会経過は次のとおり。上院は 11月19日に 62対33で可決した。民主党会派から 15名（民主党 14名と無所属のキング議員）が賛成に回り、共和党の Hawley 議員と Rounds 議員が反対した。下院は 12月1日に 249対176で修正なしで可決した。民主党 46名と無所属 1名が共和党 202名に加わった。下院規則委員会は 11月30日に、修正を禁じるクローズドルールを 8対5で承認していた。",
+      "政権が主張する効果は次のとおりで、いずれも政権や支持団体の主張であり、独立した検証はない。年間賃金 922ドル増、米国民 1人あたり年間 366ドルの節約、最大 1.5兆ドルの投資喚起である。全米製造業協会（NAM）は、製造業者に年間 40億ドル超の節約をもたらすと試算している。Grid Strategies の分析では、同法によりデータセンターから 10年間で約 550億ドルの送電コストを回収でき、現行政策より約 350億ドル多いとしているが、これは単独の分析である。",
+      "一方で批判もある。環境保護や先住民の聖地保護の弱体化を懸念する声が上がっていると Reuters は伝えている。Pettersen 議員は、環境保護の後退、部族主権への影響、公有地でのデータセンター開発促進を警告した。Jeffries 院内総務も環境レビューの弱体化と部族主権を理由に反対を呼びかけた。",
+      "法案のその他の内容として、主要な環境レビューに 2年の目標期限を設定し、NEPA・Clean Water Act・Endangered Species Act の見直し範囲を縮小する。送電線の立地承認における FERC のバックストップ権限を拡大し、原子力の許認可見直しも含む。条文の原文は未確認で、第2107条と第2117条の内容は法律事務所の分析に依拠している。FERC の料金改定など施行スケジュールの詳細も、条文原文での確認が望ましい。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "BAAJA のデータセンター関連の主要条項（法律事務所の分析による）",
+        "headers": [
+          "条項・仕組み",
+          "内容"
+        ],
+        "rows": [
+          [
+            "FERC への指示",
+            "90日以内にデータセンター向け送電料金の算定方法を改定"
+          ],
+          [
+            "コスト負担の範囲",
+            "既存送電網のコスト分担と新規送電網投資のコストの両方を負担"
+          ],
+          [
+            "低コスト選択肢（第2107条）",
+            "送電網逼迫時にサービス中断を受け入れる顧客向け"
+          ],
+          [
+            "転嫁の禁止",
+            "電力会社はデータセンター対応コストを他の小売顧客に転嫁できない"
+          ],
+          [
+            "資金保証",
+            "建設開始前に必要な送電網増強の資金保証を提供"
+          ],
+          [
+            "DOE への指示（第2117条）",
+            "Data Center Community Assistance Program とツールキットを創設"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "BAAJA の議会での票決",
+        "headers": [
+          "議院",
+          "日付",
+          "結果"
+        ],
+        "rows": [
+          [
+            "上院",
+            "11月19日",
+            "62対33で可決（民主党会派 15名が賛成、Hawley・Rounds 両氏が反対）"
+          ],
+          [
+            "下院規則委員会",
+            "11月30日",
+            "修正を禁じるクローズドルールを 8対5で承認"
+          ],
+          [
+            "下院",
+            "12月1日",
+            "249対176で可決（民主党 46名と無所属 1名が共和党 202名に加わる）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "title": "ホワイトハウス ファクトシート「Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law」",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+      },
+      {
+        "title": "Reuters「Trump signs energy and infrastructure permitting bill into law」",
+        "url": "https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/"
+      },
+      {
+        "title": "LexBlog「BAAJA Now Enacted: Key Changes & Implementation Challenges」",
+        "url": "https://www.lexblog.com/2026/12/03/baaja-now-enacted-key-changes-implementation-challenges/"
+      }
+    ]
+  },
+  "mistral-crashtral-2026": {
+    "body": [
+      "Mistral AI は 2026年12月3日、初の物理基盤モデル「Mistral Crash Dynamics」（通称 Crashtral）を発表した。車両の前面衝突で車体構造がどう変形するかを数秒で予測するモデルで、従来の有限要素シミュレーションでは数時間から最大 24時間かかる計算の、設計探索におけるスクリーニング用途を狙う。論文は 12月2日に arXiv に投稿された。以下の数値はすべて Mistral 自身の発表と論文によるもので、独立した検証はない。",
+      "モデルは 8車種・40,000超の実車フルシミュレーションで学習した。論文全体では 10車種・55,049シミュレーションが使われている。3サイズが用意され、パラメータ数は 2,900万から 15億まで。Armadillo マルチスケール Transformer が、数百万ノードの車両メッシュを数千トークン（パッチ、部品、溶接・継手などの専用トークン）に圧縮し、衝突の 5ミリ秒ごとに各ノードの変位・応力・塑性ひずみを予測する。2,000万ノード超の実車メッシュに対応し、H200 1基で 3,000万ノードメッシュのファインチューニングが可能、4基で 6,000万ノードに対応するとされる。",
+      "精度について、15億パラメータの汎用モデルは車種別専用モデルより変位で 2.7%、塑性ひずみで 4.8%高精度で、応力は同等とされる。未見のトラックでは目標精度に到達するのに 44回のシミュレーションで済み、車種別最良モデルの 108回を下回った。Mistral はミリメートル単位の精度で数秒の推論をうたっている。",
+      "同サイズのベースラインと比べると、Occupant Load Criterion（乗員荷重基準）の誤差が 14%低く、ピーク減速度が 23%低く、速度変化が 19%低いとされる。",
+      "提供形態は、パートナー・顧客向けの早期プレビューとして提供中で、オープンウェイトは 2027年1月に Hugging Face で公開される予定。その後、Forge でのファインチューニングが続く。Stellantis が自社の衝突リファレンスデータで評価中であり、Tata Consultancy Services も産業ワークフローでの評価を検討している。",
+      "対象は前面衝突のみで、側面・後面衝突は将来版で予定されている。Mistral は、従来のシミュレーション・実車試験・技術者の承認が引き続き認証の基盤であり、本モデルは設計探索の補助だと明言している。",
+      "限界もある。論文のシミュレーションは時速 35マイルでの剛性壁への前面衝突という 1条件のみで、車両モデルは 1996年から 2020年製の公開モデルに限られ、EV のバッテリーパックや乗員モデルは含まれていない。数値は Mistral 自身の発表・論文によるもので、独立検証はない点に注意が必要だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Crashtral の精度に関する Mistral の発表値（いずれも Mistral 自身の発表・論文による）",
+        "headers": [
+          "指標",
+          "内容"
+        ],
+        "rows": [
+          [
+            "汎用モデル（15億パラメータ）と車種別専用モデルの比較",
+            "変位で 2.7%高精度、塑性ひずみで 4.8%高精度、応力は同等"
+          ],
+          [
+            "未見のトラックで目標精度に到達するまでのシミュレーション回数",
+            "汎用モデル 44回、車種別最良モデル 108回"
+          ],
+          [
+            "Occupant Load Criterion の誤差（同サイズのベースライン比）",
+            "14%低い"
+          ],
+          [
+            "ピーク減速度（同サイズのベースライン比）",
+            "23%低い"
+          ],
+          [
+            "速度変化（同サイズのベースライン比）",
+            "19%低い"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "title": "Mistral AI「Mistral Crash Dynamics」",
+        "url": "https://mistral.ai/news/mistral-crash-dynamics"
+      },
+      {
+        "title": "arXiv 論文「Mistral Crash Dynamics」（2026年12月2日投稿）",
+        "url": "https://arxiv.org/html/2612.04257"
+      }
+    ]
+  },
+  "salesforce-openai-chatgptforce-2026": {
+    "body": [
+      "Salesforce と OpenAI は 2026年12月2日、提携の拡大「ChatGPTforce」を発表した。Salesforce の顧客データ、業務ワークフロー、権限を ChatGPT に直接組み込むもので、ChatGPT の週次ユーザー 12億人超をうたっている。",
+      "中核となるのは、強化された Salesforce in ChatGPT プラグイン（ベータ）だ。Salesforce の新しい MCP サーバー経由で接続し、Sales Cloud、Revenue Cloud、Marketing Cloud 向けのスキルを備える。ハンズフリーの音声操作にも対応する。",
+      "OpenAI の常駐型パーソナルエージェント Dots が、ライブの Salesforce コンテキストを使い、ChatGPT と Slack で 24時間体制で継続業務を担う。アカウントのモニタリングや会議ブリーフの更新などが挙げられている。Slack では Dots に直接メッセージを送り、チャンネルに追加し、仕事を割り振れる。",
+      "Tableau in ChatGPT プラグインと、MuleSoft MCP Bridge（既存 API をガバナンス付き MCP 接続に変換するもの）も提供開始となった。Marketing Cloud と Data 360 の広告主向け機能は即日利用可能で、購入を含むオンライン・オフラインのコンバージョンシグナルを OpenAI の広告プラットフォームへ送れる。統合顧客データからのオーディエンス構築は今後提供される。",
+      "Salesforce は自社の開発者・ナレッジワーカー向けに ChatGPT Enterprise と Codex を展開する。OpenAI の Daybreak プログラムにもパートナー兼顧客として参加する。Slackbot での音声機能は 2027年初頭に提供予定だ。価格は未公表で、プラグインと Dots の利用可否はプランとワークスペースに依存する。",
+      "位置づけとして、「〜force」名の提携としては約 3か月で 3件目となる。Anthropic の Claudeforce、Microsoft Copilot の Copilotforce（11月の Ignite で発表）に続き、OpenAI が加わった形だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "ChatGPTforce の提供状況",
+        "headers": [
+          "機能",
+          "提供状況"
+        ],
+        "rows": [
+          [
+            "Salesforce in ChatGPT プラグイン",
+            "ベータで提供。Salesforce の新 MCP サーバー経由で接続"
+          ],
+          [
+            "Dots（常駐型パーソナルエージェント）",
+            "ChatGPT と Slack で 24時間体制の継続業務を担う"
+          ],
+          [
+            "Tableau in ChatGPT プラグイン",
+            "提供開始"
+          ],
+          [
+            "MuleSoft MCP Bridge",
+            "提供開始。既存 API をガバナンス付き MCP 接続に変換"
+          ],
+          [
+            "Marketing Cloud / Data 360 の広告主向け機能",
+            "即日利用可能。統合顧客データからのオーディエンス構築は今後提供"
+          ],
+          [
+            "Slackbot での音声機能",
+            "2027年初頭に提供予定"
+          ],
+          [
+            "価格",
+            "未公表。プラグインと Dots の利用可否はプランとワークスペースに依存"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "title": "Salesforce 投資家向けニュース「Salesforce and OpenAI Introduce ChatGPTforce」",
+        "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx"
+      }
+    ]
+  },
+  "stepfun-step-5-2026": {
+    "body": [
+      "StepFun（上海）は 2026年12月1日、新フラッグシップモデル Step 5 を公開した。9月20日の Step 5 Preview から約 10週間での正式版で、ソフトウェアエンジニアリングや金融分析といった長期的なエージェント業務を想定したモデルだ。",
+      "仕様は次のとおり。スパース MoE で、総パラメータは 6,000億、トークンあたりの活性化は 270億（活性化率 4.5%）と、Preview と同じ規模の見出しだ。コンテキストは 100万トークン、最大出力は 64,000トークン。テキスト・画像・動画を入力とし、テキストを出力する。1リクエストあたり最大 60画像まで扱え、推論レベルは low から max までの 5段階。モデル ID は step-5 だ。",
+      "性能について、発表時点の公開データは Artificial Analysis によるものが中心で、他に独立評価はまだない。Artificial Analysis Intelligence Index は 40で、Preview の 29から 11ポイント上昇した。同 Index v5.0.2 では Qwen4 Max の 43に 3ポイント及ばない。1兆パラメータ未満のモデルでは首位とされる。Elo レーティングは 1,479で、Preview の 1,421から 58ポイント上昇した。タスクあたりの平均出力トークンは Preview 比 53%減、タスクあたりコストは 36%減と StepFun は主張しているが、これは Preview との比較のみで、競合モデルとの比較ではない。",
+      "提供と価格は次のとおり。StepFun の API、Qoder、Command Code、Vercel AI Gateway、OpenRouter で提供される。Qoder には 11月30日から先行投入されていた。価格は Preview と同じ。OpenRouter では入力が 100万トークンあたり 1.00ドル、キャッシュヒットが 0.10ドル、出力が 2.70ドル。StepFun プラットフォームでは入力が 7元／100万トークン、キャッシュ入力が 0.70元、出力が 20元だ。",
+      "正式版 Step 5 は API 提供のみで、重みはクローズドだ。X の発表投稿で StepFun は「Open weights are coming（オープンウェイトは近日公開）」としており、日付は示していない。Preview の重みは 10月に Hugging Face で公開済み（StepFun Model License 1.0）だ。早期ビルドが「HungerG」の名前でコーディングツールに出回っていたことが、発表で正式に Step 5 の早期ビルドだったと明かされた。",
+      "StepFun のドキュメントはベンチマーク数値を掲載しておらず、「Preview よりコーディングと知識労働のベンチマークで上回る」とのみ述べている。発表時点の公開データは Artificial Analysis によるものが中心で、他に独立評価はまだない点に注意が必要だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Step 5 の主な仕様",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "アーキテクチャ",
+            "スパース MoE"
+          ],
+          [
+            "総パラメータ",
+            "6,000億"
+          ],
+          [
+            "トークンあたりの活性化",
+            "270億（活性化率 4.5%）"
+          ],
+          [
+            "コンテキスト",
+            "100万トークン"
+          ],
+          [
+            "最大出力",
+            "64,000トークン"
+          ],
+          [
+            "入出力",
+            "テキスト・画像・動画を入力、テキストを出力。1リクエストあたり最大 60画像"
+          ],
+          [
+            "推論レベル",
+            "low〜max の 5段階"
+          ],
+          [
+            "モデル ID",
+            "step-5"
+          ],
+          [
+            "提供先",
+            "StepFun API、Qoder、Command Code、Vercel AI Gateway、OpenRouter"
+          ],
+          [
+            "価格（OpenRouter）",
+            "入力 1.00ドル／100万トークン、キャッシュヒット 0.10ドル、出力 2.70ドル"
+          ],
+          [
+            "価格（StepFun プラットフォーム）",
+            "入力 7元／100万トークン、キャッシュ入力 0.70元、出力 20元"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "title": "Dataconomy「StepFun launches Step 5 with 36% lower per-task costs」",
+        "url": "https://dataconomy.com/2026/12/01/stepfun-launches-step-5-with-36-lower-per-task-costs/"
+      },
+      {
+        "title": "Crypto Briefing「StepFun launches Step 5 AI model」",
+        "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/"
+      },
+      {
+        "title": "GPTOnline「StepFun Step 5 flagship model agents」",
+        "url": "https://gptonline.ai/stepfun-step-5-flagship-model-agents/"
+      },
+      {
+        "title": "TSN「StepFun Step 5」",
+        "url": "http://tsnmedia.org/stepfun-step-5/"
+      },
+      {
+        "title": "i10X News「StepFun Step 5 HungerG price benchmarks cost per task」",
+        "url": "http://i10x.ai/news/stepfun-step-5-hungerg-price-benchmarks-cost-per-task"
+      }
+    ]
+  },
+  "ai2-dr-tulu-2-2026": {
+    "body": [
+      "Allen Institute for AI（Ai2）は 12月1日、オープンな深層調査（Deep Research）エージェント DR Tulu 2 を公開した。Ai2 の「Beyond the Model」週間（完全オープンな研究成果を 4件連続で公開する企画）の 2件目にあたる。モデルは DR-Tulu2-4B（45.4億パラメータ）で、Qwen3.5-4B を起点に強化学習（RL）のみで訓練し、教師ありファインチューニングも、より大きな教師モデルからの蒸留も使っていない。",
+      "コンテキストは 128,000トークンで、1回の試行で最大 150回のツール呼び出しが可能だ。ウェブ検索・科学文献・金融調査の 3分野のカリキュラムで訓練した。",
+      "10件の深層調査ベンチマークの平均スコアは 49.3 だった。Ai2 によれば、オープンな深層調査エージェントとしては 10件中 9件で最先端で、例外は BrowseComp-Plus で、Tongyi DeepResearch にページ要約モデルを組み合わせたものが 53.6 対 53.1 で上回った。Qwen3.5-397B（約100倍のパラメータ）の 50.2 とは 0.9ポイント差で、最強のオープンなベースラインを平均で 9.7ポイント上回り、Nemotron 3 Super 120B-A12B を使ったエージェントより平均で 8ポイント以上上回った。",
+      "検索の有無による違いも大きい。検索なしでは DR-Tulu2-4B が 7.9（起点モデルの Qwen3.5-4B は 6.9）だが、検索ありでは 48.8（起点モデルは 31.4）になる。訓練ステージごとの平均は、初期の 30.8 から General Web 後に 42.7、Science 後に 44.3、Finance 後に 49.3 と段階的に上がった。",
+      "同時に公開した DR-Anything は、シミュレーション訓練環境を自動生成・拡張するフレームワークだ。対象ウェブページを事前に収集してローカルで配信するため、訓練中のライブ検索 API への依存をなくす。Ai2 によれば、検索 API コストは 1回あたり 4,548ドルから 17.52ドルに削減された。",
+      "モデル重み、手法、訓練インフラ、シミュレーション環境は Apache 2.0 で公開され、Hugging Face（allenai/DR-Tulu2-4B）と GitHub（allenai/dr-tulu2）で入手できる。なお、ここで挙げたベンチマークのスコアはすべて Ai2 自身の評価で、独立した検証はまだない。Ai2 の主張の射程はオープンな深層調査エージェントに限られており、非公開の最先端モデルとの直接比較は行われていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "10件の深層調査ベンチマークの平均スコア（Ai2 の自社評価。独立検証なし）",
+        "headers": [
+          "モデル／基準",
+          "平均スコア",
+          "備考"
+        ],
+        "rows": [
+          [
+            "DR-Tulu2-4B",
+            "49.3",
+            "オープンな深層調査エージェントとして 10件中 9件で最先端"
+          ],
+          [
+            "Qwen3.5-397B",
+            "50.2",
+            "約100倍のパラメータ。DR-Tulu2-4B とは 0.9ポイント差"
+          ],
+          [
+            "最強のオープンなベースライン",
+            "39.6",
+            "Ai2 の「9.7ポイント上回る」からの算出値。Tongyi DeepResearch＋ページ要約モデル"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Ai2",
+        "title": "DR Tulu 2: An Open Deep Research Agent",
+        "url": "https://allenai.org/blog/dr-tulu2"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "DR Tulu 2 (Ai2)",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "allenai/DR-Tulu2-4B",
+        "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+      },
+      {
+        "site": "GitHub",
+        "title": "allenai/dr-tulu2",
+        "url": "https://github.com/allenai/dr-tulu2"
+      }
+    ]
+  },
+  "ai2-molmoweb-2-2026": {
+    "body": [
+      "Allen Institute for AI（Ai2）は 12月2日、オープンな視覚ウェブエージェント「MolmoWeb 2」を公開した。Alibaba の Qwen3.5 をファインチューニングした 4B／9B／27B の 3サイズで、Apache 2.0 ライセンスのもと、重み・学習データ・データ生成パイプライン・学習コード・評価ハーネス・技術レポートを公開している。",
+      "性能はいずれも Ai2 の自社評価で、独立した検証はない。27B モデルは Online-Mind2Web でタスク成功率 75.3% を記録し、教師ありファインチューニング（SFT）のみの 64.8% から、実サイトでの強化学習で 10.5ポイント上がった。比較対象として、GLM-5.3-Flash が 70.7%、Claude Opus 4.6 が 65.8%（いずれも Ai2 の計測）だった。その他の自社評価値（27B）は、WebVoyager 94.2%（GLM-5.3-Flash は 95.4%）、Odysseys の完全達成率 46.0%（SFT のみ 37.8%、Claude Opus 4.6 は 44.5%）、DeepShop 68.4% だった。9B は Online-Mind2Web で 66.8%、4B は 60.3% だった。",
+      "安全性の面では、有害な要求への拒否率（WebTailBench-Refusals）が 61.9% から 95.5% に改善した。",
+      "ただし、Online-Mind2Web の判定には注意が必要だ。判定に使われたのは OpenAI の非公開モデル GPT-6 Luna で、GPT-6 Luna は学習の報酬にも使われている。Ai2 自身の再計測では、Microsoft の Fara1.5-27B が Microsoft 公表の 72.3% ではなく 57.0% となっており、ジャッジ依存のブレが大きい。Tech Times もこの点を指摘している。人間による評価では、27B の Online-Mind2Web は 72.7% だった（MarkTechPost）。",
+      "Chrome のサイドパネル拡張機能も公開され、データはユーザーが管理する GPU サーバーにのみ送る設計になっている。利用は vLLM や SGLang でのセルフホストが前提だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "MolmoWeb 2（27B）の自社評価スコア（Ai2 の計測。独立検証なし）",
+        "headers": [
+          "ベンチマーク",
+          "MolmoWeb 2 27B",
+          "比較対象（Ai2 の計測）"
+        ],
+        "rows": [
+          [
+            "Online-Mind2Web",
+            "75.3%",
+            "GLM-5.3-Flash 70.7%、Claude Opus 4.6 65.8%"
+          ],
+          [
+            "WebVoyager",
+            "94.2%",
+            "GLM-5.3-Flash 95.4%"
+          ],
+          [
+            "Odysseys（完全達成率）",
+            "46.0%",
+            "Claude Opus 4.6 44.5%"
+          ],
+          [
+            "DeepShop",
+            "68.4%",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Hugging Face",
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2"
+      },
+      {
+        "site": "Tech Times",
+        "title": "Ai2 Releases Open MolmoWeb2 Web Agent, but Closed OpenAI Judge Grades Its 75.3% Score",
+        "url": "https://www.techtimes.com/articles/332113/20261203/ai2-releases-open-molmoweb2-web-agent-closed-openai-judge-grades-its-753-score.htm"
+      },
+      {
+        "site": "MarkTechPost",
+        "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+        "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
+      }
+    ]
+  },
+  "bernie-sanders-ai-national-emergency-2026": {
+    "body": [
+      "バーニー・サンダース上院議員（無所属・バーモント州）は 12月2日、上院本会議場での演説で AI を「国家非常事態（national emergency）」と宣言し、議会に「人類への破局を防ぐ」ための行動を求めた。演説では「先進 AI の一時停止と、超知能の恒久的な禁止」を求め、今後数週間で同僚議員と協力し、一時停止と超知能禁止の法案成立を目指すとした。",
+      "根拠として挙げたのは、Geoffrey Hinton 氏や Yoshua Bengio 氏ら専門家の警告、数百万人の雇用喪失の可能性、子どものスクリーン依存と精神的健康への影響、プライバシーと民主主義への脅威だ。Anthropic からの Jacob Coxon 氏の辞任や、OpenAI 取締役の発言にも言及した。",
+      "ただし「国家非常事態」という文言を使っているものの、これは非常事態権限の発動ではない。法案の成立を求める政治的アピールだと、Cato Institute と Crypto Briefing は指摘している。演説後に立法措置はとられておらず、Sanders 氏が 9月23日に提出済みとされる「人工超知能禁止法案（Ban Artificial Superintelligence Act）」は委員会で停滞したままだ。なお、法案の正式名称と提出日は Crypto Briefing の記述のみにもとづくもので、議会公式記録での確認は未了である。",
+      "この演説は、Nvidia の Huang 氏の議会証言と同じ週に行われた。Anthropic・OpenAI・Microsoft などによる耐量子暗号への移行を求める緊急要請とも時期が重なる。"
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+      },
+      {
+        "site": "Fast Company",
+        "title": "Bernie Sanders: AI is 'national emergency' amid encryption panic",
+        "url": "https://www.fastcompany.com/91652341/bernie-sanders-declares-ai-national-emergency-amid-rising-panic-over-encryption-code-breaking"
+      },
+      {
+        "site": "Cato Institute",
+        "title": "No, Senator Sanders, There's Not an AI National Emergency",
+        "url": "https://www.cato.org/blog/no-senator-sanders-theres-not-ai-national-emergency"
+      },
+      {
+        "site": "Crypto Briefing",
+        "title": "Bernie Sanders declares AI a national emergency",
+        "url": "https://cryptobriefing.com/bernie-sanders-ai-national-emergency/"
+      },
+      {
+        "site": "GIGAZINE",
+        "title": "AI is a national emergency",
+        "url": "https://gigazine.net/gsc_news/en/20261203-ai-is-a-national-emergency/"
+      }
+    ]
+  },
+  "github-copilot-connectors-17-services-2026": {
+    "body": [
+      "GitHub は 12月3日、GitHub Copilot に17の新しいコネクタを追加したと Changelog で発表した。コネクタは GitHub が検証した MCP サーバーで、すべてパブリックプレビューとして全 Copilot プランが対象になる。既存の 30超のコネクタ（Slack、Figma、Sentry など）と合わせて利用できる。",
+      "利用例として、Copilot に Azure DevOps の作業項目を実装させたり、Cypress Cloud でテストが失敗した原因を調べさせて、同じセッションでコードを修正させたりできる。一度接続すれば、Copilot アプリ、Copilot CLI、VS Code、github.com の Copilot 全体で使える。",
+      "接続方法は、Copilot アプリの「Customize」から「Connect」を選ぶ方法、Copilot CLI の /mcp から「Connectors」タブを開く方法、VS Code の Agents ウィンドウの「Customizations」から開く方法、または github.com の Copilot カスタマイズページから開く方法がある。",
+      "管理者向けの条件もある。Copilot Business／Enterprise では、管理者が「Editor preview features」ポリシーを有効化する必要がある。企業の MCP 許可リストをワイルドカードではなく個別指定している場合は、新しいコネクタの追加も必要だ。一部のサービスには個別の要件もあり、Azure DevOps は Microsoft Entra ID アカウントが必要で、Cypress Cloud は管理者が Cloud MCP 統合を有効化する必要がある。各コネクタの料金や利用可否は Changelog に記載がなく、未確認である。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "新たに追加された17のコネクタ（GitHub の発表にもとづく）",
+        "headers": [
+          "サービス",
+          "用途"
+        ],
+        "rows": [
+          [
+            "Algolia",
+            "インデックスの検索・分析"
+          ],
+          [
+            "Attio",
+            "CRM レコード、タスク、メモの操作"
+          ],
+          [
+            "Azure DevOps",
+            "作業項目、ボード、リポジトリ、パイプラインへのアクセス"
+          ],
+          [
+            "BrowserStack",
+            "テスト情報へのアクセス"
+          ],
+          [
+            "ClickHouse",
+            "スキーマの探索と ClickHouse Cloud サービスへのクエリ実行"
+          ],
+          [
+            "Cypress",
+            "Cypress Cloud のテスト結果・失敗の確認"
+          ],
+          [
+            "Evernote",
+            "メモの読み取り・検索"
+          ],
+          [
+            "Fathom",
+            "会議データへのアクセス"
+          ],
+          [
+            "Fireflies",
+            "会議の文字起こしとインサイトへのアクセス"
+          ],
+          [
+            "Granola",
+            "会議メモの検索・探索"
+          ],
+          [
+            "Klaviyo",
+            "キャンペーンと顧客セグメントの操作"
+          ],
+          [
+            "Plaid",
+            "Plaid Dashboard の診断・分析の探索"
+          ],
+          [
+            "PlanetScale",
+            "データベースと Insights の操作"
+          ],
+          [
+            "Sanity",
+            "プロジェクト内コンテンツのクエリ・管理"
+          ],
+          [
+            "Semgrep",
+            "コードのセキュリティ問題のスキャン"
+          ],
+          [
+            "Todoist",
+            "タスクとプロジェクトの読み取り・管理"
+          ],
+          [
+            "Trello",
+            "ボードとカードの読み取り・管理"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+      },
+      {
+        "site": "GitHub",
+        "title": "GitHub Changelog feed",
+        "url": "https://github.blog/changelog/feed/"
+      }
+    ]
+  },
+  "cli-updates-2026-12-04-morning": {
+    "body": [
+      "Claude Code が 2.1.336 になった（日本時間 12月4日 03:09、npm 公開）。前回夕刊の 2.1.335 からの更新だ。Enterprise Admin Console で管理される組織向けの変更が中心で、同コンソールから適用される設定へのフックとステータスラインの追加、Amazon Bedrock／Mantle／Google Cloud Agent Platform／Microsoft Foundry 接続での base URL 対応、Bedrock プロキシの IdP サインイン（/login）などを追加した。/status に組織の AWS プロファイル等を表示し、Remote Control から処理中のエージェントチームメイトの許可プロンプトに回答できるようになった。/help のコマンド一覧に検索も追加された。修正では、数千行の編集・上書きでフリーズする問題、git が遅い環境での worktree セッション終了時の最大 10 分のハング、HTTP MCP サーバーからのツール表示の最大 25 秒の遅延などを修正した。",
+      "Codex は alpha が 0.175.0-alpha.26 になった（日本時間 12月4日 06:13、npm 公開）。安定版 0.173.0 は変更なし。同じ夜に alpha.25（12月4日 04:19）も公開されたが、alpha.26 が最新だ。GitHub リリースノートは「Release 0.175.0-alpha.26」のみで、変更内容の記載はないため、alpha.25／alpha.26 の変更内容は未確認である。なお GitHub には rust-v0.175.0-alpha.27 タグ（12月4日 06:23 JST）もあるが、調査時点で npm に同版はなく、npm の alpha タグは 0.175.0-alpha.26 のままだった。",
+      "GitHub Copilot CLI は安定版 1.0.120 になった（日本時間 12月4日 02:57、npm 公開）。前回夕刊時点ではプレリリース 1.0.120-2 だったものが安定版化した。繰り返し指定できる --extension-preload フラグ（拡張機能の開始前に信頼できる Node.js モジュールを読み込む）、--blind と --model の併用でブラインド評価時にモデル名を端末に表示しない機能、ユーザーインストール拡張機能の承認を全リポジトリ対象または現行位置の親フォルダ配下に限定できる機能などを追加した。プレビュー中の Autopilot 終了後にバックグラウンドコマンドの終了ステータスを次のメッセージに含める改善など、多数の修正を含む。プレリリース 1.0.121-0（日本時間 12月4日 05:46）も同期間に公開された。HTTPS ZIP アーカイブからのマーケットプレイスプラグインのインストール（任意の SHA-256 検証付き）、/settings と /config のダッシュボード共通化、タイムライン行の展開・キーボード操作、応答生成中の /share・/export 実行などを追加している。",
+      "Antigravity CLI は 1.5.23 になった（日本時間 12月3日 16:46、GitHub リリース）。前回夕刊時点の 1.5.22 からの更新だ。/config の Color Scheme に adaptive オプションを追加し、端末の背景に応じて Light／Dark カラースキームを自動切替できるようになった。agy acp で標準 ACP session/fork メソッドに対応し、会話の分岐が可能になった。--remote-agent セッションで ! bash モードに対応し、agy plugin validate が Agent Plugins 1.1.0 マニフェストに対応した。フルスクリーン描画時のマウスホイール／トラックパッドスクロールの不具合、/btw カード展開時のレイアウト崩れ、/permissions での共有ルール編集時の不具合などを修正している。",
+      "Mistral Vibe は 3.2.1 になった（日本時間 12月4日 02:54、GitHub リリース）。前回（12月2日朝刊時点）の 3.2.0 からの更新だ。herdr プラグインを内蔵した（既定では無効。enabled_plugins = [\"herdr\"] で有効化し、Vibe の作業・待機・アイドル状態を表示して再起動後にセッションを再開する）。Smart Approve モードで未回答のツール承認プロンプトが自動タイムアウト（既定 5 分、設定可）し、3 回連続で未回答なら自動拒否する。OS キーリングが使えない場合のファイルベースのトークンストア、vibe-acp の標準 ACP session/delete・logout 対応、cron ツールによるスケジュール済みループの編集、/effort を /thinking のエイリアス化などを追加した。Smart Approve の「このセッションでは許可」の対象を読み取り専用コマンドのクラス単位に広げる一方、危険な git push は常に確認する変更も含む。",
+      "Grok Build は 2.0.9 になった（12月3日、公式 changelog）。前回夕刊時点の 2.0.7 からの更新だ（2.0.8 は欠番）。`grok about` でバージョン・アカウント・システム詳細をテキストまたは JSON で表示できるようになり、`grok generate-rule` でプロジェクト／ユーザーのルールファイルを対話的に作成できるようになった。`--resume=-N` で N 番目に新しいセッションを再開でき、`--api-key`／`--auth-token` フラグが環境変数と同等に使えるようになった。Grok Build 2.0 のインストーラーは `cursor-agent` コマンドも作成するようになった。",
+      "新版が確認できなかったツールもある。Qwen Code は 0.29.3、OpenCode は 2.4.4、Gemini CLI は安定版 0.72.0／プレビュー 0.73.0-preview.2、Cline は 4.1.28 のままだ。",
+      "補足として、Cursor CLI は 2026.12.02（12月2日公開）で、対象期間内の新版はない。Cursor は 11月30日に Grok Build へ統合されており、従来の Cursor CLI からは cursor-agent update --channel grok で Grok Build 2.x へ移行する案内が出ている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 6,
+        "caption": "CLI バージョン一覧（2026-12-04 朝刊時点）",
+        "headers": [
+          "ツール",
+          "安定版",
+          "プレビュー／その他"
+        ],
+        "rows": [
+          [
+            "Claude Code",
+            "2.1.336（12月4日）",
+            "—"
+          ],
+          [
+            "Qwen Code",
+            "0.29.3（変更なし）",
+            "—"
+          ],
+          [
+            "OpenCode",
+            "2.4.4（変更なし）",
+            "リポジトリは anomalyco/opencode"
+          ],
+          [
+            "Codex",
+            "0.173.0（変更なし）",
+            "alpha 0.175.0-alpha.26（12月4日）"
+          ],
+          [
+            "Gemini CLI",
+            "0.72.0（変更なし）",
+            "preview 0.73.0-preview.2"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.120（12月4日）",
+            "プレリリース 1.0.121-0（12月4日）"
+          ],
+          [
+            "Grok Build",
+            "2.0.9（12月3日）",
+            "—"
+          ],
+          [
+            "Antigravity CLI",
+            "1.5.23（12月3日）",
+            "—"
+          ],
+          [
+            "Mistral Vibe",
+            "3.2.1（12月4日）",
+            "—"
+          ],
+          [
+            "Cline",
+            "4.1.28（変更なし）",
+            "—"
+          ],
+          [
+            "Cursor CLI",
+            "2026.12.02（12月2日・対象期間外）",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "npm",
+        "title": "@anthropic-ai/claude-code",
+        "url": "https://registry.npmjs.org/@anthropic-ai/claude-code"
+      },
+      {
+        "site": "npm",
+        "title": "@openai/codex",
+        "url": "https://registry.npmjs.org/@openai/codex"
+      },
+      {
+        "site": "npm",
+        "title": "@github/copilot",
+        "url": "https://registry.npmjs.org/@github/copilot"
+      },
+      {
+        "site": "GitHub",
+        "title": "github/copilot-cli releases v1.0.120",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120"
+      },
+      {
+        "site": "GitHub",
+        "title": "github/copilot-cli releases v1.0.121-0",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-0"
+      },
+      {
+        "site": "GitHub",
+        "title": "google-antigravity/antigravity-cli releases 1.5.23",
+        "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23"
+      },
+      {
+        "site": "GitHub",
+        "title": "mistralai/mistral-vibe releases v3.2.1",
+        "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.1"
+      },
+      {
+        "site": "npm",
+        "title": "@qwen-code/qwen-code",
+        "url": "https://registry.npmjs.org/@qwen-code/qwen-code"
+      },
+      {
+        "site": "GitHub",
+        "title": "anomalyco/opencode releases",
+        "url": "https://github.com/anomalyco/opencode/releases"
+      },
+      {
+        "site": "npm",
+        "title": "@google/gemini-cli",
+        "url": "https://registry.npmjs.org/@google/gemini-cli"
+      },
+      {
+        "site": "Grok Build",
+        "title": "Grok Build changelog",
+        "url": "https://grok.com/product/build/changelog"
+      },
+      {
+        "site": "GitHub",
+        "title": "cline/cline releases",
+        "url": "https://github.com/cline/cline/releases"
+      }
+    ]
+  },
+  "berkeley-frontiercs-2-opus-55-2026": {
+    "body": [
+      "UC Berkeley の BAIR（バークレー人工知能研究室）は 12月2日、計算機科学の研究開発ベンチマーク「FrontierCS 2」を公開した。48本の発表済み論文の核心となるコードを各論文のリポジトリから削除し、フロンティアエージェントに著者より優れた実装を書き直させるものだ。20モデルを評価し、Claude Opus 5.5（Claude Code）が 48課題中 28件（58%）で首位となった。Gemini 4 Carbon と Gemini 4 Argon が 26件、Claude Sonnet 5.5 が 24件、GPT-6 Astra が 22件で続いた。",
+      "仕組みは次のとおり。各課題は実際の論文のリポジトリで、論文の貢献部分のコードを削除したものだ。エージェントには 5時間の制限時間があり、開発用ワークロードでのスコアを受け取りながらパッチを何度でも提出できる。最終提出は、エージェントが見たことのない隠しワークロードで評価され、すべての指標とすべての隠しワークロードで著者のコードを上回った場合にのみ合格となる。対象は機械学習システムや高性能計算、データベース、暗号、ロボット工学など 13の計算機科学分野に及ぶ。",
+      "合格数とは別に、FrontierCS Capabilities Index（FCI）という指標も示された。Opus 5.5 が 51.3、Gemini 4 Carbon が 51.0、Claude Sonnet 5.5 が 50.7 と、上位 3モデルは 0.6ポイント差の事実上の接戦だ。GPT-6 Astra が 48.6、Gemini 4 Argon が 48.4 で続く。48課題のうち 16課題は、どのモデルも合格できなかった。",
+      "合格率だけでは分からないコストの差も大きい。48課題すべての評価にかかる費用は、Opus 5.5 で API 約1,000ドル、GPU 約300ドル、CPU 約100ドルだ。1回あたりのコストは上位モデル群で 17〜40ドル程度だが、GPT-6.1 は約3ドルで約40%の課題に合格し、DeepSeek V4.1 Flash は 1回約0.1ドルで約8分の1の課題に合格した。1回あたりの予算を制限すると順位も変わり、最小の予算では DeepSeek V4.1 Flash が、最大の予算では Opus 5.5 が首位になる。",
+      "注目事例として、Muse Wonder 1.0 が QuarterPIR 課題で 2つのチェックサムにより検索あたりのバイト数を 27%削減したこと、Opus 5.5 が BBQ 課題で著者の回路の最大 1.84倍の処理速度を達成したことなどが紹介されている。48課題、評価器、判定器はすべて GitHub で公開され、arXiv プレプリント（arXiv:2610.29932）も出ている。査読は受けておらず、ベンチマークの数値は BAIR 自身の評価だ。100課題超の非公開セットも用意されており、今後追加される予定だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "FrontierCS 2 の上位モデル（BAIR の発表による。査読なしのベンチマーク）",
+        "headers": [
+          "モデル",
+          "合格課題数（48件中）",
+          "FCI"
+        ],
+        "rows": [
+          [
+            "Claude Opus 5.5（Claude Code）",
+            "28（58%）",
+            "51.3"
+          ],
+          [
+            "Gemini 4 Carbon",
+            "26",
+            "51.0"
+          ],
+          [
+            "Gemini 4 Argon",
+            "26",
+            "48.4"
+          ],
+          [
+            "Claude Sonnet 5.5",
+            "24",
+            "50.7"
+          ],
+          [
+            "GPT-6 Astra",
+            "22",
+            "48.6"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "BAIR",
+        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+        "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+      },
+      {
+        "site": "arXiv",
+        "title": "FrontierCS 2: A Benchmark for Computer Science R&D",
+        "url": "https://arxiv.org/abs/2610.29932"
+      },
+      {
+        "site": "GitHub",
+        "title": "FrontierCS/FrontierCS-2",
+        "url": "https://github.com/FrontierCS/FrontierCS-2"
       }
     ]
   }

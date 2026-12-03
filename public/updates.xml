@@ -5,8 +5,32 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-03T15:00:00Z</updated>
+  <updated>2026-12-04T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】OpenAIとAWSが提携を拡大 — GPT-6.2 Cyber は近日中に Bedrock へ、共同 FDE と Managed Agents も</title>
+    <link rel="alternate" type="text/html" href="?a=openai-aws-partnership-expansion-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-aws-partnership-expansion-2026:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>OpenAI のモデルは AWS AI Factories を通じて顧客のデータセンター内でも利用できるようになった</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、ChatGPT Work／Codex の利用枠を12月2日に全世界リセット — 共有トークンプールへの統合に伴う措置</title>
+    <link rel="alternate" type="text/html" href="?a=openai-chatgpt-work-codex-usage-reset-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-chatgpt-work-codex-usage-reset-2026:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月2日分のリセットは 12月3日 16:47 JST に完了したことを確認した</summary>
+  </entry>
+  <entry>
+    <title>【追記】米テック 8社、耐量子暗号への移行を共同声明 — NSA の警告を受け「できるだけ早く」</title>
+    <link rel="alternate" type="text/html" href="?a=tech-pqc-joint-statement-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:tech-pqc-joint-statement-2026:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Cloudflare は 12月3日、完全なポスト量子暗号への移行期限を 2029年から 2027年へ前倒しすると発表した（同社のブログ「Project Quantum Leap」）</summary>
+  </entry>
   <entry>
     <title>【追記】英 AISI、最難関サイバーレンジ「Zero Energy」を GPT-6 Astra／GPT-6.2 Astra が全問突破と報告 — GPT-5.6 Sol は全敗</title>
     <link rel="alternate" type="text/html" href="?a=aisi-zero-energy-gpt-6-astra-2026#article-history"/>
@@ -1182,29 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>公開後に、次の点が公式資料で確認できた（Hugging Face の Qwen3.8-2.4T-A95B のモデルカードと、Alibaba のプレスリリースによる）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Aqua Voice — Mac/Windows 向けAIディクテーション（フローティングUI）</title>
-    <link rel="alternate" type="text/html" href="?a=aqua-voice-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:aqua-voice-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>本文の「モバイル iOS 版は FAQ 上『未対応』」は執筆時点の記述です</summary>
-  </entry>
-  <entry>
-    <title>【追記】Claude Design レビュー — Anthropic のビジュアル制作ツール、Opus 4.7/4.8 基盤で UI から動画素材までを会話で生成</title>
-    <link rel="alternate" type="text/html" href="?a=claude-design#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-design:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>提供形態が変わった（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Claude Opus 4.7 レビュー — Anthropic 最上位 GA、SWE-bench Verified 87.6% と task budgets で長時間エージェントが安定</title>
-    <link rel="alternate" type="text/html" href="?a=claude-opus-4-7-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-opus-4-7-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>提供状況の更新</summary>
   </entry>
 </feed>
