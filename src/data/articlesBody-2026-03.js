@@ -770,7 +770,8 @@ const ARTICLES_BODY_2026_03 = {
     "body": [
       "開発者の Virat Singh 氏が公開した Dexter は「Claude Code の金融版」と称される自律型リサーチエージェント。ターミナル上で動作し、割安株の発見、詳細な銘柄分析、投資テーゼの構築を自律的に行う。GitHub で1.7万スターを獲得している。",
       "約200行のコードで構築されており、LangChain を使って Claude・GPT・ローカル LLM を切り替えて利用できる。リアルタイムの市場データ、SEC ファイリング（米国の企業開示書類）、財務諸表を分析し、タスクの計画 → 実行 → 自己検証 → 改善のループを自律的に回す。",
-      "Dexter は投資判断の「下書き」として位置づけられており、最終的な売買判断は人間が行うことが前提。AI エージェントが特定の専門領域に特化して自律的に動作する事例として、バイブコーディングの応用範囲の広がりを示している。"
+      "Dexter は投資判断の「下書き」として位置づけられており、最終的な売買判断は人間が行うことが前提。AI エージェントが特定の専門領域に特化して自律的に動作する事例として、バイブコーディングの応用範囲の広がりを示している。",
+      "2026年12月3日に GitHub リポジトリを再確認したところ、スター数は28,057、フォークは3,467に達し、リリースは35件を数える。Dexter は Bun（v1.0以上）でローカル実行する形態で、動作には OpenAI API キーと Financial Datasets API キーが必須、Web検索用の Exa キーは任意である。モデルは環境設定で Anthropic、Google、xAI、OpenRouter、ローカル Ollama へ切り替えられる。機能面ではループ検出とステップ上限による暴走防止、LangSmith と LLM-as-judge を使う評価スイート、全ツール呼び出しを JSONL で残すスクラッチパッド、WhatsApp から利用できるゲートウェイが README に記載されている。README は冒頭で「教育・娯楽・情報目的のみで、実際の取引や投資のためのものではない」と明記している。"
     ],
     "primarySources": [
       {
@@ -2677,7 +2678,8 @@ const ARTICLES_BODY_2026_03 = {
       "OpenAI のドキュメント上、Speech-to-Text には `whisper-1` と `gpt-4o-transcribe` 系など複数ルートがあり、**OSS Whisper モデルそのものとは名前が似ていても別物**です。ベンチや「Whisper ベース」の記述を読むときは、OSS なのかホスト API なのかを必ず確認してください。",
       "クラウド STT ではレイテンシ表示が「ネットワーク除く」こともあり、実アプリでは端末処理との二段構えや、長尺ファイルの非同期バッチが現実的です。医療・法務などではログ保管と再識別リスクが追加の論点になります。",
       "製品側（Aqua 等）はフローティング UI・ペースト演出・ショートカット統合まで含めた体験勝負、API 側はカスタムパイプラインとの接続勝負、という住み分けが典型です。",
-      "下の表は「調査の出発点」用です。契約 SLA・データ居留・モデル ID は都度ベンダー表を正としてください。"
+      "下の表は「調査の出発点」用です。契約 SLA・データ居留・モデル ID は都度ベンダー表を正としてください。",
+      "公式情報を再確認した。OpenAI の文字起こしは世代交代しており、現在の推奨は gpt-transcribe（1分あたり0.0045ドル、入力ファイルは25MBまで）で、whisper-1 と gpt-4o-transcribe 系は非推奨となり2027年2月26日に終了する予定である。ライブ用途では gpt-live-transcribe が1分あたり0.017ドル、ライブ翻訳の gpt-realtime-translate が0.034ドルである。Deepgram は Nova-3 のストリーミングを Pay-as-you-go のプロモ価格で単一言語1分あたり0.0048ドル（定価0.0077ドル）、多言語0.0058ドル（定価0.0092ドル）とし、秒単位で課金する。製品側では Aqua Voice の無料枠が2,000語に変わり、Pro は年払い月額10ドル・月払い12ドル、Max は年払い月額19ドル・月払い24ドルとなった。Aqua は Android にも正式対応し、公式FAQは2026年11月12日の Mac テストでキー離しから表示までの中央値が365msだったとしている。"
     ],
     "tables": [
       {
@@ -2731,6 +2733,47 @@ const ARTICLES_BODY_2026_03 = {
             "公式ベンチ条件で％系を確認"
           ]
         ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "音声文字起こし API の料金（2026-12-03 公式確認）",
+        "headers": [
+          "提供元・モデル",
+          "料金",
+          "備考"
+        ],
+        "rows": [
+          [
+            "OpenAI gpt-transcribe",
+            "$0.0045/分",
+            "現行推奨。入力ファイルは25MBまで"
+          ],
+          [
+            "OpenAI gpt-live-transcribe",
+            "$0.017/分",
+            "ライブ文字起こし"
+          ],
+          [
+            "OpenAI gpt-realtime-translate",
+            "$0.034/分",
+            "ライブ翻訳"
+          ],
+          [
+            "OpenAI whisper-1／gpt-4o-transcribe系",
+            "—（非推奨）",
+            "2027年2月26日に終了予定"
+          ],
+          [
+            "Deepgram Nova-3 Monolingual",
+            "$0.0048/分（プロモ、定価$0.0077）",
+            "ストリーミング、秒単位課金"
+          ],
+          [
+            "Deepgram Nova-3 Multilingual",
+            "$0.0058/分（プロモ、定価$0.0092）",
+            "ストリーミング、秒単位課金"
+          ]
+        ]
       }
     ],
     "primarySources": [
@@ -2748,6 +2791,21 @@ const ARTICLES_BODY_2026_03 = {
         "title": "Aqua Voice — FAQ",
         "site": "Aqua",
         "url": "https://aquavoice.com/faq"
+      },
+      {
+        "title": "Pricing | OpenAI API",
+        "site": "OpenAI",
+        "url": "https://platform.openai.com/docs/pricing"
+      },
+      {
+        "title": "Deepgram pricing",
+        "site": "Deepgram",
+        "url": "https://deepgram.com/pricing"
+      },
+      {
+        "title": "Pricing | Aqua Voice",
+        "site": "Aqua Voice",
+        "url": "https://aquavoice.com/pricing"
       }
     ]
   },
@@ -2941,7 +2999,8 @@ const ARTICLES_BODY_2026_03 = {
       "Runway はクレジット／秒の組み合わせで示されるため、**1 クレジットの USD 換算**まで踏み込んで概算します。キャンペーンやパックで実効単価は変動します。",
       "Kling・Pika・CapCut 経由などはプロダクト境界が複雑なので、表では「確認 URL」を主役にし、断定価格は載せすぎません。",
       "Sora に関しては終了報道があり（別稿）、現行の新規採用は計画から外す判断が入り得ます。",
-      "**いつでも公式を正にする**前提で、以下の表は2026年3月末時点の調査メモです。"
+      "**いつでも公式を正にする**前提で、以下の表は2026年3月末時点の調査メモです。",
+      "各社公式料金を再確認した。Google の Veo 3.1 は Gemini API の料金ページには掲載がなくなり、Google Cloud の Agent Platform 料金が現行の確認先である。同料金表では Veo 3.1 が音声ありで1カウントあたり0.40ドル（720p／1080p、4Kは0.60ドル）、音声なしで0.20ドル、Veo 3.1 Fast が音声あり0.10ドル（720p）から、Veo 3.1 Lite が音声あり0.05ドル（720p）からとなっている。Runway API では1クレジット0.01ドルを前提に、Gen-4.5 が12クレジット／秒（0.12ドル相当）、Gen-4 Turbo が5クレジット／秒である。Runway 経由では Veo 3.1 が音声あり40クレジット／秒、Kling 3.0 Standard が音声なし9クレジット／秒・音声あり13クレジット／秒、Kling 3.0 Pro が音声なし12クレジット／秒・音声あり17クレジット／秒と表示されている。これらは Runway 経由の価格であり、Kling 公式APIの直接価格とは異なる。"
     ],
     "tables": [
       {
@@ -2999,14 +3058,14 @@ const ARTICLES_BODY_2026_03 = {
     ],
     "primarySources": [
       {
-        "title": "Gemini API — Pricing",
-        "site": "Google AI Developers",
-        "url": "https://ai.google.dev/gemini-api/docs/pricing"
-      },
-      {
         "title": "Runway API — Pricing",
         "site": "Runway",
         "url": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      {
+        "title": "Agent Platform Pricing | Google Cloud",
+        "site": "Google Cloud",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
       }
     ]
   },

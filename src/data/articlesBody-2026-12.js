@@ -1115,13 +1115,19 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "OpenAI はヘルプセンターの記事で、12月から Plus／Pro／Business プランの利用枠を ChatGPT と Codex で共有すると発表した。ヘルプ記事は 10月末に公開された。ChatGPT のエージェント機能（Work）をメインの ChatGPT 体験に統合する動きに伴う変更だ。",
       "利用量はトークンで測られ、使うモデルとタスクによって消費量が変わる。高度なモデルや複雑なタスクほど枠を多く消費する。Instant チャットは枠を消費しない。Settings → Usage で合算の残量とリセット時刻を確認できる。枠を使い切ったら待つ・アップグレード・クレジット購入のいずれか。OpenAI は「ほとんどのユーザーは今より頻繁にリセット待ちになることはないと見込む」と述べているが、保証ではない。",
-      "12月の正確な開始日や各プランの枠の数値は公表されていない。一部のユーザーは 12月より前に変更を目にする場合があるという。"
+      "12月の正確な開始日や各プランの枠の数値は公表されていない。一部のユーザーは 12月より前に変更を目にする場合があるという。",
+      "2026年12月3日に OpenAI ヘルプセンターを再確認した。共通化を告知する記事自体は同日更新されているが、開始は依然「12月中」とのみ記され、正確な開始日と枠のトークン総量は公表されていない。一方、関連ヘルプ記事では制限の構造が具体化している。利用枠には5時間ウィンドウと週間ウィンドウの両方が適用され、Pro 100／Pro 200／Pro 500 には現時点で5時間制限がない。Plus と Business Standard については5時間あたりのローカルメッセージ数の目安がモデル別に示されており、GPT-6 Astra が5〜45件、GPT-6.1 Sol が15〜160件、GPT-6 Sol が15〜150件、GPT-6 Luna が350〜3,000件である。OpenAI はこれらを保証値ではなく推定レンジとし、枠は固定のメッセージ数には対応しないとしている。"
     ],
     "primarySources": [
       {
         "site": "OpenAI Help Center",
         "title": "Understanding ChatGPT and Codex usage limits",
         "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
+      },
+      {
+        "title": "Managing usage with GPT-6 Astra in Work and Codex",
+        "site": "OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex"
       }
     ]
   },
