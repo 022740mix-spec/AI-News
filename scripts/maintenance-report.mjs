@@ -164,7 +164,9 @@ if (inScope("daily"))
         ? a.date
         : "";
   const sorted = [...meta].sort((a, b) => ymd(b).localeCompare(ymd(a)));
-  const hero = sorted.find((a) => (a.heroScope ?? "day") !== "none");
+  // HomePage は定型のまとめ記事（roundup）もヒーロー候補から外す（2026-12-03〜）
+  const isRoundup = (a) => a.roundup === true || a.id.startsWith("cli-updates-");
+  const hero = sorted.find((a) => !isRoundup(a) && (a.heroScope ?? "day") !== "none");
   const newest = sorted[0];
 
   if (!hero) {
