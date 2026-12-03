@@ -152,6 +152,22 @@
     <summary>各 CLI のバージョンを一覧にした表を追加した</summary>
   </entry>
   <entry>
+    <title>【追記】CLI 更新まとめ 2026-12-03 夕刊 — Claude Code 2.1.335、Qwen Code 0.29.3、OpenCode 2.4.4 に</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-12-03-afternoon#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cli-updates-2026-12-03-afternoon:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>各バージョンの変更内容を公式のリリースノートで確認し、本文に追記した</summary>
+  </entry>
+  <entry>
+    <title>【追記】CLI 更新まとめ 2026-12-03 — Copilot CLI 1.0.119、Antigravity CLI 1.5.22 に</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-12-03-morning#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cli-updates-2026-12-03-morning:2026-12-03</id>
+    <updated>2026-12-03T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Grok Build 2.0.7 の変更内容を公式 changelog で確認できたため追記した</summary>
+  </entry>
+  <entry>
     <title>【追記】Cursor が Grok Build に — SpaceXSI と Cursor のコーディング製品を統一、TUI は 1.0.96 に</title>
     <link rel="alternate" type="text/html" href="?a=cursor-is-now-grok-build-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:cursor-is-now-grok-build-2026:2026-12-03</id>
@@ -1190,21 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>2026年10月3日時点の公式料金ページでは、本文の「月額 $20 のサブスクリプション」は掲載されておらず、サブスクリプションは $100 / $200 / $500（月額。利用量はそれぞれ 1×…</summary>
-  </entry>
-  <entry>
-    <title>【追記】DeepSeek R1 レビュー — 中国発オープンウェイト推論モデル、Opus に迫る性能を破格コストで</title>
-    <link rel="alternate" type="text/html" href="?a=deepseek-r1-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:deepseek-r1-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>本文の API 料金（キャッシュヒット時 $0.14 / 出力 $2.19）は、R1 を公式 API で提供していた当時のものである</summary>
-  </entry>
-  <entry>
-    <title>【追記】DeepSeek V4 レビュー — 1.6T MoE と 1M コンテキストのオープンウェイト、Pro と Flash の2モデル構成</title>
-    <link rel="alternate" type="text/html" href="?a=deepseek-v4-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:deepseek-v4-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>プレビュー以降の経過を、DeepSeek API の公式変更履歴と料金ページから補う</summary>
   </entry>
 </feed>
