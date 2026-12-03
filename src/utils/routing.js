@@ -67,6 +67,8 @@ export function readInitialRouteState() {
     "oregon-virginia-sue-spacex-grok-deepfakes-2026": "virginia-oregon-sue-spacex-grok-deepfakes-2026",
     "anthropic-1m-context-beta-retirement-2026": "anthropic-1m-context-beta-deadline-april30-2026",
     "anthropic-enterprise-frontier-safeguards-beta-2026": "anthropic-enterprise-frontier-safeguards-2026",
+    "primeintellect-deepseek-v4-1-flash-substitution-2026": "prime-intellect-deepseek-v4-1-flash-substitution-2026",
+    "zai-glm-5-4-2026": "zai-glm-5-4-loop-transformer-2026",
   };
   const u = new URL(window.location.href);
   let aid = u.searchParams.get("a");
