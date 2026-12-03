@@ -17588,7 +17588,8 @@ export const ARTICLES_META = [
       "Qwen",
       "Gemini",
       "Grok"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "california-ag-sues-openai-2026",
@@ -17764,7 +17765,8 @@ export const ARTICLES_META = [
       "GitHub Copilot",
       "Gemini",
       "Grok"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "anthropic-claude-sabotage-overcaution-2026",
@@ -17913,7 +17915,8 @@ export const ARTICLES_META = [
       "CLI",
       "Qwen",
       "オープンソース"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "deepseek-v4-pro-concordia-audit-2026",
@@ -18106,7 +18109,8 @@ export const ARTICLES_META = [
       "Qwen",
       "Antigravity",
       "オープンソース"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "deepmind-rsa-1024-attack-improvement-2026",
@@ -18639,7 +18643,8 @@ export const ARTICLES_META = [
     "readTime": "4分",
     "tags": [
       "CLI"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "microsoft-365-outage-final-report-2026",
@@ -18784,7 +18789,8 @@ export const ARTICLES_META = [
     "readTime": "5分",
     "tags": [
       "CLI"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "new-mexico-sues-musk-xai-grok-csam-2026",
@@ -19124,7 +19130,8 @@ export const ARTICLES_META = [
       "Qwen Code",
       "Grok",
       "Claude Code"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "meta-muse-charm-2026",
@@ -19376,7 +19383,8 @@ export const ARTICLES_META = [
     "readTime": "3分",
     "tags": [
       "CLI"
-    ]
+    ],
+    "roundup": true
   },
   {
     "id": "meta-ai-labels-realistic-content-2026",
@@ -19693,6 +19701,7 @@ export const ARTICLES_META = [
       "Gemini CLI",
       "Qwen Code",
       "Copilot"
-    ]
+    ],
+    "roundup": true
   }
 ];

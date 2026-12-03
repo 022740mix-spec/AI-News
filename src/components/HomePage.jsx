@@ -20,7 +20,13 @@ function HomePage({ articles, onSelect, onSection }) {
     return parseDate(getArticleNewsYmd(b)) - parseDate(getArticleNewsYmd(a));
   });
 
+  // 定型のまとめ記事（CLI 更新まとめ等、meta の roundup フラグ）は
+  // 一面トップや上位カードに選ばない（2026-12-03 運営者指摘）。
+  // フラグ付け忘れに備え、従来の id 規約（cli-updates-*）でも判定する。
+  const isRoundup = (a) => a.roundup === true || a.id.startsWith("cli-updates-");
+
   const hero = sorted.find((a) => {
+    if (isRoundup(a)) return false;
     const scope = a.heroScope ?? "day";
     return scope !== "none";
   });
@@ -32,6 +38,7 @@ function HomePage({ articles, onSelect, onSection }) {
   // ヒーロー（最新1件）は直上に大きく出るため、各版の一覧からは除く。
   const CATEGORY_WEIGHT = { model: 30, cli: 20, product: 15, media: 10, regulation: 10, business: 10, research: 5, data: 5 };
   const importance = (a) =>
+    (isRoundup(a) ? -10000 : 0) +
     (a.pinned ? 1000 : 0) +
     (a.type === "feature" ? 40 : 0) +
     (CATEGORY_WEIGHT[a.category] ?? 0) +
