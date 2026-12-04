@@ -112,6 +112,28 @@
       ],
       "attributionConfidence": "unknown",
       "note": "招待制ローンチを2025年3月ではなく2026年3月と書いていた（公式ブログの『ローンチから8か月』で年が確定）"
+    },
+    {
+      "article": "gpt-5-4-release",
+      "correctedOn": "2026-12-04",
+      "disposition": "correction",
+      "failureShape": "spec_and_availability_misstated",
+      "expectedGate": [
+        "unknown"
+      ],
+      "attributionConfidence": "unknown",
+      "note": "「速度は前世代比25%改善」という公式発表にない数値と、提供プランの誤り（GPT-5.4 Thinking の Plus が欠落）を書いていた。2026-12-03 の全記事点検で発見し、公式発表「Introducing GPT-5.4」で裏取りして訂正した（運営者承認済み）。"
+    },
+    {
+      "article": "cursor-2-4-subagents",
+      "correctedOn": "2026-12-04",
+      "disposition": "correction",
+      "failureShape": "features_and_release_date_misstated",
+      "expectedGate": [
+        "unknown"
+      ],
+      "attributionConfidence": "unknown",
+      "note": "リリース日を2026年3月と誤り（実際は2026年1月22日）、公式 changelog 2.4 にないクラウドVM実行・10〜20エージェント同時稼働・移行時間17分→9分・BugBot 新登場（BugBot は Cursor 1.0 の機能）を書いていた。2026-12-03 の全記事点検で発見し訂正。同じ誤りが波及していた monthly-roundup-2026-march、overview-2026-spring、git-ai-workflow-2026 も同日に訂正した。"
     }
   ]
 }

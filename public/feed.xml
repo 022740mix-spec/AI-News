@@ -7704,12 +7704,12 @@
     <summary>2026-03-24 発表の研究プレビュー。ドキュメント・設定では Auto mode / permission-mode auto。宣材によっては Auto fix と併記。別機能の PR 向け「auto-fix in the cloud」（3/27 発表）は別記事で解説。</summary>
   </entry>
   <entry>
-    <title>Cursor 2.4 リリース — 並列サブエージェントとクラウドVM実行で開発を高速化</title>
+    <title>Cursor 2.4 リリース — 並列サブエージェントとSkills、画像生成を追加</title>
     <link rel="alternate" type="text/html" href="?a=cursor-2-4-subagents"/>
     <id>tag:ai-tool-news.jp,2026:cursor-2-4-subagents</id>
     <published>2026-03-28T15:00:00Z</published>
     <updated>2026-03-28T15:00:00Z</updated>
-    <summary>最大20個のエージェントを同時並列実行可能に。クラウドVM上での独立実行により、ローカルマシンのリソースを消費せず大規模タスクを処理。BugBotも新登場。</summary>
+    <summary>サブエージェントが独立したコンテキストで並列実行可能に。Skills、画像生成、Enterprise向けCursor Blameも追加。</summary>
   </entry>
   <entry>
     <title>Gemini CLI v0.35.0 — サブエージェント強化とPlan Mode追加、無料枠は縮小へ</title>
@@ -7741,7 +7741,7 @@
     <id>tag:ai-tool-news.jp,2026:gpt-5-4-release</id>
     <published>2026-03-28T15:00:00Z</published>
     <updated>2026-03-28T15:00:00Z</updated>
-    <summary>OpenAIが3月5日にリリースした最新フラグシップモデル。GPT-5.3-Codexのコーディング性能とGPT-5.2の推論力を統合し、25%高速化。</summary>
+    <summary>OpenAIが3月5日にリリースした最新フラグシップモデル。GPT-5.3-Codexのコーディング性能とGPT-5.2の推論力を統合し、トークン効率とレイテンシを改善。</summary>
   </entry>
   <entry>
     <title>Windsurf、クレジット制を廃止しクォータ制へ全面移行 — Pro価格は$20に</title>

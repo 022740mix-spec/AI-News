@@ -8,6 +8,46 @@
   <updated>2026-12-04T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【訂正】Cursor 2.4 リリース — 並列サブエージェントとSkills、画像生成を追加</title>
+    <link rel="alternate" type="text/html" href="?a=cursor-2-4-subagents#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:cursor-2-4-subagents:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="correction" label="訂正"/>
+    <summary>（誤）リリースを「2026年3月」とし、サブエージェントが「クラウドVM上で実行」「10〜20のエージェントを同時稼働」… →（正）Cursor 2.4 のリリースは2026年1月22日</summary>
+  </entry>
+  <entry>
+    <title>【訂正】AI × Git 連携ワークフロー — ブランチ戦略・PR 自動生成・コードレビュー活用</title>
+    <link rel="alternate" type="text/html" href="?a=git-ai-workflow-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:git-ai-workflow-2026:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="correction" label="訂正"/>
+    <summary>（誤）「Cursor 2.4 の BugBot」 →（正）「Cursor の BugBot」</summary>
+  </entry>
+  <entry>
+    <title>【訂正】GPT-5.4 リリース — 推論・コーディング・エージェントを統合した「ワンモデル」</title>
+    <link rel="alternate" type="text/html" href="?a=gpt-5-4-release#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:gpt-5-4-release:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="correction" label="訂正"/>
+    <summary>（誤）「速度は前世代比25%改善」「GPT-5.4はChatGPT… →（正）公式発表「Introducing GPT-5.4」に25%という速度の数値はなく…</summary>
+  </entry>
+  <entry>
+    <title>【訂正】【月刊まとめ】2026年3月の AI 開発ツール動向 — エージェント競争激化・M&amp;A加速・規制の転換点</title>
+    <link rel="alternate" type="text/html" href="?a=monthly-roundup-2026-march#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:monthly-roundup-2026-march:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="correction" label="訂正"/>
+    <summary>（誤）「Cursor 2.4 は並列サブエージェント（最大20個同時、クラウド VM 実行）と… →（正）Cursor 2.4（2026年1月22日リリース）の公式 changelog…</summary>
+  </entry>
+  <entry>
+    <title>【訂正】【週刊まとめ】AI開発ツール — 2026年3月23日〜29日</title>
+    <link rel="alternate" type="text/html" href="?a=overview-2026-spring#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:overview-2026-spring:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="correction" label="訂正"/>
+    <summary>（誤）3月27日の項目に「Cursor 2.4 が並列サブエージェント（最大20個同時・クラウド VM… →（正）Cursor 2.4 のリリースは2026年1月22日で3月の出来事ではなく、並列数やクラウド VM…</summary>
+  </entry>
+  <entry>
     <title>【追記】Meta、スタンドアロン AI デバイス「Muse Charm」を発売 — 299ドル、Muse アプリから注文可能に</title>
     <link rel="alternate" type="text/html" href="?a=meta-muse-charm-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:meta-muse-charm-2026:2026-12-04</id>
@@ -1166,45 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）AI 動画生成市場では Runway Gen-5 や Google Veo が競争を続ける →（正）AI 動画生成市場では Runway（Gen-4.5）や Google Veo が競争を続ける 「Runway…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】PearAI — コミュニティドリブンのOSSエディタ</title>
-    <link rel="alternate" type="text/html" href="?a=pearai#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:pearai:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Cursor の Composer や Background Agent… →（正）公式の変更履歴によれば、2025年2月12日の v1.8.0 で Roo Code / Cline…（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Qwen 3 レビュー — Alibaba 発、ハイブリッド思考とオープンウェイトの大型ファミリー</title>
-    <link rel="alternate" type="text/html" href="?a=qwen-3-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:qwen-3-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）コード生成ではフラッグシップの 235B-A22B が Opus 4.6 や GPT-5.4… →（正）フラッグシップの 235B-A22B はコーディング・数学・汎用能力のベンチマークで…（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Google Veo レビュー — 4K 長尺動画生成、Vertex AI とエンタープライズ統合</title>
-    <link rel="alternate" type="text/html" href="?a=veo-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:veo-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Runway Gen-5 →（正）Runway（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Void — プライバシー重視のOSSエディタ</title>
-    <link rel="alternate" type="text/html" href="?a=void#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:void:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）GitHub 上で開発が進められており →（正）開発元の GitHub リポジトリの README は冒頭で「Void is now deprecated」と書き、コントリビューションの受け付けを終了したとしている</summary>
-  </entry>
-  <entry>
-    <title>【訂正】VS Code + Copilot — 定番エディタのAI進化</title>
-    <link rel="alternate" type="text/html" href="?a=vscode#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:vscode:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）2026 年にはエージェントモード（Agent Mode）が導入された →（正）エージェントモードは 2025 年 3 月リリースの VS Code 1.99 で安定版（Stable）…（同日に 追記 もあり）</summary>
   </entry>
 </feed>
