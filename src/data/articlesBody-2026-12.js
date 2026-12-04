@@ -6905,6 +6905,71 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
       }
     ]
+  },
+  "microsoft-mai-transcribe-2-5-2026": {
+    "body": [
+      "Microsoft は 12月3日、音声認識モデル「MAI Transcribe 2.5」を公開した。9月に公開した MAI Transcribe 2 の後継で、パブリックプレビューとして提供する。価格は音声1時間あたり 0.10ドルで、前モデルから据え置きだ。1時間の音声を 6秒未満で書き起こすとしている（Microsoft 社内測定）。",
+      "精度も上がった。従来の 60言語で単語誤り率（WER）が MAI Transcribe 2 と比べて相対で 23%低下した。対応言語は 60 から 65 に広がり、自動言語検出が付く。多言語ベンチマーク FLEURS では 64言語の平均 WER 4.5% で 1位となり、Scribe v3、Gemini 3.5 Transcribe、GPT-Transcribe を上回った（Microsoft の発表値）。David AI の多言語リーダーボードでも 1位だ。",
+      "話者分離も大きく改善した。複雑な会議での単語話者分離誤り率（WDER）は 66%低下した。キーワードバイアスは 1回のリクエストで最大 1万語まで対応し、前モデルの 200語から大幅に拡大した（Microsoft Learn の仕様表による）。製品カタログや医薬品名、SKU、銘柄名など、聞き間違えやすい専門用語を正しく書き起こすための機能だ。単語単位タイムスタンプも改善した。",
+      "速度では、Artificial Analysis の精度・遅延パレートフロンティア上で、Scribe v3 の 7.5倍、GPT-Transcribe の 8.7倍、Gemini 3.5 Transcribe の 3.7倍の速さだとしている（同社の速度係数による）。Microsoft Foundry、OpenRouter、Microsoft Labs、Vercel 経由で利用できる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "MAI Transcribe 2.5 の主な仕様と改善（出典: Microsoft 発表）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "価格",
+            "音声1時間あたり 0.10ドル（前モデルから据え置き）"
+          ],
+          [
+            "対応言語",
+            "65言語（MAI Transcribe 2 は 60言語）"
+          ],
+          [
+            "キーワードバイアス",
+            "最大 10,000語（MAI Transcribe 2 は 200語）"
+          ],
+          [
+            "単語誤り率（WER）",
+            "従来の 60言語で MAI Transcribe 2 比・相対 23%低下"
+          ],
+          [
+            "話者分離誤り率（WDER）",
+            "複雑な会議で 66%低下"
+          ],
+          [
+            "書き起こし速度",
+            "1時間の音声を 6秒未満（Microsoft 社内測定）"
+          ],
+          [
+            "FLEURS",
+            "64言語の平均 WER 4.5% で 1位"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft AI",
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+      },
+      {
+        "site": "Microsoft Tech Community",
+        "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+        "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746"
+      },
+      {
+        "site": "Microsoft Learn",
+        "title": "MAI-Transcribe - Speech Service - Foundry Tools",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe?pivots=programming-language-rest"
+      }
+    ]
   }
 };
 

@@ -1,7 +1,7 @@
 {
   "note": "記事IDの一覧。check-article-manifest.mjs が照合する。記事追加後に --update で更新する。",
   "generatedAt": "2026-12-04",
-  "count": 996,
+  "count": 997,
   "ids": [
     "academy-oscars-ai-acting-screenplay-ineligible-2026",
     "agent-self-authorization-approval-gate-2026",
@@ -647,6 +647,7 @@
     "microsoft-lazarus-dormant-neurons-backdoor-agents-2026",
     "microsoft-mai-7-models-ignite-2026",
     "microsoft-mai-rocket-rl-infrastructure-2026",
+    "microsoft-mai-transcribe-2-5-2026",
     "microsoft-mai-transcribe-voice-image-foundry-2026",
     "microsoft-nvx-microvm-sandbox-2026",
     "microsoft-pdd-kit-proof-driven-development-verus-chopin-2026",

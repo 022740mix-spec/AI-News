@@ -272,6 +272,14 @@
     <summary>Codex が安定版 0.174.0、Qwen Code が 0.29.4、Antigravity CLI が 1.5.24、OpenClaw が 2026.12.2 になった（いずれも日本時間 12月4日）。Copilot CLI のプレリリースは 1.0.121-2 へ進んだ。Codex の alpha は 0.176.0-alpha.2 になったが変更内容は未確認。GitHub は Copilot のサーバー間認証の GA と、コードレビューへの依存関係・ライセンススキャンを発表した。</summary>
   </entry>
   <entry>
+    <title>Microsoft、音声認識モデル「MAI Transcribe 2.5」を公開 — 1時間の音声を6秒未満で書き起こし</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-mai-transcribe-2-5-2026"/>
+    <id>tag:ai-tool-news.jp,2026:microsoft-mai-transcribe-2-5-2026</id>
+    <published>2026-12-04T15:00:00Z</published>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <summary>Microsoft が音声認識モデル MAI Transcribe 2.5 を公開。1時間の音声を 6秒未満で書き起こし、キーワードバイアスは 1万語まで拡大、価格は 0.10ドル／時間で据え置き。</summary>
+  </entry>
+  <entry>
     <title>Google、Gemini 4 Live と Live Translate を発表 — 初回音声 0.39秒、70言語超の通訳を 2秒未満で開始</title>
     <link rel="alternate" type="text/html" href="?a=google-gemini-4-live-translate-2026"/>
     <id>tag:ai-tool-news.jp,2026:google-gemini-4-live-translate-2026</id>
