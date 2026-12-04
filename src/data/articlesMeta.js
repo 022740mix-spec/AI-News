@@ -20095,5 +20095,23 @@ export const ARTICLES_META = [
       "OpenClaw",
       "Qwen Code"
     ]
+  },
+  {
+    "id": "microsoft-mai-transcribe-2-5-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Microsoft、音声認識モデル「MAI Transcribe 2.5」を公開 — 1時間の音声を6秒未満で書き起こし",
+    "excerpt": "Microsoft が音声認識モデル MAI Transcribe 2.5 を公開。1時間の音声を 6秒未満で書き起こし、キーワードバイアスは 1万語まで拡大、価格は 0.10ドル／時間で据え置き。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Microsoft",
+      "MAI Transcribe",
+      "音声認識",
+      "Azure"
+    ]
   }
 ];
