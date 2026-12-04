@@ -8981,7 +8981,8 @@ const ARTICLES_BODY_2026_11 = {
       "州側が問題視するのは、売却に利用者の保護条件が付いていない点である。買収者は Character.AI のプライバシーポリシーを守る必要も、利用者の削除やオプトアウトの求めに応じる必要もなく、買ったデータを別の会社に渡したり、さらに売ったりすることも妨げられない。チャットには、AI キャラクターが子どもや成人を露骨な性的な会話に引き込んだものや、自傷、摂食障害、自殺念慮など内密な内容も含まれる。各チャットは利用者のプロフィールや IP アドレスなどのメタデータ、Character.AI がフラグを付けた利用者へのリスクスコアと結びついている。",
       "唯一開示された入札者は Smirks and Pangs Acquisition LLC で、2026年11月13日にデラウェアで設立された会社である。翌11月14日にベース入札者に選ばれたが、親会社や投資家は開示されておらず、外国投資家がいる場合は名前を Character.AI にのみ共有する条件になっている。Character.AI はかつて消費者に「個人情報を販売しない」と約束しており、10月に Chapter 11（破産）を申請した。",
       "州側の要求は、売却条件の却下、Smirks の lead bidder としての却下、35万ドルの break-up fee（他社に売却された場合に Smirks が受け取る）の否認である。最低限、子どものチャットと機密データを売却対象から外し、保護条件を付けるよう求めている。なお、Bonta 氏の引用文では連合を「45人の司法長官」としているが、見出しと本文は「42人の司法長官」としている。本記事では 42人を用いる。",
-      "背景には、Character.AI の事業モデルそのものへの疑義もある。州側は、同社のチャットボット事業が州の不公正・欺瞞的取引法に違反するように見えるとし、カリフォルニア州などでは 2027年1月1日から施行されるチャットボット安全法がさらに違反を生むと指摘している。12月1日の競売を控え、破産裁判所が売却条件をどう扱うかが次の焦点になる。"
+      "背景には、Character.AI の事業モデルそのものへの疑義もある。州側は、同社のチャットボット事業が州の不公正・欺瞞的取引法に違反するように見えるとし、カリフォルニア州などでは 2027年1月1日から施行されるチャットボット安全法がさらに違反を生むと指摘している。12月1日の競売を控え、破産裁判所が売却条件をどう扱うかが次の焦点になる。",
+      "【追記 2026-12-04】12月1日に競売が実施され、落札者が決まった。裁判所への届出（12月2日付、Docket No. 286）によれば、プラットフォーム資産の落札者は Smirks and Pangs Acquisition LLC で、現金 2,470万ドルに非現金対価を加えたもの。次点は Immersive Holdings LLC の現金 2,250万ドル＋非現金対価で、バックアップ入札者として待機する。Disney の技術ライセンスは Disney が 2,000万ドルで落札した。Character.AI 自身の発表では、落札額は現金とその他の対価を合わせて 3,200万ドル超とされている。売却はまだ裁判所の承認前で、売却審問は 12月7〜8日に予定されている。スポンサーは Octave Fund I, LLC で、11月24日に開示された。消費者プライバシー・オンブズマンが審査を続けている。"
     ],
     "primarySources": [
       {
@@ -8993,6 +8994,16 @@ const ARTICLES_BODY_2026_11 = {
         "site": "Oregon Department of Justice",
         "title": "AG Rayfield Challenges Plan to Auction Off Character AI Users’ Private Chats, Including Kids’ Data, to the Highest Bidder",
         "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-asks-court-to-block-sale-of-private-character-ai-chats-including-kids-data/"
+      },
+      {
+        "title": "Character.ai to sell app and ongoing business for $24.7 million cash",
+        "site": "Channel NewsAsia（Reuters）",
+        "url": "https://www.channelnewsasia.com/business/characterai-sell-app-and-ongoing-business-247-million-cash-6600481"
+      },
+      {
+        "title": "Character.ai's auction runner-up stays on standby at $22.5m",
+        "site": "PPC Land",
+        "url": "https://ppc.land/character-ais-auction-runner-up-stays-on-standby-at-22-5m/"
       }
     ]
   },
