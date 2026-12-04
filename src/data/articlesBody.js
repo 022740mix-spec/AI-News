@@ -5,7 +5,7 @@
  * ブラウザ側はこのファイルを import せず、loadArticleBody.js が
  * 記事の掲載月のチャンクだけを動的に読み込む。
  */
-import BODY_2026_03 from "./articlesBody-2026-03.js?v=c5316323d81a";
+import BODY_2026_03 from "./articlesBody-2026-03.js?v=46f9ecf7b9ed";
 import BODY_2026_04 from "./articlesBody-2026-04.js?v=0bcdbbe182be";
 import BODY_2026_05 from "./articlesBody-2026-05.js?v=3d2ed1c55b50";
 import BODY_2026_06 from "./articlesBody-2026-06.js?v=1cc0a2a61a48";
@@ -13,8 +13,8 @@ import BODY_2026_07 from "./articlesBody-2026-07.js?v=6c1cf8dcf42e";
 import BODY_2026_08 from "./articlesBody-2026-08.js?v=c78b7bda5b0c";
 import BODY_2026_09 from "./articlesBody-2026-09.js?v=35f2cad3c740";
 import BODY_2026_10 from "./articlesBody-2026-10.js?v=677e3ebe8166";
-import BODY_2026_11 from "./articlesBody-2026-11.js?v=3881ed0632bc";
-import BODY_2026_12 from "./articlesBody-2026-12.js?v=114ba8343fa6";
+import BODY_2026_11 from "./articlesBody-2026-11.js?v=e45fb8dd213e";
+import BODY_2026_12 from "./articlesBody-2026-12.js?v=9861bdfbcf88";
 
 const ARTICLES_BODY = {
   ...BODY_2026_03,
