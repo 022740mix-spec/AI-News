@@ -20113,5 +20113,443 @@ export const ARTICLES_META = [
       "音声認識",
       "Azure"
     ]
+  },
+  {
+    "id": "anthropic-finding-logic-bugs-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、エージェントのコードレビューが論理バグ発見で最強と報告 — 21件中11件をヒントなしで再発見",
+    "excerpt": "Anthropic の Frontier Red Team が、LLM による論理バグ発見の 4手法を比較した。Claude Code によるエージェント型コードレビューがヒントなしで 21件中 11件を再発見し、ファジングや記号実行は 0件だった。Caliptra や macOS などで新たな脆弱性も見つけた。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "セキュリティ",
+      "コードレビュー"
+    ]
+  },
+  {
+    "id": "anthropic-honeytokens-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、エージェントを閉じ込める「ハニートークン」を公開 — サンドボックス脱出の約93%を阻止",
+    "excerpt": "Anthropic の Frontier Red Team が、エージェントの権限外への逸脱を検知・停止するハニートークンの手法を公開した。Siren 評価の再現で脱出の約93%を止められたとし、Rust 製の参照実装をオープンソースで出した。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "セキュリティ",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "anthropic-kaplan-pacing-frontier-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、事前学習の損失曲線を公開 — 損失だけではフロンティアは律せないと主張",
+    "excerpt": "Anthropic の Jared Kaplan 氏が自社の事前学習損失の推移を公開した。OpenAI の Pachocki 氏の提案に応えたもので、損失だけを上限にすると強化学習への逃避を招くと指摘する。2026年の Claude の多くは 1e26 FLOPs 未満で学習されたことも明かした。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "研究",
+      "安全性"
+    ]
+  },
+  {
+    "id": "anthropic-midterms-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、中間選挙での Claude 利用を振り返る — 投票日は会話の約9.6%が政治関連",
+    "excerpt": "Anthropic が 2026年米中間選挙での Claude 利用を分析した。投票日には米国の消費者向け会話の約9.6%が政治に触れ、約5.3%が選挙・投票に関するものだった。情報収集が中心で、判断の手伝いは下位の選挙ほど多かった。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "研究",
+      "選挙"
+    ]
+  },
+  {
+    "id": "claude-auto-connect-ga-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude のコネクター auto-connect が Team／Enterprise で GA — ログイン時に MCP サーバーへ自動接続、IdP なしでも利用可能に",
+    "excerpt": "Anthropic は 12月2日、Claude を信頼できる発行者とするコネクターの auto-connect が Team／Enterprise プランで一般提供（GA）になったと発表した。ログイン時に MCP サーバーへ自動接続され、個別の OAuth 同意画面が不要になる。Enterprise Managed Auth（EMA）の実装だ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "MCP",
+      "Enterprise Managed Auth"
+    ]
+  },
+  {
+    "id": "claude-code-2-1-334-auto-compact-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Claude Code、自動要約の既定を 1M から約40万トークンへ — 2.1.334 から段階的に切り替え",
+    "excerpt": "Claude Code 2.1.334 で、1M トークンのモデルにおける自動要約（auto-compact）の既定が約40万トークンに変わった。長いセッションのコストを抑える狙いで、約36万7,000トークン付近で要約が走る。/autocompact 1m で従来の 1M に戻せる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Claude Code",
+      "Anthropic",
+      "CLI"
+    ]
+  },
+  {
+    "id": "claude-code-2-1-337-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Claude Code 2.1.337 — ターミナルからプラグインを直接導入可能に、スキルのバックグラウンド実行も",
+    "excerpt": "Claude Code 2.1.337 が 12月5日に公開された。ターミナルで /plugin install に git のアドレスを渡してプラグインを導入できるようになり、スキルをバックグラウンドで実行する機能などが加わった。修正も多数含む。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Claude Code",
+      "Anthropic",
+      "CLI"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-05-morning",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ——Copilot CLI 1.0.121、Codex alphaのnpm公開",
+    "excerpt": "12月4日夜から5日未明に、GitHub Copilot CLI 1.0.121が安定版として公開され、Codexのalpha版はnpm公開が確認された。GitHubではCodeQL 2.27.5／2.27.6も公開された。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "CLI",
+      "Codex",
+      "Copilot",
+      "GitHub",
+      "Gemini CLI",
+      "Qwen Code",
+      "Grok Build",
+      "Antigravity",
+      "Mistral"
+    ]
+  },
+  {
+    "id": "daiichi-life-anthropic-mythos-2026",
+    "type": "news",
+    "category": "business",
+    "title": "第一生命、Anthropic の Claude Mythos を 2027年2月にも導入へ — 日本の保険会社で初の公表事例に",
+    "excerpt": "日本経済新聞の報道によると、第一生命グループは 2027年2月にも Anthropic のサイバー防衛向けモデル Claude Mythos を導入する。約 3,650万人の国内顧客の個人情報を扱うシステムの脆弱性を特定するのが目的で、Mythos の利用承認を受けたことが公になった初の日本の保険会社とされる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "Claude Mythos",
+      "第一生命",
+      "サイバーセキュリティ"
+    ]
+  },
+  {
+    "id": "google-antigravity-cli-colab-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity CLI が Google Colab に内蔵 — 無料プランでも Gemini 4 Hydrogen を利用可能に",
+    "excerpt": "Google は 12月2日、Antigravity CLI（agy）を Google Colab のすべてのランタイムに内蔵した。無料プランを含む全プランで使え、カーネルと同じランタイムでノートブックを読み書きできる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "Antigravity",
+      "Colab"
+    ]
+  },
+  {
+    "id": "google-antigravity-scientific-literature-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity に文献ツール Dataset Curator と Citation Checker を追加 — 論文データの抽出と引用検証を自動化",
+    "excerpt": "Google DeepMind は 12月1日、Antigravity の Scientific Literature プラグインに Dataset Curator と Citation Checker を追加した。論文からデータを抽出して出典付きのデータセットにし、参考文献の存在と引用の妥当性を検証する。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Antigravity",
+      "研究"
+    ]
+  },
+  {
+    "id": "google-gemini-api-december-updates-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Gemini API、会話中のシステム指示と永続キャッシュを追加 — 12月3〜4日の更新",
+    "excerpt": "Google は 12月3日と 4日、Gemini API を更新した。会話の途中でシステム指示とツールを変えられるようになり（パブリックプレビュー）、Gemini 4 モデルの暗黙キャッシュは SSD に最大 12時間保持される。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "huggingface-transformers-5-26-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Transformers v5.26.0公開——Qwen4やMolmo3に対応、依存関係を更新",
+    "excerpt": "Hugging Faceは12月4日、Transformers v5.26.0を公開した。Qwen4、Qwen4 MoE、Molmo3、WeatherNext 2、Liquid Codecに対応し、mamba-ssm v6とflash-attn4 v2へ移行した。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Hugging Face",
+      "Transformers"
+    ]
+  },
+  {
+    "id": "meta-muse-smartphone-smartwatch-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Meta、Muse 中心のスマホ型デバイスとスマートウォッチを検討 — CTO が Bloomberg で言及",
+    "excerpt": "Meta の Andrew Bosworth CTO は Bloomberg のポッドキャストで、Muse を中心とした大型の長方形デバイスの開発を「検討する」と述べたほか、棚上げしていたスマートウォッチ計画の復活にも Muse が道を開くとの見方を示した。発表ではなく検討段階の発言だ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Meta",
+      "Muse",
+      "ハードウェア"
+    ]
+  },
+  {
+    "id": "microsoft-sico-gui-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Microsoft、画面操作向け VLM エージェント「Sico-GUI」を公開 — 0.8B〜9B の 4サイズ、4B は AndroidWorld で 54.3%",
+    "excerpt": "Microsoft が 12月4日、画面操作向け VLM エージェント「Sico-GUI」ファミリー（0.8B／2B／4B／9B）を Hugging Face で公開した。Android の画面を見て tap や type などの構造化アクションを出す。4B は AndroidWorld で 54.3%のタスク成功率を記録した。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Microsoft",
+      "Sico-GUI",
+      "Android",
+      "GUIエージェント"
+    ]
+  },
+  {
+    "id": "mistral-output-marking-c2pa-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Mistral、生成物への透かしとC2PA署名を開始——検出APIと公開検証ページも",
+    "excerpt": "Mistral AIは12月2日、生成物への透かしとC2PA準拠の署名付きメタデータによるマーキングと、検出API・公開検証ページを発表した。EU AI Actの透明性義務に対応する。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Mistral",
+      "透かし",
+      "C2PA",
+      "EU AI Act",
+      "規制"
+    ]
+  },
+  {
+    "id": "nvidia-10q-delay-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NVIDIA、10-Qの提出期限に間に合わず——内部統制の「重要な不備」も認める",
+    "excerpt": "NVIDIAが12月4日期限の四半期報告書10-Qを提出できず、引け後に遅延通知を出した。内部統制の「重要な不備」を認め、株価は7.8%下落した。報告書の提出目標は12月9日。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "決算",
+      "株式"
+    ]
+  },
+  {
+    "id": "nvidia-alpamayo-2-edge-robotics-2026",
+    "type": "news",
+    "category": "model",
+    "title": "NVIDIA、ロボット向け推論型VLAモデル「Alpamayo 2 Edge」を公開",
+    "excerpt": "NVIDIAは12月3日、ロボットのナビゲーション向け推論型VLAモデル「Alpamayo 2 Edge」を公開した。最大4台のカメラ映像と自然言語の指示から8つのウェイポイントを予測する。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "エッジAI"
+    ]
+  },
+  {
+    "id": "nvidia-cerebras-collaboration-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NVIDIAとCerebrasが協業——推論を「プロンプト処理」と「トークン生成」に分離",
+    "excerpt": "NVIDIAとCerebras Systemsは12月1日、エージェント型AIの推論を加速する複数年の戦略的協業を発表した。GB300 NVL72がプロンプト処理、CS-3がトークン生成を担う。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "NVIDIA",
+      "Cerebras"
+    ]
+  },
+  {
+    "id": "openai-california-chatgpt-enterprise-2026",
+    "type": "news",
+    "category": "business",
+    "title": "OpenAI、カリフォルニア州と全州契約 — ChatGPT Enterprise を州・地方自治体に月額無料・利用料半額で提供",
+    "excerpt": "OpenAI は 12月4日、カリフォルニア州との全州契約を発表した。州・地方自治体は ChatGPT Enterprise を月額のプラットフォーム利用料なし、利用料 50%割引で使える。最低座席数や支出の確約はない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT Enterprise",
+      "カリフォルニア州",
+      "自治体"
+    ]
+  },
+  {
+    "id": "openai-codex-gpt-5-6-retirement-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Codex、GPT-5.6 Sol／Terra をモデル一覧から外す — 12月23日から GPT-6.2 Sol／GPT-6.1 Terra へ自動切替",
+    "excerpt": "OpenAI は 12月2日、Codex のモデル一覧から GPT-5.6 Sol と GPT-5.6 Terra を外した。既存のスレッドでは使い続けられるが、12月23日から次にメッセージを送ったときに自動で後継モデルへ切り替わる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "2分",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "GPT-5.6"
+    ]
+  },
+  {
+    "id": "openai-foundation-frontier-for-all-2026",
+    "type": "news",
+    "category": "business",
+    "title": "OpenAI Foundation、非営利団体向けに1億ドルを拠出 — AI エンジニアを2年間常駐させる「Frontier for All」開始",
+    "excerpt": "OpenAI Foundation は 12月3日、非営利団体などミッション主導の組織が AI を活用できるよう支援する取り組み「Frontier for All」を発表し、1億ドルを投じるとした。AI エンジニアの2年間常駐、最大 100万ドルと報じられる助成金、専門家による伴走支援を組み合わせる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "OpenAI Foundation",
+      "非営利団体"
+    ]
+  },
+  {
+    "id": "openbmb-minicpm5-15b-2026",
+    "type": "news",
+    "category": "model",
+    "title": "OpenBMB、デバイス上エージェント向け「MiniCPM5-15B-A2.5B」を公開",
+    "excerpt": "OpenBMBは12月3日、デバイス上エージェント向けのオープンウェイトモデル「MiniCPM5-15B-A2.5B」を公開した。150億総・25億活性化のMoEで、Intelligence Indexは11。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Hugging Face",
+      "MiniCPM",
+      "OpenBMB",
+      "オンデバイス"
+    ]
+  },
+  {
+    "id": "uk-dumfries-house-principles-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "チャールズ国王、AI の責任ある開発のための 10原則「Dumfries House Principles」を公表 — DeepMind、NVIDIA、OpenAI、Anthropic、Microsoft、Amazon が参加",
+    "excerpt": "チャールズ国王が 12月4日、AI の責任ある開発のための 10原則「Dumfries House Principles」を公表した。9月のダムフリース・ハウス会合を受け、Ditchley Foundation が取りまとめた。規制ではなく人間中心の価値と限界の枠組みで、国王は将来的な「Machina Carta」への発展にも言及した。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Dumfries House Principles",
+      "AIガバナンス",
+      "チャールズ国王",
+      "イギリス"
+    ]
+  },
+  {
+    "id": "zero-gravity-0gm-2-2026",
+    "type": "news",
+    "category": "model",
+    "title": "0G Labs、1億2,000万トークンのメモリを持つ35Bモデル「0GM-2.0」を発表",
+    "excerpt": "0G Labsは12月3日、最大1億2,000万トークンのメモリを扱う35Bモデル「0GM-2.0」を発表した。長期記憶ベンチマークでの勝利はベンダー自社評価で、独立検証はまだない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "0G"
+    ]
   }
 ];
