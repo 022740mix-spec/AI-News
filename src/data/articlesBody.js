@@ -5,7 +5,7 @@
  * ブラウザ側はこのファイルを import せず、loadArticleBody.js が
  * 記事の掲載月のチャンクだけを動的に読み込む。
  */
-import BODY_2026_03 from "./articlesBody-2026-03.js?v=948a2af001e4";
+import BODY_2026_03 from "./articlesBody-2026-03.js?v=c5316323d81a";
 import BODY_2026_04 from "./articlesBody-2026-04.js?v=0bcdbbe182be";
 import BODY_2026_05 from "./articlesBody-2026-05.js?v=3d2ed1c55b50";
 import BODY_2026_06 from "./articlesBody-2026-06.js?v=1cc0a2a61a48";

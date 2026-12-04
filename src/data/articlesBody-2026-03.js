@@ -1826,9 +1826,11 @@ const ARTICLES_BODY_2026_03 = {
       "AI コーディングツールを Git ワークフローに組み込むパターンは大きく4つある。ブランチ作成・コード変更・PR 作成・コードレビューの各フェーズで、どのツールのどの機能を使うかを整理する。",
       "**ブランチ戦略と AI の使い分け**: feature ブランチを切ってから AI にタスクを投げるのが基本。Claude Code は CLAUDE.md に「main ブランチに直接 push しない」と書いておけばルールを守る。Codex はクラウドサンドボックスで動作するため、ローカルのブランチとは独立して作業し、結果を PR として提出する設計。Aider は変更ごとに自動コミットするため、ブランチ上での変更履歴が細かく残る。",
       "**PR 自動生成**: Copilot Coding Agent は GitHub Issue を割り当てるだけで AI がブランチ作成→コード変更→PR 作成まで自律的に実行する。Claude Code では claude -p 'この Issue を修正して PR を作成' のようにヘッドレスモードで CI/CD パイプラインから呼び出せる。Codex も同様に ChatGPT インターフェースからタスクを投げると PR 単位で結果が返る。",
-      "**コードレビュー支援**: [Cursor 2.4](?a=cursor-2-4-subagents) の BugBot は PR レベルの自動レビューを行い、バグの早期発見を支援する。GitHub Copilot は PR の要約・レビューコメントの自動生成に対応している。Claude Code の Hooks 機能を使えば、git commit の前後に lint・テスト・セキュリティスキャンを自動実行する仕組みを設定できる。",
+      "**コードレビュー支援**: Cursor の BugBot は PR レベルの自動レビューを行い、バグの早期発見を支援する。GitHub Copilot は PR の要約・レビューコメントの自動生成に対応している。Claude Code の Hooks 機能を使えば、git commit の前後に lint・テスト・セキュリティスキャンを自動実行する仕組みを設定できる。",
       "**コミットメッセージの自動生成**: Claude Code は変更内容を解析してコミットメッセージを自動生成する。Aider も同様の機能を備えている。チームでコミットメッセージの形式を統一するには、[CLAUDE.md にフォーマット](?a=ai-config-files-comprehensive-guide-2026)（Conventional Commits 等）を指定するのが実用的。複数ツールの併用パターンは[マルチエージェント開発](?a=claude-code-codex-multi-agent-2026)も参照。",
-      "実運用の注意点: AI が生成した PR は必ず人間がレビューしてからマージする。AI のコミット履歴は細かくなりがちなので、squash merge を使って PR 単位でまとめるチームが多い。CI で必ずテストを通す・レビュー承認を必須にするといった既存のガードレールは AI 導入後も維持する。"
+      "実運用の注意点: AI が生成した PR は必ず人間がレビューしてからマージする。AI のコミット履歴は細かくなりがちなので、squash merge を使って PR 単位でまとめるチームが多い。CI で必ずテストを通す・レビュー承認を必須にするといった既存のガードレールは AI 導入後も維持する。",
+      "**編集履歴**",
+      "【訂正 2026-12-04】（誤）「Cursor 2.4 の BugBot」→（正）「Cursor の BugBot」。BugBot は Cursor 1.0（2025年6月）で登場した機能で、2.4 の新機能ではない。[Cursor 2.4 の記事](?a=cursor-2-4-subagents)の訂正に合わせた。"
     ],
     "primarySources": [
       {
@@ -2045,14 +2047,15 @@ const ARTICLES_BODY_2026_03 = {
   "monthly-roundup-2026-march": {
     "body": [
       "2026年3月は AI 開発ツールの競争が一段と激化した月だった。エージェント機能の強化、M&A による業界再編、そして規制・法務面での大きな動きが同時進行した。この月刊まとめでは、当サイトが3月に報じたニュースを中心に月全体の流れを振り返る。",
-      "**エージェント機能の競争**: 月末にかけてエージェント機能の強化が相次いだ。**Cursor 2.4** は並列サブエージェント（最大20個同時、クラウド VM 実行）と BugBot（PR 自動レビュー）を導入し、8,000行の Next.js アプリのルーター移行が17分→9分に短縮されたと発表した（[→ 詳細](?a=cursor-2-4-subagents)）。**Claude Code** は Auto mode の対象拡大とクラウド auto-fix を発表し、ユーザー確認なしの連続タスク実行が進化した（[→ 詳細](?a=claude-code-auto-mode)）。**Gemini CLI** は v0.35.0 で Plan Mode とネイティブサンドボックスを追加した一方、Pro モデルを有料化し、無料枠は Flash のみに縮小された（[→ 詳細](?a=gemini-cli-v035)）。",
+      "**エージェント機能の競争**: 月末にかけてエージェント機能の強化が相次いだ。**Cursor 2.4** は並列サブエージェントとSkills、画像生成を導入した（[→ 詳細](?a=cursor-2-4-subagents)）。**Claude Code** は Auto mode の対象拡大とクラウド auto-fix を発表し、ユーザー確認なしの連続タスク実行が進化した（[→ 詳細](?a=claude-code-auto-mode)）。**Gemini CLI** は v0.35.0 で Plan Mode とネイティブサンドボックスを追加した一方、Pro モデルを有料化し、無料枠は Flash のみに縮小された（[→ 詳細](?a=gemini-cli-v035)）。",
       "**M&A と業界再編**: Windsurf は Pro 価格を $15→$20 に改定し、クレジット制から日次・週次クォータ制へ移行して Cursor と同額になった（[→ 詳細](?a=windsurf-pricing-overhaul)）。**OpenAI が Python ツール企業 Astral（uv・Ruff・ty）を買収**し、Codex との統合を発表。月間1.26億ダウンロードの uv を取り込み、Python エコシステム全体を Codex のパイプラインに組み込む戦略を示した（[→ 詳細](?a=openai-acquires-astral-2026)）。",
       "**モデル動向**: 中国勢のフロンティアモデルが存在感を示した月でもあった。**Kimi K2.5**（Moonshot AI）は SWE-Bench 76.8%・HLE 50.2% を記録し、欧米モデルに匹敵する性能を公開した（[→ 詳細](?a=kimi-k25-moonshot-2026)）。**GLM-5**（Zhipu AI）は Huawei チップで学習した点で注目された（[→ 詳細](?a=glm-5-zhipu-2026)）。**M2.7**（MiniMax）は自己進化する学習ループを実装した（[→ 詳細](?a=minimax-m27-2026)）。**Google** は [Gemini 3.1 Flash Live](?a=gemini-31-flash-live-voice-2026)（リアルタイム音声 AI）を発表し、応答遅延 0.5 秒以下を実現した。",
       "**規制・法務**: **Anthropic と米国防総省の法廷闘争**が最大の話題だった。サンフランシスコ連邦地裁が DoD による「サプライチェーンリスク」指定を暫定差止し、「修正第一条違反の報復」と判断（[→ 詳細](?a=anthropic-pentagon-injunction-2026)）。AI 企業の政府との利用条件交渉がどこまで企業側の倫理ポリシーで保護されるかという先例が形成されつつある。OpenAI の [Sora は消費者向け提供が終了](?a=openai-sora-discontinued-2026)した。規制全体の動きは [Q1 規制まとめ](?a=ai-regulation-q1-2026)を参照。",
       "**3月のキーワード**: エージェントの並列実行（Cursor・Claude Code）、MCP の普及加速（freee リモート版、MCP v2 ロードマップ）、中国モデルのフロンティア化（Kimi K2.5・GLM-5・M2.7）、AI ツール企業の M&A（OpenAI+Astral）、AI と政府の緊張関係（Anthropic vs DoD）。4月以降は EU AI Act の施行本格化が注目点となる。",
       "---",
       "**編集履歴**",
-      "【訂正 2026-08-11】「Anysphere（Cursor 親会社）が Windsurf を買収」とする記述および関連リンクを削除しました。この買収は事実ではなく、Windsurf を買収したのは Cognition（2025年7月発表）です。元記事は[取り下げ](?a=cursor-windsurf-merge)しました。"
+      "【訂正 2026-08-11】「Anysphere（Cursor 親会社）が Windsurf を買収」とする記述および関連リンクを削除しました。この買収は事実ではなく、Windsurf を買収したのは Cognition（2025年7月発表）です。元記事は[取り下げ](?a=cursor-windsurf-merge)しました。",
+      "【訂正 2026-12-04】（誤）「Cursor 2.4 は並列サブエージェント（最大20個同時、クラウド VM 実行）と BugBot を導入し、移行が17分→9分に短縮されたと発表した」→（正）Cursor 2.4（2026年1月22日リリース）の公式 changelog にあるのは並列サブエージェント・Skills・画像生成で、クラウド VM 実行・同時稼働数・移行時間の記述はなく、BugBot は 2.4 の新機能ではない。[Cursor 2.4 の記事](?a=cursor-2-4-subagents)の訂正に合わせた。"
     ],
     "primarySources": [
       {
@@ -2077,8 +2080,10 @@ const ARTICLES_BODY_2026_03 = {
       "**3月24日（火）** — Anthropic と国防総省の法廷闘争が山場を迎えた。Rita Lin 判事が国防総省側の「サプライチェーンリスク」指定の根拠を問いただし、AI 企業が政府との契約で倫理ポリシーを主張できるかどうかの先例になりうる審問となった。同じ日、OpenAI の動画生成 AI Sora が消費者向け提供を終了した。著作権・安全性の壁が動画生成 AI の商用化を阻む構図が鮮明になっている（[法廷の詳細](?a=anthropic-pentagon-injunction-2026)、[Sora 提供終了](?a=openai-sora-discontinued-2026)）。",
       "**25日（水）** — ARC Prize Foundation が ARC-AGI-3 を公開した。従来のパターン認識ベンチマークと異なり、エージェントがインタラクティブな環境で適応推論を行う設計。主要フロンティアモデルのスコアは人間基準に対し極めて低く、「LLM はまだ汎用推論に遠い」ことを数字で示した。開発者にとっては、エージェントの能力限界を見極める上で有用な指標となる（[ARC-AGI-3 の詳細](?a=arc-agi-3-launch-2026)）。",
       "**26日（木）** — Google DeepMind が Gemini 3.1 Pro のプレビューを発表し、200万トークンのコンテキストウィンドウを維持しつつ推論精度を改善した。開発者が大規模コードベースを一括で扱えるモデルの選択肢が広がる。同じ木曜に MCP v2 仕様も公開され、OAuth 2.1・Streamable HTTP・JSON-RPC バッチが追加された。エンタープライズ環境での MCP 導入障壁が大きく下がる改定で、OpenAI・Microsoft も正式サポートを表明している。法廷では Lin 判事が Anthropic の暫定差止申請を認め、国防総省の措置は当面執行できなくなった（[Gemini 3.1 Pro](?a=gemini-3-1-pro)、[MCP v2](?a=mcp-v2-spec-launch-2026)、[暫定差止](?a=anthropic-pentagon-injunction-2026)）。",
-      "**27日（金）** — Cursor 2.4 が並列サブエージェント（最大20個同時・クラウド VM 実行）と BugBot を導入した。「AI に丸投げ」できるタスクの粒度と並列度が上がり、大規模リファクタリングの所要時間が半減する可能性がある。同じ日に Anthropic は Claude Code の Auto mode 対象を拡大し、クラウド auto-fix も発表。エージェント型開発の自律性がまた一段上がった（[Cursor 2.4](?a=cursor-2-4-subagents)、[Auto mode](?a=claude-code-auto-mode)、[auto-fix](?a=claude-code-autofix-cloud)）。",
-      "**週末** — Anthropic の内部コードネーム Mythos（別名 Capybara）の草稿報道が広がり、CrowdStrike や Palo Alto Networks などセキュリティ銘柄が売られた。草稿が示すサイバー能力が材料視された形で、AI 企業の機密管理と情報開示のあり方が改めて問われている（[Mythos リーク](?a=anthropic-mythos-leak)、[市場への影響](?a=anthropic-mythos-cyber-impact-2026)）。"
+      "**27日（金）** — Anthropic は Claude Code の Auto mode 対象を拡大し、クラウド auto-fix も発表。エージェント型開発の自律性がまた一段上がった（[Auto mode](?a=claude-code-auto-mode)、[auto-fix](?a=claude-code-autofix-cloud)）。",
+      "**週末** — Anthropic の内部コードネーム Mythos（別名 Capybara）の草稿報道が広がり、CrowdStrike や Palo Alto Networks などセキュリティ銘柄が売られた。草稿が示すサイバー能力が材料視された形で、AI 企業の機密管理と情報開示のあり方が改めて問われている（[Mythos リーク](?a=anthropic-mythos-leak)、[市場への影響](?a=anthropic-mythos-cyber-impact-2026)）。",
+      "**編集履歴**",
+      "【訂正 2026-12-04】（誤）3月27日の項目に「Cursor 2.4 が並列サブエージェント（最大20個同時・クラウド VM 実行）と BugBot を導入した」とあった →（正）Cursor 2.4 のリリースは2026年1月22日で3月の出来事ではなく、並列数やクラウド VM 実行の記述も公式 changelog にないため、当該記述を項目から削除した。[Cursor 2.4 の記事](?a=cursor-2-4-subagents)の訂正に合わせた。"
     ],
     "primarySources": [
       {
@@ -3093,10 +3098,11 @@ const ARTICLES_BODY_2026_03 = {
   },
   "cursor-2-4-subagents": {
     "body": [
-      "Anysphere社は2026年3月、Cursor 2.4をリリースし、並列サブエージェント機能を正式導入しました。親エージェントがタスクを分解し、複数のサブエージェントがそれぞれ独立したコンテキストで同時に作業を進めます。",
-      "サブエージェントはクラウドVM上で実行されるため、ローカルマシンに負荷をかけずに10〜20のエージェントを同時に稼働させることが可能です。テストでは、8,000行のNext.jsアプリのルーター移行がシリアル実行の17分から並列実行で9分に短縮されました。",
-      "あわせて「BugBot」も発表されました。PRレベルの自動コードレビューを行い、バグの早期発見を支援します。カスタムプロンプト、ツールアクセス制御、モデル選択などサブエージェントの柔軟なカスタマイズも可能です。",
-      "Cursor 公式 changelog（2.4「Subagents, Skills, and Image Generation」）によれば、2.4 の変更は Subagents だけではない。Skills では SKILL.md にカスタムコマンド・スクリプト・指示を定義でき、エディタと CLI のエージェントが自動で発見・適用するほかスラッシュコマンドからも呼び出せる。画像生成では Google Nano Banana Pro を使い、生成画像はインラインプレビューされ、デフォルトでプロジェクトの assets/ フォルダに保存される。Enterprise 向けの Cursor Blame は git blame を拡張し、AI生成と人間の編集を行単位で区別して生成時の会話へリンクする。また、エージェントが明確化の質問を投げる Q&A ツールが全会話で使えるようになり、回答待ちの間もファイル読み取りや編集を継続できる、と公式 changelog は説明している。"
+      "Anysphere社は2026年1月22日、Cursor 2.4をリリースし、並列サブエージェント機能を正式導入しました。親エージェントがタスクを分解し、複数のサブエージェントがそれぞれ独立したコンテキストで同時に作業を進めます。",
+      "サブエージェントは親タスクの一部を独立したコンテキストで並列処理し、カスタムプロンプトやツールアクセス、モデルを指定できます。コードベース調査やターミナル実行、並列作業用のデフォルトサブエージェントが用意されています。",
+      "Cursor 公式 changelog（2.4「Subagents, Skills, and Image Generation」）によれば、2.4 の変更は Subagents だけではない。Skills では SKILL.md にカスタムコマンド・スクリプト・指示を定義でき、エディタと CLI のエージェントが自動で発見・適用するほかスラッシュコマンドからも呼び出せる。画像生成では Google Nano Banana Pro を使い、生成画像はインラインプレビューされ、デフォルトでプロジェクトの assets/ フォルダに保存される。Enterprise 向けの Cursor Blame は git blame を拡張し、AI生成と人間の編集を行単位で区別して生成時の会話へリンクする。また、エージェントが明確化の質問を投げる Q&A ツールが全会話で使えるようになり、回答待ちの間もファイル読み取りや編集を継続できる、と公式 changelog は説明している。",
+      "**編集履歴**",
+      "【訂正 2026-12-04】（誤）リリースを「2026年3月」とし、サブエージェントが「クラウドVM上で実行」「10〜20のエージェントを同時稼働」「Next.jsアプリの移行が17分→9分」、あわせて「BugBot」が発表されたとしていた →（正）Cursor 2.4 のリリースは2026年1月22日。公式 changelog 2.4 にクラウドVM実行・同時稼働数・移行時間の記述はなく、BugBot は Cursor 1.0（2025年6月）で登場した機能で 2.4 の新機能ではないため、当該段落を削除した。タイトル・要約・出来事の日付もあわせて直した。"
     ],
     "primarySources": [
       {
@@ -3196,10 +3202,12 @@ const ARTICLES_BODY_2026_03 = {
   "gpt-5-4-release": {
     "body": [
       "OpenAIは2026年3月5日、GPT-5.4をリリースしました。推論、コーディング、エージェントワークフローを1つのモデルに統合した「ワンモデル」アプローチが特徴です。",
-      "GPT-5.3-Codex（2月5日リリース）で達成した業界トップクラスのSWE-Bench Pro・Terminal-Benchスコアを継承しつつ、汎用的な推論タスクでも大幅に性能向上。速度は前世代比25%改善されています。",
+      "GPT-5.3-Codex（2月5日リリース）で達成した業界トップクラスのSWE-Bench Pro・Terminal-Benchスコアを継承しつつ、汎用的な推論タスクでも大幅に性能向上。公式発表によれば、GPT-5.4は同社で最もトークン効率の高い推論モデルで、GPT-5.2より大幅に少ないトークンで問題を解き、レイテンシも低減している。Codexの/fastモードでは最大1.5倍のトークン速度になる。",
       "Codexプラットフォームにはファーストクラスのプラグイン対応、マルチエージェントワークフロー、画像処理の改善、TUIのプロンプトリコール・ファイルウォッチ機能なども追加されました。",
-      "なお3月11日付でGPT-5.1モデル（Instant/Thinking/Pro）はChatGPTから廃止されています。GPT-5.4はChatGPT Pro/Team/Enterpriseプランで利用可能です。",
-      "OpenAI 公式発表「Introducing GPT-5.4」によれば、GPT-5.4 のスコアは GDPval 83.0%（GPT-5.2 は70.9%）、SWE-Bench Pro (Public) 57.7%、Terminal-Bench 2.0 75.1%、OSWorld-Verified 75.0%（人間ベースライン72.4%を超過）、BrowseComp 82.7%、GPQA Diamond 92.8%だった。API 料金は100万トークン当たり入力 $2.50・キャッシュ入力 $0.25・出力 $15 で、上位の GPT-5.4 Pro は入力 $30・出力 $180。提供形態は、ChatGPT の GPT-5.4 Thinking が Plus／Team／Pro 向け、Pro 版が Pro／Enterprise 向けで、API では gpt-5.4／gpt-5.4-pro として提供され、Codex／API では最大100万トークンのコンテキストとネイティブな computer-use に対応する、と公式発表は説明している。"
+      "なお3月11日付でGPT-5.1モデル（Instant/Thinking/Pro）はChatGPTから廃止されています。GPT-5.4 ThinkingはChatGPT Plus／Team／Pro向けで、Enterprise・Eduプランは管理者設定で早期アクセスを有効化できます。GPT-5.4 ProはPro／Enterprise向けです。",
+      "OpenAI 公式発表「Introducing GPT-5.4」によれば、GPT-5.4 のスコアは GDPval 83.0%（GPT-5.2 は70.9%）、SWE-Bench Pro (Public) 57.7%、Terminal-Bench 2.0 75.1%、OSWorld-Verified 75.0%（人間ベースライン72.4%を超過）、BrowseComp 82.7%、GPQA Diamond 92.8%だった。API 料金は100万トークン当たり入力 $2.50・キャッシュ入力 $0.25・出力 $15 で、上位の GPT-5.4 Pro は入力 $30・出力 $180。提供形態は、ChatGPT の GPT-5.4 Thinking が Plus／Team／Pro 向け、Pro 版が Pro／Enterprise 向けで、API では gpt-5.4／gpt-5.4-pro として提供され、Codex／API では最大100万トークンのコンテキストとネイティブな computer-use に対応する、と公式発表は説明している。",
+      "**編集履歴**",
+      "【訂正 2026-12-04】（誤）「速度は前世代比25%改善」「GPT-5.4はChatGPT Pro/Team/Enterpriseプランで利用可能」→（正）公式発表「Introducing GPT-5.4」に25%という速度の数値はなく、最もトークン効率の高い推論モデルでレイテンシを低減し、Codexの/fastモードでは最大1.5倍のトークン速度になるとされている。提供プランは GPT-5.4 Thinking が Plus／Team／Pro向け（Enterprise・Eduは管理者設定で早期アクセス可）、GPT-5.4 Pro が Pro／Enterprise向け。一覧の要約文もあわせて直した。"
     ],
     "primarySources": [
       {
