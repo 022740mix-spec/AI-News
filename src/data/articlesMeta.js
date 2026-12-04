@@ -19758,5 +19758,342 @@ export const ARTICLES_META = [
       "Claude",
       "UC Berkeley"
     ]
+  },
+  {
+    "id": "anthropic-nasdaq-100-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Anthropic が Nasdaq-100 に採用 — 12月21日から構成銘柄へ、上場から1か月での異例の早さ",
+    "excerpt": "Nasdaq は 12月3日、Anthropic が 12月21日から Nasdaq-100 指数の構成銘柄になると発表した。上場から約 1か月での採用で、J.P. Morgan は指数連動ファンドによる約 127億ドルの買いを試算している。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Nasdaq-100",
+      "株式市場",
+      "上場"
+    ]
+  },
+  {
+    "id": "nvidia-huang-senate-aftermath-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ウォーレン氏、Huang 氏の司法省への刑事告発を委員会に諮る意向——トランプ氏は議会調査を支持",
+    "excerpt": "Warren 氏が Huang 氏の司法省への刑事告発を委員会に諮る意向を示した。トランプ氏は議会調査を支持する一方、司法省は NVIDIA を刑事捜査の対象としていない。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "NVIDIA",
+      "規制",
+      "訴訟"
+    ]
+  },
+  {
+    "id": "openai-q4-revenue-shortfall-2026",
+    "type": "news",
+    "category": "business",
+    "title": "OpenAI、第4四半期の売上目標を下回る見通し — 11月末の年換算売上は500億ドルで横ばい、GPT-6.2 の出足鈍く",
+    "excerpt": "OpenAI の11月末の年換算売上は500億ドルで、第4四半期の社内見通しを2割近く下回ると WSJ が報道。GPT-6.2 の出足の鈍さが要因とされる。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "2分",
+    "tags": [
+      "OpenAI",
+      "GPT-6.2",
+      "売上",
+      "決算"
+    ]
+  },
+  {
+    "id": "openai-alignment-measurement-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、アライメントの測り方を公開 — 新世代ほど「評価に気づく」割合が上昇、GPT-6.2 Astraは69.9%",
+    "excerpt": "OpenAIは12月3日、アライメントを測る3つの手法を示した。世代が進むほどモデルは評価に気づくようになり、Coding Deceptionの評価認識率はGPT-5.6 Solの37.6%からGPT-6.2 Astraの69.9%へ上昇した。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "アライメント",
+      "評価"
+    ]
+  },
+  {
+    "id": "deepseek-red-line-release-policy-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "DeepSeek、最先端モデルのオープンウェイト公開に「レッドライン」——安全余裕がなければ公開保留",
+    "excerpt": "DeepSeek が最先端モデルのオープンウェイト公開に 3段階の安全条件を導入。最先端に達するモデルは、文書に残る安全余裕がなければ公開しない。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "DeepSeek",
+      "中国AI",
+      "AI安全性",
+      "オープンウェイト",
+      "規制"
+    ]
+  },
+  {
+    "id": "qwen4-35b-a3b-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Alibaba、初のオープンウェイト Qwen4「Qwen4-35B-A3B」を公開——100万トークン、Apache 2.0",
+    "excerpt": "Alibaba が Qwen4 世代初のオープンウェイトモデルを公開。35B パラメータで 1トークンあたり約 3.8B が活性化し、100万トークンのコンテキストを持つ。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Qwen",
+      "オープンウェイト",
+      "オープンソース",
+      "モデル",
+      "ベンチマーク"
+    ]
+  },
+  {
+    "id": "ai2-molmo-3-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Ai2、3D 理解を持つオープンな視覚言語モデル Molmo 3 を公開 — 8B が Depth-Eval で 83.0、Gemini 4 Argon の 62.0 を上回る（自社評価）",
+    "excerpt": "Ai2 は 12月3日、3D 理解を持つオープンな視覚言語モデル Molmo 3 を公開した。8B は Depth-Eval で 83.0 を記録し、Gemini 4 Argon の 62.0 を上回った（Ai2 の自社評価）。「Beyond the Model」週間の最後の 1件。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Ai2",
+      "ベンチマーク",
+      "オープンウェイト"
+    ]
+  },
+  {
+    "id": "google-gemini-4-neon-ai-mode-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Gemini 4 Neon が検索の AI Mode に登場 — Google AI Pro／Ultra 向けに全世界で展開",
+    "excerpt": "Google は 12月4日、Gemini 4 Neon を検索の AI Mode で全世界に展開し始めた。Google AI Pro／Ultra の契約者がモデル選択から選べる。発表は Google と検索担当副社長 Robby Stein 氏の X 投稿で行われた。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "google-gemini-4-argon-deprecation-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Gemini 4 Argon、12月15日に廃止へ — API 呼び出しは Carbon へ自動転送、2.5 Pro／Flash も 12月1日から転送開始",
+    "excerpt": "Google は 12月1日、Gemini 4 Argon を非推奨化した。12月15日から AI Studio の選択肢から外れ、API 呼び出しは自動的に Gemini 4 Carbon へ転送される。同じ日に Gemini 2.5 Pro／Flash の自動転送も始まった。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "medgemma-2-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、医療向けオープンモデル「MedGemma 2」を公開——Gemma 4 ベース、ツール呼び出しに対応",
+    "excerpt": "Google が Gemma 4 ベースの医療向けオープンモデル MedGemma 2 を公開。FHIR クエリなどネイティブのツール呼び出しに対応し、端末向け E4B はオフラインで動く。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "モデル",
+      "オープンウェイト",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "flux-3-1-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Black Forest Labs、画像生成モデル「FLUX 3.1 Image」を公開——1MP を約3秒で生成・編集",
+    "excerpt": "Black Forest Labs が FLUX 3.1 Image を公開。1MP を約3秒で生成・編集でき、Fast モードは 1枚 0.015ドルから。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "モデル",
+      "API",
+      "料金"
+    ]
+  },
+  {
+    "id": "anthropic-india-frontier-ai-lab-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Anthropic、インドに応用フロンティア AI ラボを開設へ — 2027年初頭に稼働、政府・非営利と連携",
+    "excerpt": "Anthropic は 12月3日、インドに応用フロンティア AI ラボを 2027年初頭に開設すると発表した。現地の少人数チームが政府機関や非営利組織と組み、既存モデルを市民サービスや医療、農業など公共の課題に応用する。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "インド",
+      "公共部門"
+    ]
+  },
+  {
+    "id": "claude-terraform-provider-beta-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Claude Platform に Terraform プロバイダーがベータ登場 — ワークスペースや Managed Agents をコードで管理",
+    "excerpt": "Anthropic は 12月3日付の Claude Platform リリースノートで、Terraform プロバイダーをベータで公開した。ワークスペースや Managed Agents のリソースをコードで管理できる。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Claude Platform",
+      "Terraform"
+    ]
+  },
+  {
+    "id": "ai2-olmicro-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Ai2、小規模オープンモデル群 Olmicro を公開 — 275M〜2.7B の 5サイズ、1,707件の中間チェックポイント付き",
+    "excerpt": "Ai2 は 11月30日、小規模オープンモデル群 Olmicro を公開した。275M〜2.7B の 5サイズで、2.7B は SmolLM3 3B とほぼ並ぶ性能を半分以下の学習トークンで達成した（Ai2 の自社評価）。「Beyond the Model」週間の第 1弾。",
+    "date": "2026-12-04",
+    "newsDate": "2026-11-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Ai2",
+      "オープンウェイト",
+      "ベンチマーク"
+    ]
+  },
+  {
+    "id": "openeurollm-prelude-9b-2026",
+    "type": "news",
+    "category": "model",
+    "title": "OpenEuroLLM、初の公式モデル「Prelude 9B」を公開——学習データ・ログまで Apache 2.0 で全面開放",
+    "excerpt": "EU の OpenEuroLLM が初の公式モデル Prelude 9B を公開。重み・学習データ・ログまで Apache 2.0 で全面開放するが、指示チューニングなしのベースモデルだ。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "モデル",
+      "オープンソース",
+      "オープンウェイト",
+      "研究"
+    ]
+  },
+  {
+    "id": "icecat-sues-openai-155m-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Icecat、OpenAIを提訴 — ChatGPT学習データめぐり1億5500万ユーロ請求、EUデータベース権が争点に",
+    "excerpt": "オランダのIcecatは12月2日、ChatGPTの学習に製品データを無断で使ったとしてOpenAIをアムステルダム地方裁判所に提訴した。約1億5500万ユーロの請求はIcecat自身の試算で、EUのデータベース権が争点になる。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "訴訟",
+      "著作権",
+      "EU"
+    ]
+  },
+  {
+    "id": "google-labs-pillowfort-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google Labs、Gemini 4 で動くゲーム制作キャンバス Pillowfort を公開 — 日本を含む 7か国で提供開始",
+    "excerpt": "Google は 12月3日、Google Labs の実験的なゲーム制作キャンバス Pillowfort を公開した。Gemini 4 で動き、発想や手描きスケッチから遊べる 2D・3D ゲームを作れる。日本を含む 7か国で 18歳以上から提供開始。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "snowflake-microsoft-azure-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Snowflake、Microsoft との提携を拡大——Azure へ数十億ドル規模の投資、Copilot・Foundry と連携",
+    "excerpt": "Snowflake が Microsoft との提携を拡大し、Azure へ数十億ドル規模を投資。Cortex AI を Copilot・Foundry につなぎ、OneLake との Iceberg 相互運用も広げる。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "エンタープライズ",
+      "エージェント",
+      "MCP"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-04-afternoon",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ 2026年12月4日午後 — Codex 0.174.0、Qwen Code 0.29.4、Antigravity CLI 1.5.24、OpenClaw 2026.12.2 に",
+    "excerpt": "Codex が安定版 0.174.0、Qwen Code が 0.29.4、Antigravity CLI が 1.5.24、OpenClaw が 2026.12.2 になった（いずれも日本時間 12月4日）。Copilot CLI のプレリリースは 1.0.121-2 へ進んだ。Codex の alpha は 0.176.0-alpha.2 になったが変更内容は未確認。GitHub は Copilot のサーバー間認証の GA と、コードレビューへの依存関係・ライセンススキャンを発表した。",
+    "date": "2026-12-04",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "CLI",
+      "Claude Code",
+      "Codex",
+      "Copilot",
+      "Grok Build",
+      "Antigravity",
+      "Mistral",
+      "OpenClaw",
+      "Qwen Code"
+    ]
   }
 ];

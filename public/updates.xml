@@ -8,6 +8,14 @@
   <updated>2026-12-04T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】Meta、スタンドアロン AI デバイス「Muse Charm」を発売 — 299ドル、Muse アプリから注文可能に</title>
+    <link rel="alternate" type="text/html" href="?a=meta-muse-charm-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:meta-muse-charm-2026:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Meta の直営店（Meta Lab）での販売は 12月3日に実際に始まった</summary>
+  </entry>
+  <entry>
     <title>【追記】OpenAIとAWSが提携を拡大 — GPT-6.2 Cyber は近日中に Bedrock へ、共同 FDE と Managed Agents も</title>
     <link rel="alternate" type="text/html" href="?a=openai-aws-partnership-expansion-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-aws-partnership-expansion-2026:2026-12-04</id>
@@ -22,6 +30,14 @@
     <updated>2026-12-04T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>12月2日分のリセットは 12月3日 16:47 JST に完了したことを確認した</summary>
+  </entry>
+  <entry>
+    <title>【追記】42人の司法長官が Character.AI のチャット競売に反対 — 2,100万人分の会話が競売対象に</title>
+    <link rel="alternate" type="text/html" href="?a=state-ags-oppose-character-ai-chat-auction-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:state-ags-oppose-character-ai-chat-auction-2026:2026-12-04</id>
+    <updated>2026-12-04T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月1日に競売が実施され、落札者が決まった</summary>
   </entry>
   <entry>
     <title>【追記】米テック 8社、耐量子暗号への移行を共同声明 — NSA の警告を受け「できるだけ早く」</title>
@@ -1190,21 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）2026 年にはエージェントモード（Agent Mode）が導入された →（正）エージェントモードは 2025 年 3 月リリースの VS Code 1.99 で安定版（Stable）…（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Aider レビュー — マルチモデル対応のOSS CLIツール</title>
-    <link rel="alternate" type="text/html" href="?a=aider#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:aider:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>2026年10月3日時点の公開状況を確認しました。PyPI の aider-chat の最新版は 0.86.2（2026年2月12日公開）で、それ以降の正式リリースはありません</summary>
-  </entry>
-  <entry>
-    <title>【追記】Alibaba が Qwen 3.8-Max を公開 — 2.4T/95B活性化、Max 級で初のオープンウェイト化、IFBench で Sol・Fable 5 を上回る</title>
-    <link rel="alternate" type="text/html" href="?a=alibaba-qwen-3-8-max-open-weight-2-4t-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:alibaba-qwen-3-8-max-open-weight-2-4t-2026:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>公開後に、次の点が公式資料で確認できた（Hugging Face の Qwen3.8-2.4T-A95B のモデルカードと、Alibaba のプレスリリースによる）</summary>
   </entry>
 </feed>
