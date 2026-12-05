@@ -336,6 +336,22 @@
     <summary>12月5日は GitHub Copilot CLI のプレリリース 1.0.122-1、Codex の alpha.12〜.16、OpenClaw 2026.12.3 とベータ、OpenCode v2.4.5 が出た。Kimi Code 2.9.0（12月3日）も見落としを補う。Claude Code、Qwen Code、Gemini CLI、Antigravity CLI、Mistral Vibe、Grok Build に新版はない。</summary>
   </entry>
   <entry>
+    <title>Microsoft、Teams の会話内で動く HTML ウィジェットをパブリックプレビュー — MCP Apps の UI をそのまま表示</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-teams-html-widgets-2026"/>
+    <id>tag:ai-tool-news.jp,2026:microsoft-teams-html-widgets-2026</id>
+    <published>2026-12-05T15:00:00Z</published>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <summary>Microsoft は Teams エージェントの返信内に、地図・表・フォーム・スライダーなどを操作できる HTML ウィジェットを出す機能をパブリックプレビューで公開した。基盤は MCP Apps で、他ホスト向け UI の再利用、ツール呼び出し、モーダル拡大に対応する。</summary>
+  </entry>
+  <entry>
+    <title>Built with Claude Japan 2026、225作品から受賞作を発表 — 1位は中小運送会社向けの Backfull</title>
+    <link rel="alternate" type="text/html" href="?a=built-with-claude-japan-2026-winners"/>
+    <id>tag:ai-tool-news.jp,2026:built-with-claude-japan-2026-winners</id>
+    <published>2026-12-05T15:00:00Z</published>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <summary>Anthropic の開発者向け公式アカウントが、Built with Claude Japan 2026 の受賞作を発表した。提出作品は225件で、1位 Backfull、2位 よみどころ、3位 HIRAKU のほか、TSUMUGI、外付けの目、継ぐが選ばれた。</summary>
+  </entry>
+  <entry>
     <title>Huang 氏、上院公聴会でチップ密輸を初めて認める — 両党が「国家安全保障を危険にさらした」と追及</title>
     <link rel="alternate" type="text/html" href="?a=nvidia-huang-senate-hearing-2026"/>
     <id>tag:ai-tool-news.jp,2026:nvidia-huang-senate-hearing-2026</id>

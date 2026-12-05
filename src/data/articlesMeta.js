@@ -20839,5 +20839,39 @@ export const ARTICLES_META = [
       "OpenCode",
       "Kimi Code"
     ]
+  },
+  {
+    "id": "microsoft-teams-html-widgets-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Microsoft、Teams の会話内で動く HTML ウィジェットをパブリックプレビュー — MCP Apps の UI をそのまま表示",
+    "excerpt": "Microsoft は Teams エージェントの返信内に、地図・表・フォーム・スライダーなどを操作できる HTML ウィジェットを出す機能をパブリックプレビューで公開した。基盤は MCP Apps で、他ホスト向け UI の再利用、ツール呼び出し、モーダル拡大に対応する。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "Microsoft Teams",
+      "MCP",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "built-with-claude-japan-2026-winners",
+    "type": "news",
+    "category": "product",
+    "title": "Built with Claude Japan 2026、225作品から受賞作を発表 — 1位は中小運送会社向けの Backfull",
+    "excerpt": "Anthropic の開発者向け公式アカウントが、Built with Claude Japan 2026 の受賞作を発表した。提出作品は225件で、1位 Backfull、2位 よみどころ、3位 HIRAKU のほか、TSUMUGI、外付けの目、継ぐが選ばれた。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ]
   }
 ];

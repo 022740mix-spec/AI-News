@@ -1,7 +1,7 @@
 {
   "note": "記事IDの一覧。check-article-manifest.mjs が照合する。記事追加後に --update で更新する。",
   "generatedAt": "2026-12-05",
-  "count": 1038,
+  "count": 1040,
   "ids": [
     "academy-oscars-ai-acting-screenplay-ineligible-2026",
     "agent-self-authorization-approval-gate-2026",
@@ -211,6 +211,7 @@
     "bernie-sanders-ai-national-emergency-2026",
     "bigtech-q1-2026-earnings-ai-capex-700b-feature",
     "blume-hayden-bleasel-ai-ready-docs-framework-2026",
+    "built-with-claude-japan-2026-winners",
     "bytedance-seedance-2-5-developer-api-2026",
     "cactus-needle-3-edge-ai-2026",
     "caisi-glm-5-3-cyber-assessment-2026",
@@ -681,6 +682,7 @@
     "microsoft-sico-gui-2026",
     "microsoft-skill-recorder-oss-windows-2026",
     "microsoft-tandem-design-first-copilot-workspace-2026",
+    "microsoft-teams-html-widgets-2026",
     "microsoft-tokeneconomizer-coding-agent-cost-plugin-2026",
     "microsoft-win-dev-skills-winui-2026",
     "microsoft-work-iq-explainer-2026",
