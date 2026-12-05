@@ -8468,6 +8468,50 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://minutesofai.com/entity/google"
       }
     ]
+  },
+  "white-house-ai-accord-auditor-deadline-2026": {
+    "body": [
+      "トランプ政権の AI タスクフォースは12月3日、政権の AI 協定に署名した SpaceX、Google、Meta、NVIDIA、OpenAI、Anthropic の6社の代表と会合し、協定の実施日程を示した。ホワイトハウスの声明を Reuters が伝え、Semafor も会合の詳細を報じた。",
+      "6社は12月31日までに、モデルの安全性を監視する内部チームを作り、外部監査人を起用することに同意した。同日までに、モデルが想定外の方法でデジタル・技術システムへアクセスしないよう監視する内部統制の導入手順も公表する。2027年1月31日までには、取締役会の独立委員会が協定の遵守状況を確認する会合を開くことを目指し、内部統制の最低基準も整える。",
+      "Semafor によると、会合はタスクフォース議長の Jay Clayton 国家情報長官が主宰し、企業との連絡は業界団体の Frontier Model Forum を通じて行う。9月に結ばれた協定には具体的な期限がなかったため、今回が初の日程設定となる。",
+      "ただし協定は任意の取り組みで、期限を守らなかった場合の罰則や不利益は示されていない。外部監査人の起用先や、監視対象となる「重要分野」の定義も明らかになっていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "AI 協定の実施日程（出典: ホワイトハウス声明を伝えた Reuters／Semafor 報道）",
+        "headers": [
+          "期限",
+          "内容"
+        ],
+        "rows": [
+          [
+            "2026年12月31日",
+            "内部安全チームの設置、外部監査人の起用、内部統制の導入手順の公表"
+          ],
+          [
+            "2027年1月31日",
+            "取締役会の独立委員会による遵守確認を目指す、内部統制の最低基準の整備"
+          ],
+          [
+            "罰則",
+            "なし。任意協定で、未達時の不利益は示されていない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Channel News Asia（Reuters）",
+        "title": "US administration officials met with signers of AI accord on Thursday",
+        "url": "https://www.channelnewsasia.com/business/us-administration-officials-met-signers-ai-accord-thursday-6603981"
+      },
+      {
+        "site": "AI Weekly（Semafor 報道の要約）",
+        "title": "Trump AI Task Force Sets Dec 31 Audit Deadline for Six Labs",
+        "url": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
+      }
+    ]
   }
 };
 

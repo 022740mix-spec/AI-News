@@ -20603,5 +20603,28 @@ export const ARTICLES_META = [
       "Google",
       "Gemini"
     ]
+  },
+  {
+    "id": "white-house-ai-accord-auditor-deadline-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ホワイトハウス AI タスクフォース、フロンティア6社に12月31日の外部監査人期限 — 任意協定に初の日付",
+    "excerpt": "トランプ政権の AI タスクフォースは12月3日、AI 協定に署名した SpaceX／Google／Meta／NVIDIA／OpenAI／Anthropic の6社と会合し、12月31日までに内部安全チームの設置と外部監査人の起用、2027年1月31日までに取締役会の独立委員会による遵守確認と内部統制の最低基準を目指す日程を示した。協定は任意で、期限を守らなかった場合の罰則は示されていない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta",
+      "NVIDIA",
+      "SpaceX",
+      "AI安全性",
+      "規制",
+      "監査"
+    ]
   }
 ];
