@@ -8342,6 +8342,64 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
       }
     ]
+  },
+  "openai-brockman-revenue-north-star-2026": {
+    "body": [
+      "OpenAI の Greg Brockman 社長は12月3日、社員向けのメモで、会社の最重要指標を週次アクティブユーザー（WAU）から「時間割引収益（time-discounted revenue）」に切り替えると伝えた。Bloomberg と CNBC がメモの内容を報じた。将来の収益を現在価値に割り引く考え方で、早く入る収益を重く見る指標だ。ChatGPT の週次アクティブユーザーは12億人を超えるが、その大半は無料プランの利用者だという。",
+      "メモでは、プロジェクトの判断はおおむね6か月で収益につながるかどうかを基準にし、2年先の計画に頼らないよう求めたという。「2年は AI では永遠だ」と Brockman 氏は書いた。同じ支出で週次ユーザーが増える地域と、将来の期待収益が増える地域があるなら、後者を選ぶべきだとも述べた。",
+      "無料プランや低価格プランをなくすのではなく、広告で収益化し、有料プランへの転換を進める方針だという。Brockman 氏は「上場企業になるということは、事業指標への監視が強まるということだ。規律ある経営に結びつく圧力は受け入れ、使命の妨げになる圧力には抵抗すべきだ」と書いた。",
+      "背景には売上目標の未達がある。Wall Street Journal は12月3日、11月末の年換算売上が500億ドルで、第4四半期の社内見通しを2割近く下回ると報じた。OpenAI は6月に上場を非公開で申請しており、2027年の上場が取り沙汰されている。資金調達も200億ドル・評価額1.25兆ドルへの縮小が報じられ、年間の現金流出は450億ドル規模と見込まれている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "OpenAI の業績と資金調達をめぐる報道の整理（出典: WSJ／Bloomberg／CNBC／FT 報道）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "年換算売上（11月末）",
+            "約500億ドル。第4四半期の社内見通しを2割近く下回る"
+          ],
+          [
+            "年間現金流出の見込み",
+            "約450億ドル"
+          ],
+          [
+            "資金調達",
+            "最大200億ドル、評価額1.25兆ドルへ縮小と報道"
+          ],
+          [
+            "上場",
+            "6月に非公開で申請。2027年の上場が取り沙汰されている"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "MoneyControl（Bloomberg）",
+        "title": "OpenAI tells staff to target revenue as 'north star' before IPO",
+        "url": "https://www.moneycontrol.com/news/business/openai-tells-staff-to-target-revenue-as-north-star-before-ipo-14096505.html/amp"
+      },
+      {
+        "site": "Longbridge（CNBC）",
+        "title": "OpenAI tells employees it must 'lean into the pressures' of becoming a public company",
+        "url": "https://longbridge.com/en/news/307791820"
+      },
+      {
+        "site": "Gizmodo",
+        "title": "OpenAI Has a New North Star, and It's Not More Users",
+        "url": "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290"
+      },
+      {
+        "site": "BigGo Finance",
+        "title": "OpenAI Puts Revenue Ahead of Users as IPO Nears, $50 Billion Run Rate Falls Short",
+        "url": "https://finance.biggo.com/news/accf1478-3044-4f8d-b244-9306dea789e2"
+      }
+    ]
   }
 };
 

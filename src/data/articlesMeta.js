@@ -20569,5 +20569,23 @@ export const ARTICLES_META = [
       "推論",
       "AI インフラ"
     ]
+  },
+  {
+    "id": "openai-brockman-revenue-north-star-2026",
+    "type": "news",
+    "category": "business",
+    "title": "OpenAI、週次ユーザー数から「時間割引収益」へ — Brockman 社長が社内メモで上場に向けた転換を指示",
+    "excerpt": "OpenAI の Greg Brockman 社長は12月3日、社員向けメモで週次アクティブユーザーに代えて「時間割引収益」を最重要指標にすると伝えた。おおむね6か月で収益につながる案件を優先し、無料・低価格プランは広告で収益化する方針。2027年の上場をにらんだ動きで、Bloomberg と CNBC がメモの内容を報じた。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "IPO",
+      "売上",
+      "経営"
+    ]
   }
 ];
