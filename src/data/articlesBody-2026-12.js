@@ -6055,7 +6055,9 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "OpenAI が第4四半期の社内売上目標を下回る見通しだと、Wall Street Journal が12月3日（米時間）に事情に詳しい関係者の話として報じ、Reuters が12月4日に伝えた。11月末時点の年換算売上は500億ドルで、四半期の社内見通しを2割近く下回るという。OpenAI は Reuters のコメント要請にすぐには応じず、Reuters は報道内容を独自に確認できていないとしている。WSJ の原文は有料のため、本記事は Reuters の報道で確認している。",
       "売上は第3四半期末から伸び悩んでおり、その大きな要因として最新モデル GPT-6.2 の出足の鈍さがあると WSJ は報じている。Reuters は10月にも、9月の年換算売上が500億ドルに達したと報じており、11月末の500億ドルは9月から横ばいということになる。",
-      "第3四半期の売上は前四半期比約50%増の100億ドルだったが、営業損失は引き続き大きいと WSJ は10月に報じていた。12月1日には Financial Times が、200億ドルの資金調達の完了に苦戦し、評価額を1.25兆ドルに引き下げ、上場を2027年上半期へ延期したと報じている。売上目標の未達は、資金調達の行方にも影響しうる。"
+      "第3四半期の売上は前四半期比約50%増の100億ドルだったが、営業損失は引き続き大きいと WSJ は10月に報じていた。12月1日には Financial Times が、200億ドルの資金調達の完了に苦戦し、評価額を1.25兆ドルに引き下げ、上場を2027年上半期へ延期したと報じている。売上目標の未達は、資金調達の行方にも影響しうる。",
+      "【追記 2026-12-05】WSJ の報道などを受けて、12月4日の米株式市場では AI 関連株が大幅に下落した。ナスダック総合指数は前日比2.37%安、NVIDIA は7.8%安の138.81ドル、CoreWeave は12.2%安、Oracle は9.4%安、AMD は8.0%安、Broadcom は7.8%安で、フィラデルフィア半導体株指数は6.4%下落した。NVIDIA には10-Q の提出遅延という別の材料もあり、雇用統計も重なった。CNBC によると、OpenAI はコメント要請にすぐには応じなかった。",
+      "広告事業について、OpenAI の Sarah Friar CFO は12月3日の Axios AI+ Summit で、広告の年換算30億ドルはサイバーマンデー単日の実績を年換算したもので、定常的なペースになるには時間がかかると説明した。OpenAI は広告とサイバーセキュリティを新たな収益機会として挙げている。"
     ],
     "tables": [
       {
@@ -6090,6 +6092,21 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Reuters",
         "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
         "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+      },
+      {
+        "title": "US MARKET CLOSE | Dow Falls Nearly 400 Points, Nasdaq Tumbles Over 2%, Nvidia Drops More Than 7% as Anthropic Bucks Trend Higher",
+        "site": "TradingView",
+        "url": "https://www.tradingview.com/news/binance_news:98287bc74094b:0-us-market-close-dow-falls-nearly-400-points-nasdaq-tumbles-over-2-nvidia-drops-more-than-7-as-anthropic-bucks-trend-higher/"
+      },
+      {
+        "title": "Nasdaq Tumbles 2.4% as Nvidia and AI Stocks Wipe Out Wall Street's Weekly Gains",
+        "site": "The Vertex Briefing",
+        "url": "https://vertexagency.in/blog/nasdaq-tumbles-24-percent-nvidia-ai-stocks-wipe-out-week-gains"
+      },
+      {
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+        "site": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
       }
     ]
   },
