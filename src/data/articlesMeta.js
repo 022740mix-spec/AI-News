@@ -20802,5 +20802,22 @@ export const ARTICLES_META = [
       "Anthropic",
       "Claude Code"
     ]
+  },
+  {
+    "id": "google-chrome-p256-distrust-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Chrome、2027年3月15日から P-256 の CA 鍵を信頼しない方針 — 対象サイトは全画面の警告表示に",
+    "excerpt": "Google は 12月3日、Chrome が 2027年3月15日から ECDSA P-256 の認証局（CA）鍵を信頼しなくなると発表した。P-256 の CA 鍵を含む証明書チェーンのサイトは、全画面の警告が表示されるようになる。サイト運営者は 3月15日までに、P-256 を使わない CA から発行された証明書への置き換えが必要だ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "セキュリティ",
+      "Chrome"
+    ]
   }
 ];

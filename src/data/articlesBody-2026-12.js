@@ -9053,6 +9053,62 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://x.com/ClaudeDevs/status/2128934718662172914"
       }
     ]
+  },
+  "google-chrome-p256-distrust-2026": {
+    "body": [
+      "Google は 12月3日、**Chrome** が 2027年3月15日から、ECDSA P-256（secp256r1）を使う認証局（CA）の鍵を信頼しなくなると発表した。対象は、証明書チェーンの中に P-256 の CA 鍵（ルートまたは中間 CA）が含まれるサイトで、その日以降、Chrome はサイトの代わりに全画面の警告を表示する。サイト自身の鍵が P-256 でも、チェーンの CA 鍵が P-256 でなければ対象外だ。Google は、影響を受ける鍵を使うすべての CA と連絡を取ったとしており、サイト運営者には 3月15日までに、P-256 を使わない CA から発行された証明書へ置き換えるよう求めている。",
+      "置き換え先として、Google は CNSA 1.0 に準拠した CA を推奨している。あわせて、サイト自身のサーバー鍵も P-256 から移行し、ハイブリッドの ML-KEM 鍵合意（X25519MLKEM768）を採用するよう強く促している。認証のポスト量子暗号化への完全移行には、Merkle Tree Certificates（MTC）の対応が必要で、Chrome は MTC に対応予定で、CA との相互運用テストも進んでいるという。ほとんどの主要ブラウザも MTC への対応を発表している。",
+      "背景には、耐量子暗号への移行を急ぐ動きがある。発表の前日、米政府は暗号に関する警告を出していたと報じられており、Cloudflare も 12月3日に完全なポスト量子暗号化への移行期限を 2029年から 2027年に前倒ししている。ただし Chrome の発表文自体は米政府の警告に言及しておらず、P-256 の不信頼化と警告の因果関係は示されていない。Chrome は 10年以上前からウェブの PQC 移行を進めており、今回の発表はその加速だとしている。サイト運営者への影響は大きく、BleepingComputer の調査では Google や Cloudflare、OpenAI、Anthropic の API など、著名なサイトの証明書チェーンにも P-256 の CA 鍵が含まれているという。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Chrome の P-256 不信頼化の概要（出典: Google 公式ブログ）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "期限",
+            "2027年3月15日"
+          ],
+          [
+            "対象",
+            "証明書チェーンに P-256 の CA 鍵（ルートまたは中間 CA）が含まれるサイト"
+          ],
+          [
+            "期限後の表示",
+            "全画面の警告（サイトは表示されない）"
+          ],
+          [
+            "対応",
+            "P-256 を使わない CA から発行された証明書へ置き換え。CNSA 1.0 準拠の CA を推奨"
+          ],
+          [
+            "鍵合意",
+            "ハイブリッド ML-KEM（X25519MLKEM768）の採用を推奨"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      },
+      {
+        "site": "The Register",
+        "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+        "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+      },
+      {
+        "site": "BleepingComputer",
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      }
+    ]
   }
 };
 
