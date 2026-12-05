@@ -20644,5 +20644,22 @@ export const ARTICLES_META = [
       "著作権",
       "訴訟"
     ]
+  },
+  {
+    "id": "openai-poincare-4d-disproof-claim-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI の未公開モデル、4次元ポアンカレ予想の反証を主張 — 6本の原稿を公開、査読なし・Lean 未実行の注意点つき",
+    "excerpt": "OpenAI は12月5日、社内の未公開モデルが生成した6本の原稿を数学リポジトリに公開し、滑らかな4次元ポアンカレ予想の反証を主張した。査読はなく、添付の Lean 形式化は論文とは別の議論で、実行もされていない。数学界の検証はこれからだ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "数学",
+      "研究"
+    ]
   }
 ];

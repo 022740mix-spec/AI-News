@@ -8560,6 +8560,63 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.loevy.com/press-release-appeals-court-reinstates-raw-storys-and-alternets-lawsuit-against-openai/"
       }
     ]
+  },
+  "openai-poincare-4d-disproof-claim-2026": {
+    "body": [
+      "OpenAI は12月5日、公開している数学リポジトリ openai/math に6本の原稿と Lean 形式化を追加し、滑らかな4次元ポアンカレ予想の反証を主張した。リポジトリの更新履歴では12月4日版として記録されている。中心となる論文は「Exotic four-spheres detected by Khovanov homology」で、4次元球面と位相的には同じだが滑らかには変形できない「エキゾチックな4次元球面」の構成を主張している。滑らかな4次元ポアンカレ予想は、4次元球面とホモトピー同値な滑らかな多様体は標準的な4次元球面と微分同相だという予想で、長年未解決だった。",
+      "原稿は2つの独立した方向から攻めている。1つは Khovanov ホモロジーを用いる方法で、もう1つは非可換モノポール数え上げを使う方法だ。後者からは無限に多くのエキゾチックな4次元球面の存在や、山辺不変量が -8√2π になるという主張も出ている。原稿は未公開の OpenAI 社内モデルが生成したもので、モデル名は公表されていない。",
+      "注意点も多い。原稿は査読を受けておらず、OpenAI 自身もリポジトリの文書で「磨き上げた学術論文ではなく、生の研究データ」だと説明し、形式化されていない結果には問題がある可能性があると記している。添付の Lean 形式化は、論文の議論とは別の方法で予想の否定だけを対象としており、しかも形式化を追加したプルリクエストには「Lean と Comparator は実行していない」と記されている。12月5日早朝（UTC）時点で、名前のある位相幾何学者が原稿を公開で評価した例は確認されていない。",
+      "リポジトリ全体では、原稿は736本・376ファミリーに増えた。OpenAI によると、大半の結果は同一の手順で生成され、約4,000問の問題を与え、各結果に平均で ChatGPT Pro の思考計算を約3時間使って生成しており、主要な結果の約42%に Lean 形式化が付いている。12月3日には[DeepMind の Gemini 4 エージェント](?a=deepmind-cohen-lenstra-gemini-4-2026)が Cohen–Lenstra 予想の証明を主張するプレプリントを出しており、AI が生成した数学の主張が相次いでいる。検証の行方は数学界の判断に委ねられている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "OpenAI の数学リポジトリの規模（出典: openai/math の README・更新履歴）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "原稿数",
+            "736本（前回 730本）"
+          ],
+          [
+            "ファミリー数",
+            "376（前回 375）"
+          ],
+          [
+            "Lean 形式化のある主要結果",
+            "約42%"
+          ],
+          [
+            "出題数",
+            "約4,000問"
+          ],
+          [
+            "1結果あたりの計算",
+            "平均で ChatGPT Pro の思考計算を約3時間"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub（openai/math）",
+        "title": "openai/math — mathematical manuscripts and supporting proof artifacts",
+        "url": "https://github.com/openai/math"
+      },
+      {
+        "site": "Unite.AI",
+        "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
+        "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/"
+      },
+      {
+        "site": "MLQ.ai",
+        "title": "OpenAI posts a claimed disproof of the smooth 4D Poincaré conjecture",
+        "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+      }
+    ]
   }
 };
 
