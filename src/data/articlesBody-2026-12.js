@@ -7796,7 +7796,10 @@ const ARTICLES_BODY_2026_12 = {
       "2026年12月4日、NVIDIAは同日期限の四半期報告書（10-Q）を提出できなかった。午前中にSemaforが「当日中に提出しない」と報じ、株価は取引時間中に7〜8%下落して138.81ドルで引けた（前日比7.8%安）。引け後、同社は遅延通知（Form NT 10-Q）をSECに提出し、報告書を12月9日までに提出する方針を示した。対象は2026年10月25日で締めた第3四半期分で、同社は11月17日に売上1,158億ドル、前年同期比103%増の決算を発表していた。",
       "遅延通知の内容は、単なる書類の遅れではなかった。NVIDIAは財務報告に係る内部統制に「重要な不備（material weaknesses）」があると認めた。経営幹部が適切な統制環境を設計・維持せず、利益相反ポリシーで求められる関係の報告を怠り、元幹部をめぐる内部通報の結果が適切な担当者に上げられていなかったという。その結果、内部統制が有効だとした同社自身の従来の結論と、監査法人PwCによる年次報告書の内部統制報告は「もはや依拠すべきではない」とした。過去の財務諸表そのものの誤りはないとしているが、将来の年次・四半期の財務諸表に重要な誤りが生じる可能性があるとしている。",
       "遅延の理由として通知が挙げたのは、取締役会によるJensen Huang氏をめぐる調査、台湾における規制対象製品の一部出荷の再評価、議会公聴会を受けた開示内容の見直しだ。Huang氏は11月11日に社長兼CEOを辞任し、CFOのColette Kress氏が同日付で暫定CEOに就いた（発表は翌12日）。取締役会は11月22日付でHuang氏をCEOに復帰させた（発表は23日）。Huang氏は12月3日に上院銀行委員会の公聴会で証言し、12月2日にはElizabeth Warren氏とRon Wyden氏が会計慣行をめぐる書簡を送り、12月14日までの回答を求めている。Kress氏は12月1日の時点では、報告書は順調で期限内に提出できると述べていた。",
-      "SEC規則では、遅延通知を出したうえで12月9日までに10-Qを提出すれば、期限内に提出したものとみなされる。市場の視線は、12月9日に提出される報告書の中身と、PwCが内部統制を評価する1月31日の年次報告書（10-K）に移る。Semaforは、過去の決算の修正があるか、SECの会計調査で新たな事実が出るかを今後の焦点として挙げている。"
+      "SEC規則では、遅延通知を出したうえで12月9日までに10-Qを提出すれば、期限内に提出したものとみなされる。市場の視線は、12月9日に提出される報告書の中身と、PwCが内部統制を評価する1月31日の年次報告書（10-K）に移る。Semaforは、過去の決算の修正があるか、SECの会計調査で新たな事実が出るかを今後の焦点として挙げている。",
+      "【追記 2026-12-05】引け後の下落はさらに広がった。MarketWatch によれば時間外取引でさらに3.5%下げ、Asia Daily は3.73%安の133.63ドルと伝えた。引け後にさらに1.2%下落したという当初の読みは、その後の動きで上回られた。時価総額は通常取引の1日で約2,810億ドル減少した（BigGo Finance）。",
+      "トランプ大統領は米国時間12月4日、Huang 氏の証言に犯罪行為は見当たらないとし、議会には聴取を早く終えて Huang 氏を経営に戻すよう望むと述べた（BigGo Finance）。一方、Financial Times によれば SEC は NVIDIA の会計処理を調査している（Anadolu Agency 経由）。10-Q の提出遅れについては、2006年に数週間遅れた例があると MarketWatch が伝えている。",
+      "第3四半期の決算自体は好調だった。売上高は1,158.4億ドル（前年同期比103%増）、純利益は653億ドル（同105%増）、非GAAPの希薄化後EPSは2.68ドル（同111%増）、粗利益率は74.9%だった（BigGo Finance）。提出期限は5日間の延長で12月9日になる。"
     ],
     "tables": [
       {
@@ -7858,6 +7861,26 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Fox Business",
         "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil",
         "url": "https://foxbusiness.com/markets/nvidia-cfo-colette-kress-says-growth-plans-completely-still-intact-after-jensen-huang-turmoil"
+      },
+      {
+        "title": "Nvidia's stock slides as report says the company may miss its 10-Q filing deadline",
+        "site": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+      },
+      {
+        "title": "NVIDIA 10-Q delay after-hours fall",
+        "site": "Asia Daily",
+        "url": "https://asiadaily.org/news/22242/"
+      },
+      {
+        "title": "NVIDIA market value and Trump comments",
+        "site": "BigGo Finance",
+        "url": "https://finance.biggo.com/news/98a53e90-58d6-45b0-acd6-3e08591b6794"
+      },
+      {
+        "title": "Nvidia delays quarterly report, cites weaknesses in financial controls: Report",
+        "site": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/americas/nvidia-delays-quarterly-report-cites-weaknesses-in-financial-controls-report/4148523"
       }
     ]
   },
