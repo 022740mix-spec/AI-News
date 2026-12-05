@@ -8988,7 +8988,9 @@ const ARTICLES_BODY_2026_11 = {
       "唯一開示された入札者は Smirks and Pangs Acquisition LLC で、2026年11月13日にデラウェアで設立された会社である。翌11月14日にベース入札者に選ばれたが、親会社や投資家は開示されておらず、外国投資家がいる場合は名前を Character.AI にのみ共有する条件になっている。Character.AI はかつて消費者に「個人情報を販売しない」と約束しており、10月に Chapter 11（破産）を申請した。",
       "州側の要求は、売却条件の却下、Smirks の lead bidder としての却下、35万ドルの break-up fee（他社に売却された場合に Smirks が受け取る）の否認である。最低限、子どものチャットと機密データを売却対象から外し、保護条件を付けるよう求めている。なお、Bonta 氏の引用文では連合を「45人の司法長官」としているが、見出しと本文は「42人の司法長官」としている。本記事では 42人を用いる。",
       "背景には、Character.AI の事業モデルそのものへの疑義もある。州側は、同社のチャットボット事業が州の不公正・欺瞞的取引法に違反するように見えるとし、カリフォルニア州などでは 2027年1月1日から施行されるチャットボット安全法がさらに違反を生むと指摘している。12月1日の競売を控え、破産裁判所が売却条件をどう扱うかが次の焦点になる。",
-      "【追記 2026-12-04】12月1日に競売が実施され、落札者が決まった。裁判所への届出（12月2日付、Docket No. 286）によれば、プラットフォーム資産の落札者は Smirks and Pangs Acquisition LLC で、現金 2,470万ドルに非現金対価を加えたもの。次点は Immersive Holdings LLC の現金 2,250万ドル＋非現金対価で、バックアップ入札者として待機する。Disney の技術ライセンスは Disney が 2,000万ドルで落札した。Character.AI 自身の発表では、落札額は現金とその他の対価を合わせて 3,200万ドル超とされている。売却はまだ裁判所の承認前で、売却審問は 12月7〜8日に予定されている。スポンサーは Octave Fund I, LLC で、11月24日に開示された。消費者プライバシー・オンブズマンが審査を続けている。"
+      "【追記 2026-12-04】12月1日に競売が実施され、落札者が決まった。裁判所への届出（12月2日付、Docket No. 286）によれば、プラットフォーム資産の落札者は Smirks and Pangs Acquisition LLC で、現金 2,470万ドルに非現金対価を加えたもの。次点は Immersive Holdings LLC の現金 2,250万ドル＋非現金対価で、バックアップ入札者として待機する。Disney の技術ライセンスは Disney が 2,000万ドルで落札した。Character.AI 自身の発表では、落札額は現金とその他の対価を合わせて 3,200万ドル超とされている。売却はまだ裁判所の承認前で、売却審問は 12月7〜8日に予定されている。スポンサーは Octave Fund I, LLC で、11月24日に開示された。消費者プライバシー・オンブズマンが審査を続けている。",
+      "【追記 2026-12-05】売却審問は12月14〜15日に延期された。Companion Hunt によると、Character.AI は12月4日、裁判所の指示により、両売却（Smirks and Pangs へのプラットフォーム売却と Disney の技術ライセンス）の審問を当初の12月7〜8日から12月14〜15日午前9時30分（米東部時間）に変更すると通知した（Docket No. 322）。12月10日午前10時（同）にはビデオでの事前協議（pre-trial status conference）が行われる。",
+      "延期は、12月3日に40州とワシントンD.C.、消費者プライバシー・オンブズマンの Lucy Thomson 氏が共同で申し立てたものだ（Docket No. 298）。申立書は理由として、審問前に残る8件の証人尋問（deposition）、12月2日に会社が新たに指名した専門家証人、未提出のオンブズマン報告を挙げ、短い延期でプライバシー異議の和解も可能になるとした。債権者委員会は申立てを支持した。Companion Hunt によると、Character.AI は12月3日の提出書面で延期に反対し（Docket No. 313）、Disney も反対に加わった（Docket No. 315）。会社側は、プラットフォームの運営に月800万〜900万ドルかかっており、買い手は Disney が12月23日以降、Smirks and Pangs が12月31日以降に取引から撤退できると主張した。Companion Hunt によれば、12月4日夕方の時点でオンブズマンの報告はドケットに提出されていなかった。"
     ],
     "primarySources": [
       {
@@ -9010,6 +9012,16 @@ const ARTICLES_BODY_2026_11 = {
         "title": "Character.ai's auction runner-up stays on standby at $22.5m",
         "site": "PPC Land",
         "url": "https://ppc.land/character-ais-auction-runner-up-stays-on-standby-at-22-5m/"
+      },
+      {
+        "title": "Is Character AI Shutting Down? Chapter 11 Explained (2026)",
+        "site": "Companion Hunt",
+        "url": "https://companionhunt.com/news/character-ai-bankruptcy/"
+      },
+      {
+        "title": "40 states ask court to push Character.ai's sale hearing back a week",
+        "site": "PPC Land",
+        "url": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/"
       }
     ]
   },

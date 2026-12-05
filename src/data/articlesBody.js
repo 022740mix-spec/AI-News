@@ -13,7 +13,7 @@ import BODY_2026_07 from "./articlesBody-2026-07.js?v=6c1cf8dcf42e";
 import BODY_2026_08 from "./articlesBody-2026-08.js?v=c78b7bda5b0c";
 import BODY_2026_09 from "./articlesBody-2026-09.js?v=35f2cad3c740";
 import BODY_2026_10 from "./articlesBody-2026-10.js?v=677e3ebe8166";
-import BODY_2026_11 from "./articlesBody-2026-11.js?v=3206a9cdc884";
+import BODY_2026_11 from "./articlesBody-2026-11.js?v=f620da37a6f6";
 import BODY_2026_12 from "./articlesBody-2026-12.js?v=8eed27713126";
 
 const ARTICLES_BODY = {
