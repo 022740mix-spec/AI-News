@@ -20661,5 +20661,22 @@ export const ARTICLES_META = [
       "数学",
       "研究"
     ]
+  },
+  {
+    "id": "google-antigravity-remote-agents-expansion-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity、リモートエージェントを大幅拡張 — ターミナル・Git・ブラウザ・定期実行などを追加",
+    "excerpt": "Google は 12月5日、Antigravity の Remote Agents を拡張した。クラウドの隔離環境で動くエージェントに、対話型ターミナル、Git の差分確認と push、セットアップスクリプト、内蔵ブラウザ、定期実行が加わり、プラグインは80超に拡充された。対象は個人の Google AI Pro／Ultra 契約者で、順次提供される。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Antigravity"
+    ]
   }
 ];

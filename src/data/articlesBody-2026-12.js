@@ -8617,6 +8617,79 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
       }
     ]
+  },
+  "google-antigravity-remote-agents-expansion-2026": {
+    "body": [
+      "Google は 12月5日、**Antigravity** の Remote Agents（リモートエージェント）を大きく拡張した。リモートエージェントは、開発者の手元の PC ではなく Google が管理するクラウドの隔離環境でコーディング作業を進める仕組みで、ブラウザを閉じても長時間の作業が続く。今回の更新で、対話型ターミナル、Git の操作、セットアップスクリプト、内蔵ブラウザ、定期実行など、ローカル並みの操作手段が加わった。公式ドキュメントは Remote Agents の要素を9つ挙げており、うち並列の /swarm は11月30日に紹介済みだ。Antigravity の公式アカウントが X のスレッドで発表したもので、公式ドキュメントにも同日時点の内容が反映されている。",
+      "追加の中心は、クラウド環境の中身を直接見られるようにした点だ。対話型ターミナルでコマンド実行やログ確認、開発サーバーの操作ができる。Git ではファイルごとの差分確認、ステージ、コミット、GitHub への push がアプリ内で行える。セットアップスクリプトは、環境の起動時にランタイムや依存関係を自動で入れる。認証情報はサンドボックスの外に置き、許可した相手への通信にだけ差し込む仕組みで、エージェントに秘密鍵そのものは渡らない。プラグインは11月30日時点の50超から80超へ拡充され、Firebase、Vercel、Supabase、Cloudflare、Netlify、Linear、Stripe、Notion、Canva、Flutter、CodeRabbit などがワンクリックの OAuth でつながる。",
+      "定期実行は、依存関係の更新や不安定なテストの調査などを毎時・毎日・毎週のペースで回せる。11月30日に紹介された /swarm は、複数のエージェントを別々のワークスペースで並行させ、コーディング・テスト・検証を分担させる。エージェントの権限は既定で「常に進める（ターボ）」になっており、承認を求めたい場合は設定で切り替える必要がある。対象は個人の Google AI Pro／Ultra 契約者で、無料・AI Plus・Workspace・Cloud のビジネスアカウントは対象外。提供は順次だ。CLI の必要バージョンについては、AlphaSignal が1.4.12以上と伝えているが、公式ドキュメントでは確認できていない。",
+      "/swarm と Remote Agents 自体は 11月30日のブログで紹介されていたが、ターミナルや Git、ブラウザ、定期実行といったローカル並みの操作手段がそろったのは今回の更新だ。リモート実行とバックグラウンドエージェントでは Cursor や Devin、Claude Code との競合が進んでおり、Google はクラウドの隔離環境とプラグインの幅で差別化を図っている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Remote Agents の9つの要素（/swarm は11月30日に紹介済み）（出典: Google Antigravity 公式ドキュメント、AlphaSignal による X スレッドの報道）",
+        "headers": [
+          "追加",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対話型ターミナル",
+            "クラウド環境内でコマンド実行、ファイル・ログ確認、開発サーバーの操作"
+          ],
+          [
+            "Git 操作",
+            "ファイルごとの差分確認、ステージ、コミット、GitHub への push"
+          ],
+          [
+            "セットアップスクリプト",
+            "環境の起動時にランタイムや依存関係を自動で導入"
+          ],
+          [
+            "80超のプラグイン",
+            "Firebase、Vercel、Supabase、Cloudflare、Netlify、Linear、Stripe、Notion、Canva、Flutter、CodeRabbit など（11月30日時点の50超から拡充）"
+          ],
+          [
+            "認証情報の管理",
+            "秘密鍵をサンドボックスの外に置き、許可した通信にだけ差し込む"
+          ],
+          [
+            "内蔵ブラウザ",
+            "エージェントがウェブアプリを操作し、画面の変化を目視で確認"
+          ],
+          [
+            "カスタムスキル",
+            "個人のスキルフォルダをクラウドのセッションでも利用可能"
+          ],
+          [
+            "定期実行",
+            "毎時・毎日・毎週のペースでタスクを自動実行"
+          ],
+          [
+            "並列スウォーム",
+            "/swarm で複数のエージェントを別々のワークスペースで並行稼働（11月30日に紹介済み）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google Antigravity Docs",
+        "title": "Remote Agents",
+        "url": "https://antigravity.google/docs/remote-agents/"
+      },
+      {
+        "site": "AlphaSignal",
+        "title": "Google's Antigravity Gains Parallel AI Agents, Terminal and 80 Plugins",
+        "url": "https://alphasignal.ai/news/google-s-antigravity-gains-parallel-ai-agents-terminal-and-80-plugins"
+      },
+      {
+        "site": "RuntimeWire",
+        "title": "Google Antigravity gives remote agents a terminal, Git and 80-plus plugins",
+        "url": "https://runtimewire.com/article/google-antigravity-remote-agents-terminal-git-plugins-swarm"
+      }
+    ]
   }
 };
 
