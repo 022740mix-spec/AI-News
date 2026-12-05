@@ -20768,5 +20768,23 @@ export const ARTICLES_META = [
       "Google",
       "研究"
     ]
+  },
+  {
+    "id": "cognition-devin-aws-transform-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Cognition、Devin を AWS Transform に統合 — レガシー近代化から本番投入までを担う",
+    "excerpt": "Cognition は12月2日、AI ソフトウェアエンジニア Devin を AWS Transform に統合したと発表した。AWS Transform が古いコードを近代化し、Devin がビルド・テスト・デプロイまで進めて本番投入を担う。Mercedes-Benz では20万行超の COBOL の解析など、8か月想定の作業を8日で終えた事例が紹介された。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Cognition",
+      "Devin",
+      "AWS",
+      "エージェント"
+    ]
   }
 ];

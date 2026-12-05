@@ -8953,6 +8953,45 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://arxiv.org/abs/2604.25907"
       }
     ]
+  },
+  "cognition-devin-aws-transform-2026": {
+    "body": [
+      "**Cognition** は12月2日、AI ソフトウェアエンジニア **Devin** を **AWS Transform** に統合した「Devin in AWS Transform」を発表した。AWS Transform がレガシーコードを近代化し、Devin が近代化後のアプリケーションを本番環境で動く状態まで持っていく分担だ。利用者は AWS Transform の中で Devin に作業を割り当てられる。",
+      "仕組みは、顧客アカウント内の Amazon Bedrock AgentCore ランタイム上で動くオーケストレーターが、Transform のジョブと Devin のセッションを Devin API 経由でつなぐ。変換結果の成果物やジョブの文脈が Devin に渡され、メッセージは Transform のジョブチャットと中継される。Devin はリファクタリング、ビルドや実行時の問題の解決、インフラのコード化、CI/CD と監視の設定、テストの追加と実行を行い、変更はプルリクエストとして提示される。エンジニアは AWS Transform 内で修正依頼や承認ができ、マージとデプロイの判断は人間側に残る。",
+      "事例として Mercedes-Benz が紹介された。同社は複数のプロジェクトで AWS Transform や Devin を使っており、ある事例では Devin が20万行を超える COBOL を解析し、当初8か月と見積もられた作業を8日で完了したという。なお、この COBOL の事例が AWS Transform との統合機能そのものによるものかは発表文では明示されていない。",
+      "Devin in AWS Transform は提供開始済みで、Devin は AWS Marketplace 経由で購入でき、支出は対象となる AWS のコミットメントに充当できる。今回の発表は、Cognition と AWS が2026年9月に結んだ複数年の戦略的協業契約に続くものだ。"
+    ],
+    "tables": [
+      {
+        "caption": "Devin in AWS Transform の分担（出典: Cognition 公式発表）",
+        "headers": [
+          "担当",
+          "役割"
+        ],
+        "rows": [
+          [
+            "AWS Transform",
+            "レガシーコードの近代化"
+          ],
+          [
+            "Devin",
+            "リファクタリング、ビルド・実行時問題の解決、IaC、CI/CD・監視の設定、テスト追加・実行"
+          ],
+          [
+            "人間（エンジニア）",
+            "プルリクエストのレビュー、修正依頼、承認、マージ・デプロイの判断"
+          ]
+        ],
+        "afterParagraph": 2
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Business Wire（Cognition 公式発表）",
+        "title": "Cognition Launches Devin in AWS Transform to Help Enterprises Modernize More Software at Scale",
+        "url": "https://www.businesswire.com/news/home/20261202212928/en/Cognition-Launches-Devin-in-AWS-Transform-to-Help-Enterprises-Modernize-More-Software-at-Scale"
+      }
+    ]
   }
 };
 
