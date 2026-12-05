@@ -16,12 +16,60 @@
     <summary>12月3日、Anthropic は公式アカウントで、Personal Finance のベータが米国の Pro・Max・Ultra ユーザー全員に届いたと発表した</summary>
   </entry>
   <entry>
+    <title>【追記】NVIDIA、10-Qの提出期限に間に合わず——内部統制の「重要な不備」も認める</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-10q-delay-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:nvidia-10q-delay-2026:2026-12-05</id>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>引け後の下落はさらに広がった。MarketWatch によれば時間外取引でさらに3.5%下げ、Asia Daily は3.73%安の133.63ドルと伝えた</summary>
+  </entry>
+  <entry>
+    <title>【追記】Huang 氏証言の続報 — 下院委員長らが「意図的な盲目」と批判、米上院銀行委は Lutnick 商務長官に召喚状</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-huang-house-testimony-followup-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:nvidia-huang-house-testimony-followup-2026:2026-12-05</id>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月1日の非公開聴取の議事録が12月4日に公開された</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、インド ANI 訴訟で控訴 — 海外サーバーでの学習にインド著作権法は及ばないと主張</title>
+    <link rel="alternate" type="text/html" href="?a=openai-ani-appeal-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-ani-appeal-2026:2026-12-05</id>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月5日は OpenAI 側控訴の審理が予定されていたが、本稿の執筆時点では結果を伝える報道は確認できていない</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、第4四半期の売上目標を下回る見通し — 11月末の年換算売上は500億ドルで横ばい、GPT-6.2 の出足鈍く</title>
+    <link rel="alternate" type="text/html" href="?a=openai-q4-revenue-shortfall-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-q4-revenue-shortfall-2026:2026-12-05</id>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>WSJ の報道などを受けて、12月4日の米株式市場では AI 関連株が大幅に下落した</summary>
+  </entry>
+  <entry>
     <title>【追記】Alibaba、初のオープンウェイト Qwen4「Qwen4-35B-A3B」を公開——100万トークン、Apache 2.0</title>
     <link rel="alternate" type="text/html" href="?a=qwen4-35b-a3b-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:qwen4-35b-a3b-2026:2026-12-05</id>
     <updated>2026-12-05T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>Agent Arena のリーダーボードでは、Qwen4-35B-A3B が公開モデル中 11位（全体 46位、スコア 1,087、約 4,500 の実世界セッション）に入った</summary>
+  </entry>
+  <entry>
+    <title>【追記】42人の司法長官が Character.AI のチャット競売に反対 — 2,100万人分の会話が競売対象に</title>
+    <link rel="alternate" type="text/html" href="?a=state-ags-oppose-character-ai-chat-auction-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:state-ags-oppose-character-ai-chat-auction-2026:2026-12-05</id>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>売却審問は12月14〜15日に延期された</summary>
+  </entry>
+  <entry>
+    <title>【追記】英議会委員会、Anthropic に METR 報告書の無修正版を 12月4日までに提出要求</title>
+    <link rel="alternate" type="text/html" href="?a=uk-parliament-metr-report-anthropic-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:uk-parliament-metr-report-anthropic-2026:2026-12-05</id>
+    <updated>2026-12-05T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropic は12月4日、METR 報告書の無修正版の提出を断った</summary>
   </entry>
   <entry>
     <title>【訂正】Cursor 2.4 リリース — 並列サブエージェントとSkills、画像生成を追加</title>
@@ -1158,53 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）Sora 2、Runway Gen5、Veo に対する中国側の対抗軸 →（正）Sora 2、Runway Gen-4.5、Veo に対する中国側の対抗軸 「Runway Gen-5」は、Runway…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Flux 2 レビュー — Black Forest Labs 発、フォトリアルと速度のバランス型</title>
-    <link rel="alternate" type="text/html" href="?a=flux-2-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:flux-2-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Flux 2 は Pro / Dev / Schnell の3ティアで提供され、オープンウェイト版は… →（正）Schnell は FLUX.1 世代の区分で、FLUX.2 の公式ドキュメントのラインナップは…（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Gemini 3.1 Pro レビュー — Google の Pro 世代、1Mコンテキストと Google Cloud 統合</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-3-1-pro-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-3-1-pro-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）2M トークンという業界最大のコンテキストウィンドウ →（正）入力 1,048,576 トークン（約1M）のコンテキストウィンドウ（同日に 訂正・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】GPT-5.4 レビュー — OpenAI 2026年Q1の主力モデル、推論・コーディング・エージェント統合</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-5-4-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-5-4-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）128K トークンのコンテキストウィンドウ →（正）1,050,000 トークン（約1M）のコンテキストウィンドウ（同日に 訂正・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】GPT-5.5 レビュー — OpenAI 最新フラッグシップ、エージェント・コーディングで「半額の SOTA」、Plus/Pro/API/Copilot 全展開</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-5-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-5-5-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）API（chat-latest 等として4/24〜） →（正）API（gpt-5.5 と gpt-5.5-pro として4/24〜）（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Kimi K2.5 レビュー — Moonshot AI 発、1兆パラメータ MoE でオープンウェイト</title>
-    <link rel="alternate" type="text/html" href="?a=kimi-k2-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:kimi-k2-5-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Apache 2.0 ライセンスのオープンウェイト →（正）Moonshot AI 独自の Modified MIT ライセンスのオープンウェイト（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Manus レビュー — 汎用AIエージェント、Webブラウジングからコードまで自律実行</title>
-    <link rel="alternate" type="text/html" href="?a=manus-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:manus-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）2026年3月の招待制ローンチ →（正）2025年3月の招待制ローンチ（同日に 追記・追記・追記 もあり）</summary>
   </entry>
 </feed>
