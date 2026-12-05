@@ -4786,7 +4786,8 @@ const ARTICLES_BODY_2026_12 = {
       "7月の判決では、裁判所は ANI の記事を ChatGPT の学習に使うことは研究目的のフェアディーリング（公正な取扱い）の例外に当たると認めた一方、コンテンツがインドからアクセスされたことを理由にインド著作権法が適用されると判断した。",
       "OpenAI はこの適用の判断を覆すよう求めている。コンテンツにアクセスしただけでは著作権侵害にはならず、インドの法律は海外のサーバーで行われる学習には及ばない、という主張だ。この判断が維持されれば、インドの出版社からの訴訟に世界中の AI 企業がさらされる可能性があると、報じた Reuters は指摘している。",
       "ANI は反論している。OpenAI の学習はインドにある ANI のウェブサイトからコンテンツを取得することから始まるため、インド法が適用される、という立場だ。Reuters への声明でそう述べている。",
-      "この訴訟は AI 学習における著作権法の域外適用をめぐる試金石になる。学習データの取得地と学習の実施地が国をまたぐ場合、どちらの国の法律が及ぶのかが争点で、インド以外の国でも同様の訴訟に影響しうる。"
+      "この訴訟は AI 学習における著作権法の域外適用をめぐる試金石になる。学習データの取得地と学習の実施地が国をまたぐ場合、どちらの国の法律が及ぶのかが争点で、インド以外の国でも同様の訴訟に影響しうる。",
+      "【追記 2026-12-05】12月5日は OpenAI 側控訴の審理が予定されていたが、本稿の執筆時点では結果を伝える報道は確認できていない。結果は分かり次第、追記する。なお、12月5日と12月8日は別の控訴の審理日で、12月8日は ANI 側の控訴（仮処分の却下と、学習がフェアディーリングに当たるとした判断への不服申立て）の審理が予定されている。9月15日に Jhingan 裁判官と Arora 裁判官の合議体が OpenAI に答弁を求め、次回審理を12月8日とした。"
     ],
     "tables": [
       {
@@ -4807,7 +4808,11 @@ const ARTICLES_BODY_2026_12 = {
           ],
           [
             "2026年12月5日",
-            "審理予定"
+            "OpenAI 側控訴の審理予定（結果は未確認）"
+          ],
+          [
+            "2026年12月8日",
+            "ANI 側控訴の審理予定"
           ]
         ]
       }
@@ -4827,6 +4832,21 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Moneycontrol",
         "title": "OpenAI challenges Delhi High Court ruling on copyright law for overseas AI training",
         "url": "https://www.moneycontrol.com/technology/openai-challenges-delhi-high-court-ruling-on-copyright-law-for-overseas-ai-training-article-14091864.html"
+      },
+      {
+        "title": "ANI vs OpenAI: Delhi High Court refuses immediate stay on copyright ruling",
+        "site": "Indian Express",
+        "url": "https://indianexpress.com/article/cities/delhi/ani-vs-openai-delhi-high-court-refuses-immediate-stay-on-copyright-ruling-10878768/"
+      },
+      {
+        "title": "Delhi High Court Issues Notice On ANI's Appeal Against Denial Of Interim Relief In Copyright Case Against ChatGPT",
+        "site": "LiveLaw",
+        "url": "https://www.livelaw.in/high-court/delhi-high-court/notice-ani-appeal-interim-relief-copyright-case-against-chatgpt-550053"
+      },
+      {
+        "title": "OpenAI Tells Delhi Court News Agency ANI's Copyright Claim Cannot Reach US Server Training",
+        "site": "TechTimes",
+        "url": "https://www.techtimes.com/articles/331989/20261202/openai-tells-delhi-court-news-agency-anis-copyright-claim-cannot-reach-us-server-training.htm"
       }
     ]
   },
