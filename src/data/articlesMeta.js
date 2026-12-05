@@ -20551,5 +20551,23 @@ export const ARTICLES_META = [
     "tags": [
       "0G"
     ]
+  },
+  {
+    "id": "baseten-series-g-30b-valuation-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Baseten、30億ドルの Series G で評価額300億ドル — 推論基盤への大型調達、半年で評価額が倍以上に",
+    "excerpt": "AI 推論基盤の Baseten は12月3日、30億ドルの Series G 調達を発表した。資本は評価額260億ドルと300億ドルの2トランシェで集められ、6月の上位トランシェ評価額130億ドルから半年で倍以上になった。資金は推論プラットフォームと計算基盤の拡張などに充てる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Baseten",
+      "資金調達",
+      "推論",
+      "AI インフラ"
+    ]
   }
 ];

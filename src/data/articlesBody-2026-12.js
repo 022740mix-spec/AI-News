@@ -8281,6 +8281,67 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://runtimewire.com/article/0g-labs-puts-120m-tokens-of-memory-inside-its-new-35b-model"
       }
     ]
+  },
+  "baseten-series-g-30b-valuation-2026": {
+    "body": [
+      "AI モデルを本番環境で動かす基盤を提供する **Baseten** は12月3日、30億ドルの Series G 調達を発表した。公式ブログは評価額を300億ドルとしている。ただし公式プレス文によると、資本は評価額260億ドルと300億ドルの2つのトランシェ（分割払い込みの単位）で集められた。つまり30億ドル全額が300億ドル評価で入ったわけではなく、見出しの300億ドルは高い方のトランシェの価格だ。",
+      "リード投資家は Sands Capital と Altimeter Capital。ほかに Battery Ventures、CapitalG、General Atlantic、Greylock、IVP、NVIDIA、Spark Capital、Wellington Management など多数が参加した。累計調達額は50億ドルを超えたという。TechCrunch によると、前回は6月に15億ドルを評価額110億ドルと130億ドルの2トランシェで調達しており、評価額は半年で倍以上になった。",
+      "Baseten は、企業が自社のデータでモデルを訓練し、推論で提供し、改善を続けるための統一プラットフォームを掲げる。最近では、モデル利用の統制と振り分けを行う Grid、エージェントがコードを実行する隔離環境 Sandboxes、オープンウェイトモデルの事後訓練基盤 Loops を投入した。20以上のクラウド、100以上のクラスターにまたがる容量管理で、99.99%の稼働率をうたう。",
+      "業績面では、前回調達以降に年換算売上（ARR）が3倍、過去12か月のネット・ダラー・リテンションが400%超、エンタープライズ事業が四半期比6倍に伸びたと同社は説明する。顧客には Canva、Cognition、Coinbase、Datadog、HubSpot などを挙げた。今回の資金は、推論プラットフォームと計算基盤（compute footprint）の拡張、エンタープライズ向け営業とフォワード・デプロイド・エンジニアの体制強化に充てる。"
+    ],
+    "tables": [
+      {
+        "caption": "Baseten Series G の概要（出典: Baseten 公式ブログ／公式プレス文、6月の数値は TechCrunch 報道）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "調達額",
+            "30億ドル（Series G）"
+          ],
+          [
+            "評価額",
+            "260億ドルと300億ドルの2トランシェ"
+          ],
+          [
+            "リード投資家",
+            "Sands Capital、Altimeter Capital"
+          ],
+          [
+            "前回（2026年6月）",
+            "15億ドル、評価額110億ドル／130億ドルの2トランシェ"
+          ],
+          [
+            "累計調達額",
+            "50億ドル超"
+          ],
+          [
+            "用途",
+            "推論プラットフォームと計算基盤の拡張、エンタープライズ営業・FDE 体制の強化"
+          ]
+        ],
+        "afterParagraph": 2
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Baseten",
+        "title": "Announcing our Series G",
+        "url": "https://www.baseten.co/blog/announcing-our-series-g/"
+      },
+      {
+        "site": "General Atlantic（Baseten 公式プレス文の転載）",
+        "title": "Baseten Raises $3 Billion to Help Companies Build Durable Intelligence",
+        "url": "https://www.generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence/"
+      },
+      {
+        "site": "TechCrunch",
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+      }
+    ]
   }
 };
 
