@@ -20786,5 +20786,21 @@ export const ARTICLES_META = [
       "AWS",
       "エージェント"
     ]
+  },
+  {
+    "id": "claude-code-desktop-app-improvements-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude Code デスクトップアプリ、CLAUDE.md の下書きや画像の変更前後比較など小規模な改善をまとめて追加",
+    "excerpt": "Anthropic は12月5日（日本時間）、Claude Code デスクトップアプリの小規模な改善を開発者向け公式 X アカウントで紹介した。Claude が CLAUDE.md を下書きし、アプリ内で直接編集できるようになったほか、目標の未達成理由の表示、画像の変更前後比較、ショートカットの再割り当てなどが入った。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude Code"
+    ]
   }
 ];

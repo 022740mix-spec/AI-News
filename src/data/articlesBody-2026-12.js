@@ -8992,6 +8992,67 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.businesswire.com/news/home/20261202212928/en/Cognition-Launches-Devin-in-AWS-Transform-to-Help-Enterprises-Modernize-More-Software-at-Scale"
       }
     ]
+  },
+  "claude-code-desktop-app-improvements-2026": {
+    "body": [
+      "Anthropic は12月5日（日本時間）、Claude Code デスクトップアプリの小規模な改善を、開発者向け公式 X アカウント @ClaudeDevs のスレッドでまとめて紹介した。CLAUDE.md の下書き、目標の進み具合の表示、画像の変更前後比較など、日常の使い勝手に関わる更新が中心で、5件の投稿はいずれも短いデモ動画付きだ。アプリを更新すれば使える。",
+      "まず、Claude が CLAUDE.md を下書きできるようになり、アプリ内で CLAUDE.md、メモリ、settings.json を直接編集できる。有料プランで、ローカルフォルダが対象だ。/goal を設定すると、目標がまだ達成されていない理由を示すカードが出る。実行中のサブエージェントにメッセージを送って指示を変えることもできる。こちらも有料プランのローカルセッションが対象だ。次の対応が必要なセッションへ移るショートカット（Cmd+Shift+J、Windows では Ctrl+Shift+J）も加わった。",
+      "画像まわりの改善もある。ローカルセッションで画像が変わると、変更パネルに変更前と変更後が並び、スワイプ、フェード、変わった画素の強調で比べられる。スクリーンショットやファイルをサイドチャットに落として質問することもできる。キーボードショートカットの大半は割り当てを変更でき、Cmd+/（Windows では Ctrl+/）で一覧を見られる。ブラウザー、ターミナル、サイドチャットは画面の隅の小さな表示に縮められる。",
+      "フォルダやリポジトリがなくてもセッションを始められるようになった。フォルダなしのセッションでは Claude が作ったページ、画像、PDF をプレビューでき、クラウドセッションもリポジトリなしで始められる。Windows ではワークツリーの作成が約35%速くなったという。なお、今回の投稿にデスクトップアプリの版番号は示されていない。"
+    ],
+    "tables": [
+      {
+        "caption": "Claude Code デスクトップアプリの主な改善（@ClaudeDevs、2026年12月5日）",
+        "headers": [
+          "項目",
+          "内容",
+          "対象"
+        ],
+        "rows": [
+          [
+            "CLAUDE.md の下書きと編集",
+            "Claude が下書きし、アプリ内で CLAUDE.md・メモリ・settings.json を直接編集",
+            "有料プラン、ローカルフォルダ"
+          ],
+          [
+            "目標とサブエージェント",
+            "/goal の未達成理由を表示、実行中のサブエージェントへ指示",
+            "有料プラン、ローカルセッション"
+          ],
+          [
+            "画像の変更比較",
+            "変更前後をスワイプ・フェード・画素強調で比較、サイドチャットへ画像を投げ込み",
+            "ローカルセッション（投げ込み条件は明示なし）"
+          ],
+          [
+            "操作性",
+            "ショートカットの再割り当て、ブラウザー等のミニ表示、フォルダなしセッション",
+            "条件の明示なし"
+          ],
+          [
+            "Windows",
+            "ワークツリー作成が約35%高速",
+            "Windows"
+          ]
+        ],
+        "afterParagraph": 3
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+        "caption": "@ClaudeDevs による Claude Code デスクトップアプリの改善紹介スレッド（5件、動画付き）",
+        "afterParagraph": 1
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic（@ClaudeDevs）",
+        "title": "Claude Code desktop app improvements（X スレッド、5件）",
+        "url": "https://x.com/ClaudeDevs/status/2128934718662172914"
+      }
+    ]
   }
 };
 
