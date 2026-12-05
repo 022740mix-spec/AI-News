@@ -20696,5 +20696,25 @@ export const ARTICLES_META = [
       "BermudaScope",
       "科学研究"
     ]
+  },
+  {
+    "id": "andon-labs-mmm-bench-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Andon Labs、AI に会社を丸ごと作らせる「MMM-Bench」を公開 — 15社すべて赤字",
+    "excerpt": "Andon Labs は、AI に現実の会社を 77時間で作らせるベンチマーク「Make Me a Million-Bench」を公開した。Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon が各 5社を無人で運営し、15社すべて赤字だった。最も損失が小さかったのは、ほとんど何もしなかった Astra だ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Andon Labs",
+      "ベンチマーク",
+      "エージェント",
+      "Claude",
+      "GPT-6.2",
+      "Gemini 4"
+    ]
   }
 ];
