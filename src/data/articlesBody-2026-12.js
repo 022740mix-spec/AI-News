@@ -8400,6 +8400,74 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://finance.biggo.com/news/accf1478-3044-4f8d-b244-9306dea789e2"
       }
     ]
+  },
+  "google-gemini-4-neon-100t-tokens-2026": {
+    "body": [
+      "Google の Sundar Pichai CEO は 12月5日、X への投稿で、**Gemini 4 Neon** の利用が過去最高に達したと報告した。発売から約2週間で、API の累計トークンが 100兆を超え、従来のどのモデルよりも 50%速くこの水準に到達したという。Neon は 11月18日に一般提供が始まった。あわせて、**Antigravity** の日次アクティブユーザーは 60%超増加し、Gemini 4 の提供開始以来、**Google AI Ultra** の有料契約者は 2倍超に増えた。Gemini アプリの利用も過去最高だという。",
+      "投稿の数値はいずれも Google 自身の集計によるもので、独立した検証は確認できていない。100兆トークンは累計の処理量で、リクエスト数ではない。「50%速い」の比較対象や計測期間の定義も示されていない。社外からの材料としては、Replit の Michele Catasta 社長が 12月2日、全社員の既定モデルを Neon に切り替えたと X で述べており、Perplexity の Aravind Srinivas CEO も 11月24日時点で、Perplexity 内の Neon 累計が 1,200億トークンを超えたとしていた。Neon の採用が広がっていることは、社外の動きからもうかがえる。なお Replit の切り替えは社内利用の話で、顧客向けの既定が変わったわけではない。",
+      "Neon は Gemini 4 の中位モデルで、API の料金は入力 100万トークンあたり 3ドル、出力 15ドル、100万トークンのコンテキストを持つ。API の有料プランと Google AI Pro／Ultra で使えるほか、12月4日には検索の AI Mode でも Pro／Ultra 向けに提供が始まった。利用の伸びは、Neon が速さと知能のバランスで選ばれていることを示唆するが、Pichai 氏の投稿は売上や収益に言及しておらず、利用量の伸びがそのまま事業の伸びを示すわけではない。",
+      "利用拡大への対応も進んでいる。Google AI Studio を率いる Logan Kilpatrick 氏は12月5日、Gemini API で利用枠ティアの即時アップグレードを開始したと X で述べたと報じられている。キャッシュの改善により多くの場合でヒット率が10%超上がっているとの報道もあるが、適用条件や対象モデルの詳細は投稿の時点で示されておらず、公式ドキュメントへの反映は確認できていない。12月4日のリリースノートでは、Gemini 4 モデルの暗黙キャッシュを SSD に最大12時間保持する改善が入っている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Pichai 氏が 12月5日に X で示した Gemini 4 関連の利用指標（出典: 9to5Google による投稿の引用。いずれも Google 自身の集計で、独立した検証は確認できていない）",
+        "headers": [
+          "指標",
+          "投稿の内容"
+        ],
+        "rows": [
+          [
+            "Neon の累計トークン（API）",
+            "100兆超。発売から約2週間で到達し、従来モデルより 50%速い"
+          ],
+          [
+            "Antigravity の日次アクティブユーザー",
+            "60%超増加"
+          ],
+          [
+            "Google AI Ultra の有料契約者",
+            "Gemini 4 の提供開始以来、2倍超に増加"
+          ],
+          [
+            "Gemini アプリの利用",
+            "過去最高"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "9to5Google",
+        "title": "Gemini 4 Neon pushes usage to 'all time highs,' Sundar Pichai says",
+        "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
+      },
+      {
+        "site": "The Times of India",
+        "title": "Google CEO Sundar Pichai says that since launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-ceo-sundar-pichai-says-that-since-launching-gemini-4-google-ai-ultra-paid-subs-have-more-than-doubled-and-gemini-app-usage-is-at-all-time-highs-adds-a-thanks-note/articleshow/136471409.cms"
+      },
+      {
+        "site": "Google AI Studio",
+        "title": "Gemini API Release notes",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      {
+        "site": "9to5Google",
+        "title": "Gemini 4 Neon has Google going from cooked to cooking",
+        "url": "https://9to5google.com/2026/12/03/gemini-4-neon-has-google-going-from-cooked-to-cooking/"
+      },
+      {
+        "site": "explainx.ai",
+        "title": "Gemini 4 Neon 100B Tokens a Day? Perplexity Data Checked",
+        "url": "https://explainx.ai/blog/gemini-4-neon-perplexity-100b-daily-tokens-claim-vs-srinivas-44-billion-claimed-vs-verified-2026"
+      },
+      {
+        "site": "Minutes of AI",
+        "title": "Google",
+        "url": "https://minutesofai.com/entity/google"
+      }
+    ]
   }
 };
 

@@ -20587,5 +20587,21 @@ export const ARTICLES_META = [
       "売上",
       "経営"
     ]
+  },
+  {
+    "id": "google-gemini-4-neon-100t-tokens-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Gemini 4 Neon、API の累計トークンが 100兆を突破 — Pichai 氏が利用の過去最高を報告",
+    "excerpt": "Google の Sundar Pichai CEO は 12月5日、X への投稿で、Gemini 4 Neon の利用が過去最高に達したと報告した。発売から約2週間で API の累計トークンが 100兆を超え、従来モデルより 50%速く到達した。Antigravity の日次アクティブユーザーは 60%超増、Google AI Ultra の有料契約は 2倍超だという。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini"
+    ]
   }
 ];
