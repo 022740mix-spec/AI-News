@@ -20551,5 +20551,293 @@ export const ARTICLES_META = [
     "tags": [
       "0G"
     ]
+  },
+  {
+    "id": "baseten-series-g-30b-valuation-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Baseten、30億ドルの Series G で評価額300億ドル — 推論基盤への大型調達、半年で評価額が倍以上に",
+    "excerpt": "AI 推論基盤の Baseten は12月3日、30億ドルの Series G 調達を発表した。資本は評価額260億ドルと300億ドルの2トランシェで集められ、6月の上位トランシェ評価額130億ドルから半年で倍以上になった。資金は推論プラットフォームと計算基盤の拡張などに充てる。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Baseten",
+      "資金調達",
+      "推論",
+      "AI インフラ"
+    ]
+  },
+  {
+    "id": "openai-brockman-revenue-north-star-2026",
+    "type": "news",
+    "category": "business",
+    "title": "OpenAI、週次ユーザー数から「時間割引収益」へ — Brockman 社長が社内メモで上場に向けた転換を指示",
+    "excerpt": "OpenAI の Greg Brockman 社長は12月3日、社員向けメモで週次アクティブユーザーに代えて「時間割引収益」を最重要指標にすると伝えた。おおむね6か月で収益につながる案件を優先し、無料・低価格プランは広告で収益化する方針。2027年の上場をにらんだ動きで、Bloomberg と CNBC がメモの内容を報じた。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "IPO",
+      "売上",
+      "経営"
+    ]
+  },
+  {
+    "id": "google-gemini-4-neon-100t-tokens-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Gemini 4 Neon、API の累計トークンが 100兆を突破 — Pichai 氏が利用の過去最高を報告",
+    "excerpt": "Google の Sundar Pichai CEO は 12月5日、X への投稿で、Gemini 4 Neon の利用が過去最高に達したと報告した。発売から約2週間で API の累計トークンが 100兆を超え、従来モデルより 50%速く到達した。Antigravity の日次アクティブユーザーは 60%超増、Google AI Ultra の有料契約は 2倍超だという。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "white-house-ai-accord-auditor-deadline-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ホワイトハウス AI タスクフォース、フロンティア6社に12月31日の外部監査人期限 — 任意協定に初の日付",
+    "excerpt": "トランプ政権の AI タスクフォースは12月3日、AI 協定に署名した SpaceX／Google／Meta／NVIDIA／OpenAI／Anthropic の6社と会合し、12月31日までに内部安全チームの設置と外部監査人の起用、2027年1月31日までに取締役会の独立委員会による遵守確認と内部統制の最低基準を目指す日程を示した。協定は任意で、期限を守らなかった場合の罰則は示されていない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "Meta",
+      "NVIDIA",
+      "SpaceX",
+      "AI安全性",
+      "規制",
+      "監査"
+    ]
+  },
+  {
+    "id": "raw-story-alternet-openai-appeal-revived-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Raw Story／AlterNet 対 OpenAI、第2巡回区が訴えを復活 — 著作権管理情報の除去をめぐる DMCA 訴訟",
+    "excerpt": "米第2巡回区控訴裁判所は12月4日、Raw Story と AlterNet が OpenAI を訴えた訴訟で、原告適格を欠くとして訴えを退けた地裁判断を破棄した。記事の題名・著者名などの著作権管理情報（CMI）の除去過程で無断複製が行われたと主張できるとし、訴状の修正を認めて差し戻した。OpenAI の違法性そのものを認めた判決ではない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "著作権",
+      "訴訟"
+    ]
+  },
+  {
+    "id": "openai-poincare-4d-disproof-claim-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI の未公開モデル、4次元ポアンカレ予想の反証を主張 — 6本の原稿を公開、査読なし・Lean 未実行の注意点つき",
+    "excerpt": "OpenAI は12月5日、社内の未公開モデルが生成した6本の原稿を数学リポジトリに公開し、滑らかな4次元ポアンカレ予想の反証を主張した。査読はなく、添付の Lean 形式化は論文とは別の議論で、実行もされていない。数学界の検証はこれからだ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "数学",
+      "研究"
+    ]
+  },
+  {
+    "id": "google-antigravity-remote-agents-expansion-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity、リモートエージェントを大幅拡張 — ターミナル・Git・ブラウザ・定期実行などを追加",
+    "excerpt": "Google は 12月5日、Antigravity の Remote Agents を拡張した。クラウドの隔離環境で動くエージェントに、対話型ターミナル、Git の差分確認と push、セットアップスクリプト、内蔵ブラウザ、定期実行が加わり、プラグインは80超に拡充された。対象は個人の Google AI Pro／Ultra 契約者で、順次提供される。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Antigravity"
+    ]
+  },
+  {
+    "id": "alibaba-bermudascope-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Alibaba、Qwen 基盤の科学研究システム「BermudaScope」を世界の科学者へ開放",
+    "excerpt": "Alibaba は 12月4日、Qwen を基盤とする科学研究システム「BermudaScope」を世界の科学者へ開放した。中国本土と香港の研究者と 2か月間の試用を経ての公開で、MIPLIB の公開問題 105件で従来の最良解を更新したとしている。成果はいずれも Alibaba 側の発表で、独立した検証は確認できていない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Alibaba",
+      "Qwen",
+      "BermudaScope",
+      "科学研究"
+    ]
+  },
+  {
+    "id": "andon-labs-mmm-bench-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Andon Labs、AI に会社を丸ごと作らせる「MMM-Bench」を公開 — 15社すべて赤字",
+    "excerpt": "Andon Labs は、AI に現実の会社を 77時間で作らせるベンチマーク「Make Me a Million-Bench」を公開した。Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon が各 5社を無人で運営し、15社すべて赤字だった。最も損失が小さかったのは、ほとんど何もしなかった Astra だ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Andon Labs",
+      "ベンチマーク",
+      "エージェント",
+      "Claude",
+      "GPT-6.2",
+      "Gemini 4"
+    ]
+  },
+  {
+    "id": "mistral-voxtral-transcribe-3-deep-dive-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Mistral、音声認識 Voxtral Transcribe 3 の技術解説を公開 — 53言語対応、FLEURS 平均誤り率4.0%（自社評価）",
+    "excerpt": "Mistral AI は12月1日、音声認識モデル群 Voxtral Transcribe 3 の技術深掘り記事を公開した。53言語に対応し、Small は Mistral Small 4、Mini は Ministral 3B を基盤とする。自社評価の FLEURS では Small の平均誤り率が4.0%、Mini が4.5%だった。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Mistral AI",
+      "Voxtral",
+      "音声認識",
+      "音声"
+    ]
+  },
+  {
+    "id": "google-antigravity-duodiscover-codebase-optimization-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity、DuoDiscover でコードベースの自律最適化へ — TPU カーネルで最大 2.69倍、Borg の中断 55.1%減",
+    "excerpt": "Google は Antigravity のブログで、コードベースの自律最適化の取り組みを公開した。DuoDiscover の手法を /teamwork で動かし、DeepSeek-V4 の TPU カーネルで最大 2.69倍、Borg スケジューラの再現実験で中断を 55.1%減、CPU プリフェッチャ設計で人間を上回る +5.0% を達成したという。機能は次回アップデートで提供される。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Antigravity",
+      "研究"
+    ]
+  },
+  {
+    "id": "google-commitment-tuning-garl-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Google Research、推論モデルの学習法「commitment tuning」を公開 — 注釈付き推論過程なしで学習、GARL が冷えた出発点を突破",
+    "excerpt": "Google Research は 12月4日、推論モデルの事後学習法「commitment tuning」をブログで公開した。SFT と RLVR を 1つのパラメータ q でつなぐ損失関数 JQ を提案し、そこから導いた GARL は、問題と答えのペアだけで学習する。Qwen 3 と Gemma 4 の実験で、通常の RLVR が正解率 0 のまま動かない条件でも学習が進んだ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "研究"
+    ]
+  },
+  {
+    "id": "cognition-devin-aws-transform-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Cognition、Devin を AWS Transform に統合 — レガシー近代化から本番投入までを担う",
+    "excerpt": "Cognition は12月2日、AI ソフトウェアエンジニア Devin を AWS Transform に統合したと発表した。AWS Transform が古いコードを近代化し、Devin がビルド・テスト・デプロイまで進めて本番投入を担う。Mercedes-Benz では20万行超の COBOL の解析など、8か月想定の作業を8日で終えた事例が紹介された。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Cognition",
+      "Devin",
+      "AWS",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "claude-code-desktop-app-improvements-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude Code デスクトップアプリ、CLAUDE.md の下書きや画像の変更前後比較など小規模な改善をまとめて追加",
+    "excerpt": "Anthropic は12月5日（日本時間）、Claude Code デスクトップアプリの小規模な改善を開発者向け公式 X アカウントで紹介した。Claude が CLAUDE.md を下書きし、アプリ内で直接編集できるようになったほか、目標の未達成理由の表示、画像の変更前後比較、ショートカットの再割り当てなどが入った。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude Code"
+    ]
+  },
+  {
+    "id": "google-chrome-p256-distrust-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Chrome、2027年3月15日から P-256 の CA 鍵を信頼しない方針 — 対象サイトは全画面の警告表示に",
+    "excerpt": "Google は 12月3日、Chrome が 2027年3月15日から ECDSA P-256 の認証局（CA）鍵を信頼しなくなると発表した。P-256 の CA 鍵を含む証明書チェーンのサイトは、全画面の警告が表示されるようになる。サイト運営者は 3月15日までに、P-256 を使わない CA から発行された証明書への置き換えが必要だ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Google",
+      "セキュリティ",
+      "Chrome"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-05-afternoon",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI 更新まとめ 2026-12-05 — Copilot CLI プレリリース 1.0.122-1、Codex alpha.12〜.16、OpenClaw 2026.12.3、OpenCode v2.4.5",
+    "excerpt": "12月5日は GitHub Copilot CLI のプレリリース 1.0.122-1、Codex の alpha.12〜.16、OpenClaw 2026.12.3 とベータ、OpenCode v2.4.5 が出た。Kimi Code 2.9.0（12月3日）も見落としを補う。Claude Code、Qwen Code、Gemini CLI、Antigravity CLI、Mistral Vibe、Grok Build に新版はない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "CLI",
+      "GitHub Copilot",
+      "Codex",
+      "OpenClaw",
+      "OpenCode",
+      "Kimi Code"
+    ]
   }
 ];
