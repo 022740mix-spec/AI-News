@@ -9109,6 +9109,107 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
       }
     ]
+  },
+  "cli-updates-2026-12-05-afternoon": {
+    "body": [
+      "12月5日は CLI 型コーディングツールの更新が相次いだ。GitHub Copilot CLI のプレリリース 1.0.122-1、Codex の alpha.12〜.16、OpenClaw 2026.12.3 と 2026.12.6-beta.1、OpenCode v2.4.5 が公開された。本記事では変更内容が確認できた更新を中心にまとめる。Kimi Code 2.9.0（12月3日）はこれまでのまとめで触れていなかったため、あわせて記録する。",
+      "GitHub Copilot CLI はプレリリース 1.0.122-1 が 12月5日午前8時5分（日本時間）に npm で公開された。組織が allow-all モードを許可する場合に、サンドボックスの強制を必須にできるようになった。Browser Use が 0.3.0 になり、ブラウザのプロフィール名がプロンプトに出るほか、iframe とスクリーンショットの扱いが安定し、進む・戻るの不具合が直った。Windows では Entra サインインの画面に、どの MCP サーバーが求めているかが表示される。修正では、Sessions タブから接続したローカルセッションで組織の Copilot Fusion の tier が維持される問題、フォアグラウンドのサブエージェントを止めたときに進行中のツール呼び出しが中断済みと表示される問題、/lsp list、/restart でのクレジット上限の保持、プランモードでの警告、Autopilot の端末表示などが直った。安定版は 1.0.121 のままだ。",
+      "Codex は alpha 版が 0.176.0-alpha.12 から .16 まで進んだ。GitHub での公開は alpha.12 が12月5日午前7時55分、alpha.13 が午前9時22分、alpha.14 が午前11時30分、alpha.15 が午後0時57分、alpha.16 が午後3時7分（いずれも日本時間）で、npm でも alpha.16 が午後3時16分に公開された。安定版は 0.174.0 のままだ。alpha 版の変更内容は GitHub のリリースノートがタイトルのみで、内容は確認できていない。",
+      "OpenClaw は 2026.12.3 が12月5日午前11時39分（日本時間）に GitHub で公開された（npm は午前11時24分）。インストールが中断したプラグインは、機能の承認が済むまで読み込めなくなった。WhatsApp と Matrix では、許可リストに有効な項目がないときにメッセージを拒否するようになり、大量転送でも送信者の役割が維持される。ベータ版の 2026.12.6-beta.1 も同日午後0時15分に GitHub で公開され、セッションを役割付きで共有できる機能が入った。長期サポート系の 2026.10.35 は GitHub のリリースではなく、npm の extended-stable タグとして同日午後1時56分に公開された。変更内容の記載はない。",
+      "OpenCode は v2.4.5 が 12月5日午前8時55分（日本時間）に GitHub で公開された。MCP サーバーとの接続が切れても、そのツールをそのまま使え、次回の呼び出しで再接続するようになった。デスクトップ版では、エージェントからの質問にクリックや数字キーで答える新しい質問 UI が付き、設定の Experimental から無効にできる。タイマーの自動化に「今すぐ実行」が付き、予定を動かさずにその場で 1回実行できる。",
+      "Kimi Code は CLI 2.9.0 が 12月3日午後9時15分（日本時間）に GitHub で公開されていた。個人と業務のワークスペースを切り替える /workspace スラッシュコマンドが付き、OSC 7577 に対応した端末ではアクティブなセッションの再開方法が報告されるようになった。12月4日には canary 版の 2.9.1-canary も出ているが、安定版の扱いではない。",
+      "変更がなかったものも記録しておく。Claude Code は 2.1.337、Qwen Code は 0.29.4、Gemini CLI は安定版 0.72.0／プレビュー 0.73.0-preview.2 のままで、ナイトリーの 0.73.0-nightly.20261205.g8ba1fdb29 のみ追加された。Antigravity CLI は 1.5.24、Mistral Vibe は 3.2.1、Cline は 3.0.76、Grok Build は 2.0.9 のままだ。Grok Build の公式 changelog は最新版を 2.0.9（12月3日）と明記しており、12月5日の新版はない。音声チャットやライブアプリ構築、Agent SDK などの機能は 2.0 系のもので、今回の更新ではない。Cursor CLI の現行バージョンも公式 changelog ページに版数の表記がなく未確認のままだ。GitHub の公式 changelog では、12月5日の新規項目は調査時点（午後3時9分、日本時間）で確認できなかった。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "今回の主な更新（時刻は日本時間。GitHub 公開時刻を基本とし、npm のみのものは npm 公開時刻）",
+        "headers": [
+          "ツール",
+          "バージョン",
+          "公開時刻"
+        ],
+        "rows": [
+          [
+            "GitHub Copilot CLI",
+            "1.0.122-1（プレリリース）",
+            "12月5日 08:05（npm）"
+          ],
+          [
+            "Codex",
+            "0.176.0-alpha.12〜.16（alpha）",
+            "12月5日 07:55〜15:07"
+          ],
+          [
+            "OpenClaw",
+            "2026.12.3",
+            "12月5日 11:39"
+          ],
+          [
+            "OpenClaw",
+            "2026.12.6-beta.1（ベータ）",
+            "12月5日 12:15"
+          ],
+          [
+            "OpenClaw",
+            "2026.10.35（extended-stable）",
+            "12月5日 13:56（npm）"
+          ],
+          [
+            "OpenCode",
+            "v2.4.5",
+            "12月5日 08:55"
+          ],
+          [
+            "Kimi Code",
+            "2.9.0（12月3日・補記）",
+            "12月3日 21:15"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "npm",
+        "title": "@github/copilot",
+        "url": "https://registry.npmjs.org/@github/copilot"
+      },
+      {
+        "site": "GitHub",
+        "title": "github/copilot-cli v1.0.122-1",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122-1"
+      },
+      {
+        "site": "npm",
+        "title": "@openai/codex",
+        "url": "https://registry.npmjs.org/@openai/codex"
+      },
+      {
+        "site": "GitHub",
+        "title": "openclaw/openclaw Releases (Atom)",
+        "url": "https://github.com/openclaw/openclaw/releases.atom"
+      },
+      {
+        "site": "npm",
+        "title": "openclaw",
+        "url": "https://registry.npmjs.org/openclaw"
+      },
+      {
+        "site": "GitHub",
+        "title": "anomalyco/opencode v2.4.5",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+      },
+      {
+        "site": "GitHub",
+        "title": "MoonshotAI/kimi-code @moonshot-ai/kimi-code@2.9.0",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/@moonshot-ai/kimi-code@2.9.0"
+      },
+      {
+        "site": "GitHub",
+        "title": "GitHub Changelog",
+        "url": "https://github.blog/changelog/"
+      }
+    ]
   }
 };
 

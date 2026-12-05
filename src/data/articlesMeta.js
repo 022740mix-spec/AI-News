@@ -20819,5 +20819,25 @@ export const ARTICLES_META = [
       "セキュリティ",
       "Chrome"
     ]
+  },
+  {
+    "id": "cli-updates-2026-12-05-afternoon",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI 更新まとめ 2026-12-05 — Copilot CLI プレリリース 1.0.122-1、Codex alpha.12〜.16、OpenClaw 2026.12.3、OpenCode v2.4.5",
+    "excerpt": "12月5日は GitHub Copilot CLI のプレリリース 1.0.122-1、Codex の alpha.12〜.16、OpenClaw 2026.12.3 とベータ、OpenCode v2.4.5 が出た。Kimi Code 2.9.0（12月3日）も見落としを補う。Claude Code、Qwen Code、Gemini CLI、Antigravity CLI、Mistral Vibe、Grok Build に新版はない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-05",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "CLI",
+      "GitHub Copilot",
+      "Codex",
+      "OpenClaw",
+      "OpenCode",
+      "Kimi Code"
+    ]
   }
 ];
