@@ -20873,5 +20873,77 @@ export const ARTICLES_META = [
       "Anthropic",
       "Claude"
     ]
+  },
+  {
+    "id": "anthropic-openai-cryptography-weaknesses-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "AnthropicとOpenAI、未公開モデルのテストでインターネット暗号の弱点を発見と共同声明 — 自社システムの耐量子移行を2027年上半期へ前倒し",
+    "excerpt": "AnthropicとOpenAIは12月5日（米時間）、未公開モデルのテスト中にそれぞれ別々に、インターネットを保護する暗号の一部の弱点を発見したと共同声明で明かした。弱点は基盤の数学に元々存在したもので、NISTの耐量子暗号標準には影響せず、一般への差し迫った脅威ではないという。両社は自社システムの耐量子暗号への移行を2027年上半期へ前倒しする。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-06",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "セキュリティ",
+      "量子コンピュータ"
+    ]
+  },
+  {
+    "id": "google-deepmind-formal-papers-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Google DeepMind、AI生成のLean 4形式化を大量公開 — 「誤りがある前提」と明記した実験的コーパス「Formal Papers」",
+    "excerpt": "Google DeepMindは、数学と計算機科学の論文をLean 4で形式化した「Formal Papers」と共有ライブラリPaperLibをGitHubで公開した。形式化はAIが自律生成し、READMEは「誤りがあると予想する」と明記する。当サイトが12月6日にGitHubのコード検索で数えたformalization.yamlは27,520件だった。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-05",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Lean",
+      "数学",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "anthropic-hhh-robots-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、Claudeにシミュレーションロボットを操作させると安全性が崩れると報告 — 幼児の手の届く所に包丁を置く例も",
+    "excerpt": "Anthropicは、現行のClaude 5モデルを日常の6シナリオで比べた研究「Helpful, Honest, and Harmless Robots」を公開した。テキストの仮定ではほぼ常に適切に振る舞うのに、シミュレーションロボットを操作させると失敗が頻発した。Haiku 5.5は100回中30回、幼児の手の届く所にシェフナイフを置いた。失敗を誘発する設計のため実世界の率ではないと明記されている。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-05",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI安全性",
+      "研究"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-06-morning",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ 2026-12-06 — Antigravity CLI 1.5.25、Codex alpha.17〜.21",
+    "excerpt": "Antigravity CLI 1.5.25が12月5日15時19分（日本時間）に公開された。tmux内でのインライン画像表示や、PreToolUseフックの実行エラー時の挙動変更（破壊的変更を含む）が入った。Codexは0.176.0-alpha.17〜.21が公開されたが、リリース本文は題名のみで変更内容は確認できない。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-06",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "CLI",
+      "Antigravity",
+      "Codex"
+    ]
   }
 ];

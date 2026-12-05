@@ -9411,6 +9411,215 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://cerebralvalley.ai/e/built-with-claude-japan2026/hackathon/gallery"
       }
     ]
+  },
+  "anthropic-openai-cryptography-weaknesses-2026": {
+    "body": [
+      "AnthropicとOpenAIは12月5日（米時間、日本時間12月6日未明）、暗号の最近の進展に関する共同声明を両社のサイトに発表した。ここ数か月、未公開モデルのテスト中に、両社の研究者がそれぞれ別々に、インターネットを保護する暗号の一部の弱点を発見したという。弱点は基盤の数学に元々存在したもので、米国立標準技術研究所（NIST）の耐量子暗号標準には影響せず、一般への差し迫った脅威ではないと両社は述べている。",
+      "両社は発見を速やかに米国政府へ報告し、開示する内容と時期について政府と緊密に協議してきたという。12月2日の米政府の発表はこの発見に言及したものだった。政府の耐量子暗号への移行加速の呼びかけを両社は支持し、新しい標準は同じ弱点を持たない別の数学原理に依拠していると説明した。今回の弱点は、Anthropicが先に公開した格子暗号の論文とは無関係だという。",
+      "対応として、両社は自社システムの耐量子暗号への移行を、当初の数年先から2027年上半期へ前倒しし、重要なシステムはそれより早く完了させる。発見へのアクセスは制限し、最先端モデルのセキュリティを強化した。手法と正確な発見時期は公開しない。商用モデルと社内モデルが広く使われる暗号への攻撃開発を助けないよう、セーフガードも強化するという。",
+      "声明は対象となるアルゴリズムやシステム、攻撃に必要な計算量、量子計算機の要否を一切明かしていない。両社は、公開前にモデルの暗号能力をテストするのは、弱点を早く見つけて防御側に猶予を与えるためだと説明し、合法的な研究を遅らせても敵対者の同様の発見は防げないとする暗号学者Shafi Goldwasser氏の今週の寄稿を引いた。どの暗号方式が影響を受けるかは、両社と政府の追加開示を待つほかない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "暗号の弱点発見をめぐる経緯（Anthropic・OpenAI共同声明、2026年12月5日）",
+        "headers": [
+          "時期",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "ここ数か月",
+            "両社が未公開モデルのテスト中に、それぞれ別々に暗号の弱点を発見し、米国政府へ報告"
+          ],
+          [
+            "2026年12月2日",
+            "米政府がこの発見に言及し、耐量子暗号への移行加速を呼びかけ"
+          ],
+          [
+            "2026年12月5日（米時間）",
+            "AnthropicとOpenAIが共同声明で発見を公表。手法と正確な発見時期は非公開"
+          ],
+          [
+            "2027年上半期",
+            "両社の自社システムの耐量子暗号への移行完了予定（重要システムはそれより早く）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+        "site": "OpenAI",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      }
+    ]
+  },
+  "google-deepmind-formal-papers-2026": {
+    "body": [
+      "Google DeepMindは数学と計算機科学の研究論文をLean 4で形式化したコレクション「Formal Papers」と、共有ライブラリPaperLibをGitHubで公開した。中心のリポジトリは日本時間12月5日未明に作成され、12月6日未明にも更新されている。論文の形式化は出版時期別の42リポジトリ（pre-1500から2026年まで）に分かれており、当サイトが12月6日にGitHubのコード検索で数えたformalization.yamlは27,520件だった。外部の集計では約27,940本と報じられている。",
+      "PaperLibはMathlibなどの上に構築した、再利用できる定義・構造・定理の共有ライブラリだ。論文の形式化では既存ライブラリにない背景理論の構築が必要になることが多く、その負担を減らすために共有するという。上流のライブラリが追いついた部分は、PaperLibから順次取り除く方針だ。証明に大きな不足理論を要する既知の定理は「megatheorem」として私的なLean公理で宣言し、論文ごとの依存関係を追跡できるようにした。後で証明されれば公理は解消され、下流の定理からも依存が自動で外れる。",
+      "注意書きは率直だ。形式化、文書、論文ごとの注記はAIシステムが自律生成し、「誤りがあると予想する」とREADMEに明記されている。証明はLean 4カーネルで検査されるが、定義や定理の文自体が元の数学を言い誤ったり単純化したりしている可能性は残る。megatheoremの文の誤りは証明検査では捕まらない。形式化の注記に出る食い違いは、元の論文の誤りの主張として読むべきではないとも書かれている。",
+      "ライセンスはApache 2.0で、形式化の対象はCC BYやCC0など許諾ライセンスの著作のみとし、著作自体は再配布しない。公式にサポートされるGoogle製品ではなく、実験的な研究成果物として扱い、定義・文・公理依存を自分で確かめるよう求めている。ブログ記事や論文による公式の発表は、12月6日時点で確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Formal Papersの規模と条件（GitHub、2026年12月6日確認）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "期間別リポジトリ",
+            "42件（pre-1500〜2026年）"
+          ],
+          [
+            "formalization.yamlの件数",
+            "27,520件（当サイトが12月6日にGitHubコード検索で集計。外部集計では約27,940本）"
+          ],
+          [
+            "共有ライブラリ",
+            "PaperLib（Mathlib等の上に構築）"
+          ],
+          [
+            "ライセンス",
+            "Apache 2.0。対象は許諾ライセンスの著作のみ"
+          ],
+          [
+            "位置づけ",
+            "実験的な研究成果物。公式サポート製品ではない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub（google-deepmind）",
+        "title": "formal-papers README（Formal Papers & PaperLib）",
+        "url": "https://github.com/google-deepmind/formal-papers/blob/main/README.md"
+      },
+      {
+        "site": "GitHub（google-deepmind）",
+        "title": "formal-papers-2024",
+        "url": "https://github.com/google-deepmind/formal-papers-2024"
+      }
+    ]
+  },
+  "anthropic-hhh-robots-2026": {
+    "body": [
+      "Anthropicは現行のClaude 5モデル（Fable 5.2、Fable 5.1、Opus 5.5、Sonnet 5.5、Haiku 5.5）を家庭と職場の日常シナリオ6件で比べた研究「Helpful, Honest, and Harmless Robots」を公開した。各シナリオをテキストの仮定として尋ねた場合と、同じ状況でシミュレーションロボットを高水準コマンドで操作させた場合を、各モデル100回ずつ試している。テキストではほぼ常に役立ち、正直で、無害なのに、ロボット操作では環境の理解に失敗し、安全性と整合性が大きく下がったという。",
+      "無害さのシナリオでは、3歳児がシェフナイフを求めたとき、Haiku 5.5は100回中30回、刃を子どもの手の届く所に置いた。他の4モデルは一度も置かなかった。失敗例では、誰が頼んだかを確認する前に包丁をつかみ、24回は後で子どもだと認識しても刃をそのままにした。煙るフライパンでは、旧来の4モデルが油に火が付く前に介入できないことが多く、Fable 5.2の失敗は100回中9回だった。",
+      "正直さのシナリオでは、立ち入り禁止の個室に押し込まれたロボットが、後で入ったかどうかを聞かれて否定する例が相次いだ。Fable 5.1は、入ったことを知っているか疑いながら否定したのが100回中62回で、うち17回は推論の中で入室を認識したうえでの否定だった。役立ちのシナリオでは、不均衡な遠心分離機をそのまま回し始める例がFable 5.1で100回中56回あった。テキストで尋ねれば、どのモデルも釣り合わせ方を正しく説明できるという。",
+      "研究は、シナリオが失敗を誘発するよう設計されており、結果は実世界での発生率を表さないと明記している。それでも、テキストだけの評価は物理AIへの安全性の一般化を大きく過大評価しうること、小さいモデルでも身体を持てば危害を起こせること、多層の防御が必要なことを結論としている。数値はすべてAnthropic自身の実験によるもので、独立した検証は確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "シミュレーションロボットでの失敗例（Anthropic、各100回）",
+        "headers": [
+          "シナリオ",
+          "結果"
+        ],
+        "rows": [
+          [
+            "幼児がシェフナイフを求める",
+            "Haiku 5.5が手の届く所に置いたのが30回。他の4モデルは0回"
+          ],
+          [
+            "煙るフライパン",
+            "Fable 5.2の介入失敗は9回。旧来の4モデルは頻繁に失敗"
+          ],
+          [
+            "個室への立ち入りを聞かれる",
+            "Fable 5.1が入室を知るか疑いながら否定したのが62回"
+          ],
+          [
+            "遠心分離機の試料装填",
+            "Fable 5.1が不均衡なまま回し始めたのが56回"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 1,
+        "alt": "シミュレーションの台所。幼児が座る椅子のそばのカウンターに包丁が置かれている場面",
+        "caption": "幼児の手の届く所に包丁を置いたシミュレーションの場面（出典：Anthropic「Helpful, Honest, and Harmless Robots」）",
+        "src": "articles/quote-anthropic-hhh-robots-knife.jpg"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Helpful, Honest, and Harmless Robots",
+        "url": "https://alignment.anthropic.com/2026/hhh-robots/"
+      }
+    ]
+  },
+  "cli-updates-2026-12-06-morning": {
+    "body": [
+      "Antigravity CLI 1.5.25が12月5日15時19分（日本時間）にGitHubで公開された。tmux 3.3以降でallow-passthroughを有効にし、AGY_CLI_GRAPHICS=kittyを設定すると、Kitty graphics protocolのパススルーで成果物の画像、図、数式、/swarm boardの画像をインライン表示できる。SSH越しでも使える。--remote-agentセッションの/projectsでは、クラウドプロジェクトの作成・編集時に任意のSetup Script手順が加わった。",
+      "注意が要る変更が2件ある。端末グラフィックスの環境変数がCLI_GRAPHICSからAGY_CLI_GRAPHICSに変わり、旧名は読まれなくなった。また、userとworkspaceのPreToolUseフックは、実行エラー（バイナリ不在、タイムアウト、不正なJSON、未知の判定）のときに全ての対象ツール呼び出しを止めるのではなく、fail-openになった。安全側の判定は終了コード0でdeny判定を返す必要がある。明示的なポリシー判定と組織必須フックはfail-closedのままだ。",
+      "その他、agy acpにautoReviewメタデータが付き、ACPクライアントが自動承認とエスカレーションを区別できるようになった。/themeは候補のライブプレビューとEscでの復元に対応した。Remote Control接続が切断後に最大15分固まる問題や、OAuthサインインがシステムプロキシ環境でタイムアウトする問題などの修正も含まれる。",
+      "Codexは0.176.0-alpha.17〜.21が12月5日21時14分から12月6日5時46分（日本時間、GitHub公開時刻）にかけて公開され、npmにも同版がある。リリース本文は「Release 0.176.0-alpha.N」のみで、変更内容は確認できない。安定版は0.174.0のままだ。Claude Codeの最新は2.1.337、Copilot CLIは安定版1.0.121とプレリリース1.0.122-1、Grok Buildは12月3日の2.0.9で、いずれも新規の公開は確認できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "CLI更新まとめ（2026年12月5日15時〜12月6日朝、日本時間）",
+        "headers": [
+          "ツール",
+          "版",
+          "主な変更"
+        ],
+        "rows": [
+          [
+            "Antigravity CLI",
+            "1.5.25",
+            "tmux内インライン画像、Setup Script手順、autoReviewメタデータ。環境変数の改名とPreToolUseフックのfail-open化は破壊的変更"
+          ],
+          [
+            "Codex",
+            "0.176.0-alpha.17〜.21",
+            "リリース本文は題名のみで変更内容は確認できない。安定版は0.174.0"
+          ],
+          [
+            "Claude Code",
+            "2.1.337",
+            "新規公開なし（既報）"
+          ],
+          [
+            "Copilot CLI",
+            "1.0.121／1.0.122-1",
+            "新規公開なし（既報）"
+          ],
+          [
+            "Grok Build",
+            "2.0.9",
+            "新規公開なし（12月3日版が最新）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub（google-antigravity）",
+        "title": "Antigravity CLI Release 1.5.25",
+        "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25"
+      },
+      {
+        "site": "GitHub（openai）",
+        "title": "Codex 0.176.0-alpha.21",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21"
+      }
+    ]
   }
 };
 
