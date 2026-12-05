@@ -8796,6 +8796,68 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://andonlabs.com/evals/mmm-bench"
       }
     ]
+  },
+  "mistral-voxtral-transcribe-3-deep-dive-2026": {
+    "body": [
+      "**Mistral AI** は12月1日、音声認識モデル群 **Voxtral Transcribe 3** の技術深掘り記事を公開した。対応言語は従来の9言語・13言語から53言語へ広がり、EU 公式言語22言語のほか、資源の少ないアジア・インド系言語も含む。構成は、精度重視の Small、高速な Mini、リアルタイム版の Mini Transcribe Realtime 3 の3種だ。",
+      "Small は Mistral Small 4、Mini は Ministral 3B を言語モデルの基盤に使う。いずれも音声エンコーダーと MLP アダプター、言語モデルデコーダーを一体で訓練する構成で、話者分離（誰がいつ話したかの判定）、言語の自動判定、専門用語などを渡して認識を寄せるコンテキストバイアスに対応する。Mini は最大60分の音声を扱えるという。",
+      "性能は Mistral 自社の評価で示された。多言語音声データセット FLEURS のうち、比較対象7モデルすべてが対応する45言語で、言語を指定した場合の平均誤り率は Small が4.0%、Mini が4.5%だった。日本語・韓国語・タイ語・中国語は単語誤り率（WER）ではなく文字誤り率（CER）で測られている。言語を指定しない自動判定でも差は0.1ポイントにとどまったという。話者分離では、電話音声の Switchboard で Small が cpWER 6.6%を記録したとしている。これらはいずれも Mistral 自身の測定であり、第三者の検証ではない。",
+      "料金は公式ドキュメントで、Mini が1分あたり0.0035ドル、Small が0.004ドル、Realtime が0.008ドルとされている。深掘り記事本文は Mini を「0.003ドル／分」と書いているが、公式ドキュメントの0.0035ドルが正式な価格とみられ、本文の表記は丸めか誤記と考えられる。Realtime 版は遅延を80〜1200ミリ秒（別に2400ミリ秒）で設定でき、発話の終わりを意味から判定する仕組みも備える。"
+    ],
+    "tables": [
+      {
+        "caption": "Voxtral Transcribe 3 の構成と料金（出典: Mistral 公式ブログ／公式ドキュメント。誤り率は Mistral 自社評価）",
+        "headers": [
+          "モデル",
+          "基盤",
+          "FLEURS 平均誤り率（45言語、言語指定時）",
+          "料金（1分あたり）"
+        ],
+        "rows": [
+          [
+            "Voxtral Small Transcribe 3",
+            "Mistral Small 4",
+            "4.0%",
+            "0.004ドル"
+          ],
+          [
+            "Voxtral Mini Transcribe 3",
+            "Ministral 3B",
+            "4.5%",
+            "0.0035ドル"
+          ],
+          [
+            "Voxtral Mini Transcribe Realtime 3",
+            "—（リアルタイム版）",
+            "—",
+            "0.008ドル"
+          ]
+        ],
+        "afterParagraph": 3
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Mistral AI",
+        "title": "Voxtral Transcribe 3: Under the hood.",
+        "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+      },
+      {
+        "site": "Mistral AI ドキュメント",
+        "title": "Voxtral Mini Transcribe 3",
+        "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0"
+      },
+      {
+        "site": "Mistral AI ドキュメント",
+        "title": "Voxtral Small Transcribe 3",
+        "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0"
+      },
+      {
+        "site": "Mistral AI ドキュメント",
+        "title": "Voxtral Mini Transcribe Realtime 3",
+        "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0"
+      }
+    ]
   }
 };
 

@@ -20716,5 +20716,23 @@ export const ARTICLES_META = [
       "GPT-6.2",
       "Gemini 4"
     ]
+  },
+  {
+    "id": "mistral-voxtral-transcribe-3-deep-dive-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Mistral、音声認識 Voxtral Transcribe 3 の技術解説を公開 — 53言語対応、FLEURS 平均誤り率4.0%（自社評価）",
+    "excerpt": "Mistral AI は12月1日、音声認識モデル群 Voxtral Transcribe 3 の技術深掘り記事を公開した。53言語に対応し、Small は Mistral Small 4、Mini は Ministral 3B を基盤とする。自社評価の FLEURS では Small の平均誤り率が4.0%、Mini が4.5%だった。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Mistral AI",
+      "Voxtral",
+      "音声認識",
+      "音声"
+    ]
   }
 ];
