@@ -3608,7 +3608,10 @@ const ARTICLES_BODY_2026_12 = {
       "Huang 氏は準備書面で、Alice Huang 氏に NVIDIA の機密情報を渡したとは思わないと述べ、Megaspeed が AI チップを中国へ迂回したとは承知していないとした。米政府から彼女に関する防御ブリーフィングは受けていないとも述べた。ただ聴取では、Alice Huang 氏との関わりやチップ輸出の詳細について「覚えていない」「知らない」と繰り返し、議員が求める情報に答えなかったという。聴取の議事録は 12月3日にも公開される見込みだ。",
       "展開もあった。米上院銀行委員会は 12月1日夜、Howard Lutnick 商務長官への召喚状発行を発表した。Lutnick 氏は 12月10日の証言で合意していたが、出席しない意向を示したためだという。共和党の John Kennedy 上院議員は、必要なら召喚状に賛成すると記者団に述べた。その後ホワイトハウスは 12月1日夜、Lutnick 氏が日程変更での証言に応じたと明らかにした。Reuters によれば、証言は 12月17日に非公開の記録付き面談で行われる。",
       "Trump 大統領は 12月2日、Huang 氏が Alice Huang 氏をスパイだとは思わないと述べたことを大統領執務室で「大きな発言だ」と評し、Huang 氏の CEO 復帰に満足を示した。ホワイトハウスは、Huang 氏に聴取で行政特権を主張するよう指示してはいないとしている。一方、NVIDIA の法務責任者 Tim Teter 氏は 12月2日に同じ委員会で聴取を受ける予定だった。Huang 氏の上院銀行委員会での公開聴証会は 12月3日 10時（米東部時間、日本時間 12月4日 0時）に予定されている。",
-      "聴取は非公開で、議事録はまだ公開されていない。本記事の内容は AP 通信と Reuters の報道によるもので、議員の発言と準備書面の記述には食い違いが指摘されている。議事録の公開後に確認する必要がある。"
+      "聴取は非公開で、議事録はまだ公開されていない。本記事の内容は AP 通信と Reuters の報道によるもので、議員の発言と準備書面の記述には食い違いが指摘されている。議事録の公開後に確認する必要がある。",
+      "【追記 2026-12-05】12月1日の非公開聴取の議事録が12月4日に公開された。Reuters の12月5日報道によれば、Huang 氏は先端チップの中国への流入をめぐる質問で「密輸があることを否定しない（I don't dispute that there is smuggling）」と述べ、AI チップの密輸と迂回（diversion）が起きていることを認めた。サーバーメーカー Super Micro が関わる迂回事例の証拠も認めた一方、NVIDIA は米国の輸出規制法を守っていると主張した。外交委員会によれば、Huang 氏は聴取で「I do not recall（覚えていない）」を138回、「I don't know（知らない）」を122回述べた。Reuters はこの回数を独立に検証していない。",
+      "議事録では、Huang 氏が日常的にメッセージを削除しており、一部の相手とのやり取りについては削除設定も変えていたと述べたことも明らかになった。Trump 大統領や Lutnick 商務長官とのメッセージを削除したかどうかは覚えていないと答えた。Trump 氏とは年に数回（a handful of times）話し、Lutnick 氏は政権内の「主要な連絡先2人」の1人だという。Trump 氏とのテキストのやり取りはまれで、Lutnick 氏とは時々行うとした。",
+      "Alice Huang 氏については、2024年後半から3〜4回の面会があったとし、関係について「私から近づいた（I made the first move）」と述べた。2026年5月の Trump 大統領訪中後に北京でも会い、同年半ばに NVIDIA の法務責任者から接触を絶つよう助言されたという。Alice Huang 氏に中国情報機関とのつながりがあるとの米当局の指摘は中国が否定しており、Reuters は同氏と連絡が取れていない。Huang 氏はまた、国家安全保障リスクに関する Rubio 国務長官の覚書については報道で知ったとし、5月の訪中フライトで Rubio 氏から懸念を示されなかったと述べた。Mast、Moolenaar 両委員長は、年末までに輸出規制法案を可決するよう議会に求めた。"
     ],
     "tables": [
       {
@@ -3644,6 +3647,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Reuters",
         "title": "Lutnick to testify before Senate Banking Committee on December 17",
         "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+      },
+      {
+        "title": "Takeaways from Nvidia CEO Huang's US House testimony",
+        "site": "Reuters",
+        "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
       }
     ]
   },
