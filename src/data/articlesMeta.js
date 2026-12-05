@@ -20678,5 +20678,23 @@ export const ARTICLES_META = [
       "DeepMind",
       "Antigravity"
     ]
+  },
+  {
+    "id": "alibaba-bermudascope-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Alibaba、Qwen 基盤の科学研究システム「BermudaScope」を世界の科学者へ開放",
+    "excerpt": "Alibaba は 12月4日、Qwen を基盤とする科学研究システム「BermudaScope」を世界の科学者へ開放した。中国本土と香港の研究者と 2か月間の試用を経ての公開で、MIPLIB の公開問題 105件で従来の最良解を更新したとしている。成果はいずれも Alibaba 側の発表で、独立した検証は確認できていない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Alibaba",
+      "Qwen",
+      "BermudaScope",
+      "科学研究"
+    ]
   }
 ];

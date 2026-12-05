@@ -8690,6 +8690,64 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://runtimewire.com/article/google-antigravity-remote-agents-terminal-git-plugins-swarm"
       }
     ]
+  },
+  "alibaba-bermudascope-2026": {
+    "body": [
+      "Alibaba は 12月4日、自社開発の科学研究システム「BermudaScope」（中国名：百慕大科研大模型系统）を世界の科学者へ開放した。中国の国営通信社・新華社の報道を South China Morning Post などが伝えた。Qwen モデルを基盤とし、推論の過程と中間の結果を可視化して研究者が主導権を握る設計だとしている。中国本土と香港の研究機関と 2か月間の試用を経ての公開で、アクセス先は bermudascope.ai だ。",
+      "試用での成果として、Alibaba は次の事例を挙げている。香港中文大学の Tang Wei 助教授が取り組んでいたベイズ情報集約の未解決問題（10年近く未解決）を 2回目の試行で解いた。流体方程式の Majda 問題に絡む約20年前の予想を反例の構成で覆し、類似の問題にも使える手法が得られたとしている。最適化の公開ベンチマーク MIPLIB では、105件の問題で従来の最良解を更新し、海外の有力モデルと商用ソルバーの組み合わせの 5倍超だとしている。FrontierMath では Tier 1〜4 で満点を取ったとしている。",
+      "試用に参加した機関には香港中文大学、西湖大学、北京大学第一医院宁夏妇女儿童医院、東南大学、中国水稲研究所などが含まれる。露天掘り鉱山の計画では、30万超の決定変数と約295万の制約条件を持つ事例で、公開済みの代替案を上回るスケジューリング策を見つけたとしている。",
+      "注意点がある。これらの成果や数値はすべて Alibaba 側の発表で、ベンチマークの裏付けデータは公開されていない。SCMP は Alibaba 傘下の媒体である点も含め、独立した検証は確認できていない。技術仕様や利用条件、料金も明らかにされていない。[Qwen4-35B-A3B](?a=qwen4-35b-a3b-2026) のオープンウェイト公開とは別の動きだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "BermudaScope の試用で挙げられた成果（出典：新華社報道／SCMP ほか。いずれも Alibaba 側の発表）",
+        "headers": [
+          "内容",
+          "Alibaba 側の発表"
+        ],
+        "rows": [
+          [
+            "ベイズ情報集約の未解決問題",
+            "2回目の試行で解決（香港中文大学）"
+          ],
+          [
+            "Majda 問題に絡む予想",
+            "反例の構成で覆した（約20年前の予想）"
+          ],
+          [
+            "MIPLIB（最適化の公開ベンチマーク）",
+            "105件で従来の最良解を更新"
+          ],
+          [
+            "FrontierMath",
+            "Tier 1〜4 で満点"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "BermudaScope",
+        "title": "BermudaScope · 百慕大科研大模型系统",
+        "url": "https://bermudascope.ai"
+      },
+      {
+        "site": "South China Morning Post",
+        "title": "Alibaba opens Qwen-powered AI research system to global scientists",
+        "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push"
+      },
+      {
+        "site": "Global Times",
+        "title": "Alibaba's global launch of Bermuda AI system to expand Chinese AI's influence in scientific research: expert",
+        "url": "https://www.globaltimes.cn/page/202612/1375637.shtml"
+      },
+      {
+        "site": "Tech360",
+        "title": "Alibaba Opens Qwen Research System to Global Scientists",
+        "url": "https://www.tech360.tv/alibaba-opens-qwen-research-system-to-global-scientists"
+      }
+    ]
   }
 };
 
