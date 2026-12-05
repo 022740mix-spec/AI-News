@@ -3480,9 +3480,10 @@ a.article-embed__x-link {
   padding: 0;
 }
 .home-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr) 9.5em;
   align-items: baseline;
-  gap: 0.75rem;
+  column-gap: 0.75rem;
   padding: 0.55rem 0.25rem;
   border-bottom: 1px solid var(--border);
   cursor: pointer;
@@ -3491,12 +3492,12 @@ a.article-embed__x-link {
   color: var(--accent);
 }
 .home-row__category {
-  flex: 0 0 auto;
-  min-width: 5.5em;
   font-size: var(--text-xs);
   color: var(--muted);
+  white-space: nowrap;
 }
 .home-row__title {
+  min-width: 0;
   font-size: var(--text-sm);
   font-weight: 600;
   line-height: 1.5;
@@ -3504,10 +3505,10 @@ a.article-embed__x-link {
   transition: color var(--transition);
 }
 .home-row__date {
-  flex: 0 0 auto;
-  margin-left: auto;
   font-size: var(--text-xs);
   color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
 }
 
 /* ── ナビカード：グラデーションボーダー ── */
@@ -3663,6 +3664,23 @@ a.article-embed__x-link {
   }
   .home-cards {
     grid-template-columns: 1fr;
+  }
+  .home-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "category date"
+      "title title";
+    row-gap: 0.2rem;
+    padding: 0.65rem 0.25rem;
+  }
+  .home-row__category {
+    grid-area: category;
+  }
+  .home-row__title {
+    grid-area: title;
+  }
+  .home-row__date {
+    grid-area: date;
   }
   .home-nav-cards {
     grid-template-columns: repeat(2, 1fr);
