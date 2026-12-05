@@ -8858,6 +8858,58 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0"
       }
     ]
+  },
+  "google-antigravity-duodiscover-codebase-optimization-2026": {
+    "body": [
+      "Google は 12月3日（米時間）、**Antigravity** の公式ブログで、エージェントによるコードベースの自律最適化の結果を公開した。最適化の対象と、その進み具合を安く測る「ヤードスティック」（代用評価器）をエージェント自身が一緒に見つけ、速い代用評価で登りながら、節目で本物のベンチマークで確認する手法だ。基になった研究は **DuoDiscover** で、10月に arXiv で公開されている。Antigravity では /teamwork でこのワークフローが動き、次回アップデートで利用できるようになる。",
+      "TPU カーネルの最適化では、DeepSeek-V4 の Pallas カーネル 5種を対象に、既存の参照実装を基準として 1.50倍から 2.69倍の高速化を達成した。幾何平均は Gemini 4 Carbon で 1.97倍、Hydrogen で 2.10倍で、Hydrogen は Carbon より安い単価で約5倍の LLM 呼び出しを回し、結果で Carbon を上回った。Google のクラスタ管理システム Borg では、12時間の再現実験でチップ時間あたりの中断を 55.1%減らし、スケジューラのスループットも 27.1%と 37.3%上げた。ただし Borg の結果は本番環境への反映前の候補で、未検証・未展開だ。",
+      "CPU のデータプリフェッチャ設計（DPC4 ベンチマーク）では、幾何平均で +5.0%の高速化を達成し、人間の最良の設計（+3.5%）と従来の AI システム ArchAgent v2（+3.8%）を上回った。期間は 9.6日、評価した候補は 2,244件で、ArchAgent v2 の 40日超・1万2,000件超より少ない。代用評価器は時間とともに本物の評価とずれることがあり、実験では初期に有効だった代用評価器の 40%超が途中でずれたという。ずれた場合は作り直す仕組みと、最終確認を隔離環境で行う監査で、誤った改善が結果に入らないようにしている。",
+      "数値はいずれも Google 自身の実験によるもので、独立した検証は確認できていない。TPU カーネルと Borg の結果は Google の社内環境でのもので、一般のコードベースで同じ効果が出るかは分からない。手法の要点は、評価そのものを速くするのではなく「何を測るか」をエージェントに発見させる点で、評価に数十分から数日かかる大規模システムの最適化に向けたものだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Antigravity ブログが示した自律最適化の結果（出典: Google Antigravity 公式ブログ。いずれも Google 自身の実験値で、独立した検証は確認できていない）",
+        "headers": [
+          "対象",
+          "結果"
+        ],
+        "rows": [
+          [
+            "DeepSeek-V4 の TPU カーネル 5種",
+            "1.50〜2.69倍の高速化。幾何平均は Carbon 1.97倍、Hydrogen 2.10倍"
+          ],
+          [
+            "Borg の TPU 配置スケジューリング",
+            "12時間の再現実験でチップ時間あたりの中断 55.1%減（2.23倍改善）"
+          ],
+          [
+            "Borg スケジューラの実行効率",
+            "配置サブシステムの CPU 使用量 71.3%減、スループット +27.1%"
+          ],
+          [
+            "Borg コアスケジューラ",
+            "スループット +37.3%、配置あたりの CPU 1.56倍減"
+          ],
+          [
+            "DPC4 CPU プリフェッチャ設計",
+            "+5.0%。人間の最良 +3.5%、ArchAgent v2 +3.8%を上回る"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google Antigravity Blog",
+        "title": "Autonomous Codebase Optimization with Antigravity & Gemini",
+        "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork"
+      },
+      {
+        "site": "arXiv",
+        "title": "DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck (arXiv:2610.17184)",
+        "url": "https://arxiv.org/pdf/2610.17184"
+      }
+    ]
   }
 };
 

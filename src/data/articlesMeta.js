@@ -20734,5 +20734,23 @@ export const ARTICLES_META = [
       "音声認識",
       "音声"
     ]
+  },
+  {
+    "id": "google-antigravity-duodiscover-codebase-optimization-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity、DuoDiscover でコードベースの自律最適化へ — TPU カーネルで最大 2.69倍、Borg の中断 55.1%減",
+    "excerpt": "Google は Antigravity のブログで、コードベースの自律最適化の取り組みを公開した。DuoDiscover の手法を /teamwork で動かし、DeepSeek-V4 の TPU カーネルで最大 2.69倍、Borg スケジューラの再現実験で中断を 55.1%減、CPU プリフェッチャ設計で人間を上回る +5.0% を達成したという。機能は次回アップデートで提供される。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "Antigravity",
+      "研究"
+    ]
   }
 ];
