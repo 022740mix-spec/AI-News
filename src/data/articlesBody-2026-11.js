@@ -9781,7 +9781,10 @@ const ARTICLES_BODY_2026_11 = {
     "body": [
       "英国下院のビジネス・イノベーション・科学・貿易委員会（委員長は Liam Byrne 議員）が 2026年11月27日、Anthropic の英国・アイルランド責任者 Pip White 氏に書簡を送り、METR（Model Evaluation & Threat Research）による Anthropic 社内の AI 研究開発加速に関する評価報告書の無修正版の提出を求めた。回答期限は 12月4日（金曜日）で、書簡は議会のサイトで公開されている。",
       "METR の報告書は 11月5日に公開された。METR は 8月12日から 10月29日まで 11週間にわたり Anthropic 社内で評価を行い、Anthropic がモデルを改善する速度は 2024年3月から 2025年10月までの約2倍だと推計した。ベンチマーク指標の伸びは 2025年10月以降、従来の 1.9倍（95%信頼区間は 1.5〜2.8倍）で、その加速の大部分は AI 自身によるものだという。明確なボトルネックは見つからなかったとしている。ただし METR 自身、加速の根拠となった証拠の大部分は Anthropic によって公開前に削除されたと述べており、削除の理由について Anthropic は、競合他社の開発加速につながる機密情報の保護だと説明した。",
-      "Byrne 委員長は書簡で、無修正版の提出か、削除された資料を別の形で提供すること、そして削除の根拠の説明を求めた。委員会は 11月18日、AI 安全性に関する報告書「Guardrails for growth: AI safety and security」を公表した。AI の採用・安全性・ガバナンスに関する長期調査の第1弾で、OpenAI、Google DeepMind、Anthropic、Meta の幹部らへの聴取を踏まえ、英国の安全対策の 10の不足点を挙げている。Anthropic が 12月4日までに応じるかどうかは、11月29日時点で明らかになっていない。"
+      "Byrne 委員長は書簡で、無修正版の提出か、削除された資料を別の形で提供すること、そして削除の根拠の説明を求めた。委員会は 11月18日、AI 安全性に関する報告書「Guardrails for growth: AI safety and security」を公表した。AI の採用・安全性・ガバナンスに関する長期調査の第1弾で、OpenAI、Google DeepMind、Anthropic、Meta の幹部らへの聴取を踏まえ、英国の安全対策の 10の不足点を挙げている。Anthropic が 12月4日までに応じるかどうかは、11月29日時点で明らかになっていない。",
+      "【追記 2026-12-05】Anthropic は12月4日、METR 報告書の無修正版の提出を断った。Anthropic の返信書簡と Byrne 委員長の再要請書簡は同日、委員会のサイトで公開された。",
+      "返信書簡によると、削除された資料は機密で商業的に極めてセンシティブであり、他の開発者の前進につながりうるため、無修正版も削除された情報も提供できないという。Byrne 委員長は同日の書簡で、12月11日（金）までに非公開の形で無修正版の写しを提出するよう新たに求めた。",
+      "委員会は、AI の採用・安全性・ガバナンスに関する書面証拠の受付を2027年1月10日まで続けている。"
     ],
     "primarySources": [
       {
@@ -9798,6 +9801,16 @@ const ARTICLES_BODY_2026_11 = {
         "title": "Guardrails for growth: AI safety and security",
         "site": "UK Parliament",
         "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmbeis/689/report.html"
+      },
+      {
+        "title": "Letter from Anthropic relating to the letter of 27 November from the Committee on the METR report into AI Research and Development at Anthropic, 4 December 2026",
+        "site": "UK Parliament",
+        "url": "https://committees-api.parliament.uk/api/Publications/56190"
+      },
+      {
+        "title": "Letter to Anthropic relating to the confidential disclosure to the Committee of the full unredacted METR report on AI research and development at Anthropic, 4 December 2026",
+        "site": "UK Parliament",
+        "url": "https://committees-api.parliament.uk/api/Publications/56191"
       }
     ]
   },
