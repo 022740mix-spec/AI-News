@@ -8512,6 +8512,54 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
       }
     ]
+  },
+  "raw-story-alternet-openai-appeal-revived-2026": {
+    "body": [
+      "米第2巡回区控訴裁判所は12月4日、ニュースサイト **Raw Story** と **AlterNet** が OpenAI を訴えた訴訟で、原告側に訴える資格（原告適格）がないとして訴えを退けたニューヨーク南部地区連邦地裁の判断を破棄した。訴状の修正を認め、事件を地裁へ差し戻した。Reuters と原告側代理人の Loevy + Loevy が伝えた。",
+      "この訴訟は、著作権侵害そのものではなく、記事の題名・著者名・著作権者といった著作権管理情報（CMI）を OpenAI が不当に取り除いたとする、デジタルミレニアム著作権法（DMCA）に基づく主張が中心だ。原告側は2024年に提訴し、数千本の記事が無断で ChatGPT の学習に使われたと主張している。地裁は2024年、CMI の除去が裁判で争える具体的な損害に当たるか疑わしいとして訴えを退け、訴状の修正も認めなかった。",
+      "控訴裁判所は、CMI を取り除く過程そのものが記事の無断複製を伴っていたと原告側が主張できている以上、複製権の侵害という伝統的に認められた損害を主張できているとした。原告側代理人は「OpenAI はニュース記事を大量にダウンロードし、帰属情報を取り除いて学習に使った」と述べ、法廷で立証を目指す考えを示した。OpenAI は Reuters の取材に即座には応じていない。",
+      "今回の判断は、OpenAI が著作権法に違反したかどうかや、学習利用がフェアユースに当たるかどうかを決めたものではない。争いは地裁に戻り、修正された訴状をめぐって審理が続く。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "訴訟の経緯（出典: Reuters／Loevy + Loevy）",
+        "headers": [
+          "時期",
+          "内容"
+        ],
+        "rows": [
+          [
+            "2024年",
+            "Raw Story と AlterNet が提訴。数千本の記事の CMI 除去と学習利用を主張"
+          ],
+          [
+            "2024年",
+            "地裁が原告適格を欠くとして訴えを退け、訴状修正も認めず"
+          ],
+          [
+            "2026年12月4日",
+            "第2巡回区が地裁判断を破棄し、訴状修正を認めて差し戻し"
+          ],
+          [
+            "今後",
+            "地裁で修正訴状をめぐる審理。違法性やフェアユースは未判断"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Reuters",
+        "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
+        "url": "https://www.reuters.com/legal/litigation/us-appeals-court-revives-news-outlets-ai-training-lawsuit-against-openai-2026-12-04/"
+      },
+      {
+        "site": "Loevy + Loevy",
+        "title": "Appeals Court Reinstates Raw Story's and AlterNet's Lawsuit Against OpenAI",
+        "url": "https://www.loevy.com/press-release-appeals-court-reinstates-raw-storys-and-alternets-lawsuit-against-openai/"
+      }
+    ]
   }
 };
 

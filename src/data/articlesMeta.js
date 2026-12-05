@@ -20626,5 +20626,23 @@ export const ARTICLES_META = [
       "規制",
       "監査"
     ]
+  },
+  {
+    "id": "raw-story-alternet-openai-appeal-revived-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Raw Story／AlterNet 対 OpenAI、第2巡回区が訴えを復活 — 著作権管理情報の除去をめぐる DMCA 訴訟",
+    "excerpt": "米第2巡回区控訴裁判所は12月4日、Raw Story と AlterNet が OpenAI を訴えた訴訟で、原告適格を欠くとして訴えを退けた地裁判断を破棄した。記事の題名・著者名などの著作権管理情報（CMI）の除去過程で無断複製が行われたと主張できるとし、訴状の修正を認めて差し戻した。OpenAI の違法性そのものを認めた判決ではない。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "著作権",
+      "訴訟"
+    ]
   }
 ];
