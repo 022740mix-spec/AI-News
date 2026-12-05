@@ -9278,6 +9278,139 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://github.blog/changelog/"
       }
     ]
+  },
+  "microsoft-teams-html-widgets-2026": {
+    "body": [
+      "Microsoft は12月4日（日本時間）、Microsoft Teams のエージェントが会話の中で操作できる画面を返せる「HTML widgets」をパブリックプレビューで公開したと発表した。従来のテキスト、Markdown、Adaptive Cards に加え、地図、グラフ、フォーム、ライブ表、スライダーなどをメッセージ内に表示できる。入力を変えるとウィジェットがエージェントのツールを呼び、その場で内容を更新するため、別のアプリへ移らずに比較や試算、操作を続けられる。",
+      "ウィジェットは HTML、CSS、JavaScript で書き、Teams がサンドボックス化したフレーム内で描画する。基盤はオープンな MCP Apps 標準で、ツール呼び出し、エージェントへのメッセージ送信、次ターンでモデルが参照する文脈の追加、大きな表示への切り替え、リンクを開く操作に対応する。表示を広げたモーダルと元のメッセージ内表示は同期する。別のホスト向けに作った MCP Apps の UI は Teams でもそのまま使え、エージェントが MCP サーバーへ接続してウィジェット表示可能であることを宣言し、操作で生じたツール呼び出しを元のサーバーへ戻す。",
+      "送信形式は拡張 Markdown メッセージ内の html-widget コードブロックに JSON ペイロードを入れる形だ。必須項目は type、name、domain、html の4つで、ウィジェットは Teams とハンドシェイクして高さを報告する。Microsoft Learn のガイドは TypeScript の Teams SDK で作ったエージェントと公開 HTTPS エンドポイントを前提とし、関連 API は実験的で変更される可能性があると明記している。公式サンプルでは静的表示、ツール呼び出し、メッセージ返信、モデル文脈の更新、全画面表示、ペイロード検証などを試せる。",
+      "セキュリティ面では、各ウィジェットが専用の分離ドメインで動き、既定では外部から何も読み込まない。外部リソースを使う場合は securityPolicy の resourceDomains にスクリプト、スタイル、画像、フォントの取得先を、connectDomains にネットワーク接続先を宣言し、未宣言の origin は Teams が遮断する。MCP ツール由来のウィジェットでは mcpUrl を付け、エージェント ID と MCP サーバー URL の組み合わせで実行ドメインを分ける。なお、メッセージを見られる人はウィジェットの HTML も読めるため、秘密情報やトークンを埋め込んではならない。"
+    ],
+    "tables": [
+      {
+        "caption": "Teams HTML ウィジェットから依頼できる操作（出典: Microsoft）",
+        "headers": [
+          "操作",
+          "内容"
+        ],
+        "rows": [
+          [
+            "ツールを呼ぶ",
+            "エージェントにツールを実行させ、結果をウィジェットへ描画する"
+          ],
+          [
+            "メッセージを送る",
+            "選択結果などをエージェントへ返す"
+          ],
+          [
+            "モデル文脈を更新する",
+            "次のターンでモデルが参照する構造化データやテキストを追加する"
+          ],
+          [
+            "表示モードを変える",
+            "モーダルなどの大きな表示を Teams に依頼する"
+          ],
+          [
+            "リンクを開く",
+            "利用者のためにリンクを開くよう Teams に依頼する"
+          ]
+        ],
+        "afterParagraph": 1
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft 365 Developer Blog",
+        "title": "HTML widgets in Teams: give your agent a canvas, not just a reply",
+        "url": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/"
+      },
+      {
+        "site": "Microsoft Learn",
+        "title": "Send HTML Widgets - Teams",
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/html-widgets/send-html-widgets"
+      },
+      {
+        "site": "Microsoft Learn",
+        "title": "Serve MCP-generated HTML widgets - Teams",
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/html-widgets/serve-html-widgets"
+      },
+      {
+        "site": "Microsoft（GitHub）",
+        "title": "teams.ts/examples/html-widgets",
+        "url": "https://github.com/microsoft/teams.ts/tree/main/examples/html-widgets"
+      }
+    ]
+  },
+  "built-with-claude-japan-2026-winners": {
+    "body": [
+      "Anthropic の開発者向け公式 X アカウント @ClaudeDevs は12月4日（日本時間）、ハッカソン「Built with Claude Japan 2026」の受賞作を発表した。提出された作品は225件で、公式ギャラリーでは各作品の説明とデモ動画を確認できる。イベントは11月2日から10日まで開かれた。",
+      "1位の Backfull は、中小運送会社が荷待ちや空の帰り便を記録し、荷主への説明文の下書きを Claude に手伝わせる道具だ。2位のよみどころは、47都道府県で異なる許認可の手引きを Claude が読み、観点ごとにページ引用付きで並べる。3位の HIRAKU は、ものづくりの作り手が実物を作る前に設計をシミュレーションで試せるようにし、Claude が検証方法を選んで設計の修正につなげる。",
+      "そのほかの受賞作として、TSUMUGI（紡ぎ）、外付けの目、継ぐも選ばれた。TSUMUGI は写真から場所の歴史を説明し、Claude が現地の表示を読んで複数の情報源を確認する。外付けの目は、目の見えない人がビジュアルノベルを自分で楽しめるよう、画面の文字を読み、場面を説明する。継ぐは宝飾職人の知見を記録し、Claude が助言を、職人が承認できる設計ルールへ変える。",
+      "受賞作の用途は、物流、行政手続き、設計検証、場所の歴史解説、ゲームのアクセシビリティ、職人の知見の継承まで広がった。いずれも Claude を記録、出典確認、検証、説明、ルール化といった作業の一部に組み込んでいる。"
+    ],
+    "tables": [
+      {
+        "caption": "Built with Claude Japan 2026 の受賞作（出典: @ClaudeDevs）",
+        "headers": [
+          "区分",
+          "作品",
+          "内容"
+        ],
+        "rows": [
+          [
+            "1位",
+            "Backfull",
+            "中小運送会社の荷待ち・空便を記録し、荷主への説明文を下書き"
+          ],
+          [
+            "2位",
+            "よみどころ",
+            "47都道府県の許認可手引きを読み、ページ引用付きで整理"
+          ],
+          [
+            "3位",
+            "HIRAKU",
+            "製作前の設計をシミュレーションで検証し、修正につなげる"
+          ],
+          [
+            "受賞",
+            "TSUMUGI（紡ぎ）",
+            "写真と複数の情報源から場所の歴史を説明"
+          ],
+          [
+            "受賞",
+            "外付けの目",
+            "画面の文字と場面を説明し、ビジュアルノベルの利用を支援"
+          ],
+          [
+            "受賞",
+            "継ぐ",
+            "宝飾職人の助言を、承認できる設計ルールへ変換"
+          ]
+        ],
+        "afterParagraph": 1
+      }
+    ],
+    "embeds": [
+      {
+        "type": "x",
+        "url": "https://x.com/ClaudeDevs/status/2128634866883604788",
+        "caption": "@ClaudeDevs による Built with Claude Japan 2026 の受賞発表",
+        "afterParagraph": 0
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic（@ClaudeDevs）",
+        "title": "Meet the winners of Built with Claude Japan 2026!（X スレッド）",
+        "url": "https://x.com/ClaudeDevs/status/2128634866883604788"
+      },
+      {
+        "site": "Cerebral Valley",
+        "title": "Built with Claude: Japan 2026 ギャラリー",
+        "url": "https://cerebralvalley.ai/e/built-with-claude-japan2026/hackathon/gallery"
+      }
+    ]
   }
 };
 
