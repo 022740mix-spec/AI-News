@@ -20752,5 +20752,21 @@ export const ARTICLES_META = [
       "Antigravity",
       "研究"
     ]
+  },
+  {
+    "id": "google-commitment-tuning-garl-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Google Research、推論モデルの学習法「commitment tuning」を公開 — 注釈付き推論過程なしで学習、GARL が冷えた出発点を突破",
+    "excerpt": "Google Research は 12月4日、推論モデルの事後学習法「commitment tuning」をブログで公開した。SFT と RLVR を 1つのパラメータ q でつなぐ損失関数 JQ を提案し、そこから導いた GARL は、問題と答えのペアだけで学習する。Qwen 3 と Gemma 4 の実験で、通常の RLVR が正解率 0 のまま動かない条件でも学習が進んだ。",
+    "date": "2026-12-05",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "研究"
+    ]
   }
 ];

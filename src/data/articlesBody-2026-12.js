@@ -8910,6 +8910,49 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://arxiv.org/pdf/2610.17184"
       }
     ]
+  },
+  "google-commitment-tuning-garl-2026": {
+    "body": [
+      "Google Research は 12月4日、推論モデルの事後学習をめぐる新しい枠組み「commitment tuning」をブログで公開した。著者は Google Cloud の Chu-Cheng Lin 氏と Eugene Ie 氏。推論モデルの学習は通常、注釈付きの推論過程で SFT（教師あり微調整）をしてから、検証可能な報酬による強化学習（RLVR）で精度を上げる 2段階で行われる。今回の研究は、この 2段階を 1つのパラメータ q（commitment、0〜1）でつなぐ損失関数の族 JQ を提案する。q=0 が RLVR、q=1 が推論過程を潜在変数とした対数尤度にあたり、SFT はその下限を最大化することに対応する。論文自体は 4月28日に arXiv へ初投稿され、10月30日に第3版が出ており、今回のブログ公開がニュースとしての発表となる。",
+      "JQ の要点は、勾配の方向は q によらず同じで、変わるのは例ごとの増幅率だけだという点だ。モデルが現在ほとんど解けない問題ほど勾配が大きく増幅され、成功確率 10⁻⁹ の例では q=1 で RLVR の 10億倍になる。ここから導いた一段階の学習法 **GARL**（Gradient-Amplified RL）は、モデル自身が推論過程をサンプリングし、その勾配を増幅して学習する。問題と答えのペアだけで学べるため、注釈付きの推論過程がいらない。実験では、プロンプトも推論過程も与えない「冷えた」条件で、通常の RLVR（GRPO）は Qwen 3 0.6B／8B、Gemma 4 E4B のいずれも FinQA・HotPotQA・MuSiQue で正解率 0 のまま動かなかったが、GARL は q=0.75（Qwen 3 0.6B）や q=0.85（8B）で学習が進み始めた。",
+      "性能面では、GARL はプロンプトと報酬整形を与えた GRPO を、3モデル・3ベンチマークすべてで majority vote@16 と pass@16 で上回った。majority vote の差は Qwen 3 0.6B で +1.5〜+2.0ポイント、8B で +3.7〜+6.9ポイント、Gemma 4 E4B で +2.8〜+29.7ポイント。ノイズへの強さも測っており、学習データの 20%の答えを別問題の答えに置き換えた条件で、q=1 では pass@1 が 29%落ちた（21.9→15.6）のに対し、q=0.75 ではどの指標も 3%以内の悪化にとどまった。ただし実験はテキストの質問応答に限られ、ロボットの動作計画や化学反応のような、推論過程が言葉にならない領域への適用は今後の課題だとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "GARL が冷えた出発点から学習を進められた q のしきい値（出典: Google Research ブログ）",
+        "headers": [
+          "モデル",
+          "学習が進み始める q の目安"
+        ],
+        "rows": [
+          [
+            "Qwen 3 0.6B",
+            "q=0.75 以上（q≦0.5 では正解率 0 のまま）"
+          ],
+          [
+            "Qwen 3 8B",
+            "q=0.85"
+          ],
+          [
+            "Gemma 4 E4B",
+            "FinQA・HotPotQA で q=0.5、MuSiQue で q=0.75"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google Research",
+        "title": "Commitment tuning: Training reasoning models without annotated rationales",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+      },
+      {
+        "site": "arXiv",
+        "title": "How Fast Should a Model Commit to Supervision? Training Reasoning Models on the Tsallis Loss Continuum (arXiv:2604.25907)",
+        "url": "https://arxiv.org/abs/2604.25907"
+      }
+    ]
   }
 };
 
