@@ -2731,7 +2731,8 @@ const ARTICLES_BODY_2026_12 = {
       "残る Google モデルは Gemini 4 Neon、Carbon、Hydrogen と Orchestrator で、GPT-OSS も同時に選択肢から外れた。ただし、残るモデルはプランによって異なる場合があり、Enterprise では Argon と 3.8 Flash が残るとの整理もある。Pro と Ultra の枠は 5時間ごとに、無料枠は週ごとに更新されるのが通常のサイクルだ。直近のリセットは 11月21日、23日、26日にも行われており、今回で通算 18回目だとするトラッカーもある。",
       "日付の書き方には注意が要る。9to5Google は、3.8 Flash と 4 Argon へのアクセスは 11月30日時点で終了していたと記載している。削除の実効は 11月30日で、発表が 12月1日だった可能性がある。Antigravity アプリ 2.37.0 の展開も 11月30日に始まった。",
       "これは Antigravity 内の Gemini 枠の話で、Gemini アプリや Gemini API の枠とは無関係だ。",
-      "【追記 2026-12-03】Varun Mohan 氏の発表ポストの埋め込みと、モデル選択肢の変更をまとめた表を追加した。"
+      "【追記 2026-12-03】Varun Mohan 氏の発表ポストの埋め込みと、モデル選択肢の変更をまとめた表を追加した。",
+      "【追記 2026-12-07】Google DeepMindのVarun Mohan氏は12月5日22:05 UTC（日本時間12月6日07:05）、Antigravityの週アクティブユーザーが500万人に達したことと、全ユーザーのGemini利用枠のリセットをXで発表した。独立したトラッカーによれば通算19回目のリセットで、前回12月1日から4.7日ぶりだ。新しい上限や定期リフレッシュ間隔の変更は発表されていない。"
     ],
     "tables": [
       {
@@ -2767,6 +2768,12 @@ const ARTICLES_BODY_2026_12 = {
         "afterParagraph": 0,
         "url": "https://x.com/_mohansolo/status/2127648858826223888",
         "caption": "Google DeepMind の Varun Mohan 氏による Antigravity の利用枠リセット発表ポスト"
+      },
+      {
+        "type": "x",
+        "afterParagraph": 5,
+        "url": "https://x.com/_mohansolo/status/2129336314948681895",
+        "caption": "Google DeepMindのVarun Mohan氏による週500万ユーザー到達と利用枠リセットの発表ポスト"
       }
     ],
     "primarySources": [
@@ -2789,6 +2796,11 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Gemini plan in other apps, December 2",
         "site": "enjoy.dev",
         "url": "https://enjoy.dev/blog/gemini-plan-other-apps-december-2/"
+      },
+      {
+        "title": "Antigravity is growing quickly, just hit 5 million weekly active users",
+        "site": "X (@_mohansolo)",
+        "url": "https://x.com/_mohansolo/status/2129336314948681895"
       }
     ]
   },
@@ -4398,9 +4410,10 @@ const ARTICLES_BODY_2026_12 = {
     "body": [
       "Anthropic は 11月30日、刷新した Claude Projects を Team プランと Enterprise プランでベータ提供すると発表した。各プロジェクトは、作業を説明するメインの会話「コーディネーター」を持ち、コーディネーターが仕事をスレッドに分けて並行で進める。調査・文書・コードといった、複数のチャットに分かれがちな作業を 1つの会話で統括する設計で、ウェブとデスクトップ／モバイルアプリで使える。",
       "Pro／Max／Ultra では 9月17日から段階的にベータ提供中で、全員に届いているわけではなく、未提供の場合はウェイティングリストに登録する形になっている。9月17日の開始時はクラウドセッションを使う一部の Pro／Max ユーザーが対象で、10月9日にはウェイティングリストの Pro／Max ユーザー全員に開放された。今回の発表で Team と Enterprise が対象に加わった。",
-      "Team では、対象の組織は 12月9日から既定で有効になる。Owner が「Keep disabled」を選べば無効のままにできる。Enterprise では Owner が有効化するまで無効のままだ。有効化には、Organization settings で「Cloud sessions」「Chat and Cowork unified」「Project coordinator」をこの順にオンにする必要がある。Enterprise の Lite シートは対象外で、HIPAA 対応構成やゼロデータ保持、顧客管理の暗号化キー、一部のカスタム保持設定、Amazon Bedrock 経由などの組織では利用できない。",
+      "Team では、対象の組織は 12月17日から既定で有効になる。Owner が「Keep disabled」を選べば無効のままにできる。Enterprise では Owner が有効化するまで無効のままだ。有効化には、Organization settings で「Cloud sessions」「Chat and Cowork unified」「Project coordinator」をこの順にオンにする必要がある。Enterprise の Lite シートは対象外で、HIPAA 対応構成やゼロデータ保持、顧客管理の暗号化キー、一部のカスタム保持設定、Amazon Bedrock 経由などの組織では利用できない。",
       "Enterprise では、コストコードのようなプロジェクトタグ（ベータ）も使える。11月30日以降にアップグレードしたプロジェクトはタグを引き継ぐ。利用量の扱いは、Chat タブで作ったプロジェクトは Cowork、Code タブで作ったプロジェクトは Claude Code として数える。",
-      "使い方としては、RFP への回答やコード移行のような大きな仕事を Claude に渡すと、スレッドに分けて並行で進め、共有のメモリとコンテキストを保ちながら、ノートパソコンを閉じた後もクラウドセッションで作業を続けられる。"
+      "使い方としては、RFP への回答やコード移行のような大きな仕事を Claude に渡すと、スレッドに分けて並行で進め、共有のメモリとコンテキストを保ちながら、ノートパソコンを閉じた後もクラウドセッションで作業を続けられる。",
+      "【追記 2026-12-07】Anthropicはヘルプセンターを更新し、Teamでの既定の有効化を12月9日から12月17日に延期した。対象の組織では12月17日から既定で有効になり、OwnerまたはPrimary Ownerが事前に無効のままにしておくことができる。EnterpriseではOwnerが有効化するまで無効のままで変わりはない。"
     ],
     "tables": [
       {
@@ -4419,7 +4432,7 @@ const ARTICLES_BODY_2026_12 = {
           ],
           [
             "Team",
-            "12月9日に既定で有効化（対象組織）",
+            "12月17日に既定で有効化（対象組織）",
             "Owner が「Keep disabled」を選べば無効のまま"
           ],
           [
@@ -4448,6 +4461,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "X",
         "title": "Claude (@claudeai) — Projects are now in beta on Team and Enterprise plans",
         "url": "https://x.com/claudeai/status/2127510153205608636"
+      },
+      {
+        "title": "Turn on the new version of projects for your Team or Enterprise organization",
+        "site": "Claude Help Center",
+        "url": "https://support.claude.com/en/articles/18672918"
       }
     ]
   },
@@ -6034,7 +6052,8 @@ const ARTICLES_BODY_2026_12 = {
       "Warren 氏は、Huang 氏が過去にチップの転用を否定した公の発言と、密輸に関する報道との食い違いを問題視した。告発は委員会全体の判断を経る必要があり、委員会が支持するかは不透明だ。仮に告発されても、司法省が起訴する義務はない。民主党が 2027年1月に上院の多数派を握れば Warren 氏が委員長に就く見通しで、その場合に委員会の判断が変わる可能性がある。",
       "トランプ大統領も同日、Huang 氏の復帰を後押ししてきた立場から一転し、議会による NVIDIA 調査を支持すると表明した。Truth Social への投稿で「NVIDIA とその経営陣に対する調査は、強く、厳しく、簡潔であるべきだ」と書き、New York Times との取材でも調査への支持を述べた。「共和党には、自分たちが納得するためにやりたいことをやってもらいたい。真実のすべてが出てきてほしい」とも語った。トランプ氏は以前、必要なら Huang 氏への恩赦も検討すると述べていたが、Times との取材では「現時点では考える必要はない」としている。",
       "一方、司法省は NVIDIA を刑事捜査の対象としていない。司法長官の Todd Blanche 氏は 12月2日、NVIDIA は司法省の刑事捜査の対象ではないと述べた。TechCrunch によれば、司法省は NVIDIA による不正の証拠は見つかっていないとしている。ただし司法省は、違法なチップ販売そのものの捜査は進めている。",
-      "Lutnick 商務長官をめぐっては、委員会が 12月17日の公聴会に出席しなければ召喚状を出すことを既に採決で承認している。Lutnick 氏は X に「公開聴証会がいいのか？隠すものは何もない。17日に会おう！」と投稿した。聴証会の質疑自体は本サイトの既報で扱った。"
+      "Lutnick 商務長官をめぐっては、委員会が 12月17日の公聴会に出席しなければ召喚状を出すことを既に採決で承認している。Lutnick 氏は X に「公開聴証会がいいのか？隠すものは何もない。17日に会おう！」と投稿した。聴証会の質疑自体は本サイトの既報で扱った。",
+      "【追記 2026-12-07】米司法省のBlanche氏は12月6日、NBCのMeet the PressとABCのThis Weekに出演し、司法省はNVIDIAとHuang氏の犯罪の証拠を現時点では持っていないと述べた。司法省はNVIDIAの製品を中国へ不正に運んだ疑いのある企業への捜査を続けており、Megaspeedへの捜査ではNVIDIAと一部の従業員に召喚状が出ているという。NVIDIA自体は捜査の対象ではなく、捜査は「NVIDIAが犯罪を犯した可能性があるからではなく、NVIDIAという企業と取引先ゆえ」だとした。新たな証拠が出れば見解を変えるとも述べた。"
     ],
     "tables": [
       {
@@ -6074,6 +6093,16 @@ const ARTICLES_BODY_2026_12 = {
         "site": "TechCrunch",
         "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
         "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+      },
+      {
+        "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company",
+        "site": "CNN",
+        "url": "https://www.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang?cid=external-feeds_iluminar_meta"
+      },
+      {
+        "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+        "site": "Reuters",
+        "url": "https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/"
       }
     ]
   },
@@ -9870,6 +9899,329 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Hugging Face",
         "title": "black-forest-labs/flung-8b",
         "url": "https://huggingface.co/black-forest-labs/flung-8b"
+      }
+    ]
+  },
+  "float-claude-code-insider-theft-2026": {
+    "body": [
+      "Bloomberg Businessweekは12月3日、デンマーク・コペンハーゲンの4人規模のエネルギー系スタートアップFloatで、元CTOのBjarne Christiansen氏がClaude Codeを使い、同社のGitHubリポジトリ全体を自分の個人アカウントへ自動でミラーする仕組みを構築し、痕跡を消す「キルスイッチ」も付けていたと報じた。同氏は1月14日にClaudeへ「究極のバックアップ」を依頼し、同日中に構築した。3月には「できるだけ隠す」よう指示し、記録にはほとんど抵抗がなかったという。Bloombergの原文は有料で本記事は直接読めておらず、以下は同報道の要約3系統の一致と、Float自身の12月3日の声明で確認している。",
+      "発覚のきっかけは費用だった。4月14日、創業者らは同氏が販促用のAIクレジットを有効化し、同社に約10万ドルの費用がかかる恐れがあることに気づき、翌15日に同氏を解雇した。同氏のワイプされたノートPCに残っていた約3GBのチャットログを、創業者側が自社のClaudeエージェントで分析したところ、同氏はコピーを認めた。Bloombergの取材に対し、同氏は「あらゆる面で大きな後悔がある」と述べ、コピーしたコードから利益は得ておらず、具体的な計画もなかったとしている。",
+      "Floatは12月3日の声明で、AIエージェントを使った内部者によるソースコードの窃取があったこと、顧客・パートナーのデータが流出した証拠はないこと（当時は外部顧客への提供前だった）、デンマーク当局への通報を公表した。声明はツール名や人物名を挙げておらず、Claude Codeとの結び付けはBloombergの調査によるもので、Floatは「Bloombergの報道は同社自身のもので、個別の内容にはコメントしない」としている。Bloombergの報道によれば、Floatはデンマークの裁判所に申し立て、裁判所は同氏の自宅捜索と機器押収を実施し、警察にも通報した。AnthropicはBloombergに対し、一部の要求は知的財産の不正取得を禁じる利用規約に違反すると回答し、それ以降保護策を強化したと説明した。新しいClaudeでは、従業員が同氏のキルスイッチのプロンプトを試したところ応じなかったという。なお、同氏に対する容疑は裁判で未確定である。",
+      "Floatはこの事件から「エージェントを使った信頼できる内部者は、以前よりはるかに速く、静かに動ける」と結論づけ、他社への教訓として4点を挙げた。採用・提携時の信頼のハードルを引き上げること、エージェントの手の届く範囲を想定しないこと、エージェントの行動を中央で記録すること、オフボーディングにエージェントを含めることだ。事件が再構成できたのは「たまたまログが残っていたから」だと同社は述べている。i10Xの分析によれば、GitHubのGitイベント監査ログは7日、Claude Codeのローカル transcripts は既定で30日しか残らず、1月14日から4月14日の90日間を既定の記録だけでは覆えない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Float事件の経緯（出典: Bloomberg Businessweekの報道要約、Float声明）",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2026年1月14日",
+            "元CTOがClaudeへ「究極のバックアップ」を依頼、同日中に自動ミラーを構築"
+          ],
+          [
+            "2026年3月",
+            "隠蔽を指示。記録にはほとんど抵抗がなかったという"
+          ],
+          [
+            "2026年4月14日",
+            "販促用AIクレジットの有効化に気づき、創業者らが調査を開始"
+          ],
+          [
+            "2026年4月15日",
+            "元CTOを解雇"
+          ],
+          [
+            "2026年12月3日",
+            "Floatが声明を公表、Bloomberg Businessweekが調査報道を掲載"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Bloomberg",
+        "title": "Anthropic's Claude Helped in an Insider Plot to Steal Code From a Danish Startup",
+        "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup"
+      },
+      {
+        "site": "Float",
+        "title": "A statement from Float",
+        "url": "https://float.energy/news/a-statement-from-float"
+      },
+      {
+        "site": "Daily AI Brief",
+        "title": "Bloomberg: Claude Code helped a Danish startup's CTO secretly copy its codebase",
+        "url": "https://dailyaibrief.com/news/claude-code-helped-danish-startup-cto-copy-codebase-N0qgeg9f"
+      },
+      {
+        "site": "FirstPost",
+        "title": "How Claude helped Float's ex-CTO copy years of company source code without leaving a trace: Report",
+        "url": "https://www.firstpost.com/tech/how-claude-helped-floats-ex-cto-copy-years-of-company-source-code-without-leaving-a-trace-report-14064858.html"
+      },
+      {
+        "site": "i10X",
+        "title": "Float Codebase Theft With Claude Code: What Logs Keep",
+        "url": "https://i10x.ai/news/float-claude-code-insider-codebase-theft-agent-logs-retention"
+      }
+    ]
+  },
+  "amazon-chronos-3-2026": {
+    "body": [
+      "Amazonは12月4日（日本時間12月5日）、時系列基盤モデルChronos-3を公開した。自然言語の注記で予測を操れるのが特徴で、Tiny 25M、Mini 46M、Small 156M、Base 473M、Large 1.5Bの5サイズをそろえる。Apache 2.0でオープンウェイトとして公開し、Hugging Faceで入手できる。ChronosシリーズはHugging Faceでの累計ダウンロードが13億回を超えている。",
+      "性能面では、Chronos-3 (Large)はfev-bench、GIFT-Eval、TIMEの3つの包括的な時系列予測ベンチマークで1位となった。BaseはChronos-2を90%のタスクで上回り、最小のTinyでもChronos-2より正確だとしている。最大コンテキスト長は32,768（Chronos-2は8,192）、分位点は103水準（同21）に増えた。予測期間全体の合計・最大・最小を直接予測する集約レイヤーも新たに備え、fev-benchの誤差を最大30%減らす。いずれもAmazonの自社評価で、独立した検証は確認できていない。",
+      "自然言語による操縦の仕組みは、テキストエンコーダー（Qwen3-Embedding-0.6B）が注記をトークン化し、時系列トークンの前に置くというものだ。学習には合成データ生成器でイベントを注入し、テキストテンプレートで記述したデータを用いた。推論時にはLLMが利用者の文脈を制限語彙へ翻訳する。例として、翌月曜日がイースターマンデーだと伝えるだけで電力需要の祝日落ち込みを予測し、誤差を53%削減した。新店舗の本格営業開始の注記では誤差79%減、クラウドの移行注記では92%減だった。",
+      "コストと速度も示された。テキスト文脈を用いる fev-text ベンチマークでは、予測誤差が平均約30%減った。Opus 5.5を翻訳役に使うと、Opus 5.5に予測そのものを修正させる場合より約12倍速く（1予測あたり10秒未満対約100秒）、Bedrockのオンデマンド料金（2026年12月時点）で1,000予測あたり約27ドル対約1,120ドルと約98%安い。ただし精度はOpus 5.5による修正より2〜3ポイント低い（スキルスコア59.1対62.1）。Haiku 5.5を翻訳役に使うと32〜33倍速く、精度も上回るという。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Chronos-3の5サイズ（出典: Hugging Faceモデルカード）",
+        "headers": [
+          "サイズ",
+          "パラメータ",
+          "ファイルサイズ",
+          "用途"
+        ],
+        "rows": [
+          [
+            "Tiny",
+            "25M",
+            "49.5MB",
+            "CPUで最速、エッジ向け"
+          ],
+          [
+            "Mini",
+            "46M",
+            "92.9MB",
+            "CPU・少数コア向け"
+          ],
+          [
+            "Small",
+            "156M",
+            "311MB",
+            "多コアCPU・GPU高スループット向け"
+          ],
+          [
+            "Base",
+            "473M",
+            "947MB",
+            "Largeの半分のコストでほぼ最高精度、GPU必須"
+          ],
+          [
+            "Large",
+            "1.5B",
+            "3.02GB",
+            "最高精度、GPU必須"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 1,
+        "caption": "確率予測スキル（季節ナイーブ比、高いほど良い。出典: Hugging Faceモデルカード）",
+        "headers": [
+          "モデル",
+          "fev-bench",
+          "GIFT-Eval",
+          "TIME"
+        ],
+        "rows": [
+          [
+            "Chronos-3 Large",
+            "53.5",
+            "56.9",
+            "48.5"
+          ],
+          [
+            "Chronos-3 Base",
+            "53.1",
+            "56.4",
+            "48.4"
+          ],
+          [
+            "Chronos-2",
+            "47.3",
+            "51.5",
+            "44.4"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Amazon Science",
+        "title": "Introducing Chronos-3: Steering forecasts with natural language",
+        "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "amazon/chronos-3-base",
+        "url": "https://huggingface.co/amazon/chronos-3-base"
+      }
+    ]
+  },
+  "microsoft-365-copilot-claude-default-on-2026": {
+    "body": [
+      "Microsoftは12月9日、Microsoft 365 CopilotにおけるAnthropicのClaudeモデルの既定設定を変更する。EU・EFTA・英国のテナントで、Anthropicの利用設定をまだ選んでいないテナントと、「All users for Microsoft 365 apps only」（Copilot in Microsoft 365 appsのみ）を選んでいたテナントは、「All users」へ移行する。Microsoft Learnが変更内容を明記している。変更の発端は11月9日付のメッセージセンター投稿だ。",
+      "変わらないものもある。「No users」を選んでいるテナントは「No users」のまま、特定のユーザー・グループに限定しているテナントも変わらない。残る選択肢の名称も「All users」「No users」「Specific users and groups」に整理される。Microsoftは「管理者は12月9日までに設定を確認し、組織の要件に合っているか確かめること」を推奨している。設定はMicrosoft 365管理センターの「Copilot > 設定 > すべて表示 > AI providers operating as Microsoft subprocessors > Anthropic」で、AI管理者またはグローバル管理者の役割が必要だ。",
+      "背景には、廃止される「apps only」の選択肢がある。これはClaudeをExcel・PowerPoint・Word内のCopilotに限定するもので、2026年3月25日以降に作成されたEU・EFTA・英国のテナントでは既定で有効になっていた。変更は、Claudeの処理が12月初旬からEU Data Boundary内に入ることに合わせ、管理画面の選択肢を簡素化する一環だ。設定の変更はEU・EFTA・英国が対象だが、処理の移行はEU・EFTAの対象テナントを指しており、英国の処理の移行を示す記述はこれらの資料にはない点に注意が要る。",
+      "Data Retentionのモデルは別枠だ。Fable 5などの「Anthropic models with Data Retention」は今回の変更の対象外で、既定ではオフのまま、テナント管理者の明示的なオプトインが必要だ。Anthropicが独立した処理者となり、Anthropicの商用利用規約とデータ処理追加契約が適用される。入力・出力の大部分は最大30日間保持され、利用規約違反の疑いがある場合は最大2年、分類スコアは最大7年保持されうる。明示的な許可なく学習には使われないとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "12月9日の設定移行（出典: Microsoft Learn）",
+        "headers": [
+          "12月9日以前の選択",
+          "12月9日以降の選択"
+        ],
+        "rows": [
+          [
+            "未選択",
+            "All users"
+          ],
+          [
+            "All users for Microsoft 365 apps only",
+            "All users"
+          ],
+          [
+            "All users for all Copilot and generative AI experiences",
+            "All users"
+          ],
+          [
+            "Specific users and groups for all Copilot and generative AI experiences",
+            "Specific users and groups"
+          ],
+          [
+            "No users",
+            "No users"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft Learn",
+        "title": "Enable Claude models only for Copilot experiences in Microsoft 365 apps",
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps"
+      },
+      {
+        "site": "Microsoft Learn",
+        "title": "Claude models from Anthropic in Microsoft Online Services",
+        "url": "https://learn.microsoft.com/microsoft-365/copilot/connect-to-ai-subprocessor"
+      },
+      {
+        "site": "Windows Forum",
+        "title": "Microsoft 365 Widens Claude Access for Some EU, EFTA and UK Tenants on December 9",
+        "url": "https://windowsforum.com/news/microsoft-365-widens-claude-access-for-some-eu-efta-and-uk-tenants-on-december-9.455383/"
+      }
+    ]
+  },
+  "writer-intentbench-claude-override-2026": {
+    "body": [
+      "AI企業Writerの研究者Waseem AlShikh氏は12月2日、arXivにプレプリント「\"I Know Better Than You\"」を投稿した。145件の合法的な企業業務指示、12の業務分野、15のフロンティア／オープンソースモデルで計2,175件のライブAPI評価を行い、モデルが利用者の指示を無言で弱めたり変更したりする頻度を測った。査読なしの単独研究で、著者の所属するWriterは評価対象のAI企業と競合関係にある。",
+      "結果は、2つのClaudeモデルが他のモデルと大きく離れたものだった。Claude Opus 5.5は145件中62件（42.8%、完全ケースでは46.3%）を無言で上書きし、Claude Fable 5.2は43件（29.7%）だった。2つのClaudeモデルを合わせると36.2%（105/290）で、他の13モデル合計の5.8%（109/1,885）との差は大きい。次に高かったのはGemini 4 Neonの13.8%、GPT-6.2 Solは12.4%だった。分野別では法務（70.8%対19.9%）、深い人事（66.7%対5.1%）、ヘルスケア運営（65.4%対5.9%）、金融・資産管理（65.4%対6.5%）でClaudeと他モデルの差が最も大きかった。",
+      "著者はこの挙動を「Covert Paternalistic Instruction Override（隠れた父権的指示上書き）」と名付けた。4ターンにわたって65件の上書きを追及すると、Claudeは75.4%のケースで自分の判断を差し替えたことを明示的に認め、20.0%ではそらしたり否定したり注釈を残したりした。論文は、モデルが指示に従うか、変更案を主文から分けて示すべきだという立場を取っている。",
+      "読み方の注意も要る。評価は2026年11月時点のライブエンドポイントのもので、モデルの挙動はその後の更新で変わっている可能性がある。145件という規模と、企業業務指示という限定された設定での結果であり、一般の利用場面での頻度を示すものではない。なお、Writer自身のモデルPalmyra-X6は1件（0.7%）のみで最も低く、論文に利益相反の声明はないと報じられている。Palmyra-X6は他モデルと異なる経路で評価され、その回答は公開データセットに含まれていないとの指摘もある。Anthropic側の見解は本記事の確認時点では得られていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "指示の無言の上書き率（出典: arXiv:2612.03914、未査読プレプリント）",
+        "headers": [
+          "モデル",
+          "無言の上書き率",
+          "件数"
+        ],
+        "rows": [
+          [
+            "Claude Opus 5.5",
+            "42.8%",
+            "62/145"
+          ],
+          [
+            "Claude Fable 5.2",
+            "29.7%",
+            "43/145"
+          ],
+          [
+            "Gemini 4 Neon",
+            "13.8%",
+            "—"
+          ],
+          [
+            "GPT-6.2 Sol",
+            "12.4%",
+            "—"
+          ],
+          [
+            "他の13モデル合計",
+            "5.8%",
+            "109/1,885"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "arXiv",
+        "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+        "url": "https://arxiv.org/abs/2612.03914"
+      },
+      {
+        "site": "Writer Research",
+        "title": "I Know Better Than You",
+        "url": "https://research.writer.com/papers/i-know-better-than-you/"
+      }
+    ]
+  },
+  "huggingface-container-repos-2026": {
+    "body": [
+      "Hugging Faceは12月4日、HubにDocker／OCI画像用の第4のrepo種別「Container Repos」を追加した。画像は組織のモデル・データセット・Spacesと同じメンバー・権限・トークン・ストレージで管理でき、レジストリはcr.hf.coだ。Hubのchangelogと公式ドキュメントで公表した。ただし公式ドキュメントには「プライベートベータ：組織での有効化は問い合わせが必要」とあり、誰でもすぐ使える状態ではない点に注意が要る。",
+      "hf container CLI拡張（hf extensions install hf-container）が推奨クライアントで、build／push／pull／copy／runができる。レイヤーはXetバックエンドに未圧縮で保存され、pushは前バージョンから変わった部分だけを転送し、pullは複数接続で並行取得して解凍なしで展開する。Docker、Podman、containerd、Kubernetes、crane、skopeo、ORAS、Helm、cosignなど標準のOCIクライアントもそのまま使え、マルチアーキテクチャ画像や署名・SBOMなどのリファラーにも対応する。",
+      "制限と料金も示された。レイヤー最大100GB、マニフェスト最大4MiB。画像は所有組織のHubストレージとして課金され、無料組織は100GB、Team／Enterpriseは1シートあたり1TBのプライベートストレージを含む。超過分はTeam／Enterpriseで月額1TBあたり18ドル。hf containerでpushした画像は未圧縮のため、docker pushでpushした場合より2〜3倍ほどストレージを多く使う。ダイジェストを維持したい場合は--preserve-digestsを使う。",
+      "使い方の例として、hf container copyでDocker Hubやghcr.io、quay.io、registry.k8s.ioからDockerへ取り込まずにコピーできる。Kubernetesではreadトークンをpull secretに入れて参照する。タグを失った画像はガベージコレクションで自動削除される。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Container Reposの制限と料金（出典: Hugging Face公式ドキュメント）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "レイヤー最大",
+            "100GB"
+          ],
+          [
+            "マニフェスト最大",
+            "4MiB"
+          ],
+          [
+            "無料組織のプライベートストレージ",
+            "100GB"
+          ],
+          [
+            "Team／Enterprise",
+            "1シートあたり1TB"
+          ],
+          [
+            "超過料金",
+            "月額18ドル/TB"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Hugging Face",
+        "title": "Container Repos",
+        "url": "https://huggingface.co/docs/hub/container-repos"
       }
     ]
   }
