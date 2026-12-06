@@ -5114,7 +5114,8 @@ const ARTICLES_BODY_2026_12 = {
       "発表の軸は「計算制約下でのスケール」だ。Huawei Ascend 950DT など中国製アクセラレータを含む異種ハードウェアで効率的に学習・推論できる設計をうたう。MiniMax Sparse Attention 2（MSA2）と MFlashKV による KV キャッシュの SSD オフロードがその中核で、技術レポートによれば Ascend 950DT 1チップあたり 1,589トークン／秒（ユーザーあたり 100トークン／秒の動作点）を達成したという。",
       "ただし「オープンウェイト」をうたう一方で、重み自体は未公開だ。重みはリポジトリで「近日公開」とされ、社内および第三者による安全性評価の完了後、数週間以内の公開を目指すとしている。公開の日付もライセンスも未定で、現時点では重みを実際に確認することはできない。",
       "ベンチマークの数値は MiniMax の技術レポートに掲載されたもので、独立した再検証はない。FrontierCode-AA は Artificial Analysis、Vals Index は Vals による外部評価を MiniMax が引用したものだが、MiniMax 自身による測定・引用である点に変わりはない。FrontierCode-AA 2.0 は 33.0 で、Claude Fable 5.2 の 48.8、Opus 5.5 の 46.9、GPT-6.2 Sol と Gemini 4 Neon の 44.4 を下回る。Terminal Bench 4.1 は 56.6 で、Kimi K3.1 Pro の 68.2 が上回った。SWE-Marathon v1.2 は 44.0、Posttrain Bench v1.2 は 38.2、GDPx v1.0 は 5.3、OSWorld v2.1 は 80.0、Finance Agent v2 は 66.7 だった。独立評価の Vals Index v2.2 では 61.65%で、Kimi K3.1 Pro の 60.88%、DeepSeek V4.1 Flash の 59.66%、Amazon Ergo の 56.24% を上回ったが、Gemini 4 Neon の 69.23%、Claude Fable 5.2 の 70.06% には届かなかった。",
-      "比較表（MODEL_COMPARISON）への追加は行わない。Terminal Bench 4.1 と OSWorld v2.1 は、比較表の列の版と合わないためだ。FrontierCode-AA や SWE-Marathon なども比較表の列にはなく、版の違いがある数値は比較表の列に入れず、本記事の表と本文で版付きで示すのが既存の方針に沿う。"
+      "比較表（MODEL_COMPARISON）への追加は行わない。Terminal Bench 4.1 と OSWorld v2.1 は、比較表の列の版と合わないためだ。FrontierCode-AA や SWE-Marathon なども比較表の列にはなく、版の違いがある数値は比較表の列に入れず、本記事の表と本文で版付きで示すのが既存の方針に沿う。",
+      "【追記 2026-12-06】Artificial Analysisは12月4日、MiniMax M4をIntelligence Indexで47点と評価し、Kimi K3.1 Proと並んで公開された中国のモデルの中で最高点とした。ただしタスク単価はM4が1.74ドル、Kimi K3.1 Proが3.68ドルで、同じ点数を半分以下のコストで達成したことになる。AAのOmniscienceテストでは、M4の幻覚率は前身のM3より低かったが、代わりに無回答が増えたという。数値はいずれもArtificial Analysisの評価で、独立した再検証はない。"
     ],
     "tables": [
       {
@@ -5164,6 +5165,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Kingy",
         "title": "MiniMax M4",
         "url": "https://kingy.ai/blog/minimax-m4/"
+      },
+      {
+        "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+        "site": "The Decoder",
+        "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
       }
     ]
   },
@@ -9618,6 +9624,252 @@ const ARTICLES_BODY_2026_12 = {
         "site": "GitHub（openai）",
         "title": "Codex 0.176.0-alpha.21",
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21"
+      }
+    ]
+  },
+  "anthropic-openai-security-rand-sl3-2026": {
+    "body": [
+      "Financial Timesは12月4日（米時間）、AnthropicとOpenAIの最先端モデルが中国など国家の支援を受けたハッカーに対して脆弱なままだと報じた。セキュリティレビューによると、両社はRANDの5段階のモデル保護基準で「SL-3以下」に位置づけられているという。SL-3は組織的サイバー犯罪や内部者など国家の支援を受けない攻撃者への防御を想定した水準で、国家の支援を受けた熟練したハッカーを止めるには不十分だとされる。FTは事情に詳しい2人の話として伝えた。Reutersはこの報道を独自に検証できていないと明記し、両社はReutersのコメント要請にすぐには応じなかった。",
+      "元ホワイトハウス国家安全保障会議職員のBrianna Rosen氏はFTに「AnthropicとOpenAIはRAND SL-3にすら完全には達しておらず、これは中国のような高度な能力を持つ国家主体から守るのに必要な水準をはるかに下回る」と述べた。元米国家安全保障担当副補佐官のAnne Neuberger氏も「リスクについて語る内容と、サイバーセキュリティに投じている投資や注力の間には隔たりがある」とFTに語り、両社は「もっと多くのことができ、率直に言ってもっと多くを求められるべきだ」と述べた。Anthropicの広報はNew York Postに対し、セキュリティ強化に「並外れた努力」を注いでいると回答し、最新モデルの学習を少なくとも6週間延期し、数十名をセキュリティ業務へ移し、厳しく制限されたコンピュータの使用を求めていると説明した。OpenAIは同紙のコメント要請にすぐには応じなかった。AnthropicのJared Kaplan最高科学責任者は12月4日、人間の監督なしにAIシステムが自己改善することを認めるべきではないと警告し、独立した評価者に開発者の社内システムへのアクセスを与えるよう求めた。",
+      "FTの調査は、警告の背景にある大規模な蒸留の実態も伝えている。Anthropicが6月に米上院銀行委員会へ送った書簡によると、Alibabaとつながりがあるとされる運営者が約2万5,000件の不正アカウントを設け、2026年4月22日から6月5日にかけてClaudeと2,880万件超のやり取りを行い、高度な能力の蒸留を狙ったという。DeepSeek、Moonshot、MiniMaxの3社による関連した活動では、約2万4,000件の不正アカウントで1,600万件超のやり取りがあり、内訳ではMiniMaxが1,300万件超で最大だった。さらに国家の支援を受けたグループGTG-1002が、AnthropicのClaude Codeを使って約30のテクノロジー・金融組織に対するサイバー諜報を自動化し、2025年9月に一部の侵入が成功したとも報じられている。Anthropic自身も8月のリスク報告書で、Claude Opus 4級のモデルのセキュリティは不十分であり、高度な内部者や国家主体の攻撃者は現行の防御の「対象外」だと認めていた。",
+      "この報道は、同じ週の暗号をめぐる動きと地続きだ。米国家安全保障局（NSA）は12月2日、主要AI企業による未公開の発見が暗号に「重大な脅威」をもたらすと述べたが、米政府の共同声明はリスクは「差し迫って広範なものではない」とした。12月3日にはOpenAI、Anthropic、Google、Cloudflareを含む8社が、組織に耐量子暗号への移行加速を呼びかけた。12月5日にはAnthropicとOpenAIが共同声明で、未公開モデルのテスト中に暗号の弱点を発見したと公表している（本サイト朝刊で掲載）。RANDの評価そのものはReutersが独自検証できていないと明記しており、本記事はあくまでFTの報道として扱う。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "RANDのモデル保護基準と今回の報道の位置づけ（FT報道、Reuters）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "RANDの基準",
+            "AIモデルの重みを盗難・改ざん・悪用から守るための5段階の枠組み"
+          ],
+          [
+            "SL-3",
+            "組織的サイバー犯罪や内部者など、国家の支援を受けない攻撃者への防御を想定した水準"
+          ],
+          [
+            "SL-4〜SL-5",
+            "国家の支援を受けた高度な攻撃者への防御を想定した水準"
+          ],
+          [
+            "今回の評価",
+            "AnthropicとOpenAIはSL-3またはそれ以下（FT報道、事情に詳しい2人の話）"
+          ],
+          [
+            "検証状況",
+            "Reutersは独自に検証できていないと明記。両社はReutersのコメント要請にすぐには応じなかった"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Reuters",
+        "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
+        "url": "https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986"
+      },
+      {
+        "site": "New York Post",
+        "title": "Anthropic and OpenAI's AI models are highly vulnerable to Chinese hackers: report",
+        "url": "https://nypost.com/2026/12/04/business/anthropic-and-openais-ai-models-are-highly-vulnerable-to-chinese-hackers-report/"
+      },
+      {
+        "site": "GPTOnline",
+        "title": "Anthropic, OpenAI Vulnerable To Nation-State Hackers",
+        "url": "https://gptonline.ai/anthropic-openai-vulnerable-nation-state-hackers/"
+      }
+    ]
+  },
+  "britannica-sues-anthropic-2026": {
+    "body": [
+      "Encyclopædia Britannicaは12月4日、Anthropicを米デラウェア連邦地裁に提訴した。44ページの訴状で、AnthropicがBritannicaの約10万本の記事を無断でコピーし、Claudeの学習に使ったうえ、Claudeが記事をほぼ逐語で利用者に返すと主張している。Britannicaは13件の登録された集合著作物と印刷版の巻の著作権を持ち、Anthropicにライセンスを一度も与えたことがないとしている。Anthropicは、提訴を報じたEntangled Textの取材に対し、掲載時点で回答しなかった。",
+      "訴状は侵害を3つの態様に分ける。第1に、Claudeの出力をBritannicaの著作物に似せるための学習用コピー。第2に、RAG（検索拡張生成）でBritannicaの記事をリアルタイムに取得・コピーして回答の根拠にすること。第3に、Claudeの出力そのものが、記事の全文または部分的な逐語再現や、それに近い言い換え、要約、リストの選択・編集の模倣を含むことだ。さらにDMCA違反として、学習用データへの加工時に著者名や著作権表示、利用条件といった著作権管理情報を意図的に除去したこと、不当利得も主張している。",
+      "訴状は3つの具体例を挙げる。「operating system」の記事の正しい導入部を書くよう求められたClaude Fable 5は、訴状によれば「ほぼ逐語の再現」を返した。「family kinship」の記事の冒頭を与えられたClaude Opus 4.7は「ほぼ逐語の続き」を生成したという。3つ目の例では、利用者がBritannicaに言及せずにハミルトンとバーの決闘に関するリストを尋ねたところ、Claudeはウェブ検索で記事を見つけ、同じ10件の引用を同じ順序で返したという。訴状はまた、AnthropicがCommon CrawlとClaudeBotなどの自社クローラーで記事を取得し、利用規約のスクレイピング禁止に違反したと主張する。印刷版の巻をスキャンした疑いも「情報と確信に基づき」申し立てている。",
+      "Britannicaが求めるのは法定損害賠償と実損害賠償、恒久的差止めに加え、著作権法に基づく「Britannicaの著作物を取り込んだすべてのClaudeその他のLLMモデルと学習セットの破棄」だ。陪審審理も求めている。BritannicaとMerriam-Websterは2025年9月にもPerplexityを同様の理由でニューヨークで提訴しており（事件番号1:25-cv-07546）、今回の原告はBritannica単独だ。訴状は、著者らのBartz対Anthropic事件の2025年の判決（合法的に購入した書籍での学習はフェアユースになりうる。ただし海賊版からの取得・保管はフェアユースにならないともしている）を引用しつつ、リアルタイムの回答や逐語の出力を問題にする点で本件は異なると位置づけている。主張はいずれも原告側の申し立てで、裁判所の判断は出ていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "訴状の主張と求める救済（Encyclopædia Britannica, Inc. v. Anthropic, PBC、2026年12月4日）",
+        "headers": [
+          "主張",
+          "内容"
+        ],
+        "rows": [
+          [
+            "学習用コピー",
+            "約10万本の記事を無断でコピーしてClaudeの学習に使用"
+          ],
+          [
+            "RAGによる取得",
+            "回答の根拠として記事をリアルタイムに取得・コピー"
+          ],
+          [
+            "逐語の出力",
+            "記事の全文・部分的な逐語再現や近い言い換え、リストの模倣"
+          ],
+          [
+            "DMCA違反",
+            "著者名・著作権表示・利用条件の著作権管理情報を除去"
+          ],
+          [
+            "不当利得",
+            "対価を払わずに著作物を利用して利益を得た"
+          ],
+          [
+            "求める救済",
+            "法定・実損害賠償、恒久的差止め、モデルと学習セットの破棄、陪審審理"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "CourtListener",
+        "title": "Encyclopædia Britannica, Inc. v. Anthropic, PBC, Complaint (D. Del.)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ded.91646/gov.uscourts.ded.91646.1140.0.pdf"
+      },
+      {
+        "site": "Entangled Text",
+        "title": "Encyclopaedia Britannica sues Anthropic, saying Claude repeats its articles nearly word for word",
+        "url": "https://www.entangledtext.com/news/encyclopaedia-britannica-sues-anthropic-saying-claude-repeats-its-articles-nearly-word-for"
+      }
+    ]
+  },
+  "microsoft-copilot-code-preview-2026": {
+    "body": [
+      "Microsoftは12月4日、WindowsのCopilotアプリに「Copilot Code（プレビュー）」を追加したとWindows Insider Blogで発表した。言葉で伝えたいものを説明すると、CopilotがPC上でアプリやダッシュボード、ウェブサイト、スクリプトを構築する。コードの知識は不要で、コード自体もワンクリックで確認できる。まずは米・加のWindows Insidersに段階的に展開されており、個人のMicrosoftアカウントでMicrosoft 365 PremiumまたはProに加入していることが条件だ。Copilotアプリはバージョン157.0.4341.60以上が必要で、初回起動時に約300MBのファイルを一度だけダウンロードする。",
+      "作れるものは、読書トラッカーや家計ダッシュボード、地域イベントのウェブサイト、ダウンロードフォルダの整理スクリプトなどだ。手持ちの資料から始めることもでき、表計算シートやCSV、PDF、文書、画像、プレゼンテーションを添付したり、PC上の既存フォルダを開いたりできる。作業中は進捗が段階ごとに表示され、対応するウェブサイトやアプリではライブプレビューとコードが並んで見られる。気に入らない変更があれば、以前のバージョンに戻すよう頼むこともできる。",
+      "作業の進め方は3つのモードから選ぶ。Interactive（既定）は進めながら指示を出し、Planは変更前に方針を確認し、Automaticは定義の明確なタスクを少ない中断で処理する。モデルピッカーではAnthropic、OpenAI、または自動（Auto）を選べる。プロジェクトはPC上に保存され、会話とともにRecentsから開き直したり、ファイルをエクスポートしたりできる。GitHubは任意で、接続すれば既存プロジェクトの質問や変更提案に使える。なお、Codeタブの会話はChatやCoworkの会話とはまだ引き継がれない。",
+      "管理面では「まず尋ねる」設計をうたう。指定したプロジェクトフォルダ内で作業し、既定では他の場所へのアクセスやインターネット接続、コマンド実行、ファイル削除の前に承認を求める。ローカルプロジェクト向けのサンドボックスは既定でオンで、到達できるファイルやネットワークを制限する。手順を断ったり、タスクをいつでも止めたりできる。Microsoftは「AIと同様に間違いうる」として、作ったものは頼る前にテストするよう求めている。Copilot CodeはMicrosoft 365 Premium／Proに含まれ、AI利用枠を消費する。法人アカウント向けにはFrontierプログラムで展開中だ。プレビュー期間中は提供モデルが変わる可能性がある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Copilot Code（プレビュー）の利用条件と仕組み（Microsoft、2026年12月4日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象",
+            "米・加のWindows Insiders（段階的展開）"
+          ],
+          [
+            "アカウント",
+            "個人のMicrosoftアカウント＋Microsoft 365 Premium／Pro"
+          ],
+          [
+            "アプリ",
+            "Copilotアプリ 157.0.4341.60以上。初回に約300MBを一度だけダウンロード"
+          ],
+          [
+            "モデル",
+            "Anthropic、OpenAI、Autoから選択"
+          ],
+          [
+            "作業モード",
+            "Interactive（既定）、Plan、Automatic"
+          ],
+          [
+            "安全策",
+            "承認制、サンドボックス既定オン、手順の拒否・タスクの中断が可能"
+          ],
+          [
+            "法人",
+            "Frontierプログラムで展開中"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft",
+        "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for",
+        "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+      },
+      {
+        "site": "Microsoft",
+        "title": "Copilot Code: build and refine projects",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-code-build-and-refine-projects"
+      }
+    ]
+  },
+  "black-forest-labs-flung-8b-2026": {
+    "body": [
+      "Black Forest Labsは12月3日に論文「Towards Training Your Language Flow Model from Scratch」（arXiv:2612.06003）を公開し、12月4日にHugging Faceで初の言語モデル「FLUNG 8B」を公開した。画像生成モデルFLUXの背後にあるフローマッチングの考え方を言語に持ち込んだもので、1トークンずつ生成する自己回帰型とは異なり、128トークンのブロックをノイズからまとめて精緻化する。パラメータ数は79億（埋め込み込みで90億）、約1兆トークンのオープンデータでゼロから学習し、Qwen3のトークナイザーを使っている。",
+      "生成の速さは、1回の順伝播で処理するトークン数で測られる。64ステップの精緻化では1回の順伝播あたり2トークン、早期停止（early stopping）を組み合わせると4.8トークン、32ステップに早期停止を組み合わせると最大6.5トークンまで増える。論文によれば、教師モデルと比べた順伝播の回数は最大で13分の1に減る。ただし1秒あたりのトークン数のような壁掛け時間の実測値は論文にもモデルカードにもなく、特定のGPUでの速度比較も示されていない。",
+      "精度は、公開された拡散系の言語モデルの中では上位だ。事後学習済みモデルの64ステップ＋早期停止の設定で、GSM8K 87.9%、MATH 50.5%、HumanEval 70.7%、IFEval 76.0%を記録し、LLaDA 8BやDream 7Bを上回る。ただし自己回帰型のOLMo 3 7B（GSM8K 92.6%、MATH 87.3%、HumanEval 83.5%）には明確な差で及ばない。数値はすべてBlack Forest Labs自身の評価で、独立した再検証はない。MT-BenchはGPT-4.1による判定で5.68だった。",
+      "公開の位置づけは「研究用のアーティファクト」だ。重みとコードはCC BY-NC 4.0で公開され、商用利用や本番環境への展開は想定外と明記されている。モデルカードは、もっともらしいが誤った記述やコード、推論を出力しうると警告している。FLUXで実績のある手法を言語に持ち込んだ初の試みとして、並列生成の研究がここからどう進むかが今後の焦点だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "主要ベンチマークの比較（事後学習済みモデル。Black Forest Labsの論文Table 1の数値。独立した再検証なし）",
+        "headers": [
+          "モデル",
+          "方式",
+          "GSM8K",
+          "MATH",
+          "HumanEval",
+          "IFEval"
+        ],
+        "rows": [
+          [
+            "FLUNG 8B（64ステップ＋早期停止）",
+            "フロー",
+            "87.9",
+            "50.5",
+            "70.7",
+            "76.0"
+          ],
+          [
+            "LLaDA 8B",
+            "離散拡散",
+            "79.1",
+            "31.9",
+            "40.9",
+            "62.2"
+          ],
+          [
+            "Dream 7B",
+            "離散拡散",
+            "81.0",
+            "39.2",
+            "58.5",
+            "62.5"
+          ],
+          [
+            "OLMo 3 7B",
+            "自己回帰",
+            "92.6",
+            "87.3",
+            "83.5",
+            "85.6"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Black Forest Labs",
+        "title": "FLUNG: Towards Training Your Language Flow Model from Scratch",
+        "url": "https://bfl.ai/research/flung"
+      },
+      {
+        "site": "arXiv",
+        "title": "Towards Training Your Language Flow Model from Scratch (arXiv:2612.06003)",
+        "url": "https://arxiv.org/abs/2612.06003"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "black-forest-labs/flung-8b",
+        "url": "https://huggingface.co/black-forest-labs/flung-8b"
       }
     ]
   }
