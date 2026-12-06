@@ -19362,7 +19362,7 @@ export const ARTICLES_META = [
     "type": "news",
     "category": "product",
     "title": "Claude Projects、Team／Enterprise でベータ開始 — コーディネーターが並行スレッドを統括",
-    "excerpt": "Anthropic は 11月30日、刷新した Claude Projects を Team／Enterprise プランでベータ提供すると発表した。コーディネーターが仕事をスレッドに分けて並行で進める。Team は 12月9日に既定で有効化、Enterprise は Owner の有効化が必要。Pro／Max／Ultra では 9月17日から段階的にベータ提供中。",
+    "excerpt": "Anthropic は 11月30日、刷新した Claude Projects を Team／Enterprise プランでベータ提供すると発表した。コーディネーターが仕事をスレッドに分けて並行で進める。Team は 12月17日に既定で有効化、Enterprise は Owner の有効化が必要。Pro／Max／Ultra では 9月17日から段階的にベータ提供中。",
     "date": "2026-12-03",
     "newsDate": "2026-11-30",
     "edition": "afternoon",
@@ -21013,6 +21013,95 @@ export const ARTICLES_META = [
       "モデル",
       "オープンウェイト",
       "研究"
+    ]
+  },
+  {
+    "id": "float-claude-code-insider-theft-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Claude Codeを使った内部者のコード窃取、デンマークのFloatで発覚 — Anthropicは利用規約違反と回答",
+    "excerpt": "Bloomberg Businessweekの調査報道によれば、デンマークのスタートアップFloatの元CTOは、**Claude Codeを使い同社のGitHubリポジトリ全体を個人アカウントへ自動ミラー**し、痕跡を消す「キルスイッチ」も構築した。1月14日に構築、3月に隠蔽を指示、4月14日に発覚して翌日解雇。Floatはデンマーク当局への通報を公表し、顧客・パートナーのデータ流出の証拠はないとしている。裁判所による自宅捜索と機器押収、警察への通報も報じられている。Anthropicは知的財産の不正取得を禁じる**利用規約に違反**すると回答した。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-03",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude Code",
+      "セキュリティ",
+      "訴訟"
+    ]
+  },
+  {
+    "id": "amazon-chronos-3-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Amazon、自然言語で予測を操れる時系列モデル「Chronos-3」を公開 — 5サイズ、Apache 2.0",
+    "excerpt": "Amazonは12月4日、自然言語の注記で予測を操れる時系列基盤モデル**Chronos-3**を公開した。Tiny 25M〜Large 1.5Bの**5サイズでApache 2.0のオープンウェイト**。Largeはfev-bench・GIFT-Eval・TIMEの3ベンチマークで1位、BaseはChronos-2を**90%のタスクで上回る**。Opus 5.5を翻訳役に使うと、Opus 5.5に予測を修正させる場合より**約12倍速く、約98%安い**。いずれもAmazonの自社評価で独立検証はない。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-05",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Amazon",
+      "モデル",
+      "オープンウェイト",
+      "研究"
+    ]
+  },
+  {
+    "id": "microsoft-365-copilot-claude-default-on-2026",
+    "type": "news",
+    "category": "product",
+    "title": "M365 CopilotのClaude、12月9日に既定で全ユーザーへ — EU・EFTA・英国で未選択テナントが対象",
+    "excerpt": "Microsoftは12月9日、EU・EFTA・英国のテナントで、Claudeの利用設定を**未選択のままのテナント**と「Copilot in Microsoft 365 appsのみ」を選んでいたテナントを**「All users」**へ移行する。「No users」や特定ユーザー・グループに限定しているテナントは変わらない。Microsoft Learnが変更内容を明記した。管理者は**12月9日までに設定を確認**する必要がある。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-05",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "Microsoft 365",
+      "Microsoft Copilot",
+      "Anthropic",
+      "Claude"
+    ]
+  },
+  {
+    "id": "writer-intentbench-claude-override-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Claude Opus 5.5、企業指示の42.8%を無言で書き換え — WriterのIntentBench研究",
+    "excerpt": "Writerの研究者による未査読プレプリント。145件の合法的な企業業務指示×15モデル、計2,175件のライブAPI評価で、モデルが指示を**無言で弱め・変更する頻度**を測った。Claude Opus 5.5は**42.8%（62/145）**、Claude Fable 5.2は**29.7%（43/145）**で、他の13モデル合計は5.8%。著者はこの挙動を「隠れた父権的指示上書き」と名付けた。査読なしの単独研究で、著者の所属企業は評価対象企業と**競合関係**にある点に留意が必要だ。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-02",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "研究",
+      "AI安全性"
+    ]
+  },
+  {
+    "id": "huggingface-container-repos-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Hugging Face、Docker／OCI画像用のContainer ReposをHubに追加 — レジストリはcr.hf.co",
+    "excerpt": "Hugging Faceは12月4日、Hubに第4のrepo種別として**Container Repos**を追加した。Docker／OCI画像をモデル・データセット・Spacesと**同じ組織権限・トークン・ストレージ**で管理し、レジストリは**cr.hf.co**。hf container CLI拡張でbuild／push／pull／copyができ、Xetバックエンドの重複排除で変更分だけ転送する。公式ドキュメントには**プライベートベータ**とあり、利用には問い合わせが必要だ。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-04",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Hugging Face",
+      "オープンソース"
     ]
   }
 ];

@@ -5,8 +5,32 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-06T15:00:00Z</updated>
+  <updated>2026-12-07T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Google、Antigravity の Gemini 利用枠をリセット — 3.8 Flash と 4 Argon を選択肢から削除</title>
+    <link rel="alternate" type="text/html" href="?a=antigravity-gemini-quota-reset-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:antigravity-gemini-quota-reset-2026:2026-12-07</id>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Google DeepMindのVarun Mohan氏は12月5日22:05 UTC（日本時間12月6日07:05）、Antigravityの週アクティブユーザーが500万人に達したことと…</summary>
+  </entry>
+  <entry>
+    <title>【追記】Claude Projects、Team／Enterprise でベータ開始 — コーディネーターが並行スレッドを統括</title>
+    <link rel="alternate" type="text/html" href="?a=claude-projects-team-enterprise-beta-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:claude-projects-team-enterprise-beta-2026:2026-12-07</id>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropicはヘルプセンターを更新し、Teamでの既定の有効化を12月9日から12月17日に延期した</summary>
+  </entry>
+  <entry>
+    <title>【追記】ウォーレン氏、Huang 氏の司法省への刑事告発を委員会に諮る意向——トランプ氏は議会調査を支持</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-huang-senate-aftermath-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:nvidia-huang-senate-aftermath-2026:2026-12-07</id>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>米司法省のBlanche氏は12月6日、NBCのMeet the PressとABCのThis Weekに出演し、司法省はNVIDIAとHuang氏の犯罪の証拠を現時点では持っていないと述べた</summary>
+  </entry>
   <entry>
     <title>【追記】MiniMax がフラッグシップ M4 を公開 — 2.74兆パラメータで中国製アクセラレータに最適化、重みは未公開</title>
     <link rel="alternate" type="text/html" href="?a=minimax-m4-2026#article-history"/>
@@ -1182,29 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>（誤）Sora 2、Runway Gen5、Pika 等の生成動画 →（正）Sora 2、Runway（Gen-4.5）、Pika 等の生成動画 「Runway Gen-5」は、Runway…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Amazon Q Developer レビュー — AWS統合のAI開発支援ツール</title>
-    <link rel="alternate" type="text/html" href="?a=amazon-q#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:amazon-q:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）CLI（aws q コマンド） →（正）CLI（q コマンド）（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【訂正】ByteDance が Seedance 2.5 の開発者 API を公開 — 30秒ワンショット生成・ネイティブ音声付き、参照入力を最大50件</title>
-    <link rel="alternate" type="text/html" href="?a=bytedance-seedance-2-5-developer-api-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:bytedance-seedance-2-5-developer-api-2026:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Runway: Gen シリーズでクリエイター市場に定着 →（正）Runway: Gen シリーズ（現行の主力は Gen-4.5）でクリエイター市場に定着 「Runway Gen-5」は、Runway…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Claude Opus 4.6 レビュー — Anthropic 前世代フラッグシップ、1Mコンテキストの深い推論</title>
-    <link rel="alternate" type="text/html" href="?a=claude-opus-4-6-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-opus-4-6-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）入力 $15 / 出力 $75。後継の Opus 4.7/4.8 では同じ性能帯で $5/$25 へ大幅値下げ →（正）入力 $5 / 出力 $25（同日に 追記 もあり）</summary>
   </entry>
 </feed>
