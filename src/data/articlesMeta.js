@@ -20945,5 +20945,74 @@ export const ARTICLES_META = [
       "Antigravity",
       "Codex"
     ]
+  },
+  {
+    "id": "anthropic-openai-security-rand-sl3-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "FT: AnthropicとOpenAIのセキュリティは国家級ハッカーへの防御水準に届かず — RANDのSL-3以下と報道",
+    "excerpt": "Financial Timesが12月4日に報じたところによると、AnthropicとOpenAIはRANDの5段階のモデル保護基準で「SL-3以下」と評価されている。Reutersは独自に検証できていないとしており、評価は報道としての扱いになる。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "セキュリティ",
+      "中国"
+    ]
+  },
+  {
+    "id": "britannica-sues-anthropic-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Encyclopaedia BritannicaがAnthropicを提訴 — Claudeのモデルと学習セットの破棄を求める",
+    "excerpt": "Britannicaは12月4日、Anthropicをデラウェア連邦地裁に提訴した。約10万本の記事を無断で学習に使い、Claudeがほぼ逐語で返すと主張。著作権法に基づくモデルと学習セットの破棄を求めている。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "訴訟",
+      "著作権"
+    ]
+  },
+  {
+    "id": "microsoft-copilot-code-preview-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Microsoft、Copilot Code（プレビュー）をWindows Insidersへ — 言葉で伝えるとPC上でアプリを構築",
+    "excerpt": "Microsoftは12月4日、WindowsのCopilotアプリにコーディングエージェント「Copilot Code（プレビュー）」を追加した。米・加のWindows Insidersが対象で、モデルはAnthropicかOpenAIか自動選択から選べる。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "Windows",
+      "Copilot"
+    ]
+  },
+  {
+    "id": "black-forest-labs-flung-8b-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Black Forest Labs、初の言語モデル「FLUNG 8B」を公開 — 128トークンをまとめて精緻化するフローモデル",
+    "excerpt": "FLUXで知られるBlack Forest Labsが初の言語モデルFLUNG 8Bを公開した。1トークンずつではなく128トークンのブロックをまとめて精緻化する言語フローモデルで、重みは非商用の研究用に公開されている。",
+    "date": "2026-12-06",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "モデル",
+      "オープンウェイト",
+      "研究"
+    ]
   }
 ];
