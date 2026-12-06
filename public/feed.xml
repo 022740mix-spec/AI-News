@@ -40,6 +40,38 @@
     <summary>Antigravity CLI 1.5.25が12月5日15時19分（日本時間）に公開された。tmux内でのインライン画像表示や、PreToolUseフックの実行エラー時の挙動変更（破壊的変更を含む）が入った。Codexは0.176.0-alpha.17〜.21が公開されたが、リリース本文は題名のみで変更内容は確認できない。</summary>
   </entry>
   <entry>
+    <title>FT: AnthropicとOpenAIのセキュリティは国家級ハッカーへの防御水準に届かず — RANDのSL-3以下と報道</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-openai-security-rand-sl3-2026"/>
+    <id>tag:ai-tool-news.jp,2026:anthropic-openai-security-rand-sl3-2026</id>
+    <published>2026-12-06T15:00:00Z</published>
+    <updated>2026-12-06T15:00:00Z</updated>
+    <summary>Financial Timesが12月4日に報じたところによると、AnthropicとOpenAIはRANDの5段階のモデル保護基準で「SL-3以下」と評価されている。Reutersは独自に検証できていないとしており、評価は報道としての扱いになる。</summary>
+  </entry>
+  <entry>
+    <title>Encyclopaedia BritannicaがAnthropicを提訴 — Claudeのモデルと学習セットの破棄を求める</title>
+    <link rel="alternate" type="text/html" href="?a=britannica-sues-anthropic-2026"/>
+    <id>tag:ai-tool-news.jp,2026:britannica-sues-anthropic-2026</id>
+    <published>2026-12-06T15:00:00Z</published>
+    <updated>2026-12-06T15:00:00Z</updated>
+    <summary>Britannicaは12月4日、Anthropicをデラウェア連邦地裁に提訴した。約10万本の記事を無断で学習に使い、Claudeがほぼ逐語で返すと主張。著作権法に基づくモデルと学習セットの破棄を求めている。</summary>
+  </entry>
+  <entry>
+    <title>Microsoft、Copilot Code（プレビュー）をWindows Insidersへ — 言葉で伝えるとPC上でアプリを構築</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-copilot-code-preview-2026"/>
+    <id>tag:ai-tool-news.jp,2026:microsoft-copilot-code-preview-2026</id>
+    <published>2026-12-06T15:00:00Z</published>
+    <updated>2026-12-06T15:00:00Z</updated>
+    <summary>Microsoftは12月4日、WindowsのCopilotアプリにコーディングエージェント「Copilot Code（プレビュー）」を追加した。米・加のWindows Insidersが対象で、モデルはAnthropicかOpenAIか自動選択から選べる。</summary>
+  </entry>
+  <entry>
+    <title>Black Forest Labs、初の言語モデル「FLUNG 8B」を公開 — 128トークンをまとめて精緻化するフローモデル</title>
+    <link rel="alternate" type="text/html" href="?a=black-forest-labs-flung-8b-2026"/>
+    <id>tag:ai-tool-news.jp,2026:black-forest-labs-flung-8b-2026</id>
+    <published>2026-12-06T15:00:00Z</published>
+    <updated>2026-12-06T15:00:00Z</updated>
+    <summary>FLUXで知られるBlack Forest Labsが初の言語モデルFLUNG 8Bを公開した。1トークンずつではなく128トークンのブロックをまとめて精緻化する言語フローモデルで、重みは非商用の研究用に公開されている。</summary>
+  </entry>
+  <entry>
     <title>Anthropic、エージェントのコードレビューが論理バグ発見で最強と報告 — 21件中11件をヒントなしで再発見</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-finding-logic-bugs-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-finding-logic-bugs-2026</id>
