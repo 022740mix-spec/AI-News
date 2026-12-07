@@ -21195,5 +21195,23 @@ export const ARTICLES_META = [
       "規制",
       "セキュリティ"
     ]
+  },
+  {
+    "id": "fbi-artex-psa-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "FBI、AI攻撃の自動化に新たな警告 — ARTEXなど「超知能」ツールで102件のIPを公表、NYTはCIA・FBI・農務省への侵入を報道",
+    "excerpt": "FBIが12月5日、AIエージェントによる侵入の自動化を警告するPSAを公表し、102件のIPアドレスなどの侵害指標を示した。NYTは同日、中国とつながりのあるハッカーがARTEXを使いCIA、FBI、農務省のシステムに侵入した可能性が高いと報じた。帰属は匿名の米当局者の見方で、FBIはツールへの直接の帰属をしていない。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-06",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "セキュリティ",
+      "エージェント",
+      "米国",
+      "中国"
+    ]
   }
 ];

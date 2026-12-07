@@ -10478,6 +10478,74 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://agenccy.ai/news/china-s-police-fault-over-60-of-inspected-ai-firms-without-saying-how-many/"
       }
     ]
+  },
+  "fbi-artex-psa-2026": {
+    "body": [
+      "FBIは12月5日（米時間）、AIを使った攻撃の自動化を警告するPublic Service Announcement（I-120526-PSA）を、Internet Crime Complaint Center（IC3）を通じて公表した。FBIは攻撃者が「Super Intelligence（SI）」と呼ぶAIを使い、偵察からデータ窃取まで侵入の各段階をエージェントに自動化させているとし、ARTEXはその一例にすぎないとしている。少なくとも2026年10月以降、こうした攻撃が世界各地の政府・法執行機関を含む重要インフラを標的に続いているという。",
+      "PSAは102件のIPアドレスを含む侵害指標（IoC）と、防御への助言を示した。エージェント型攻撃の兆候として、人間より速い判断、失敗した要求の即時の書き換え、見つけたばかりの認証情報の即時利用を挙げた。ARTEX特有の痕跡としては、ユーザーエージェント文字列やファイル名に「artex」が残ること、数秒以内のアカウント作成などを挙げている。ただし攻撃者がユーザーエージェントを変えることもあるため、遮断の根拠にする前に検証するよう求めている。",
+      "防御側への助言の中心は速度への対応だ。侵害された認証情報の失効と影響を受けたシステムの隔離を自動化すること、恒久的なマシン認証情報を有効期限の短いトークンに置き換えること、メールや請求書などの外部コンテンツを読む社内AIツールが人の承認なしに支払いや記録変更を行えないようにすることを求めている。11月13日のFLASH注意喚起と併せて読むよう呼びかけている。",
+      "同じ頃、New York Timesは12月4日（米時間）、匿名の米政府当局者の話として、中国とつながりのあるハッカーがARTEXを使い、CIAの未分類オープンソース情報分析システム、FBIの国家犯罪情報センター（NCIC）、農務省のシステムに侵入した可能性が高いと報じた。機密情報の窃取はなかったと当局者は説明している。農務省は11月中旬に農業ローンと保全支払いのシステムを停止し、農業リスク補償（ARC）と価格損失補償（PLC）の加入期限を12月18日まで1週間延長した。中国大使館は疑惑を否定している。",
+      "帰属には留保がある。FBIサイバー部門の責任者は、連邦ネットワーク上のARTEX活動は業界の観測と一致するが、FBIは重要インフラへの攻撃をこのツールに直接帰属させていないと述べている。ARTEXは2026年7月に中国人エンジニアが防御目的のオープンソースとして公開し、10月に公開リポジトリは削除されたが、フォークや商用版（ARTEX Pro）が流通している。Microsoftは11月25日、Salt Typhoonなど6グループがARTEXを自らのツールに組み込んだと報告しているが、特定の侵入を特定のグループに結びつけてはいない。",
+      "対応も動き出している。FBIは11月30日、AIによる攻撃への防御を90日間で進めるキャンペーン「Countershift」を開始した。全米55支局が参加し、CISAとNSAの支援を受ける。2027年3月1日まで、機械の速度での防御、マシン認証情報の保護など6つの転換を順に示すとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "FBIのPSA（I-120526-PSA）とNYT報道の整理（2026年12月5〜6日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "FBIのPSA",
+            "12月5日（米時間）公表。SI（Super Intelligence）を使ったエージェント型攻撃の自動化を警告。102件のIPアドレスを含む侵害指標を示した"
+          ],
+          [
+            "対象期間",
+            "少なくとも2026年10月以降、世界各地の政府・法執行機関を含む重要インフラを標的に攻撃が継続"
+          ],
+          [
+            "NYTの報道",
+            "12月4日（米時間）。匿名の米当局者の話として、中国とつながりのあるハッカーがARTEXでCIA、FBI（NCIC）、農務省に侵入した可能性が高いと報道。機密情報の窃取はなしとしている"
+          ],
+          [
+            "農務省への影響",
+            "農業ローンと保全支払いのシステムを停止。ARC・PLCの加入期限を12月18日まで延長"
+          ],
+          [
+            "帰属の留保",
+            "FBIは重要インフラへの攻撃をARTEXに直接帰属させていない。中国大使館は疑惑を否定"
+          ],
+          [
+            "Countershift",
+            "FBIが11月30日に開始した90日間の防御キャンペーン。全米55支局、CISA・NSAの支援。2027年3月1日まで"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "FBI / IC3",
+        "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector（PSA I-120526-PSA）",
+        "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+      },
+      {
+        "site": "BleepingComputer",
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+      },
+      {
+        "site": "TechTimes",
+        "title": "China-Linked Hackers Suspected of Breaching CIA, FBI, USDA With Artex AI; Farm Deadline Extended",
+        "url": "https://www.techtimes.com/articles/332297/20261207/china-linked-hackers-suspected-breaching-cia-fbi-usda-artex-ai-farm-deadline-extended.htm"
+      },
+      {
+        "site": "Microsoft",
+        "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+      }
+    ]
   }
 };
 
