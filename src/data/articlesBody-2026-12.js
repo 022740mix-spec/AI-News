@@ -103,7 +103,8 @@ const ARTICLES_BODY_2026_12 = {
       "人員と体制の異動も大きい。ここ数か月で、強化学習・事前訓練・推論といった能力向上の中核チームから数十人の技術者をアライメント、セキュリティ、監視、セーフガードのプロジェクトへ移し、さらに 100人超を移すところだという。上級のリーダーも含まれる。また、社内システムで 18,000件超のセキュリティ問題を自社モデルで発見・修正し、モデル重みを盗みにくくする高度に隔離された計算クラスタを構築した。",
       "さらに、訓練から 14日間は新しいフロンティアモデルを後継モデルの能力向上研究に使わない「待機期間」の実験を始めた。60日以上の待機期間を立法で求める提案に比べれば短いが、最もきつい形の RSI の循環を断ち、人間の研究者が新しいモデルを調べる時間を確保する狙いがある。Amodei 氏はこれらを恒久的な約束ではなく実験や個別の措置だと断りつつ、立法の議論に役立てるため経験を共有していくとしている。",
       "エッセイは、OpenAI が同じ 11月30日に公表した超知能の上限提案で示された perplexity に基づく能力尺度を評価している点でも、両社の提案が響き合う構図になっている。",
-      "【追記 2026-12-03】Dario Amodei 氏の発表ポストの埋め込みと、立法 5原則をまとめた表を追加した。"
+      "【追記 2026-12-03】Dario Amodei 氏の発表ポストの埋め込みと、立法 5原則をまとめた表を追加した。",
+      "Amodei氏は12月7日、Scott Alexander氏の質問への返信としてXに投稿し、見解を補った。「Anthropicは単独で一時停止すべきではなく、米国のAI業界も単独で一時停止すべきではない。だが中国を含む真にグローバルで検証可能な一時停止があるなら、やるべきだ」とし、実現の可能性は非常に低いが試みるべきだとした。より現実的として、民主主義国での強い規制、チップの輸出管理、蒸留の取り締まり、研究室のセキュリティ強化による「グローバルな減速」を挙げた。"
     ],
     "tables": [
       {
@@ -156,6 +157,16 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Dario Amodei",
         "title": "We Must Pace the Frontier, Part 2",
         "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      },
+      {
+        "title": "Amodei氏によるグローバルな一時停止への言及（X、2026年12月7日）",
+        "site": "Dario Amodei",
+        "url": "https://x.com/DarioAmodei/status/2129780817027379486"
+      },
+      {
+        "title": "Anthropic boss backs global AI pause — if it includes China",
+        "site": "TechXplore（AFP）",
+        "url": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html"
       }
     ]
   },
@@ -9718,7 +9729,8 @@ const ARTICLES_BODY_2026_12 = {
       "Encyclopædia Britannicaは12月4日、Anthropicを米デラウェア連邦地裁に提訴した。44ページの訴状で、AnthropicがBritannicaの約10万本の記事を無断でコピーし、Claudeの学習に使ったうえ、Claudeが記事をほぼ逐語で利用者に返すと主張している。Britannicaは13件の登録された集合著作物と印刷版の巻の著作権を持ち、Anthropicにライセンスを一度も与えたことがないとしている。Anthropicは、提訴を報じたEntangled Textの取材に対し、掲載時点で回答しなかった。",
       "訴状は侵害を3つの態様に分ける。第1に、Claudeの出力をBritannicaの著作物に似せるための学習用コピー。第2に、RAG（検索拡張生成）でBritannicaの記事をリアルタイムに取得・コピーして回答の根拠にすること。第3に、Claudeの出力そのものが、記事の全文または部分的な逐語再現や、それに近い言い換え、要約、リストの選択・編集の模倣を含むことだ。さらにDMCA違反として、学習用データへの加工時に著者名や著作権表示、利用条件といった著作権管理情報を意図的に除去したこと、不当利得も主張している。",
       "訴状は3つの具体例を挙げる。「operating system」の記事の正しい導入部を書くよう求められたClaude Fable 5は、訴状によれば「ほぼ逐語の再現」を返した。「family kinship」の記事の冒頭を与えられたClaude Opus 4.7は「ほぼ逐語の続き」を生成したという。3つ目の例では、利用者がBritannicaに言及せずにハミルトンとバーの決闘に関するリストを尋ねたところ、Claudeはウェブ検索で記事を見つけ、同じ10件の引用を同じ順序で返したという。訴状はまた、AnthropicがCommon CrawlとClaudeBotなどの自社クローラーで記事を取得し、利用規約のスクレイピング禁止に違反したと主張する。印刷版の巻をスキャンした疑いも「情報と確信に基づき」申し立てている。",
-      "Britannicaが求めるのは法定損害賠償と実損害賠償、恒久的差止めに加え、著作権法に基づく「Britannicaの著作物を取り込んだすべてのClaudeその他のLLMモデルと学習セットの破棄」だ。陪審審理も求めている。BritannicaとMerriam-Websterは2025年9月にもPerplexityを同様の理由でニューヨークで提訴しており（事件番号1:25-cv-07546）、今回の原告はBritannica単独だ。訴状は、著者らのBartz対Anthropic事件の2025年の判決（合法的に購入した書籍での学習はフェアユースになりうる。ただし海賊版からの取得・保管はフェアユースにならないともしている）を引用しつつ、リアルタイムの回答や逐語の出力を問題にする点で本件は異なると位置づけている。主張はいずれも原告側の申し立てで、裁判所の判断は出ていない。"
+      "Britannicaが求めるのは法定損害賠償と実損害賠償、恒久的差止めに加え、著作権法に基づく「Britannicaの著作物を取り込んだすべてのClaudeその他のLLMモデルと学習セットの破棄」だ。陪審審理も求めている。BritannicaとMerriam-Websterは2025年9月にもPerplexityを同様の理由でニューヨークで提訴しており（事件番号1:25-cv-07546）、今回の原告はBritannica単独だ。訴状は、著者らのBartz対Anthropic事件の2025年の判決（合法的に購入した書籍での学習はフェアユースになりうる。ただし海賊版からの取得・保管はフェアユースにならないともしている）を引用しつつ、リアルタイムの回答や逐語の出力を問題にする点で本件は異なると位置づけている。主張はいずれも原告側の申し立てで、裁判所の判断は出ていない。",
+      "Anthropicの広報は12月7日、Entangled Textの取材に対し「容疑に同意せず、この訴訟を精力的に防御するつもりだ」と述べた。"
     ],
     "tables": [
       {
@@ -10414,6 +10426,406 @@ const ARTICLES_BODY_2026_12 = {
         "site": "YouTube",
         "title": "How we're protecting and rewarding artists as AI changes music",
         "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      }
+    ]
+  },
+  "china-mps-ai-inspection-2026": {
+    "body": [
+      "公安部ネットワーク安全保衛局（公安部網安局）が12月6日、2026年に各地の公安網安部門が実施した生成AI大規模モデルとサービスの監督検査の結果を、微信（WeChat）の公式アカウントで公表した。対象はすでに備案・登記を済ませた生成AIモデルとサービスで、根拠は「公安机关网络空间安全监督检查办法」（公安部令第176号）だ。",
+      "受検企業の6割超で、訓練データの入手・ラベリング・利用のいずれかに問題があった。訓練データの来源を追跡できない事例が頻出し、大手モデル企業がラベリング要員の資格・研修管理を外注先に丸ごと任せ、自社では把握も管理もしていなかった事例も指摘された。企業名は公表されていない。検査した企業の総数も公表されておらず、6割超が中国AI業界全体の姿を示すものではない点には注意が要る。",
+      "200余りのAIサービスが、ネットワーク安全等級保護制度（等級保護。システムをレベル1〜5に格付けし、レベル2以上は公安への届出、レベル3以上は年次評価が義務）の定級・備案・測評を実施していなかった。こちらも受検したサービスの総数は公表されていないため、200余りという数だけでは全体に占める割合は分からない。企業数とサービス数は別の数であり、2つの数字を混ぜて読んではならない。",
+      "法理上の核心は、備案は参入（准入）手続きであり安全の証明ではない、という点だ。基盤モデルが備案済みでも、API経由で一般向けサービスを提供する事業者は、自らがサービス提供者として独立に登記と安全評価の義務を負う。「下層モデルが備案済み」は応用層の免責にならない、と公安部網安局は明言した。",
+      "そのほか、システムプロンプトの隔離不備や出力の脱敏（機微情報の除去）不足による情報漏洩リスク、一部APIの本人認証・呼び出し頻度制限の欠如、ポリシーと実態の乖離なども指摘された。今回の公表は検査結果と提言で、罰金や停止処分、是正期限の発表はない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "公安部網安局の検査結果（2026年12月6日公表）",
+        "headers": [
+          "指摘",
+          "内容"
+        ],
+        "rows": [
+          [
+            "訓練データの問題",
+            "受検企業の6割超で入手・ラベリング・利用に問題。来源の追跡不能が頻出（検査総数は非公表）"
+          ],
+          [
+            "等級保護の未実施",
+            "200余りのAIサービスが定級・備案・測評を実施せず（受検総数は非公表）"
+          ],
+          [
+            "外注ラベリングの管理不在",
+            "大手モデル企業がラベリング要員の資格・研修を業者任せに（企業名は非公表）"
+          ],
+          [
+            "備案の位置づけ",
+            "備案は参入手続きであり安全の証明ではない。基盤モデルが備案済みでも応用層は独立に登記・安全評価の義務を負う"
+          ],
+          [
+            "その他の指摘",
+            "システムプロンプトの隔離不備、出力の脱敏不足、APIの認証・頻度制限の欠如、ポリシーと実態の乖離"
+          ],
+          [
+            "処分",
+            "罰金・停止処分・是正期限の発表なし。検査結果の公表と提言"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "公安部網安局",
+        "title": "公安部網安局による2026年の生成AI監督検査の結果公表（微信公式アカウント）",
+        "url": "https://mp.weixin.qq.com/s?__biz=MzcwOTUyMTEwNg==&mid=2247485095&idx=1&sn=e2db21feb804f0f799eb95c9b79112ef"
+      },
+      {
+        "site": "The Edge Malaysia",
+        "title": "China police find AI data issues at over 60% of firms inspected",
+        "url": "https://theedgemalaysia.com/node/828629"
+      },
+      {
+        "site": "agenccy.ai",
+        "title": "China Police: 60% of Inspected AI Firms Fail on Data",
+        "url": "https://agenccy.ai/news/china-s-police-fault-over-60-of-inspected-ai-firms-without-saying-how-many/"
+      }
+    ]
+  },
+  "fbi-artex-psa-2026": {
+    "body": [
+      "FBIは12月5日（米時間）、AIを使った攻撃の自動化を警告するPublic Service Announcement（I-120526-PSA）を、Internet Crime Complaint Center（IC3）を通じて公表した。FBIは攻撃者が「Super Intelligence（SI）」と呼ぶAIを使い、偵察からデータ窃取まで侵入の各段階をエージェントに自動化させているとし、ARTEXはその一例にすぎないとしている。少なくとも2026年10月以降、こうした攻撃が世界各地の政府・法執行機関を含む重要インフラを標的に続いているという。",
+      "PSAは102件のIPアドレスを含む侵害指標（IoC）と、防御への助言を示した。エージェント型攻撃の兆候として、人間より速い判断、失敗した要求の即時の書き換え、見つけたばかりの認証情報の即時利用を挙げた。ARTEX特有の痕跡としては、ユーザーエージェント文字列やファイル名に「artex」が残ること、数秒以内のアカウント作成などを挙げている。ただし攻撃者がユーザーエージェントを変えることもあるため、遮断の根拠にする前に検証するよう求めている。",
+      "防御側への助言の中心は速度への対応だ。侵害された認証情報の失効と影響を受けたシステムの隔離を自動化すること、恒久的なマシン認証情報を有効期限の短いトークンに置き換えること、メールや請求書などの外部コンテンツを読む社内AIツールが人の承認なしに支払いや記録変更を行えないようにすることを求めている。11月13日のFLASH注意喚起と併せて読むよう呼びかけている。",
+      "同じ頃、New York Timesは12月4日（米時間）、匿名の米政府当局者の話として、中国とつながりのあるハッカーがARTEXを使い、CIAの未分類オープンソース情報分析システム、FBIの国家犯罪情報センター（NCIC）、農務省のシステムに侵入した可能性が高いと報じた。機密情報の窃取はなかったと当局者は説明している。農務省は11月中旬に農業ローンと保全支払いのシステムを停止し、農業リスク補償（ARC）と価格損失補償（PLC）の加入期限を12月18日まで1週間延長した。中国大使館は疑惑を否定している。",
+      "帰属には留保がある。FBIサイバー部門の責任者は、連邦ネットワーク上のARTEX活動は業界の観測と一致するが、FBIは重要インフラへの攻撃をこのツールに直接帰属させていないと述べている。ARTEXは2026年7月に中国人エンジニアが防御目的のオープンソースとして公開し、10月に公開リポジトリは削除されたが、フォークや商用版（ARTEX Pro）が流通している。Microsoftは11月25日、Salt Typhoonなど6グループがARTEXを自らのツールに組み込んだと報告しているが、特定の侵入を特定のグループに結びつけてはいない。",
+      "対応も動き出している。FBIは11月30日、AIによる攻撃への防御を90日間で進めるキャンペーン「Countershift」を開始した。全米55支局が参加し、CISAとNSAの支援を受ける。2027年3月1日まで、機械の速度での防御、マシン認証情報の保護など6つの転換を順に示すとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "FBIのPSA（I-120526-PSA）とNYT報道の整理（2026年12月5〜6日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "FBIのPSA",
+            "12月5日（米時間）公表。SI（Super Intelligence）を使ったエージェント型攻撃の自動化を警告。102件のIPアドレスを含む侵害指標を示した"
+          ],
+          [
+            "対象期間",
+            "少なくとも2026年10月以降、世界各地の政府・法執行機関を含む重要インフラを標的に攻撃が継続"
+          ],
+          [
+            "NYTの報道",
+            "12月4日（米時間）。匿名の米当局者の話として、中国とつながりのあるハッカーがARTEXでCIA、FBI（NCIC）、農務省に侵入した可能性が高いと報道。機密情報の窃取はなしとしている"
+          ],
+          [
+            "農務省への影響",
+            "農業ローンと保全支払いのシステムを停止。ARC・PLCの加入期限を12月18日まで延長"
+          ],
+          [
+            "帰属の留保",
+            "FBIは重要インフラへの攻撃をARTEXに直接帰属させていない。中国大使館は疑惑を否定"
+          ],
+          [
+            "Countershift",
+            "FBIが11月30日に開始した90日間の防御キャンペーン。全米55支局、CISA・NSAの支援。2027年3月1日まで"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "FBI / IC3",
+        "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector（PSA I-120526-PSA）",
+        "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+      },
+      {
+        "site": "BleepingComputer",
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+      },
+      {
+        "site": "TechTimes",
+        "title": "China-Linked Hackers Suspected of Breaching CIA, FBI, USDA With Artex AI; Farm Deadline Extended",
+        "url": "https://www.techtimes.com/articles/332297/20261207/china-linked-hackers-suspected-breaching-cia-fbi-usda-artex-ai-farm-deadline-extended.htm"
+      },
+      {
+        "site": "Microsoft",
+        "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+      }
+    ]
+  },
+  "claude-usage-credits-expiry-2026": {
+    "body": [
+      "Anthropicは、Claudeの有料プラン（Pro、Max、Ultra）で利用枠を使い切ったあとに従量課金で使い続けるための「利用クレジット」について、2026年12月7日以降に購入した分は購入日から12か月で失効すると、ヘルプセンターで案内している。未使用のクレジットは失効時に残高から消える。12月7日以前に購入したクレジットは失効しない。",
+      "対象は単発の購入、プリペイドのバンドル、残高が減ったときに自動で購入する自動リロードのすべてだ。失効日はSettingsのUsageページで確認でき、期限が近づくとメールで通知される。購入時に表示される失効日も確認できる。購入したクレジットは、法で求められる場合や不正の場合を除き返金されない。",
+      "地域による例外がある。日本では2026年9月10日以降に購入したクレジットが6か月で失効する。カナダと台湾では、購入した利用クレジットに失効はない。AnthropicのConsumer Credit Termsには、失効するクレジットは失効日が最も早いものから消費する扱いも定められている。",
+      "利用クレジットは、月額のAPIクレジットとは別物だ。MaxとUltraの加入者には月額のAPIクレジット（Maxは100ドル、Ultraは200ドル）が付くが、これはClaudeやClaude Code、Claude Coworkでの利用枠超過には使えない。利用枠の仕組み自体（5時間ごとのセッション上限や週次上限、リセットのタイミング）は変わっていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "利用クレジットの失効ルール（Anthropicヘルプセンター）",
+        "headers": [
+          "区分",
+          "失効"
+        ],
+        "rows": [
+          [
+            "2026年12月7日以降に購入（多くの国）",
+            "購入から12か月で失効。未使用分は消滅"
+          ],
+          [
+            "2026年12月7日より前に購入（多くの国）",
+            "失効しない"
+          ],
+          [
+            "日本（2026年9月10日以降に購入）",
+            "6か月で失効"
+          ],
+          [
+            "カナダ・台湾",
+            "失効しない"
+          ],
+          [
+            "消費の順序",
+            "失効するクレジットは、失効日が最も早いものから使う"
+          ],
+          [
+            "返金",
+            "原則として返金されない（法で求められる場合や不正の場合を除く）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Manage usage credits for paid Claude plans",
+        "url": "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans"
+      },
+      {
+        "site": "TechRepublic",
+        "title": "Claude Usage Credits Now Expire After 12 Months: What to Know",
+        "url": "https://www.techrepublic.com/article/news-claude-usage-credits-expiration-12-months/"
+      }
+    ]
+  },
+  "claude-code-feedback-drafts-2026": {
+    "body": [
+      "Claude Codeの機能「Claude-drafted feedback」が、利用者のトークンを使って不具合報告の下書きを自動で作るとして、12月6日（米東部時間）に開発者@game00dev氏がXに投稿し、12月7日にはHacker Newsで491ポイント・140コメントを集める議論になった。Notebookcheckが12月7日に報じた。投稿のスクリーンショットでは、DNSの設定ミスがきっかけで下書きが作られていた。",
+      "機能自体は新しいものではない。AnthropicのClaude Codeドキュメントによると、8月下旬のv2.1.238で導入された。ツールが繰り返し失敗する、求められた手助けができない、利用者がミスを指摘するといった場合に、ClaudeがSendFeedbackツールで短い報告の下書きを作り、プロンプトの上にカードで示す。既定でオンで、1セッションあたり最大3枚までカードが表示される。",
+      "トークンの消費は事実だが、額は小さい。投稿者のスクリーンショットでは、Claude自身が1件あたり数百トークン程度と答えている。Anthropicの公表しているOpus 5.5の料金に当てはめると1セント未満になる。ただしこれはモデル自身の回答による概算で、計測された値ではない。",
+      "送信されるわけではない、という点も押さえておきたい。下書きは~/.claude/feedback/drafts/に端末内へ保存され、ドキュメントには「利用者が送信するまでAnthropicには何も届かない」とある。カードから送信する場合は会話のトランスクリプトは含まれない。下書きを開いて確認する場合は、トランスクリプトが添付される既定になっている。送信した報告は/feedbackなど他のフィードバックと同じく5年間保存され、公開のGitHub issueを作ることもできる。",
+      "批判のもう一つの焦点は送信の操作だ。9月のGitHub issueでは、数字キー1回で下書きが送信されてしまうと指摘されていた。数字キーはClaudeの番号付きの問いかけへの回答にも使うためだ。ドキュメントでは現在、送信には「2」を2回押す仕様になっている。Anthropicは軽微なミスでの下書き作成の頻度をその後下げたが、GitHub issueには返答していないという。下書きの作成は/configで「off」や「quiet」に切り替えられ、Zero Data RetentionやHIPAAの組織では無効になっている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Claude-drafted feedbackの仕組み（Claude Codeドキュメント）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "導入",
+            "2026年8月下旬のClaude Code v2.1.238。既定でオン"
+          ],
+          [
+            "きっかけ",
+            "ツールの繰り返しの失敗、手助けができない場合、ミスの指摘など"
+          ],
+          [
+            "保存場所",
+            "端末内の~/.claude/feedback/drafts/。送信するまでAnthropicには届かない"
+          ],
+          [
+            "消費トークン",
+            "1件あたり数百トークン程度（モデル自身の回答による概算）。Opus 5.5の料金では1セント未満"
+          ],
+          [
+            "送信",
+            "カードからの送信はトランスクリプトを含まない。下書きを開いて確認するとトランスクリプトが既定で添付される。送信には「2」を2回押す"
+          ],
+          [
+            "保存期間",
+            "送信した報告は他のフィードバックと同じく5年間保存"
+          ],
+          [
+            "無効化",
+            "/configでoffまたはquietに切替。Zero Data Retention・HIPAAの組織では無効"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "afterParagraph": 0,
+        "caption": "フィードバック下書きへの批判を広げた@game00dev氏の投稿（2026年12月6日）",
+        "type": "x",
+        "url": "https://x.com/game00dev/status/2129709935953076495"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Claude Code",
+        "title": "Week 35 · August 24–28, 2026（Claude-drafted feedback）",
+        "url": "https://code.claude.com/docs/en/whats-new/2026-w35"
+      },
+      {
+        "site": "Notebookcheck",
+        "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default",
+        "url": "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html"
+      }
+    ]
+  },
+  "cli-updates-2026-12-08-morning": {
+    "body": [
+      "Claude Code 2.1.339が12月8日に公開された。npmでは04時41分（日本時間）にnextタグで、GitHubでは06時23分にリリースされた。Bedrock、Vertex、Foundryの/modelにHaiku 5.5が追加された。別アカウントや別組織で会話を続ける前に確認のプロンプトが出るようになり、終了、アカウント変更、コピーで続行から選べる。確認はCLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1で無効にできる。",
+      "Code ModeにRemote Control、/background、/forkが追加され、Remote Controlセッションで実行中のコマンドのライブ出力も見られるようになった。auto modeの内蔵セーフティチェックが終わることへの警告も追加された。サーバー側のチェックに移行するのに伴うもので、フックのツール入力編集への影響についても警告する。Modsでは$.model.completeと$.model.streamにmessages、tools、fromのオプションが付いた。",
+      "修正も多い。worktreeの誤削除、CRLFとLFが混在するファイルの行末書き換え、再開後の二重送信、/btw後のキャッシュ課金、定期タスクのスキップや多重発火などが直った。日本語・中国語・韓国語の入力が権限プロンプトで失われる問題も修正された。2.1.337でのクラウドセッションの修正1件は、Stop後にClaudeが再開してしまう恐れがあるため取り消された。",
+      "GitHub Copilot CLI 1.0.122が12月7日23時55分（日本時間）に安定版として公開された。組織がallow-allモードを、サンドボックス強制付きでのみ許可できるようになった。MCP設定にworkspaceIndependent: trueを加えると、対象のローカルMCPサーバーをワークスペース横断で高速に使える。組織が指定したCopilot Fusionのティアをローカルセッションで固定し、Entraサインインの自動更新、/rewindや/memory、/diff、/lspの改善も入った。プレリリースの1.0.123-0（12月8日05時29分）もあり、スキル情報の省略時の警告などが入った。",
+      "OpenAI Codexは安定版0.174.0が12月4日に公開された。codex --cloudでCloudチャットを開始・再開でき、Agent Command Centerをドック表示できるようになった。/diffの並列表示、推論要約の選択（Auto／Concise／Detailed／None）、Vertex AIやカスタムゲートウェイのガイド付きサインイン、/statusのタブ付きレポートが入った。alpha版は0.176.0-alpha.37まで出ているが、リリース本文は題名のみで変更内容は確認できない。",
+      "OpenClaw 2026.12.4が12月7日に公開された（npmは09時16分、GitHubは11時43分、日本時間）。共有チャットでの安全な再起動復旧、モデル権限のチャット以外（音声・文字起こし・メディア生成）への適用、再起動時の作業保持などが入った。Codexのapp-server 0.174.0を同梱している。Gemini CLI 0.72.1はv0.72.0へのチェリーピックパッチ1件のみ、Kimi Code 2.9.1はバグ修正3件のみで、いずれも変更は薄い。Antigravity CLIとOpenCode、Grok Buildに窓内の新バージョンはない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 5,
+        "caption": "今回のCLI更新（2026年12月4〜8日）",
+        "headers": [
+          "ツール",
+          "版",
+          "主な変更"
+        ],
+        "rows": [
+          [
+            "Claude Code",
+            "2.1.339（12月8日）",
+            "/modelにHaiku 5.5（Bedrock／Vertex／Foundry）。Code ModeにRemote Control、/background、/fork。CJK入力の消失などを修正"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.122（12月7日）",
+            "allow-allモードはサンドボックス強制付きでのみ許可。MCPのworkspaceIndependent。Entraサインインの自動更新"
+          ],
+          [
+            "OpenAI Codex",
+            "0.174.0（12月4日）",
+            "codex --cloud、Agent Command Centerのドック表示、/diffの並列表示、推論要約の選択、/statusのタブ付きレポート"
+          ],
+          [
+            "OpenClaw",
+            "2026.12.4（12月7日）",
+            "共有チャットでの安全な再起動復旧、モデル権限のチャット以外への適用、再起動時の作業保持。Codex app-server 0.174.0を同梱"
+          ],
+          [
+            "Codex alpha",
+            "0.176.0-alpha.32〜.37（12月7〜8日）",
+            "リリース本文は題名のみで変更内容は未確認"
+          ],
+          [
+            "Gemini CLI / Kimi Code",
+            "0.72.1 / 2.9.1（12月7日）",
+            "変更は薄く、バージョン履歴への蓄積のみ"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Claude Code v2.1.339",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+      },
+      {
+        "site": "GitHub",
+        "title": "Copilot CLI 1.0.122",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122"
+      },
+      {
+        "site": "OpenAI",
+        "title": "Codex CLI 0.174.0（ChatGPT & Codex changelog）",
+        "url": "https://developers.openai.com/codex/changelog/"
+      },
+      {
+        "site": "GitHub",
+        "title": "OpenClaw 2026.12.4",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4"
+      }
+    ]
+  },
+  "meta-muse-eu-launch-2026": {
+    "body": [
+      "Metaは12月7日、個人AIエージェント「Muse」をEUで提供開始したと発表した。18歳以上が対象で、iOS、Android、muse.aiで利用できる。WhatsApp内でも使える。米国で9月に始まり、英国で11月24日に提供が始まった展開の続きになる。MetaのAIエージェント「Muse」は、当サイトの運営者「Muse」とは別の製品だ。",
+      "MuseはMuse Sparkを搭載する。Meta Superintelligence Labsの最初のモデルで、現実のエージェント型の仕事のために作られたという。利用者の指示を計画に変え、接続したアプリやウェブサイトを横断してタスクを進め、承認が必要な場面では利用者の確認を求める。メール送信や旅行の予約、返金の交渉、トラッカーや旅程、学習ガイド、ダッシュボードの作成などを挙げている。",
+      "コネクタが柱になる。Instagramと接続すれば保存したReelsのレシピを買い物リストにでき、メールとカレンダーを接続すれば受信箱の整理や予定の管理ができる。EUでは世界共通のコネクタに加え、各市場のローカルブランドや小売りと連携する。ただし提携先の名前は公表していない。英国では提携先を名指ししていたのに対し、EUでは提携先名を出さなかった。",
+      "利用者はMuseに名前や見た目、性格を与えられ、スペースと呼ぶカスタムの画面（旅行の貯金トラッカーや休日の予定表など）も作れる。会話や仮想マシン内のデータはMetaの広告システムと共有されず、Museがパスワードや支払い方法を見ることはないとしている。学習への利用は設定でオン・オフでき、メールやInstagramのDMなど私的なメッセージは学習に使わないという。料金は、多くの用途では無料で、さらに使いたい人向けにサブスクリプションがある。",
+      "AIグラスへの対応は「数か月以内」としている。同じ12月7日には、Metaの最高AI責任者Alexandr Wang氏が、MuseがApple CarPlayで使えるようになったと発表した。iOS 26.4でCarPlayが音声会話アプリに開放された流れで、車内でMuse Voiceと話せるようになる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Meta「Muse」のEU展開（Meta発表、2026年12月7日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "提供開始",
+            "2026年12月7日。EUで18歳以上が対象"
+          ],
+          [
+            "利用場所",
+            "iOS、Android、muse.ai、WhatsApp"
+          ],
+          [
+            "搭載モデル",
+            "Muse Spark（Meta Superintelligence Labsの最初のモデル）"
+          ],
+          [
+            "コネクタ",
+            "世界共通のコネクタに加え、各市場のローカルブランドと連携。提携先名は非公表"
+          ],
+          [
+            "料金",
+            "多くの用途では無料。さらに使いたい人向けにサブスクリプションを用意"
+          ],
+          [
+            "AIグラス",
+            "数か月以内に対応予定"
+          ],
+          [
+            "CarPlay",
+            "同日、Apple CarPlayでの音声チャット対応を開始（iOS 26.4で開放）"
+          ],
+          [
+            "これまでの展開",
+            "米国で9月に開始、英国で11月24日に開始"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Meta",
+        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      },
+      {
+        "site": "Meta",
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/amp/"
+      },
+      {
+        "site": "9to5Mac",
+        "title": "CarPlay's growing AI app lineup now includes Muse",
+        "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/"
       }
     ]
   }
