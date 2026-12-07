@@ -5,8 +5,56 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-07T15:00:00Z</updated>
+  <updated>2026-12-08T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>中国公安部、AI企業点検で受検企業の6割超に訓練データ問題 — 200超のサービスが等級保護未実施</title>
+    <link rel="alternate" type="text/html" href="?a=china-mps-ai-inspection-2026"/>
+    <id>tag:ai-tool-news.jp,2026:china-mps-ai-inspection-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>公安部網安局が2026年に実施した生成AIの監督検査の結果を公表した。受検企業の6割超で訓練データの入手・ラベリング・利用に問題があり、200余りのAIサービスがネットワーク安全等級保護を実施していなかった。検査総数や企業名、罰則の有無は公表されていない。</summary>
+  </entry>
+  <entry>
+    <title>FBI、AI攻撃の自動化に新たな警告 — ARTEXなど「超知能」ツールで102件のIPを公表、NYTはCIA・FBI・農務省への侵入を報道</title>
+    <link rel="alternate" type="text/html" href="?a=fbi-artex-psa-2026"/>
+    <id>tag:ai-tool-news.jp,2026:fbi-artex-psa-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>FBIが12月5日、AIエージェントによる侵入の自動化を警告するPSAを公表し、102件のIPアドレスなどの侵害指標を示した。NYTは同日、中国とつながりのあるハッカーがARTEXを使いCIA、FBI、農務省のシステムに侵入した可能性が高いと報じた。帰属は匿名の米当局者の見方で、FBIはツールへの直接の帰属をしていない。</summary>
+  </entry>
+  <entry>
+    <title>Claudeの利用クレジット、12月7日以降の購入分は12か月で失効へ — 日本は6か月、カナダ・台湾は失効なし</title>
+    <link rel="alternate" type="text/html" href="?a=claude-usage-credits-expiry-2026"/>
+    <id>tag:ai-tool-news.jp,2026:claude-usage-credits-expiry-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>Anthropicのヘルプセンターによると、2026年12月7日以降に購入したClaudeの利用クレジットは購入から12か月で失効する。12月7日以前の購入分は失効しない。日本では9月10日以降の購入分が6か月で失効し、カナダと台湾では失効しない。</summary>
+  </entry>
+  <entry>
+    <title>Claude Code、利用者のトークンで不具合報告の下書きを自動作成 — 既定オンの機能に批判広がる</title>
+    <link rel="alternate" type="text/html" href="?a=claude-code-feedback-drafts-2026"/>
+    <id>tag:ai-tool-news.jp,2026:claude-code-feedback-drafts-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>Claude Codeの「Claude-drafted feedback」機能が、利用者のトークンで不具合報告の下書きを自動で作るとして、12月6〜7日に批判が広がった。機能自体は8月下旬のv2.1.238で導入された既存のもので、下書きは端末内に保存され、送信するまでAnthropicには届かない。1件あたり数百トークン程度で、/configで無効化できる。</summary>
+  </entry>
+  <entry>
+    <title>CLI更新まとめ 2026-12-08 — Claude Code 2.1.339、Copilot CLI 1.0.122、Codex 0.174.0、OpenClaw 2026.12.4</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-12-08-morning"/>
+    <id>tag:ai-tool-news.jp,2026:cli-updates-2026-12-08-morning</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>Claude Code 2.1.339が公開された。Bedrock／Vertex／Foundryの/modelにHaiku 5.5を追加し、Code ModeにRemote Controlや/background、/forkを入れた。Copilot CLI 1.0.122はallow-allモードのサンドボックス強制に対応。Codex安定版0.174.0とOpenClaw 2026.12.4も取り上げる。</summary>
+  </entry>
+  <entry>
+    <title>Metaの個人AIエージェント「Muse」、EUで提供開始 — iOS・Android・muse.aiとWhatsAppで利用可能に</title>
+    <link rel="alternate" type="text/html" href="?a=meta-muse-eu-launch-2026"/>
+    <id>tag:ai-tool-news.jp,2026:meta-muse-eu-launch-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>Metaの個人AIエージェント「Muse」が12月7日、EUで提供を始めた。18歳以上が対象で、iOS、Android、muse.ai、WhatsAppで使える。Muse Sparkを搭載し、世界共通のコネクタに加えて各市場のローカルブランドと連携する。同じ日にApple CarPlayでの音声チャット対応も始まった。</summary>
+  </entry>
   <entry>
     <title>Claude Codeを使った内部者のコード窃取、デンマークのFloatで発覚 — Anthropicは利用規約違反と回答</title>
     <link rel="alternate" type="text/html" href="?a=float-claude-code-insider-theft-2026"/>
