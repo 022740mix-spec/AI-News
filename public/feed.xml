@@ -48,6 +48,38 @@
     <summary>Hugging Faceは12月4日、Hubに第4のrepo種別としてContainer Reposを追加した。Docker／OCI画像をモデル・データセット・Spacesと同じ組織権限・トークン・ストレージで管理し、レジストリはcr.hf.co。hf container CLI拡張でbuild／push／pull／copyができ、Xetバックエンドの重複排除で変更分だけ転送する。公式ドキュメントにはプライベートベータとあり、利用には問い合わせが必要だ。</summary>
   </entry>
   <entry>
+    <title>NSAが未公開フロンティアモデルを極秘に審査、数モデルを差し戻したとAxiosが報道 — 暗号解読の恐れで一時停止も要請</title>
+    <link rel="alternate" type="text/html" href="?a=nsa-secret-frontier-model-reviews-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nsa-secret-frontier-model-reviews-2026</id>
+    <published>2026-12-07T15:00:00Z</published>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <summary>Axiosが12月6日（米時間）に報じたところによると、米国家安全保障局（NSA）は未公開のフロンティアモデルを極秘に審査し、トランプ政権はすでに数モデルを却下または差し戻したという。Anthropic、OpenAI、Googleは夏以降、現行暗号を解読できる可能性が現実味を帯びてきたとNSAに伝えており、政権は3社に暗号関連の研究の一時停止を要請した。どのモデルかは特定されておらず、NSAや各社からの公式確認はない。</summary>
+  </entry>
+  <entry>
+    <title>Grok Build（旧Cursor）、Cloud Agentsをマルチプレイヤー化 — Slack・Teams・Linear・GitHub・Jiraで@Buildから複数人が操縦可能に</title>
+    <link rel="alternate" type="text/html" href="?a=grok-build-multiplayer-agents-2026"/>
+    <id>tag:ai-tool-news.jp,2026:grok-build-multiplayer-agents-2026</id>
+    <published>2026-12-07T15:00:00Z</published>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <summary>Grok Build（旧Cursor）は12月7日、Cloud Agentsを既定でマルチプレイヤー対応にしたと公式changelogで発表した。Slack、Microsoft Teams、Linear、GitHub、Jiraで@Buildにメンションすると、チームメイトが実行中のエージェントに途中参加して追加指示や操縦ができる。共有面で起動したエージェントはチーム所有のサービスアカウントで動き、起動者の個人シークレットやファイルはクラウドの仮想マシンに載らない。個人リソースに依存するワークフローはチーム／環境レベル設定への移行が必要になる。</summary>
+  </entry>
+  <entry>
+    <title>F5、AIエージェントのセキュリティ企業Zenityを約7億ドルで買収へ — エージェントの「意図」を監視する層を取り込む</title>
+    <link rel="alternate" type="text/html" href="?a=f5-acquires-zenity-2026"/>
+    <id>tag:ai-tool-news.jp,2026:f5-acquires-zenity-2026</id>
+    <published>2026-12-07T15:00:00Z</published>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <summary>F5は12月3日、AIエージェントのセキュリティとガバナンスを手がけるZenityを買収する意向を発表した。買収額は約7億ドル（慣例的調整あり、従業員維持のための追加株式は別枠）で、手元現金と最大5億ドルの新規タームローンで資金を調達する。規制当局の承認を条件に、F5の2027会計年度第2四半期（2027年1〜3月）の完了を見込む。Zenityはエージェントの発見から姿勢管理、リアルタイム検知、インライン防止、インシデント対応までを担い、F5のAI Security Platformに統合される。</summary>
+  </entry>
+  <entry>
+    <title>YouTube、完全AI生成の楽曲をサブスクリプション収益の分配から除外 — 人間のアーティストを優先</title>
+    <link rel="alternate" type="text/html" href="?a=youtube-ai-music-subscription-payouts-2026"/>
+    <id>tag:ai-tool-news.jp,2026:youtube-ai-music-subscription-payouts-2026</id>
+    <published>2026-12-07T15:00:00Z</published>
+    <updated>2026-12-07T15:00:00Z</updated>
+    <summary>YouTubeは12月4日、AIが音楽を変える中でアーティストを保護し報いるための3つの更新を発表した。完全にAIで作られた楽曲をYouTube PremiumとYouTube Musicのサブスクリプション収益プールから除外し、参加アーティストの歌声を模倣したAI生成コンテンツを検出して削除申請できるツールの展開を始める。AIが「重要な部分」を担う楽曲にはラベルを表示し、低品質なAI楽曲のレコメンドを抑える。</summary>
+  </entry>
+  <entry>
     <title>AnthropicとOpenAI、未公開モデルのテストでインターネット暗号の弱点を発見と共同声明 — 自社システムの耐量子移行を2027年上半期へ前倒し</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-openai-cryptography-weaknesses-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-openai-cryptography-weaknesses-2026</id>

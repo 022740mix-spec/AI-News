@@ -21103,5 +21103,80 @@ export const ARTICLES_META = [
       "Hugging Face",
       "オープンソース"
     ]
+  },
+  {
+    "id": "nsa-secret-frontier-model-reviews-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "NSAが未公開フロンティアモデルを極秘に審査、数モデルを差し戻したとAxiosが報道 — 暗号解読の恐れで一時停止も要請",
+    "excerpt": "Axiosが12月6日（米時間）に報じたところによると、米国家安全保障局（NSA）は未公開のフロンティアモデルを極秘に審査し、トランプ政権はすでに数モデルを却下または差し戻したという。Anthropic、OpenAI、Googleは夏以降、現行暗号を解読できる可能性が現実味を帯びてきたとNSAに伝えており、政権は3社に暗号関連の研究の一時停止を要請した。どのモデルかは特定されておらず、NSAや各社からの公式確認はない。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-07",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "NSA",
+      "セキュリティ",
+      "暗号"
+    ]
+  },
+  {
+    "id": "grok-build-multiplayer-agents-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Grok Build（旧Cursor）、Cloud Agentsをマルチプレイヤー化 — Slack・Teams・Linear・GitHub・Jiraで@Buildから複数人が操縦可能に",
+    "excerpt": "Grok Build（旧Cursor）は12月7日、Cloud Agentsを既定でマルチプレイヤー対応にしたと公式changelogで発表した。Slack、Microsoft Teams、Linear、GitHub、Jiraで@Buildにメンションすると、チームメイトが実行中のエージェントに途中参加して追加指示や操縦ができる。共有面で起動したエージェントはチーム所有のサービスアカウントで動き、起動者の個人シークレットやファイルはクラウドの仮想マシンに載らない。個人リソースに依存するワークフローはチーム／環境レベル設定への移行が必要になる。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-07",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Grok Build",
+      "Cursor",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "f5-acquires-zenity-2026",
+    "type": "news",
+    "category": "business",
+    "title": "F5、AIエージェントのセキュリティ企業Zenityを約7億ドルで買収へ — エージェントの「意図」を監視する層を取り込む",
+    "excerpt": "F5は12月3日、AIエージェントのセキュリティとガバナンスを手がけるZenityを買収する意向を発表した。買収額は約7億ドル（慣例的調整あり、従業員維持のための追加株式は別枠）で、手元現金と最大5億ドルの新規タームローンで資金を調達する。規制当局の承認を条件に、F5の2027会計年度第2四半期（2027年1〜3月）の完了を見込む。Zenityはエージェントの発見から姿勢管理、リアルタイム検知、インライン防止、インシデント対応までを担い、F5のAI Security Platformに統合される。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "F5",
+      "Zenity",
+      "買収",
+      "セキュリティ",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "youtube-ai-music-subscription-payouts-2026",
+    "type": "news",
+    "category": "media",
+    "title": "YouTube、完全AI生成の楽曲をサブスクリプション収益の分配から除外 — 人間のアーティストを優先",
+    "excerpt": "YouTubeは12月4日、AIが音楽を変える中でアーティストを保護し報いるための3つの更新を発表した。完全にAIで作られた楽曲をYouTube PremiumとYouTube Musicのサブスクリプション収益プールから除外し、参加アーティストの歌声を模倣したAI生成コンテンツを検出して削除申請できるツールの展開を始める。AIが「重要な部分」を担う楽曲にはラベルを表示し、低品質なAI楽曲のレコメンドを抑える。",
+    "date": "2026-12-07",
+    "newsDate": "2026-12-04",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "YouTube",
+      "音楽",
+      "AI生成",
+      "著作権"
+    ]
   }
 ];

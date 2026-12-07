@@ -10224,6 +10224,198 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://huggingface.co/docs/hub/container-repos"
       }
     ]
+  },
+  "nsa-secret-frontier-model-reviews-2026": {
+    "body": [
+      "Axiosは12月6日（米時間、日本時間12月7日未明）、米国家安全保障局（NSA）が未公開のフロンティアAIモデルを公表されている以上に厳しく審査し、トランプ政権がすでに数モデルを「却下または差し戻した」と報じた。どのモデルが対象になったかは特定されておらず、審査が公の目に触れないまま行われてきた理由も説明されていない。Axiosの共同創業者Jim VandeHei氏はこの体制を「ある意味で秘密の規制体制」と表現した。",
+      "背景にあるのは暗号をめぐる懸念だ。Anthropic、OpenAI、Google（Googleは程度が小さい）は、夏以降、NSAとCenter for AI Standards and Innovation（CAISI）に対し、研究者が複雑な数学の解明で予想より速く進んでおり、十分な計算資源があれば現行暗号を解読できる可能性が現実味を帯びてきたと伝えていた。暗号を解読したわけではない。政権は3社に暗号関連の研究の一時停止を要請したが、全社が従ったかは不明だ。国家安全保障当局の中心的な懸念は、中国が研究を盗み、自国の解読能力を加速させることだという。",
+      "この流れは12月に入って表に出始めていた。NSAは12月2日、耐量子暗号への移行加速を呼びかける助言を公表し、AnthropicとOpenAIは12月5日、未公開モデルのテスト中にそれぞれ別々にインターネット暗号の一部の弱点を発見したと共同声明で明かした（本サイト朝刊で掲載）。両社は弱点がNISTの耐量子暗号標準に影響せず、差し迫った脅威ではないとしている。Reutersは同日、NSAが暗号関連の機微な研究に携わるAI研究者へのセキュリティクリアランス要求や重大な解読発見の事前通知を含む制限案・規則案を検討していると報じた。正式な要件として想定されているかはReutersも確認できていない。Reutersはまた、3社が暗号関連の研究をすでに一時停止していると、情報源に基づいて報じている。",
+      "前例として報じられているのは、2026年6月にAnthropicがFable 5とMythos 5を発売から3日で全顧客向けに無効化した件で、米政府の輸出規制の指示に従ったものだった。Anthropicは当時、指示に従いつつ異議を唱えたとしている。NSAの審査の法的根拠は不明で、日曜夜の時点でNSA、Anthropic、OpenAI、Googleからの公式コメントは出ていない。審査に関する主張はすべてAxiosの匿名の情報源に基づくもので、本記事はあくまでAxiosの報道として扱う。専門家の反応では、Institute for Law & AIのMackenzie Arnold氏が「規制体制は秘密でない方が好ましい」と述べ、暗号学者のNadim Kobeissi氏は「公になっているよりはるかに大きな話だ」とした。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "暗号をめぐる12月の経緯（Axios報道、NSA・両社の発表）",
+        "headers": [
+          "時期",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2026年夏以降",
+            "Anthropic、OpenAI、GoogleがNSAとCAISIに、現行暗号を解読できる可能性が現実味を帯びてきたと伝える"
+          ],
+          [
+            "2026年12月2日",
+            "NSAが耐量子暗号への移行加速を呼びかける助言を公表"
+          ],
+          [
+            "2026年12月5日（米時間）",
+            "AnthropicとOpenAIが共同声明で暗号の弱点発見を公表。手法と正確な発見時期は非公開"
+          ],
+          [
+            "2026年12月6日（米時間）",
+            "AxiosがNSAの極秘審査と数モデルの差し戻しを報道。どのモデルかは不明"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Crypto Briefing",
+        "title": "NSA has quietly held back several unreleased AI models, Axios reports",
+        "url": "https://cryptobriefing.com/nsa-held-back-unreleased-ai-models/"
+      },
+      {
+        "site": "AI Weekly",
+        "title": "NSA secretly reviews frontier AI models, pulls back several",
+        "url": "https://aiweekly.co/alerts/nsa-secretly-reviews-frontier-ai-models-pulls-back-several"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ]
+  },
+  "grok-build-multiplayer-agents-2026": {
+    "body": [
+      "Grok Build（旧Cursor）は12月7日、Cloud Agentsを既定でマルチプレイヤー対応にしたと公式changelogで発表した。Slack、Microsoft Teams、Linear、GitHub、Jiraのチャンネル、スレッド、エピック、プルリクエストで@Buildにメンションすると、チームメイトが実行中のエージェントに途中参加し、文脈の追加や操縦ができる。エージェントは作業内容をすぐに確認の返信で示し、進行中の状況をライブで投稿する。返信は短く、関係のあるメッセージにだけ反応する。",
+      "共有面で起動したエージェントは、起動者の個人アカウントではなくチーム所有のサービスアカウントで動作する。個人のシークレット、ファイル、スキルはクラウドの仮想マシンに載らないため、複数人での操縦が既定で安全に行えるという。エージェントは操縦中のチームメイトとして動き、起動者ではない。認証は操縦する個人のものを使い、承認の問いかけはその人にだけ非公開で届き、プルリクエストの作成やコミットは操縦者の名義で行われ、利用料も操縦者に課金される。エージェントを見たり操縦したりできるのは、同じCursorチームに属し、そのリポジトリへのアクセスを持つ人に限られる。",
+      "破壊的変更もある。マルチプレイヤーのエージェントは個人のシークレット、個人ファイル、個人スキルを読み込まなくなった。個人リソースに依存するワークフローは、チームレベルまたは環境レベルの設定へ移す必要がある。利用にはCloud Agents設定の「Team Followups」を有効にする必要がある。個人のセルフホストマシンや個人環境で起動した場合、またはチームがCloud Agentへのアクセスを個人単位で制限している場合は、エージェントは個人アカウントでの動作にフォールバックする。",
+      "12月7日はメンション先の切替日でもある。11月30日にCursorがGrok Buildへ改名した際、メンションは@Cursorから@Buildへ移ると案内されており、この日から@Buildを使う。AutomationとAPIのサービスアカウントは引き続き、そのサービスアカウント用に設定されたチームの認証情報とMCP接続で動く。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Cloud Agentsのマルチプレイヤー化での変更点（Cursor公式changelog、2026年12月7日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "起動と参加",
+            "Slack、Teams、Linear、GitHub、Jiraで@Buildにメンション。チームメイトが実行中のエージェントに途中参加し、文脈追加や操縦ができる"
+          ],
+          [
+            "動作アカウント",
+            "チーム所有のサービスアカウント。個人のシークレット、ファイル、スキルはクラウドの仮想マシンに載らない"
+          ],
+          [
+            "認証・帰属・課金",
+            "操縦中のチームメイトとして動く。承認の問いかけは操縦者だけに非公開で届き、PRとコミットは操縦者の名義、利用料も操縦者に課金"
+          ],
+          [
+            "個人リソース",
+            "個人のシークレット、ファイル、スキルは読み込まない。依存するワークフローはチーム／環境レベル設定へ移行が必要"
+          ],
+          [
+            "有効化の条件",
+            "Cloud Agents設定の「Team Followups」を有効にする必要がある"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Cursor",
+        "title": "Multiplayer Agents Everywhere you Work",
+        "url": "https://cursor.com/changelog/multiplayer-slack"
+      }
+    ]
+  },
+  "f5-acquires-zenity-2026": {
+    "body": [
+      "F5は12月3日、AIエージェントのセキュリティとガバナンスを手がけるZenityを買収する意向を発表した。買収額は慣例的調整のある現金・負債なしベースで約7億ドルで、従業員維持のための追加株式は別枠だ。手元現金と最大5億ドルの新規シニア無担保タームローンで資金を調達する。規制当局の承認などを条件に、F5の2027会計年度第2四半期（2027年1〜3月）の完了を見込む。まだ完了した買収ではない。",
+      "Zenityが担うのは、エージェントの「意図」を捉える層だ。固定ルールではなく行動モデルで、エージェントが何者で、何に到達でき、その時点で何を意図しているかを学び、境界を設ける。対象はSaaS、クラウド、自社開発、コーディングエージェントで、5つの機能を持つ。エージェントの発見と所有権・身元・アクセス・活動の結び付け、AIセキュリティ姿勢管理、身元・権限・タスク文脈に基づく認可、危険な挙動の検知と対応、ローカルのファイル・認証情報・開発ツールとのやり取りを守るエンドポイントセキュリティだ。",
+      "F5側の文脈は、エージェントが「次のアプリケーション」になったという見立てだ。従業員が目標を定めるとエージェントはモデルで計画し、APIやツール、他のエージェントを呼んで実行する。F5のブログは、ある金融サービス企業が10万のエージェントの展開を計画していると紹介する。従来のセキュリティは要求が正しいかを検査するが、エージェントは正しい要求でも誤った行動を取りうる。F5は、カレンダー招待に隠された指示でファイルとパスワードが漏れる例を挙げ、Zenity Labsがエージェント型ブラウザへの同様の攻撃を実証したとしている。Cloud Security Allianceの2026年4月の調査では、47%の組織が過去1年にAIエージェントのセキュリティインシデントを経験したと答えた。",
+      "統合先はF5 AI Security Platformで、CalypsoAIとSurePath AIの統合に続く3件目のAIセキュリティ買収になる。既存の構成は、従業員のAI利用を守るWorkforce AI Security、モデルとAIアプリを守るAI GuardrailsとAI Red Team、AIトラフィックの制御点となるAI Gatewayだ。Zenity Labsは30人超の脅威研究者を抱え、OWASP Top 10 for Agentic Applicationsを共同で主導している。F5は、Zenityが各プラットフォームの統合範囲内でのみ境界を強制できるのに対し、F5はアプリやAPI、モデルの前でインラインに立つため、組み合わせで「誤った行動を止め、正しい仕事を遅らせない」制御ができるとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "F5によるZenity買収の条件（F5発表、2026年12月3日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "買収額",
+            "約7億ドル（慣例的調整あり、現金・負債なしベース）。従業員維持のための追加株式は別枠"
+          ],
+          [
+            "資金調達",
+            "手元現金と最大5億ドルの新規シニア無担保タームローン"
+          ],
+          [
+            "完了見込み",
+            "F5の2027会計年度第2四半期（2027年1〜3月）。規制当局の承認などが条件"
+          ],
+          [
+            "統合先",
+            "F5 AI Security Platform。CalypsoAIとSurePath AIの統合に続く3件目"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "F5",
+        "title": "F5 to acquire Zenity to enable context and control for every agent",
+        "url": "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent"
+      },
+      {
+        "site": "F5",
+        "title": "F5 to acquire AI agent security leader Zenity",
+        "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
+      },
+      {
+        "site": "SEC",
+        "title": "F5 Form 8-K Exhibit 99.1（Zenity買収発表）",
+        "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/exhibit991-december2026.htm"
+      }
+    ]
+  },
+  "youtube-ai-music-subscription-payouts-2026": {
+    "body": [
+      "YouTubeは12月4日、AIが音楽を変える中でアーティストを保護し報いるための3つの更新を発表した。発表者はWaleed Diab氏（Global Head of Recorded Music Business Development）。音楽業界はYouTubeの大きなパートナーで、アーティストや作詞家、レーベル幹部からは、自分の声と肖像へのコントロールと公正な報酬を求める声が繰り返し寄せられてきたという。YouTubeは約20年前にContent IDを作り、アーティストが自分の楽曲を管理できるようにした経緯を引き、今回も「コントロールが信頼できれば新技術は機会になる」という考え方だとしている。",
+      "中心になるのは、サブスクリプション収益の分配から完全にAIで作られた楽曲を除外する変更だ。ファンが音楽サブスクリプションに払うお金は、音楽を作る人に届くべきだとして、現在展開中だという。Universal Music GroupのMichael Nash氏は「完全にAIで作られた楽曲をサブスクリプションの支払いから除外するのは、とても意味のある一歩だ」と述べた。広告収益については、Billboardが報じたDiab氏の発言によれば、完全AI楽曲も引き続き得られるという。",
+      "2つ目は、歌声の肖像検出だ。アーティストの顔を使うAI生成動画を見つける肖像検出ツールはすでにあるが、歌声を検出する新しいツールの展開を始めた。参加アーティストの歌声を模倣したAI生成コンテンツを自動で走査し、見つかればアーティストが削除申請するか、そのままにするかを選ぶ。Daddy Yankee氏は「私の声は私の物語だ。何十年もの仕事と犠牲と文化だ」と述べ、歌声の検出ツールを評価した。",
+      "3つ目は、発見の仕組みだ。YouTubeのNeal Mohan CEOは年初、低品質なAIコンテンツへの対応を最優先課題の一つに掲げた。YouTubeとYouTube Musicのレコメンドは、人間が作った高品質な音楽につなぎ、低品質なAI生成楽曲の拡散を抑える。AIが楽曲作りで「重要な部分」を担う場合は、YouTubeとYouTube Musicでラベルを表示する。判定の方法や対象となる楽曲数は公表されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "YouTubeが発表したアーティスト保護の3つの更新（YouTube公式ブログ、2026年12月4日）",
+        "headers": [
+          "更新",
+          "内容"
+        ],
+        "rows": [
+          [
+            "歌声の肖像検出",
+            "参加アーティストの歌声を模倣したAI生成コンテンツを自動検出。見つかればアーティストが削除申請するか、そのままにするかを選ぶ"
+          ],
+          [
+            "サブスクリプション収益",
+            "完全にAIで作られた楽曲をYouTube Premium／YouTube Musicのサブスクリプション収益プールから除外。広告収益は引き続き得られる"
+          ],
+          [
+            "発見とラベル",
+            "レコメンドは人間が作った高品質な音楽につなぎ、低品質なAI楽曲の拡散を抑える。AIが「重要な部分」を担う楽曲にはラベルを表示"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "YouTube",
+        "title": "How we're protecting and rewarding artists as AI changes music",
+        "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      }
+    ]
   }
 };
 
