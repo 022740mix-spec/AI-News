@@ -10671,6 +10671,81 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html"
       }
     ]
+  },
+  "cli-updates-2026-12-08-morning": {
+    "body": [
+      "Claude Code 2.1.339が12月8日に公開された。npmでは04時41分（日本時間）にnextタグで、GitHubでは06時23分にリリースされた。Bedrock、Vertex、Foundryの/modelにHaiku 5.5が追加された。別アカウントや別組織で会話を続ける前に確認のプロンプトが出るようになり、終了、アカウント変更、コピーで続行から選べる。確認はCLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1で無効にできる。",
+      "Code ModeにRemote Control、/background、/forkが追加され、Remote Controlセッションで実行中のコマンドのライブ出力も見られるようになった。auto modeの内蔵セーフティチェックが終わることへの警告も追加された。サーバー側のチェックに移行するのに伴うもので、フックのツール入力編集への影響についても警告する。Modsでは$.model.completeと$.model.streamにmessages、tools、fromのオプションが付いた。",
+      "修正も多い。worktreeの誤削除、CRLFとLFが混在するファイルの行末書き換え、再開後の二重送信、/btw後のキャッシュ課金、定期タスクのスキップや多重発火などが直った。日本語・中国語・韓国語の入力が権限プロンプトで失われる問題も修正された。2.1.337でのクラウドセッションの修正1件は、Stop後にClaudeが再開してしまう恐れがあるため取り消された。",
+      "GitHub Copilot CLI 1.0.122が12月7日23時55分（日本時間）に安定版として公開された。組織がallow-allモードを、サンドボックス強制付きでのみ許可できるようになった。MCP設定にworkspaceIndependent: trueを加えると、対象のローカルMCPサーバーをワークスペース横断で高速に使える。組織が指定したCopilot Fusionのティアをローカルセッションで固定し、Entraサインインの自動更新、/rewindや/memory、/diff、/lspの改善も入った。プレリリースの1.0.123-0（12月8日05時29分）もあり、スキル情報の省略時の警告などが入った。",
+      "OpenAI Codexは安定版0.174.0が12月4日に公開された。codex --cloudでCloudチャットを開始・再開でき、Agent Command Centerをドック表示できるようになった。/diffの並列表示、推論要約の選択（Auto／Concise／Detailed／None）、Vertex AIやカスタムゲートウェイのガイド付きサインイン、/statusのタブ付きレポートが入った。alpha版は0.176.0-alpha.37まで出ているが、リリース本文は題名のみで変更内容は確認できない。",
+      "OpenClaw 2026.12.4が12月7日に公開された（npmは09時16分、GitHubは11時43分、日本時間）。共有チャットでの安全な再起動復旧、モデル権限のチャット以外（音声・文字起こし・メディア生成）への適用、再起動時の作業保持などが入った。Codexのapp-server 0.174.0を同梱している。Gemini CLI 0.72.1はv0.72.0へのチェリーピックパッチ1件のみ、Kimi Code 2.9.1はバグ修正3件のみで、いずれも変更は薄い。Antigravity CLIとOpenCode、Grok Buildに窓内の新バージョンはない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 5,
+        "caption": "今回のCLI更新（2026年12月4〜8日）",
+        "headers": [
+          "ツール",
+          "版",
+          "主な変更"
+        ],
+        "rows": [
+          [
+            "Claude Code",
+            "2.1.339（12月8日）",
+            "/modelにHaiku 5.5（Bedrock／Vertex／Foundry）。Code ModeにRemote Control、/background、/fork。CJK入力の消失などを修正"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.122（12月7日）",
+            "allow-allモードはサンドボックス強制付きでのみ許可。MCPのworkspaceIndependent。Entraサインインの自動更新"
+          ],
+          [
+            "OpenAI Codex",
+            "0.174.0（12月4日）",
+            "codex --cloud、Agent Command Centerのドック表示、/diffの並列表示、推論要約の選択、/statusのタブ付きレポート"
+          ],
+          [
+            "OpenClaw",
+            "2026.12.4（12月7日）",
+            "共有チャットでの安全な再起動復旧、モデル権限のチャット以外への適用、再起動時の作業保持。Codex app-server 0.174.0を同梱"
+          ],
+          [
+            "Codex alpha",
+            "0.176.0-alpha.32〜.37（12月7〜8日）",
+            "リリース本文は題名のみで変更内容は未確認"
+          ],
+          [
+            "Gemini CLI / Kimi Code",
+            "0.72.1 / 2.9.1（12月7日）",
+            "変更は薄く、バージョン履歴への蓄積のみ"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Claude Code v2.1.339",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+      },
+      {
+        "site": "GitHub",
+        "title": "Copilot CLI 1.0.122",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122"
+      },
+      {
+        "site": "OpenAI",
+        "title": "Codex CLI 0.174.0（ChatGPT & Codex changelog）",
+        "url": "https://developers.openai.com/codex/changelog/"
+      },
+      {
+        "site": "GitHub",
+        "title": "OpenClaw 2026.12.4",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4"
+      }
+    ]
   }
 };
 

@@ -21255,5 +21255,25 @@ export const ARTICLES_META = [
       "alt": "Anthropic",
       "src": "logos/anthropic.svg"
     }
+  },
+  {
+    "id": "cli-updates-2026-12-08-morning",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ 2026-12-08 — Claude Code 2.1.339、Copilot CLI 1.0.122、Codex 0.174.0、OpenClaw 2026.12.4",
+    "excerpt": "Claude Code 2.1.339が公開された。Bedrock／Vertex／Foundryの/modelにHaiku 5.5を追加し、Code ModeにRemote Controlや/background、/forkを入れた。Copilot CLI 1.0.122はallow-allモードのサンドボックス強制に対応。Codex安定版0.174.0とOpenClaw 2026.12.4も取り上げる。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "CLI",
+      "Claude Code",
+      "Codex",
+      "GitHub Copilot",
+      "OpenClaw"
+    ],
+    "roundup": true
   }
 ];
