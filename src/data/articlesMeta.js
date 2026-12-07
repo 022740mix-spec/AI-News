@@ -21213,5 +21213,26 @@ export const ARTICLES_META = [
       "米国",
       "中国"
     ]
+  },
+  {
+    "id": "claude-usage-credits-expiry-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claudeの利用クレジット、12月7日以降の購入分は12か月で失効へ — 日本は6か月、カナダ・台湾は失効なし",
+    "excerpt": "Anthropicのヘルプセンターによると、2026年12月7日以降に購入したClaudeの利用クレジットは購入から12か月で失効する。12月7日以前の購入分は失効しない。日本では9月10日以降の購入分が6か月で失効し、カナダと台湾では失効しない。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-07",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "料金"
+    ],
+    "coverImage": {
+      "alt": "Anthropic",
+      "src": "logos/anthropic.svg"
+    }
   }
 ];

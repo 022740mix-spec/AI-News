@@ -10546,6 +10546,62 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
       }
     ]
+  },
+  "claude-usage-credits-expiry-2026": {
+    "body": [
+      "Anthropicは、Claudeの有料プラン（Pro、Max、Ultra）で利用枠を使い切ったあとに従量課金で使い続けるための「利用クレジット」について、2026年12月7日以降に購入した分は購入日から12か月で失効すると、ヘルプセンターで案内している。未使用のクレジットは失効時に残高から消える。12月7日以前に購入したクレジットは失効しない。",
+      "対象は単発の購入、プリペイドのバンドル、残高が減ったときに自動で購入する自動リロードのすべてだ。失効日はSettingsのUsageページで確認でき、期限が近づくとメールで通知される。購入時に表示される失効日も確認できる。購入したクレジットは、法で求められる場合や不正の場合を除き返金されない。",
+      "地域による例外がある。日本では2026年9月10日以降に購入したクレジットが6か月で失効する。カナダと台湾では、購入した利用クレジットに失効はない。AnthropicのConsumer Credit Termsには、失効するクレジットは失効日が最も早いものから消費する扱いも定められている。",
+      "利用クレジットは、月額のAPIクレジットとは別物だ。MaxとUltraの加入者には月額のAPIクレジット（Maxは100ドル、Ultraは200ドル）が付くが、これはClaudeやClaude Code、Claude Coworkでの利用枠超過には使えない。利用枠の仕組み自体（5時間ごとのセッション上限や週次上限、リセットのタイミング）は変わっていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "利用クレジットの失効ルール（Anthropicヘルプセンター）",
+        "headers": [
+          "区分",
+          "失効"
+        ],
+        "rows": [
+          [
+            "2026年12月7日以降に購入（多くの国）",
+            "購入から12か月で失効。未使用分は消滅"
+          ],
+          [
+            "2026年12月7日より前に購入（多くの国）",
+            "失効しない"
+          ],
+          [
+            "日本（2026年9月10日以降に購入）",
+            "6か月で失効"
+          ],
+          [
+            "カナダ・台湾",
+            "失効しない"
+          ],
+          [
+            "消費の順序",
+            "失効するクレジットは、失効日が最も早いものから使う"
+          ],
+          [
+            "返金",
+            "原則として返金されない（法で求められる場合や不正の場合を除く）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Manage usage credits for paid Claude plans",
+        "url": "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans"
+      },
+      {
+        "site": "TechRepublic",
+        "title": "Claude Usage Credits Now Expire After 12 Months: What to Know",
+        "url": "https://www.techrepublic.com/article/news-claude-usage-credits-expiration-12-months/"
+      }
+    ]
   }
 };
 
