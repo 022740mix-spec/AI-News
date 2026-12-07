@@ -21234,5 +21234,26 @@ export const ARTICLES_META = [
       "alt": "Anthropic",
       "src": "logos/anthropic.svg"
     }
+  },
+  {
+    "id": "claude-code-feedback-drafts-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Claude Code、利用者のトークンで不具合報告の下書きを自動作成 — 既定オンの機能に批判広がる",
+    "excerpt": "Claude Codeの「Claude-drafted feedback」機能が、利用者のトークンで不具合報告の下書きを自動で作るとして、12月6〜7日に批判が広がった。機能自体は8月下旬のv2.1.238で導入された既存のもので、下書きは端末内に保存され、送信するまでAnthropicには届かない。1件あたり数百トークン程度で、/configで無効化できる。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-07",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude Code",
+      "プライバシー"
+    ],
+    "coverImage": {
+      "alt": "Anthropic",
+      "src": "logos/anthropic.svg"
+    }
   }
 ];

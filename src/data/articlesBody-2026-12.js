@@ -10602,6 +10602,75 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.techrepublic.com/article/news-claude-usage-credits-expiration-12-months/"
       }
     ]
+  },
+  "claude-code-feedback-drafts-2026": {
+    "body": [
+      "Claude Codeの機能「Claude-drafted feedback」が、利用者のトークンを使って不具合報告の下書きを自動で作るとして、12月6日（米東部時間）に開発者@game00dev氏がXに投稿し、12月7日にはHacker Newsで491ポイント・140コメントを集める議論になった。Notebookcheckが12月7日に報じた。投稿のスクリーンショットでは、DNSの設定ミスがきっかけで下書きが作られていた。",
+      "機能自体は新しいものではない。AnthropicのClaude Codeドキュメントによると、8月下旬のv2.1.238で導入された。ツールが繰り返し失敗する、求められた手助けができない、利用者がミスを指摘するといった場合に、ClaudeがSendFeedbackツールで短い報告の下書きを作り、プロンプトの上にカードで示す。既定でオンで、1セッションあたり最大3枚までカードが表示される。",
+      "トークンの消費は事実だが、額は小さい。投稿者のスクリーンショットでは、Claude自身が1件あたり数百トークン程度と答えている。Anthropicの公表しているOpus 5.5の料金に当てはめると1セント未満になる。ただしこれはモデル自身の回答による概算で、計測された値ではない。",
+      "送信されるわけではない、という点も押さえておきたい。下書きは~/.claude/feedback/drafts/に端末内へ保存され、ドキュメントには「利用者が送信するまでAnthropicには何も届かない」とある。カードから送信する場合は会話のトランスクリプトは含まれない。下書きを開いて確認する場合は、トランスクリプトが添付される既定になっている。送信した報告は/feedbackなど他のフィードバックと同じく5年間保存され、公開のGitHub issueを作ることもできる。",
+      "批判のもう一つの焦点は送信の操作だ。9月のGitHub issueでは、数字キー1回で下書きが送信されてしまうと指摘されていた。数字キーはClaudeの番号付きの問いかけへの回答にも使うためだ。ドキュメントでは現在、送信には「2」を2回押す仕様になっている。Anthropicは軽微なミスでの下書き作成の頻度をその後下げたが、GitHub issueには返答していないという。下書きの作成は/configで「off」や「quiet」に切り替えられ、Zero Data RetentionやHIPAAの組織では無効になっている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Claude-drafted feedbackの仕組み（Claude Codeドキュメント）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "導入",
+            "2026年8月下旬のClaude Code v2.1.238。既定でオン"
+          ],
+          [
+            "きっかけ",
+            "ツールの繰り返しの失敗、手助けができない場合、ミスの指摘など"
+          ],
+          [
+            "保存場所",
+            "端末内の~/.claude/feedback/drafts/。送信するまでAnthropicには届かない"
+          ],
+          [
+            "消費トークン",
+            "1件あたり数百トークン程度（モデル自身の回答による概算）。Opus 5.5の料金では1セント未満"
+          ],
+          [
+            "送信",
+            "カードからの送信はトランスクリプトを含まない。下書きを開いて確認するとトランスクリプトが既定で添付される。送信には「2」を2回押す"
+          ],
+          [
+            "保存期間",
+            "送信した報告は他のフィードバックと同じく5年間保存"
+          ],
+          [
+            "無効化",
+            "/configでoffまたはquietに切替。Zero Data Retention・HIPAAの組織では無効"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "afterParagraph": 0,
+        "caption": "フィードバック下書きへの批判を広げた@game00dev氏の投稿（2026年12月6日）",
+        "type": "x",
+        "url": "https://x.com/game00dev/status/2129709935953076495"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Claude Code",
+        "title": "Week 35 · August 24–28, 2026（Claude-drafted feedback）",
+        "url": "https://code.claude.com/docs/en/whats-new/2026-w35"
+      },
+      {
+        "site": "Notebookcheck",
+        "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default",
+        "url": "https://www.notebookcheck.net/Claude-Code-is-spending-your-tokens-writing-bug-reports-about-itself-and-it-s-on-by-default.1470412.0.html"
+      }
+    ]
   }
 };
 
