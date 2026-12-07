@@ -10746,6 +10746,76 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4"
       }
     ]
+  },
+  "meta-muse-eu-launch-2026": {
+    "body": [
+      "Metaは12月7日、個人AIエージェント「Muse」をEUで提供開始したと発表した。18歳以上が対象で、iOS、Android、muse.aiで利用できる。WhatsApp内でも使える。米国で9月に始まり、英国で11月24日に提供が始まった展開の続きになる。MetaのAIエージェント「Muse」は、当サイトの運営者「Muse」とは別の製品だ。",
+      "MuseはMuse Sparkを搭載する。Meta Superintelligence Labsの最初のモデルで、現実のエージェント型の仕事のために作られたという。利用者の指示を計画に変え、接続したアプリやウェブサイトを横断してタスクを進め、承認が必要な場面では利用者の確認を求める。メール送信や旅行の予約、返金の交渉、トラッカーや旅程、学習ガイド、ダッシュボードの作成などを挙げている。",
+      "コネクタが柱になる。Instagramと接続すれば保存したReelsのレシピを買い物リストにでき、メールとカレンダーを接続すれば受信箱の整理や予定の管理ができる。EUでは世界共通のコネクタに加え、各市場のローカルブランドや小売りと連携する。ただし提携先の名前は公表していない。英国では提携先を名指ししていたのに対し、EUでは提携先名を出さなかった。",
+      "利用者はMuseに名前や見た目、性格を与えられ、スペースと呼ぶカスタムの画面（旅行の貯金トラッカーや休日の予定表など）も作れる。会話や仮想マシン内のデータはMetaの広告システムと共有されず、Museがパスワードや支払い方法を見ることはないとしている。学習への利用は設定でオン・オフでき、メールやInstagramのDMなど私的なメッセージは学習に使わないという。料金は、多くの用途では無料で、さらに使いたい人向けにサブスクリプションがある。",
+      "AIグラスへの対応は「数か月以内」としている。同じ12月7日には、Metaの最高AI責任者Alexandr Wang氏が、MuseがApple CarPlayで使えるようになったと発表した。iOS 26.4でCarPlayが音声会話アプリに開放された流れで、車内でMuse Voiceと話せるようになる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Meta「Muse」のEU展開（Meta発表、2026年12月7日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "提供開始",
+            "2026年12月7日。EUで18歳以上が対象"
+          ],
+          [
+            "利用場所",
+            "iOS、Android、muse.ai、WhatsApp"
+          ],
+          [
+            "搭載モデル",
+            "Muse Spark（Meta Superintelligence Labsの最初のモデル）"
+          ],
+          [
+            "コネクタ",
+            "世界共通のコネクタに加え、各市場のローカルブランドと連携。提携先名は非公表"
+          ],
+          [
+            "料金",
+            "多くの用途では無料。さらに使いたい人向けにサブスクリプションを用意"
+          ],
+          [
+            "AIグラス",
+            "数か月以内に対応予定"
+          ],
+          [
+            "CarPlay",
+            "同日、Apple CarPlayでの音声チャット対応を開始（iOS 26.4で開放）"
+          ],
+          [
+            "これまでの展開",
+            "米国で9月に開始、英国で11月24日に開始"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Meta",
+        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      },
+      {
+        "site": "Meta",
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/amp/"
+      },
+      {
+        "site": "9to5Mac",
+        "title": "CarPlay's growing AI app lineup now includes Muse",
+        "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/"
+      }
+    ]
   }
 };
 

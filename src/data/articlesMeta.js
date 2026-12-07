@@ -21275,5 +21275,27 @@ export const ARTICLES_META = [
       "OpenClaw"
     ],
     "roundup": true
+  },
+  {
+    "id": "meta-muse-eu-launch-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Metaの個人AIエージェント「Muse」、EUで提供開始 — iOS・Android・muse.aiとWhatsAppで利用可能に",
+    "excerpt": "Metaの個人AIエージェント「Muse」が12月7日、EUで提供を始めた。18歳以上が対象で、iOS、Android、muse.ai、WhatsAppで使える。Muse Sparkを搭載し、世界共通のコネクタに加えて各市場のローカルブランドと連携する。同じ日にApple CarPlayでの音声チャット対応も始まった。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-07",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Meta",
+      "Muse",
+      "EU",
+      "エージェント"
+    ],
+    "coverImage": {
+      "alt": "Meta",
+      "src": "logos/meta.svg"
+    }
   }
 ];
