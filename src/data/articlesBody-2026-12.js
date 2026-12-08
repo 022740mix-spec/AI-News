@@ -4816,7 +4816,8 @@ const ARTICLES_BODY_2026_12 = {
       "OpenAI はこの適用の判断を覆すよう求めている。コンテンツにアクセスしただけでは著作権侵害にはならず、インドの法律は海外のサーバーで行われる学習には及ばない、という主張だ。この判断が維持されれば、インドの出版社からの訴訟に世界中の AI 企業がさらされる可能性があると、報じた Reuters は指摘している。",
       "ANI は反論している。OpenAI の学習はインドにある ANI のウェブサイトからコンテンツを取得することから始まるため、インド法が適用される、という立場だ。Reuters への声明でそう述べている。",
       "この訴訟は AI 学習における著作権法の域外適用をめぐる試金石になる。学習データの取得地と学習の実施地が国をまたぐ場合、どちらの国の法律が及ぶのかが争点で、インド以外の国でも同様の訴訟に影響しうる。",
-      "【追記 2026-12-05】12月5日は OpenAI 側控訴の審理が予定されていたが、本稿の執筆時点では結果を伝える報道は確認できていない。結果は分かり次第、追記する。なお、12月5日と12月8日は別の控訴の審理日で、12月8日は ANI 側の控訴（仮処分の却下と、学習がフェアディーリングに当たるとした判断への不服申立て）の審理が予定されている。9月15日に Jhingan 裁判官と Arora 裁判官の合議体が OpenAI に答弁を求め、次回審理を12月8日とした。"
+      "【追記 2026-12-05】12月5日は OpenAI 側控訴の審理が予定されていたが、本稿の執筆時点では結果を伝える報道は確認できていない。結果は分かり次第、追記する。なお、12月5日と12月8日は別の控訴の審理日で、12月8日は ANI 側の控訴（仮処分の却下と、学習がフェアディーリングに当たるとした判断への不服申立て）の審理が予定されている。9月15日に Jhingan 裁判官と Arora 裁判官の合議体が OpenAI に答弁を求め、次回審理を12月8日とした。",
+      "【追記 2026-12-09】12月8日、デリー高等裁判所の合議体（Chaudhary裁判官・Saxena裁判官）は、ANI側控訴への参加申請を認めた。デジタルニュース出版社協会（DNPA）とインド音楽業界が最終審理で意見を述べる。OpenAI側は書面での反論を求め、裁判所は7月判決全体の適法性が審理の対象になるとした。次回審理は2027年3月15日。12月5日のOpenAI側控訴の審理結果は、依然として確認できていない。"
     ],
     "tables": [
       {
@@ -4837,11 +4838,15 @@ const ARTICLES_BODY_2026_12 = {
           ],
           [
             "2026年12月5日",
-            "OpenAI 側控訴の審理予定（結果は未確認）"
+            "OpenAI 側控訴の審理予定（結果は未確認のまま）"
           ],
           [
             "2026年12月8日",
-            "ANI 側控訴の審理予定"
+            "ANI 側控訴の審理。DNPAとインド音楽業界の参加を認め、次回審理は2027年3月15日に"
+          ],
+          [
+            "2027年3月15日",
+            "次回審理（予定）"
           ]
         ]
       }
@@ -4876,6 +4881,11 @@ const ARTICLES_BODY_2026_12 = {
         "title": "OpenAI Tells Delhi Court News Agency ANI's Copyright Claim Cannot Reach US Server Training",
         "site": "TechTimes",
         "url": "https://www.techtimes.com/articles/331989/20261202/openai-tells-delhi-court-news-agency-anis-copyright-claim-cannot-reach-us-server-training.htm"
+      },
+      {
+        "title": "Delhi High Court lets news publishers and music industry join ANI’s OpenAI appeal",
+        "site": "Pivot News",
+        "url": "https://pivotnews.ai/five/delhi-high-court-lets-news-publishers-and-music-industry"
       }
     ]
   },
@@ -11063,6 +11073,460 @@ const ARTICLES_BODY_2026_12 = {
         "title": "DeepSeek limits open-weight release of top models",
         "site": "CASRAI",
         "url": "https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026"
+      }
+    ]
+  },
+  "google-nano-banana-3-2026": {
+    "body": [
+      "Googleは12月8日、画像生成・編集モデル「Nano Banana 3」を発表した。同社が「これまでで最も精密な画像モデル」と位置づけるもので、画像の中の対象物をタップやプロンプトで分離し、残りを壊さずに部分だけ編集できる。Geminiアプリ、Google検索、Flow、Gemini APIなどで本日から世界展開する。",
+      "対象物の分離は、空間認識で画像の中の物体の境界を捉える仕組みだ。ポスターの見出しだけ差し替え、商品だけ動かして照明を自動で合わせ直す、16進カラーコードを指定して色を変える、といった編集ができる。画像を背景・物体・テキストに分解するレイヤー化にも対応し、隠れていた部分を補完しながら1層ずつ手を加えられる。",
+      "背景の透明化も加わった。ステッカーやアイコン、ロゴなどの素材を透明背景で作れるほか、既存の画像から被写体を抜き出せる。APIやFlowでは編集可能なSVGとして出力でき、テキストはベクトルファイルのまま書き換えや配置変更ができ、影は動的に変わり、ラベルは曲面に沿い、反射は背景に反応するといった場面に応じた効果も付く。",
+      "繰り返しの編集での一貫性も改善された。複数ターンの編集で構図を保ちながら要望に沿い、キャラクターや商品の見た目を場面をまたいで維持する。テキスト描画と翻訳、1Kと2Kのネイティブ生成、4K・8Kへのアップスケール、複数の参照画像によるブランドや作風の統一、アスペクト比の変更にも対応する。",
+      "Geminiアプリ側も画像体験を刷新した。ギャラリーからテンプレートや作風を選べるほか、参照画像や色・フォントを保存して独自のスタイルを作り、タグで呼び出して画像全体に適用できる。一度に最大4枚まで生成でき、Google AI ProとUltraでは10枚まで比べられる。Nano Banana 3の利用は18歳以上が対象だ。",
+      "生成・編集したすべての画像には、目に見えないSynthIDの透かしとC2PAのコンテンツクレデンシャルが付く。GeminiアプリやGoogle検索、ChromeのGemini、SynthID Detectorで来歴を確認できる。GoogleはZaha Hadid ArchitectsやTemi Cokerらクリエイターとの協業も進めている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Nano Banana 3の主な新機能（Google公式ブログ、2026年12月8日）",
+        "headers": [
+          "機能",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象物の分離",
+            "タップやプロンプトで物体の境界を捉え、その部分だけ編集できる"
+          ],
+          [
+            "レイヤー化",
+            "画像を背景・物体・テキストに分解し、隠れた部分を補完しながら1層ずつ編集できる"
+          ],
+          [
+            "色とフォントの制御",
+            "16進コードで色を指定し、フォント名でテキストの書体を変更できる"
+          ],
+          [
+            "透明背景",
+            "ステッカーやアイコンを透明背景で生成でき、既存画像から被写体を抜き出せる"
+          ],
+          [
+            "編集可能なSVG",
+            "APIとFlowで出力し、テキストや影・反射をベクトルファイルのまま調整できる"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 3,
+        "alt": "透明背景のステッカーの例",
+        "caption": "透明背景で作ったステッカーの例（出典：Google「Introducing Nano Banana 3」）",
+        "src": "articles/quote-google-nano-banana-3-stickers.webp"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+        "site": "Google",
+        "title": "Nano Banana 3 brings new image tools to Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      }
+    ]
+  },
+  "anthropic-cryptanalysis-ban-2026": {
+    "body": [
+      "Anthropicは12月8日、利用規約（Usage Policy）を改定し、Claudeを使って広く使われている暗号を破る新しい手法や改善された手法を開発すること、あるいはその暗号の安全性が依拠する数学的問題を解くことを禁じた。高度なモデルの数学的能力の加速を受けた措置で、同日、対象のサイバー安全策も拡張した。",
+      "強化された安全策はClaude Opus 5.5、Fable 5.2、Mythos 5.2で有効になり、Opusのセッションの0.006%未満に影響すると見込まれる。Cyber Verification Programの参加者を含むすべての顧客に適用され、安全策に引っかかった要請は近く「cryptanalysis」という区分で表示されるようになる。",
+      "禁止の対象は、現行の標準的な暗号アルゴリズムやそのポスト量子の代替、セキュアな通信プロトコルの設計を破る研究だ。一方で、アプリへの暗号の追加、暗号以外の量子アルゴリズムの開発、暗号コードのバグ探しは制限の対象外で、古い暗号スイートの修正や弱い乱数シードの是正など、既存の実践に沿った修正は引き続きできる。",
+      "Anthropicは、一部の正当な作業が誤って止められる可能性も認めている。新しい暗号の設計や、数論・計算複雑性理論など重なる数学研究が対象になることがあり、誤検出はClaude Codeの「/feedback」から報告できる。安全策は誤検出を減らす方向で調整を続けるという。",
+      "背景には、12月5日のAnthropicとOpenAIの共同声明がある。両社の研究者は未公開モデルのテスト中に、それぞれ別々にインターネット暗号の弱点を見つけたと公表した。NISTのポスト量子標準への影響はなく、手法や発見の時期は非公開としている。NSAとCISA、国家サイバー局長室は12月2日、直ちに広がる脅威ではないとしつつ、ポスト量子暗号への移行を急ぐよう求める共同声明を出している。",
+      "Reutersは、匿名の関係者の話として、NSAがOpenAI・Anthropic・Googleに暗号研究の一時停止を求め、正式な制限も検討していると報じた。NSAは12月8日、AI企業との連携を進めていると表明し、技術の進歩を遅らせているわけではないとしている。OpenAI側も12月5日の共同声明に沿って利用者向けの制限を設けている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "暗号をめぐるClaudeの利用規約 — 禁止されるものと対象外（Anthropic、2026年12月8日）",
+        "headers": [
+          "区分",
+          "内容"
+        ],
+        "rows": [
+          [
+            "禁止",
+            "広く使われている暗号を破る新しい手法・改善手法の開発、その数学的問題の解法"
+          ],
+          [
+            "対象",
+            "現行の標準暗号、ポスト量子の代替、セキュアな通信プロトコルの設計"
+          ],
+          [
+            "対象外",
+            "アプリへの暗号追加、暗号以外の量子アルゴリズム、暗号コードのバグ探し、古い暗号スイートの修正"
+          ],
+          [
+            "適用範囲",
+            "Opus 5.5・Fable 5.2・Mythos 5.2、Cyber Verification Programを含む全顧客"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      },
+      {
+        "site": "Nextgov/FCW",
+        "title": "NSA is teaming up with AI companies to tackle foreign spying threats",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/"
+      },
+      {
+        "site": "ETTelecom（Reuters）",
+        "title": "US NSA weighing restrictions on AI-powered cryptography work",
+        "url": "https://telecom.economictimes.indiatimes.com/news/internet/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/136545613"
+      }
+    ]
+  },
+  "nyt-sues-spacexsi-grok-2026": {
+    "body": [
+      "ニューヨーク・タイムズは12月7日、SpaceXのAI部門であるSpaceX Super Intelligence（SpaceXSI）を、米カリフォルニア州北部地区連邦地裁に提訴した。Grokが同紙の著作物を数百万件、許可なく学習に使ったと主張するもので、訴状は41ページ。SpaceXSIは旧xAIで、2026年2月にSpaceXが買収し、10月にSpaceX Super Intelligenceへ改名した。",
+      "訴状によると、Grokの基盤モデルの学習にはCommon Crawlなどのデータセットが使われ、Timesのコンテンツはユニークな記録が少なくとも1,600万件、総計6,600万件超が含まれていたという。Grokは求めに応じて有料記事の全文やほぼ原文のままの要約を出し、ある事例ではペイウォールを迂回して全文を取得したと利用者に説明したという。",
+      "訴状は、学習データの整形の際にバイラインや著作権表示といった著作権管理情報を意図的に除去したとして、デジタルミレニアム著作権法（DMCA）に基づく請求も含む。Timesは、Grokが有料記事を再現することで読者が同紙サイトを訪れる動機が減るとも主張している。",
+      "Timesが求めているのは、法定・補償的損害賠償と利益の返還、恒久的差し止め、Timesのコンテンツで構築されたGrokのモデルと学習セットの破棄だ。訴状自体は金額を特定しておらず、「数十億ドル規模の訴訟」との表現は一部メディアの呼び方だ。Times側は「数百万件の著作物を許可や補償なく盗んだ」とコメントしている。SpaceXSIは現時点でコメントしていない。",
+      "TimesのAI企業への著作権訴訟は、2023年12月のOpenAI・Microsoft提訴、2025年12月のPerplexity提訴に続く3件目で、11月にはBrave Softwareも別訴で提訴している。一方でTimesは2025年5月、Amazonと初の生成AIライセンス契約を結ぶなど、AI企業との提携も進めている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "NYTが訴状で求めているもの（訴状、2026年12月7日。事件番号 5:26-cv-15533）",
+        "headers": [
+          "求めているもの",
+          "内容"
+        ],
+        "rows": [
+          [
+            "損害賠償",
+            "法定・補償的損害賠償と利益の返還（金額は訴状では特定なし）"
+          ],
+          [
+            "恒久的差し止め",
+            "侵害行為の恒久的な差し止め"
+          ],
+          [
+            "モデルと学習データの破棄",
+            "Timesのコンテンツで構築されたGrokのモデルと学習セットの破棄"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+      },
+      {
+        "site": "TheWrap",
+        "title": "New York Times Sues Elon Musk's Grok AI Company for Copyright Infringement",
+        "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/"
+      },
+      {
+        "site": "The Daily Pioneer",
+        "title": "NYT sues Musk's SpaceXSI over Grok's use of its articles",
+        "url": "https://dailypioneer.com/technology/new-york-times-sues-elon-musks-spacexsi-over-groks-use-of-its-articles"
+      }
+    ]
+  },
+  "meta-muse-ember-1-1-2026": {
+    "body": [
+      "Metaは12月8日、Museファミリーで最小・効率重視のモデル「Muse Ember 1.1」を発表した。11月9日に出たEmber 1.0の更新版で、エージェントが繰り返す作業やコーディングの小タスク、長文の読解、サブエージェント用途を想定する。Muse CodeとMeta Model APIで本日から使える。",
+      "コンテキストは100万トークン、最大出力は51.2万トークンで、前世代と同じだ。料金は入力が100万トークンあたり0.07ドル、出力が0.35ドルで、入出力とも前世代から30%下がった。キャッシュ入力は0.002ドルで50%下がり、長文への追加料金は廃止された。Muse CodeとMeta Model APIでは12月15日23時59分（米太平洋時間）まで無料で使える。",
+      "効率の改善はアーキテクチャによるもので、Metaの試算では、25.6万トークンのコンテキストでも、生成1トークンあたりのコストは前世代の4.8万トークン時とほぼ同じだという。1トークンあたりのデコードは最大15ミリ秒。Metaは、タスクあたりのコストが前世代のほぼ半分になったとしている。",
+      "Metaが示したArtificial Analysisの計測では、Intelligence Indexは40.8で、タスクあたりのコストは0.077ドル。Ember 1.0は36.1で0.136ドル、Claude Haiku 5.5は37で0.411ドル、GPT-6 Lunaは28だった（Metaの表は四捨五入値で、精密値はそれぞれ36.5と27.9）。Terminal-Bench 4.1では54.0で、Ember 1.0の41.9から上がった。AutomationBench-AAでは42.2で、Ember 1.0の37.8、Haiku 5.5の13.9を上回る。これらはいずれもMetaの発表による数値で、独立した検証は確認できていない。",
+      "安全性は、Metaの「Superintelligence Scaling Framework」で評価され、化学・生物、サイバーセキュリティ、制御喪失の3領域で、緩和後のリスクは高リスクのしきい値を下回ったとしている。",
+      "提供先はMuse CodeとMeta Model API（モデル名はmuse-ember-1.1）のほか、Google Cloud、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel、Boxだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "Muse Ember 1.1の主な数値（Meta発表、Artificial Analysis計測。2026年12月8日）",
+        "headers": [
+          "項目",
+          "Ember 1.1",
+          "Ember 1.0",
+          "Claude Haiku 5.5"
+        ],
+        "rows": [
+          [
+            "Intelligence Index",
+            "40.8",
+            "36.1",
+            "37"
+          ],
+          [
+            "タスクあたりコスト",
+            "$0.077",
+            "$0.136",
+            "$0.411"
+          ],
+          [
+            "Terminal-Bench 4.1",
+            "54.0",
+            "41.9",
+            "—"
+          ],
+          [
+            "AutomationBench-AA",
+            "42.2",
+            "37.8",
+            "13.9"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Meta AI Research",
+        "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1"
+      },
+      {
+        "site": "Meta for Developers",
+        "title": "Build for everyday coding and agent workflows with Muse Ember 1.1",
+        "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+      },
+      {
+        "site": "9to5Mac",
+        "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
+        "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/"
+      }
+    ]
+  },
+  "claude-tag-ga-wag-2026": {
+    "body": [
+      "Anthropicは12月8日、SlackでClaudeに仕事を渡せる「Claude Tag」を、TeamとEnterpriseプランで正式提供にした。パブリックベータからの移行で、組織のOwnerが設定すると、Claudeが追加されたチャンネルのスレッドで「@Claude」とタグ付けして依頼できる。Claudeはチェックリストを投稿し、更新しながら結果をスレッドで共有する。",
+      "同日、エージェントの認証をめぐるオープン規格「Workload Authorization Grant（WAG）」の対応も始めた。WAGはOAuthを土台にした規格で、エージェントごとにプラットフォームが短命の認証情報を発行し、システム側の認可サーバーがそれを確認してスコープ付きのアクセストークンを返す。共有のAPIキーやサービスアカウントを使わず、各エージェントを追跡できる。",
+      "共有の認証情報では、どのエージェントが呼んでいるか分からず、必要以上の権限を与えがちで、1つのエージェントを止めるために鍵全体を交換する必要があった。WAGでは権限はエージェントごとに絞られ、取り消しもそのエージェントだけに及ぶ。Claude Tagでは管理者がWAGを使えるSlackチャンネルを選び、Claude Managed Agentsでは認証情報の保管庫からWAGを発行する。",
+      "WAGはClaude Tagでパブリックベータ、Claude Managed Agents（ホスト型とセルフホスト型）でプライベートベータとして提供される。MCPサーバー側ではDatadogとPostHogが対応し、IDプロバイダー側ではDefaktoが対応済みでOktaが対応を進めている。CVS Healthは、Managed Agentsで構築したエージェントを社内のMCPサーバーにつなぐのにWAGを使っている。",
+      "WAGはIETFドラフトとして提案されており、Anthropicのほか、Defakto、Okta、OpenAI、Ping Identityのエンジニアが共同で執筆している。Anthropicは、エージェントのプラットフォームやMCPサーバー、IDプロバイダーに規格への対応を呼びかけている。",
+      "同日のClaudeの変更履歴では、Intuit QuickBooksのプラグイン追加も案内された。また、Free・Pro・Max・UltraプランのチャットとClaude Coworkのモデル選択肢からClaude Sonnet 4.6が外れた。利用者はSonnet 5.5への切り替えが求められる。Claude CodeやTeam・Enterpriseプラン、APIは対象外だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "共有の認証情報とWAGの違い（Anthropic、2026年12月8日）",
+        "headers": [
+          "観点",
+          "共有APIキー・サービスアカウント",
+          "WAG"
+        ],
+        "rows": [
+          [
+            "呼び出し元の特定",
+            "できない",
+            "エージェントごとに追跡できる"
+          ],
+          [
+            "権限の範囲",
+            "必要以上になりがち",
+            "エージェントごとに絞れる"
+          ],
+          [
+            "取り消し",
+            "鍵全体の交換が必要",
+            "そのエージェントだけ取り消せる"
+          ],
+          [
+            "有効期限",
+            "長期の鍵を使い回す",
+            "短命の認証情報を発行する"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 2,
+        "alt": "WAGの仕組みを示す図。エージェントがプラットフォームから認証情報を受け取り、認可サーバーが確認してアクセストークンを返す流れ",
+        "caption": "WAGの仕組み（出典：Anthropic「Workload Authorization Grant」）",
+        "src": "articles/quote-anthropic-wag-diagram.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Workload Authorization Grant: an open standard for secure agent access",
+        "url": "https://claude.com/blog/workload-authorization-grant"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Claude Tag in Slack is now generally available",
+        "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Claude Sonnet 4.6 leaves the model selector",
+        "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
+      }
+    ]
+  },
+  "github-copilot-fusion-max-index-2026": {
+    "body": [
+      "GitHubは12月7日、Artificial AnalysisのCoding Agent Index v2.1で、コーディングエージェント「Copilot Fusion Max」が17エージェント中1位になったと発表した。スコアは60で、タスクあたりのコストは4.13ドル。2位のAntigravity CLI（Gemini 4 Neon）は59で6.86ドル、Claude Code（Fable 5.2）は58で15.47ドルだった。",
+      "Fusionは、1つのターンごとにどのモデルをどう組み合わせるかを決めるルーターだ。1つのモデルで処理する「Single」、効率的なモデルが試して判定役が採点し、弱ければ強いモデルに回す「Cascade」、最大3人の批評役が別モデルで検証する「Critique」の3つのワークフローと、Standard・High・Maxの3つの努力レベルを組み合わせる。Maxでは150超の計画が使える。",
+      "Terminal-Bench 4.1では、Fusion Maxは解決率71.2%で1位となり、Claude Code（Opus 5.5）とClaude Code（Fable 5.2）を5.4ポイント上回った。評価コストは2,000ドルで、Opus 5.5の4,700ドル、Fable 5.2の16,500ドルより安い。GitHubは、Claude Code（Opus 5.5）比でタスクあたり67%安く、トークン数は約半分、所要時間は半分以下としている。",
+      "Coding Agent Indexは、Terminal-Bench 4.1、FrontierCode-AA 2.0、SWE-Atlas-QnA-AAを均等に重み付けし、スコアとタスクあたりのコスト、トークン数、所要時間を並べる。コストは定価のAPI料金で、キャッシュ込みの計算だ。Fusion Maxは上位5エージェントで最も安いタスク単価で、キャッシュヒット率は95%で上位と並ぶ。",
+      "Copilot FusionはすべてのCopilotプランで一般提供されており、モデル選択画面でFusionを選んで努力レベルを指定する。使ったモデルごとに標準料金が課金されるが、有料プランでは12月31日までモデル料金が30%引きになる。管理者はFusionが使えるモデルを制御でき、既定にもできる。",
+      "指標の計測は2026年12月4日時点のもので、Fusion MaxはGitHub Copilot CLIで評価された。Artificial AnalysisはGitHubとは独立の評価機関で、GitHubはその結果を自社ブログで紹介している。結果やモデル、製品の挙動は今後の改善で変わりうる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Artificial Analysis Coding Agent Index v2.1 上位5エージェント（2026年12月4日時点、出典：Artificial Analysis／GitHub）",
+        "headers": [
+          "エージェント",
+          "指標",
+          "タスクあたりコスト",
+          "トークン／タスク",
+          "時間／タスク"
+        ],
+        "rows": [
+          [
+            "GitHub Copilot Fusion Max",
+            "60",
+            "$4.13",
+            "7.7M",
+            "30分"
+          ],
+          [
+            "Antigravity CLI、Gemini 4 Neon（xhigh）",
+            "59",
+            "$6.86",
+            "13.8M",
+            "31分"
+          ],
+          [
+            "Claude Code、Claude Fable 5.2（xhigh）",
+            "58",
+            "$15.47",
+            "9.8M",
+            "53分"
+          ],
+          [
+            "Devin Fusion、Claude Opus 5.5（max）＋ GPT-6 Luna（high）",
+            "58",
+            "$8.75",
+            "12.4M",
+            "55分"
+          ],
+          [
+            "Claude Code、Claude Opus 5.5（max）",
+            "58",
+            "$12.61",
+            "15.9M",
+            "66分"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 4,
+        "alt": "Coding Agent Indexとタスクあたりコストの散布図。Copilot Fusion Maxが最高スコアでパレートフロンティア上にある",
+        "caption": "Coding Agent Indexとタスクあたりコスト（出典：Artificial Analysis、2026年12月4日）",
+        "src": "articles/quote-github-fusion-aa-index.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      },
+      {
+        "site": "Artificial Analysis",
+        "title": "Coding Agent Index",
+        "url": "https://artificialanalysis.ai/agents/coding-agents"
+      }
+    ]
+  },
+  "microsoft-ai-safety-cant-wait-2026": {
+    "body": [
+      "Microsoftは12月8日、社長兼副会長のBrad Smith氏名義のブログと65ページの白書「AI Safety Can't Wait」を公表し、2027年上半期の超党派AI安全法の制定を議会に要請した。「AIは人間の制御を超えつつある」とし、業界の自主規制だけでは不十分だとする内容だ。ワシントンで各界のリーダーを集めた会合も開いている。",
+      "要請の柱は5つだ。（1）最も危険な能力の開発・利用への法的制限、（2）フロンティアモデルへの政府による発売前評価を含む安全規制、（3）クラウド事業者による顧客確認、（4）社会のレジリエンスとインシデント対応能力の構築、（5）国際協力だ。Smith氏は「政府と社会が、どのAIリスクを許容し、どれを民間には禁じるかを決めるべきだ」と書いている。",
+      "最も踏み込んだのは第2の柱で、最先端のフロンティアモデルについて、公開前の政府による評価を義務化し、危険と判断したモデルの公開を停止・延期する明確な法的権限を政府に与えるよう求めた。評価の対象は「真のフロンティア」に限り、中小企業やオープンウェイトモデルには負担をかけないとする。英国のAI Security Instituteを手本として挙げている。",
+      "第1の柱では、民間による暗号解読を目的としたAIの展開や、無制限の計算資源を使った自律的な再帰的自己改善を禁じるよう求めた。核や生物分野の例を引き、最も先端の研究は政府や国立研究所が担う形も検討すべきだとしている。暗号については、量子コンピューターへの備えだけでなく、AIの進歩がその時期を早める恐れにも触れた。",
+      "第3の柱はクラウド事業者への顧客確認（KYC）で、フロンティア規模の計算資源や高リスクなモデルへのアクセスに、銀行のマネーロンダリング対策にならった本人確認を求める。Microsoftは自社のFoundryではすでにリスクに応じた確認を行っているとし、大手事業者が中小事業者にツールを提供することも提案した。エージェントは「内部リスク」と同様に扱い、権限を分離して外部の制御で縛るべきだとも述べている。",
+      "第4の柱は重大なAIインシデントへの対応で、定義された重大インシデントの報告義務や、官民の連携、脆弱性やニアミスの情報共有を整える。報道によると、重大インシデントの初報は確認から72時間以内とする案が含まれる。第5の柱は国際協調で、1944年のシカゴ条約にならい、フロンティアモデルの共通安全基準と相互承認の枠組みを提案している。",
+      "この要請は、今週のAI安全をめぐる動きと直接つながる。12月5日にAnthropicとOpenAIが未公開モデルによる暗号の弱点発見を公表し、12月8日にはAnthropicがClaudeの利用規約に暗号解読の開発禁止を加えた。カリフォルニア州では同日、フロンティア開発企業への監査官常駐を求めるASSURE法案も提出された。Smith氏は、Anthropicの次期モデル学習延期やOpenAIの安全指標の動きを評価しつつ、自主的な対応だけでは足りないとしている。",
+      "上院のSlotkin議員も12月7日、フロンティア開発と再帰的自己改善の一時停止、州がガードレールを整えるまでのデータセンター建設の凍結、最高性能チップの中国への販売停止などを含むAI計画を公表している。法案ではなく提案の段階だ。Microsoftの要請が法律になるかは議会の動き次第で、政権内には規制強化が中国を利するとの反対もあると報じられている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "MicrosoftのAI安全法要請の5本柱（Microsoft公式ブログ、2026年12月8日）",
+        "headers": [
+          "柱",
+          "内容"
+        ],
+        "rows": [
+          [
+            "1. 最も危険な能力への法的制限",
+            "暗号解読AIや自律的な再帰的自己改善など、民間への提供を禁じる"
+          ],
+          [
+            "2. フロンティアモデルの安全規制",
+            "政府による発売前評価を義務化し、危険なモデルの公開停止・延期の権限を与える"
+          ],
+          [
+            "3. クラウド事業者の顧客確認",
+            "フロンティア規模の計算資源や高リスクモデルへのアクセスにKYCを適用する"
+          ],
+          [
+            "4. 社会のレジリエンスと対応能力",
+            "重大インシデントの報告義務、官民連携、脆弱性やニアミスの情報共有"
+          ],
+          [
+            "5. 国際協力",
+            "フロンティアモデルの共通安全基準と相互承認の枠組み"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 3,
+        "alt": "AI安全の5つのステップを示す図。最危険な能力への法的制限、フロンティアモデルの政府による評価、クラウド事業者の顧客確認、社会のレジリエンス、国際協力を挙げている",
+        "caption": "AI安全への5つのステップ（出典：Microsoft「AI safety can't wait」）",
+        "src": "articles/quote-microsoft-ai-safety-5-steps.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft",
+        "title": "AI safety can't wait — We need bold action now to protect the public",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+        "site": "Decrypt",
+        "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+        "url": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development"
+      },
+      {
+        "site": "StockAnalysis",
+        "title": "Microsoft asks Congress for AI safety law, with legal limits on most dangerous capabilities",
+        "url": "https://stockanalysis.com/news/microsoft-asks-congress-ai-safety-law/"
+      },
+      {
+        "site": "Slotkin上院議員事務所",
+        "title": "Slotkin Rolls Out AI Plan for Critical AI Oversight, an AI Bill of Rights, and Corporate Accountability",
+        "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"
       }
     ]
   }

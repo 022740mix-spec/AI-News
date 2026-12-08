@@ -21369,5 +21369,131 @@ export const ARTICLES_META = [
       "規制",
       "オープンソース"
     ]
+  },
+  {
+    "id": "google-nano-banana-3-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、画像モデル「Nano Banana 3」を発表 — 対象物をタップで分離し、レイヤー編集と透明背景に対応",
+    "excerpt": "Googleは12月8日、画像生成・編集モデル「Nano Banana 3」を発表した。対象物をタップやプロンプトで分離して部分だけ編集でき、画像をレイヤーに分解したり背景を透明にしたりできる。GeminiアプリやGoogle検索、Flow、Gemini APIなどで本日から世界展開する。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "画像生成",
+      "モデル",
+      "API"
+    ]
+  },
+  {
+    "id": "anthropic-cryptanalysis-ban-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Anthropic、Claudeの利用規約に「暗号解読の開発禁止」を追加 — Opus 5.5・Fable 5.2・Mythos 5.2で安全策を強化",
+    "excerpt": "Anthropicは12月8日、利用規約を改定し、Claudeを使って広く使われている暗号を破る新しい手法や、その数学的問題を解くことを禁じた。Opus 5.5、Fable 5.2、Mythos 5.2で安全策を強化し、対象の要請は近く「cryptanalysis」として分類される。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "暗号",
+      "規制",
+      "モデル"
+    ]
+  },
+  {
+    "id": "nyt-sues-spacexsi-grok-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "NYT、SpaceX Super Intelligenceを提訴 — Grokが数百万件の記事を無断で学習と主張",
+    "excerpt": "ニューヨーク・タイムズは12月7日、SpaceXのAI部門SpaceX Super Intelligenceを米連邦地裁に提訴した。Grokが数百万件の同紙記事を無断で学習し、原文をほぼそのまま再現するなどと主張。損害賠償と恒久的差し止め、モデルと学習データの破棄を求めている。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "xAI",
+      "SpaceX",
+      "訴訟",
+      "著作権"
+    ]
+  },
+  {
+    "id": "meta-muse-ember-1-1-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Meta、小型モデル「Muse Ember 1.1」を発表 — 価格を3割下げ、12月15日まで無料",
+    "excerpt": "Metaは12月8日、小型・効率重視モデル「Muse Ember 1.1」を発表した。100万トークンのコンテキストと最大51.2万トークンの出力を維持し、入力・出力の料金を前世代から30%引き下げた。Artificial AnalysisのIntelligence Indexは40.8で、Claude Haiku 5.5の37を上回る。12月15日まで無料で使える。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Meta",
+      "モデル",
+      "ベンチマーク",
+      "API"
+    ]
+  },
+  {
+    "id": "claude-tag-ga-wag-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude TagがSlackで正式提供に — エージェント専用の認証規格「WAG」もベータ公開",
+    "excerpt": "Anthropicは12月8日、SlackでClaudeに仕事を渡せる「Claude Tag」をTeamとEnterpriseで正式提供にした。あわせて、エージェントごとに短命の認証情報を発行するオープン規格「Workload Authorization Grant（WAG）」のベータも始めた。DatadogとPostHogのMCPサーバーが対応する。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Slack",
+      "エージェント",
+      "API"
+    ]
+  },
+  {
+    "id": "github-copilot-fusion-max-index-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "GitHub Copilot Fusion Max、コーディングエージェント指標で1位 — Claude Codeの3分の1のコストで",
+    "excerpt": "GitHubは12月7日、Artificial AnalysisのCoding Agent Index v2.1で「Copilot Fusion Max」が17エージェント中1位になったと発表した。スコアは60でタスクあたり4.13ドル。Claude Code（Opus 5.5）は58で12.61ドルだった。Terminal-Bench 4.1でも71.2%で首位。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-07",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "GitHub",
+      "コーディング",
+      "ベンチマーク",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "microsoft-ai-safety-cant-wait-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Microsoft、AI安全法の制定を議会に要請 — フロンティアモデルの発売停止権限や暗号解読AIの制限を求める",
+    "excerpt": "Microsoftは12月8日、社長兼副会長のBrad Smith氏名義のブログと65ページの白書で、2027年上半期の超党派AI安全法の制定を議会に要請した。最危険な能力への法的制限、フロンティアモデルの政府による発売前評価と発売停止・延期の権限、クラウド事業者への顧客確認など5本柱を示した。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Microsoft",
+      "規制",
+      "暗号",
+      "モデル"
+    ]
   }
 ];
