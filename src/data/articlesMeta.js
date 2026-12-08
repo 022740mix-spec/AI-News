@@ -21297,5 +21297,77 @@ export const ARTICLES_META = [
       "OpenClaw"
     ],
     "roundup": true
+  },
+  {
+    "id": "california-assure-act-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "カリフォルニア州、フロンティアAI開発企業への監査官常駐法案「ASSURE法」を提出 — Amodei氏は漏洩した連邦法案草案の行き過ぎを認める",
+    "excerpt": "カリフォルニア州議会で、フロンティアAIの開発企業に州が任命する監査官を常駐させ、緊急時には訓練・利用・公開の停止を命じられる「ASSURE法案（AB 1）」が提出された。同日、AnthropicのAmodei CEOは、漏洩した連邦法案草案について「連邦法の州法優先が広すぎた」「自分は全文を読んでいなかった」と認め、5つの安全措置の支持を表明した。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "カリフォルニア州",
+      "規制",
+      "Anthropic",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "interoperable-context-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI・Microsoft・NVIDIA・Notion、エージェントの「文脈」を持ち運べる共通基盤へ — 「Interoperable Context」作業部会を発足",
+    "excerpt": "OpenAI、Microsoft、NVIDIA、Notionの4社は12月7日、エージェントが持つ知識ベースやスキル、指示、成果物といった「文脈」を共通の形式と手順でほかのエージェントへ持ち運べるようにする作業部会「Interoperable Context」を発足したと共同書簡で発表した。会話履歴や記憶、パーソナライゼーションは対象外としうる。仕様や期限の発表はない。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "エージェント",
+      "Microsoft",
+      "NVIDIA",
+      "OpenAI",
+      "Notion"
+    ]
+  },
+  {
+    "id": "nvidia-neurips-open-models-2026",
+    "type": "news",
+    "category": "model",
+    "title": "NVIDIA、NeurIPS 2026でオープンモデル群を公開 — Nemotron-CascadeがBest Paperを受賞",
+    "excerpt": "NVIDIAは12月7日、NeurIPS 2026でオープンモデル群を公開したと発表した。領域ごとに段階的に学習する推論モデル「Nemotron-Cascade」がBest Paperを受賞し、14Bモデルが教師モデルのDeepSeek-R1-0528をコーディングで上回ったとしている。ブロック単位で文章を生成する「Nemotron-Labs-Sigma」や大気シミュレーションの「STRATA」も公開した。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "オープンソース",
+      "研究",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "deepseek-systemic-risk-policy-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "DeepSeek、公開翌日に消えた最上位モデルの公開制限ポリシー — 「フロンティア到達モデルは安全余裕なしに重み公開せず」",
+    "excerpt": "DeepSeekは12月3日、システムリスク管理ポリシーをTransparency Centerで公開し、最上位モデルは文書化された安全余裕なしに重みを公開しないとする枠組みを示した。翌12月4日には文書へのリンクが消え、PDFは現在アクセスできない。DeepSeekから撤回・改訂・移転の説明はない。",
+    "date": "2026-12-08",
+    "newsDate": "2026-12-03",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "DeepSeek",
+      "規制",
+      "オープンソース"
+    ]
   }
 ];

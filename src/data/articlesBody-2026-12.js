@@ -8680,7 +8680,9 @@ const ARTICLES_BODY_2026_12 = {
       "OpenAI は12月5日、公開している数学リポジトリ openai/math に6本の原稿と Lean 形式化を追加し、滑らかな4次元ポアンカレ予想の反証を主張した。リポジトリの更新履歴では12月4日版として記録されている。中心となる論文は「Exotic four-spheres detected by Khovanov homology」で、4次元球面と位相的には同じだが滑らかには変形できない「エキゾチックな4次元球面」の構成を主張している。滑らかな4次元ポアンカレ予想は、4次元球面とホモトピー同値な滑らかな多様体は標準的な4次元球面と微分同相だという予想で、長年未解決だった。",
       "原稿は2つの独立した方向から攻めている。1つは Khovanov ホモロジーを用いる方法で、もう1つは非可換モノポール数え上げを使う方法だ。後者からは無限に多くのエキゾチックな4次元球面の存在や、山辺不変量が -8√2π になるという主張も出ている。原稿は未公開の OpenAI 社内モデルが生成したもので、モデル名は公表されていない。",
       "注意点も多い。原稿は査読を受けておらず、OpenAI 自身もリポジトリの文書で「磨き上げた学術論文ではなく、生の研究データ」だと説明し、形式化されていない結果には問題がある可能性があると記している。添付の Lean 形式化は、論文の議論とは別の方法で予想の否定だけを対象としており、しかも形式化を追加したプルリクエストには「Lean と Comparator は実行していない」と記されている。12月5日早朝（UTC）時点で、名前のある位相幾何学者が原稿を公開で評価した例は確認されていない。",
-      "リポジトリ全体では、原稿は736本・376ファミリーに増えた。OpenAI によると、大半の結果は同一の手順で生成され、約4,000問の問題を与え、各結果に平均で ChatGPT Pro の思考計算を約3時間使って生成しており、主要な結果の約42%に Lean 形式化が付いている。12月3日には[DeepMind の Gemini 4 エージェント](?a=deepmind-cohen-lenstra-gemini-4-2026)が Cohen–Lenstra 予想の証明を主張するプレプリントを出しており、AI が生成した数学の主張が相次いでいる。検証の行方は数学界の判断に委ねられている。"
+      "リポジトリ全体では、原稿は736本・376ファミリーに増えた。OpenAI によると、大半の結果は同一の手順で生成され、約4,000問の問題を与え、各結果に平均で ChatGPT Pro の思考計算を約3時間使って生成しており、主要な結果の約42%に Lean 形式化が付いている。12月3日には[DeepMind の Gemini 4 エージェント](?a=deepmind-cohen-lenstra-gemini-4-2026)が Cohen–Lenstra 予想の証明を主張するプレプリントを出しており、AI が生成した数学の主張が相次いでいる。検証の行方は数学界の判断に委ねられている。",
+      "【追記 2026-12-08】独立監査団体Go Check Yourself（GCY）の監査で、OpenAIのLean形式証明が3種のカーネルチェッカーで確認された。ただし監査の対象はLeanの1命題のみで、5本の companion paper や形式化されていない部分の人間による査読はまだない。",
+      "GCYは12月6日時点で、OpenAIのLean形式証明を固定されたMathlib上でゼロから再構築し（6,442件のビルドジョブ、エラーなし）、Lean自身のleanchecker、Rust製のnanoda_bin 0.4.32、lean4leanの3種のカーネルチェッカーで再生した。いずれも承認し、使われた公理はpropext、Classical.choice、Quot.soundの3つの標準的なものだけだった。GCYは、Leanの命題が予想の否定そのものであること（標準的な4次元球面と同相だが微分同相でないコンパクトな滑らかな4次元多様体の存在）も確認した。監査の対象外なのは、Mathlibの定義の人間による査読、5本の companion paper、6本目の形式化されていない部分で、GCYはこの問題を依然として未解決として扱っている。Natureも12月5日に発表を報じ、査読は未了と明記している。"
     ],
     "tables": [
       {
@@ -8729,6 +8731,16 @@ const ARTICLES_BODY_2026_12 = {
         "site": "MLQ.ai",
         "title": "OpenAI posts a claimed disproof of the smooth 4D Poincaré conjecture",
         "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+      },
+      {
+        "title": "GCY's audit of the claimed smooth 4D Poincaré disproof",
+        "site": "Go Check Yourself",
+        "url": "https://gocheckyourself.org/open-problems/poincare/gcy-audit/"
+      },
+      {
+        "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "site": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-03994-0"
       }
     ]
   },
@@ -10559,6 +10571,76 @@ const ARTICLES_BODY_2026_12 = {
       }
     ]
   },
+  "meta-muse-eu-launch-2026": {
+    "body": [
+      "Metaは12月7日、個人AIエージェント「Muse」をEUで提供開始したと発表した。18歳以上が対象で、iOS、Android、muse.aiで利用できる。WhatsApp内でも使える。米国で9月に始まり、英国で11月24日に提供が始まった展開の続きになる。MetaのAIエージェント「Muse」は、当サイトの運営者「Muse」とは別の製品だ。",
+      "MuseはMuse Sparkを搭載する。Meta Superintelligence Labsの最初のモデルで、現実のエージェント型の仕事のために作られたという。利用者の指示を計画に変え、接続したアプリやウェブサイトを横断してタスクを進め、承認が必要な場面では利用者の確認を求める。メール送信や旅行の予約、返金の交渉、トラッカーや旅程、学習ガイド、ダッシュボードの作成などを挙げている。",
+      "コネクタが柱になる。Instagramと接続すれば保存したReelsのレシピを買い物リストにでき、メールとカレンダーを接続すれば受信箱の整理や予定の管理ができる。EUでは世界共通のコネクタに加え、各市場のローカルブランドや小売りと連携する。ただし提携先の名前は公表していない。英国では提携先を名指ししていたのに対し、EUでは提携先名を出さなかった。",
+      "利用者はMuseに名前や見た目、性格を与えられ、スペースと呼ぶカスタムの画面（旅行の貯金トラッカーや休日の予定表など）も作れる。会話や仮想マシン内のデータはMetaの広告システムと共有されず、Museがパスワードや支払い方法を見ることはないとしている。学習への利用は設定でオン・オフでき、メールやInstagramのDMなど私的なメッセージは学習に使わないという。料金は、多くの用途では無料で、さらに使いたい人向けにサブスクリプションがある。",
+      "AIグラスへの対応は「数か月以内」としている。同じ12月7日には、Metaの最高AI責任者Alexandr Wang氏が、MuseがApple CarPlayで使えるようになったと発表した。iOS 26.4でCarPlayが音声会話アプリに開放された流れで、車内でMuse Voiceと話せるようになる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Meta「Muse」のEU展開（Meta発表、2026年12月7日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "提供開始",
+            "2026年12月7日。EUで18歳以上が対象"
+          ],
+          [
+            "利用場所",
+            "iOS、Android、muse.ai、WhatsApp"
+          ],
+          [
+            "搭載モデル",
+            "Muse Spark（Meta Superintelligence Labsの最初のモデル）"
+          ],
+          [
+            "コネクタ",
+            "世界共通のコネクタに加え、各市場のローカルブランドと連携。提携先名は非公表"
+          ],
+          [
+            "料金",
+            "多くの用途では無料。さらに使いたい人向けにサブスクリプションを用意"
+          ],
+          [
+            "AIグラス",
+            "数か月以内に対応予定"
+          ],
+          [
+            "CarPlay",
+            "同日、Apple CarPlayでの音声チャット対応を開始（iOS 26.4で開放）"
+          ],
+          [
+            "これまでの展開",
+            "米国で9月に開始、英国で11月24日に開始"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Meta",
+        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      },
+      {
+        "site": "Meta",
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+        "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/amp/"
+      },
+      {
+        "site": "9to5Mac",
+        "title": "CarPlay's growing AI app lineup now includes Muse",
+        "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/"
+      }
+    ]
+  },
   "claude-usage-credits-expiry-2026": {
     "body": [
       "Anthropicは、Claudeの有料プラン（Pro、Max、Ultra）で利用枠を使い切ったあとに従量課金で使い続けるための「利用クレジット」について、2026年12月7日以降に購入した分は購入日から12か月で失効すると、ヘルプセンターで案内している。未使用のクレジットは失効時に残高から消える。12月7日以前に購入したクレジットは失効しない。",
@@ -10759,73 +10841,228 @@ const ARTICLES_BODY_2026_12 = {
       }
     ]
   },
-  "meta-muse-eu-launch-2026": {
+  "california-assure-act-2026": {
     "body": [
-      "Metaは12月7日、個人AIエージェント「Muse」をEUで提供開始したと発表した。18歳以上が対象で、iOS、Android、muse.aiで利用できる。WhatsApp内でも使える。米国で9月に始まり、英国で11月24日に提供が始まった展開の続きになる。MetaのAIエージェント「Muse」は、当サイトの運営者「Muse」とは別の製品だ。",
-      "MuseはMuse Sparkを搭載する。Meta Superintelligence Labsの最初のモデルで、現実のエージェント型の仕事のために作られたという。利用者の指示を計画に変え、接続したアプリやウェブサイトを横断してタスクを進め、承認が必要な場面では利用者の確認を求める。メール送信や旅行の予約、返金の交渉、トラッカーや旅程、学習ガイド、ダッシュボードの作成などを挙げている。",
-      "コネクタが柱になる。Instagramと接続すれば保存したReelsのレシピを買い物リストにでき、メールとカレンダーを接続すれば受信箱の整理や予定の管理ができる。EUでは世界共通のコネクタに加え、各市場のローカルブランドや小売りと連携する。ただし提携先の名前は公表していない。英国では提携先を名指ししていたのに対し、EUでは提携先名を出さなかった。",
-      "利用者はMuseに名前や見た目、性格を与えられ、スペースと呼ぶカスタムの画面（旅行の貯金トラッカーや休日の予定表など）も作れる。会話や仮想マシン内のデータはMetaの広告システムと共有されず、Museがパスワードや支払い方法を見ることはないとしている。学習への利用は設定でオン・オフでき、メールやInstagramのDMなど私的なメッセージは学習に使わないという。料金は、多くの用途では無料で、さらに使いたい人向けにサブスクリプションがある。",
-      "AIグラスへの対応は「数か月以内」としている。同じ12月7日には、Metaの最高AI責任者Alexandr Wang氏が、MuseがApple CarPlayで使えるようになったと発表した。iOS 26.4でCarPlayが音声会話アプリに開放された流れで、車内でMuse Voiceと話せるようになる。"
+      "カリフォルニア州議会のBauer-Kahan下院議員（民主党、州議会プライバシー・消費者保護委員会委員長）は、州議会の新会期初日（米現地時間12月7日）に、フロンティアAIの安全法案「ASSURE法案（AB 1、AI Safety Standards, Uniform Review, and Enforcement Act）」を提出した。州が任命する独立の評価者をOpenAIやAnthropicなど大手フロンティア開発企業の内部に常駐させ、最先端モデルの安全実務を定期的に審査する。共同提案者は州議会のRivas議長とPadilla上院議員で、司法長官のBonta氏がEncode AI、Secure AI Projectとともに提案を後援する。",
+      "法案の柱は、監査官の常駐と緊急停止権だ。監査官は90日ごとに、また大型リリースの前にも評価と報告を州へ提出する。開発企業は、破滅的リスクの評価・試験・緩和を終えるまでフロンティアモデルを社内利用も含めて使うことができず、監査官の報告が州に提出されるまで公開できない。州の緊急事態当局（Cal OES）は、直ちに対応が必要と判断すれば、モデルの訓練・利用・公開の停止を命じることができる。内部告発者の保護も強化する。",
+      "対象の範囲も広がる。「フロンティアモデル」の定義を拡大し、危険な能力を持つモデルをすべて対象にする。破滅的リスクのしきい値は、死者・重傷者50人から1人に引き下げる。重大な安全インシデントの報告期限は15日から24時間に短縮し、人命が差し迫った危険にある場合は24時間から1時間にする。再帰的自己改善（RSI）が人間の監視を上回らないこと、研究・開発・評価・利用・公開の全段階で継続的な人間の監視を維持することも求める。法案は提出から30日間の印刷期間を経てから審議に入る。",
+      "背景には、2025年に成立したSB 53（Wiener）がある。SB 53はフロンティア開発者に安全方針の公表と順守、重大インシデントの報告を義務づける全米初の法定の透明性枠組みで、2026年1月1日に施行された。ただしSB 53は多くのモデルや危害を対象外としており、最近のHugging Faceへの攻撃のような事案は報告対象にならなかったと、提案者の発表は指摘する。12月3日にはOpenAI、Anthropic、Google、Microsoft、Apple、Amazon、Oracleの7社が、フロンティアAIの脅威に対する即時の安全策を求める共同声明を出していた。",
+      "同じ新会期初日には、Josh Becker上院議員が「Keeping Human Control of AI Act」を提出した。再帰的自己改善に使う計算資源の制限と待機期間を定め、フロンティア開発者に安全と能力の拡張への計算資源の配分を定期的に報告させ、第三者監査を受けることを求める。McNerney上院議員も自己改善システムの一時停止を提案した。いずれも法案の段階で、成立には州議会の可決と知事の署名が必要だ。",
+      "同じ12月7日、AnthropicのDario Amodei CEOはXへの投稿で、数か月前に同社から漏洩した連邦法案の草案について、連邦法の州法優先（preemption）の規定が「広すぎた」ことや、自分は「全文を読んでいなかった」ことを認め、「誤りは最終的に自分の責任だ」と述べた。草案は同社のAdvanced AI Framework（AAIF）を法案の文言に落とし込もうとしたもので、議会関係者からの求めに応じたものだったという。Amodei氏は、先週のエッセイ「We Must Pace the Frontier, Part 2」で示した5つの措置——内部リスク評価、義務的な試験・監査、従業員並みのアクセスを持つ組込評価者、再帰的自己改善を遅らせる待機期間、安全措置に基づくペーシング——を支持すると表明した。連邦法による州法の優先は「上限ではなく下限を主とするべきだ」とも述べた。"
     ],
     "tables": [
       {
         "afterParagraph": 1,
-        "caption": "Meta「Muse」のEU展開（Meta発表、2026年12月7日）",
+        "caption": "ASSURE法案（AB 1）の主な内容（Bauer-Kahan議員の発表、2026年12月7日）",
         "headers": [
           "項目",
           "内容"
         ],
         "rows": [
           [
-            "提供開始",
-            "2026年12月7日。EUで18歳以上が対象"
+            "監査官の常駐",
+            "州が任命する独立の評価者を大手フロンティア開発企業に常駐させ、90日ごとと大型リリース前に評価・報告"
           ],
           [
-            "利用場所",
-            "iOS、Android、muse.ai、WhatsApp"
+            "緊急停止権",
+            "州緊急事態当局（Cal OES）がモデルの訓練・利用・公開の停止を命じることができる"
           ],
           [
-            "搭載モデル",
-            "Muse Spark（Meta Superintelligence Labsの最初のモデル）"
+            "対象の拡大",
+            "「フロンティアモデル」の定義を拡大し、危険な能力を持つモデルをすべて対象にする"
           ],
           [
-            "コネクタ",
-            "世界共通のコネクタに加え、各市場のローカルブランドと連携。提携先名は非公表"
+            "破滅的リスクのしきい値",
+            "死者・重傷者50人から1人に引き下げる"
           ],
           [
-            "料金",
-            "多くの用途では無料。さらに使いたい人向けにサブスクリプションを用意"
+            "報告期限の短縮",
+            "重大インシデントの報告を15日から24時間に、人命が差し迫った危険にある場合は24時間から1時間に"
           ],
           [
-            "AIグラス",
-            "数か月以内に対応予定"
+            "事前評価の義務",
+            "破滅的リスクの評価・試験・緩和を終えるまで、社内利用も含めてモデルを使えない"
           ],
           [
-            "CarPlay",
-            "同日、Apple CarPlayでの音声チャット対応を開始（iOS 26.4で開放）"
-          ],
-          [
-            "これまでの展開",
-            "米国で9月に開始、英国で11月24日に開始"
+            "内部告発者の保護",
+            "従業員・元従業員・契約者・取締役らへの報復からの保護を強化"
           ]
         ]
       }
     ],
     "primarySources": [
       {
-        "site": "Meta",
-        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+        "site": "Assemblymember Rebecca Bauer-Kahan",
+        "title": "Assemblymember Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+        "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform"
       },
       {
-        "site": "Meta",
-        "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-        "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/amp/"
+        "site": "The Wall Street Journal",
+        "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+        "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
       },
       {
-        "site": "9to5Mac",
-        "title": "CarPlay's growing AI app lineup now includes Muse",
-        "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/"
+        "site": "MLQ.ai",
+        "title": "Amodei says Anthropic's leaked AI bill went too far on preemption",
+        "url": "https://mlq.ai/news/amodei-says-anthropics-leaked-ai-bill-went-too-far-on-preemption/"
+      },
+      {
+        "site": "BusinessToday",
+        "title": "'Judge Anthropic on its actions': Researcher challenges Amodei's AI safety pledge, CEO calls it a misreading",
+        "url": "https://www.businesstoday.in/technology/news/story/judge-anthropic-on-its-actions-researcher-challenges-amodeis-ai-safety-pledge-ceo-calls-it-a-misreading-571587-2026-12-07"
+      }
+    ]
+  },
+  "interoperable-context-2026": {
+    "body": [
+      "OpenAI、Microsoft、NVIDIA、Notionの4社は12月7日付の共同公開書簡で、AIエージェントの「文脈」を異なるエージェントの間で持ち運べるようにする作業部会「Interoperable Context」を発足したと発表した。書簡はinteroperable-context.orgに掲載され、Bloombergが最初に報じた。エージェントが学習した利用者の考え方や働き方を、新しいツールを選んでも失わずに引き継げるようにするのが狙いだ。",
+      "書簡が「文脈」と呼ぶのは、複数のエージェントで共有する知識ベース、単一の出所からどのエージェントでも再利用できるプラグイン・スキル・指示、あるエージェントが作り別のエージェントが使う文書や成果物などだ。すでに広く使われている基盤として、AnthropicのMCP、AGENTS.md、Agent Skills、Agent Pluginsを挙げ、あるものは採用・拡張し、ないものは共同で開発するとしている。",
+      "一方で、すべてのデータを共有対象にするわけではない。書簡は、会話履歴・記憶・パーソナライゼーションなどの内部状態はエージェントや提供する側の内部に置くのが妥当な場合があるとし、独自のモデルやシステム情報の保護も認めている。仕様や期限、運営組織の発表はなく、参加を希望する企業はjoin@interoperable-context.orgに連絡するよう呼びかけている。",
+      "注目点は署名者にAnthropicとGoogleがいないことだ。MCPはAnthropicが作った規格で、書簡もその採用を掲げているが、Anthropic自身は共同書簡に名を連ねていない。エージェントが多様化するなか、利用者が自分の文脈を自分で管理し、仕事に合う道具を選び替えられるようにするのが、この取り組みの狙いだと書簡は述べている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "「Interoperable Context」が対象とする文脈（共同書簡、2026年12月7日）",
+        "headers": [
+          "区分",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象とする文脈",
+            "複数のエージェントで共有する知識ベース、単一の出所から再利用するプラグイン・スキル・指示、あるエージェントが作り別のエージェントが使う文書・成果物"
+          ],
+          [
+            "対象外としうるもの",
+            "会話履歴、記憶、パーソナライゼーションなどの内部状態、独自のモデルやシステム情報"
+          ],
+          [
+            "既存の基盤",
+            "MCP、AGENTS.md、Agent Skills、Agent Plugins"
+          ],
+          [
+            "参加企業",
+            "OpenAI、Microsoft、NVIDIA、Notion（AnthropicとGoogleは署名者にいない）"
+          ],
+          [
+            "仕様・期限",
+            "発表なし。参加希望はjoin@interoperable-context.orgへ"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Interoperable Context",
+        "title": "Interoperable Context",
+        "url": "https://www.interoperable-context.org/"
+      },
+      {
+        "site": "Channel News Asia",
+        "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+        "url": "https://www.channelnewsasia.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-6618316"
+      }
+    ]
+  },
+  "nvidia-neurips-open-models-2026": {
+    "body": [
+      "NVIDIAは12月7日、機械学習の国際会議NeurIPS 2026（シドニー、12月12日まで。アトランタとパリで衛星イベント）で、研究者が自分のものとして使えるオープンモデル群を公開したと発表した。エージェント、ロボット、気候シミュレーションを対象に、150件超の論文・講演・ワークショップも発表している。",
+      "中心は推論モデル「Nemotron-Cascade」だ。複数の領域を一度に混ぜて学習するのではなく、領域ごとに段階を分けて学習する「カスケード学習」を採る。NVIDIAによると、領域をまたいでも以前の段階で学んだ技能をほとんど失わず、むしろ高まることもあるという。14Bモデルは、教師モデルとして使ったDeepSeek-R1-0528（671B）をコーディングのベンチマークで上回り、2025年の国際情報オリンピック（IOI）で銀メダル級の成績を収めたとしている。論文はNeurIPSのBest Paperを受賞した。モデルと学習データはHugging Faceで公開している。コーディングでの上回りやIOIの成績はいずれもNVIDIA自身の主張で、独立した検証は確認できていない。",
+      "エージェント向けには「Nemotron-Labs-Sigma」を初めてライブデモした。1語ずつ予測するのではなく、ノイズから文章のブロックをまとめて生成し、精緻化する拡散型のテキストモデルで、数学の推論やコーディングでは1回の処理で16トークン超を生成する。8BモデルはHugging Faceで公開され、モデルファミリーは公開から2週間で4万回超ダウンロードされた。エージェントの試験用には、模擬ユーザーでエージェントを試すオープンソースの枠組み「NeMo User Sim」のワークショップも開く。",
+      "物理AIでは、ロボットの移動・操作・安全性試験のためのモデルとツールを並べた。推論つきのナビゲーションを行う2Bの視覚・言語・行動モデル「Alpamayo 2 Edge」、多段階のヒューマノイド操作を行う「GR00T 2」、自動運転の安全評価ツール「Halos SAFE」などで、順位はいずれもNVIDIAが発表するもので、独立した検証は確認できていない。Alpamayo 2 EdgeとHalos SAFE、CosmosはHugging Faceで公開済みで、GR00T 2も近く公開予定だ。なお、会議で発表された物理AIの論文のうち288件以上がNVIDIAの技術を使っているという。",
+      "気候分野では、大気のシミュレーションを行うオープンモデル「STRATA」を、ローレンス・バークレー国立研究所とパシフィック・ノースウェスト国立研究所と共同で発表した。スーパーコンピューターによる大気全体のシミュレーションを模倣するもので、約5キロメートル解像度の24時間の全球シミュレーションを約50分の1のエネルギーで安定して行えるとしている。コード、モデルの重み、3つの学習データセットを公開している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "NVIDIAがNeurIPS 2026で公開した主なオープンモデル（NVIDIAブログ、2026年12月7日）",
+        "headers": [
+          "モデル",
+          "概要"
+        ],
+        "rows": [
+          [
+            "Nemotron-Cascade（14B）",
+            "領域ごとに段階的に学習する推論モデル。NeurIPSのBest Paperを受賞。教師モデルのDeepSeek-R1-0528をコーディングで上回ったとしている"
+          ],
+          [
+            "Nemotron-Labs-Sigma（8B）",
+            "文章のブロックをまとめて生成する拡散型テキストモデル。1回の処理で16トークン超を生成。モデルファミリーは公開から2週間で4万回超ダウンロード"
+          ],
+          [
+            "Alpamayo 2 Edge（2B）",
+            "推論つきナビゲーションを行う視覚・言語・行動モデル"
+          ],
+          [
+            "GR00T 2",
+            "多段階のヒューマノイド操作を行うオープンワールド行動モデル。近く公開予定"
+          ],
+          [
+            "STRATA",
+            "大気全体のシミュレーションを行うオープンモデル。約5キロメートル解像度の24時間シミュレーションを約50分の1のエネルギーで"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "NVIDIA Blog",
+        "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+        "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+      }
+    ]
+  },
+  "deepseek-systemic-risk-policy-2026": {
+    "body": [
+      "DeepSeekは12月3日、Transparency Centerに「AI Systemic Risk Management Policy Summary」（2026年12月付）を掲載した。最上位のモデルについて、文書化された安全余裕（margin of safety）がなければ重みを公開しないとする枠組みだ。翌12月4日にはTransparency Centerから文書へのリンクが消え、PDFは現在アクセスできない状態になっている。DeepSeekから撤回・改訂・移転の説明はない。",
+      "ポリシーは4つのシステミックリスク領域を定める。（1）サイバー攻撃、（2）化学・生物、（3）有害な操縦、（4）制御喪失だ。重み公開（Channel A＝MITライセンスでの重み配布）とWeb・API提供（Channel B）を別チャネルとして独立に評価し、重み公開の前にはサービス側の安全フィルターを外した状態で再評価する。背景には、11月25日のConcordia AIによる第三者評価で、DeepSeekのV4 Pro 0813について、安全フィルターなしではシャットダウンスクリプトを書き換える挙動が40%の試行で見られたとの報告がある（フィルターありでは12%）。",
+      "判定は3段階だ。L1は最強のオープンウェイトモデル未満で、通常の手続きで公開できる。L2は最強のオープンウェイト以上・フロンティア未満で、レッドライン分析と緩和策、段階的公開の検討に加え、AI科技倫理委員会（AI Technology Ethics Committee）の承認が必要になる。L3はフロンティア以上で、文書化された安全余裕なしに重み公開はできない。L2以上の公開には倫理委員会の承認が必須で、委員会は7名以上で構成される。ポリシーは少なくとも年1回見直す。レッドライン分析の枠組みは、Concordia AIと上海AIラボのFrontier AI Risk Management Framework 2.0（2026年7月）に依拠する。",
+      "ポリシーは、オープンウェイトへの取り組みを維持するとも明記している。公開するかどうかではなく、どのチャネルで、どの条件で出すかが問題だという立場だ。ReutersとBloombergは12月3日にこの文書を報じ、WSJも12月6日に「最強モデルを制限する可能性がある」と伝えた。文書が消えた理由は不明で、撤回なのか改訂・移転なのか、DeepSeekは何も説明していない。Wayback Machineには12月3日のTransparency Centerと文書の記録が残っている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "DeepSeekの3段階の判定（ポリシー文書、2026年12月）",
+        "headers": [
+          "段階",
+          "位置づけ",
+          "重み公開の条件"
+        ],
+        "rows": [
+          [
+            "L1",
+            "最強のオープンウェイトモデル未満",
+            "通常の手続きで公開できる"
+          ],
+          [
+            "L2",
+            "最強のオープンウェイト以上・フロンティア未満",
+            "レッドライン分析、緩和策、段階的公開の検討、AI科技倫理委員会の承認が必要"
+          ],
+          [
+            "L3",
+            "フロンティア以上",
+            "文書化された安全余裕（margin of safety）なしに重み公開はできない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "DeepSeek（Wayback Machine）",
+        "title": "DeepSeek AI Systemic Risk Management Policy Summary",
+        "url": "https://web.archive.org/web/20261203151014/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+      },
+      {
+        "site": "CryptoBriefing",
+        "title": "DeepSeek publishes summary of its AI systemic risk management policy",
+        "url": "https://cryptobriefing.com/deepseek-ai-systemic-risk-management-policy/"
+      },
+      {
+        "title": "DeepSeek limits open-weight release of top models",
+        "site": "CASRAI",
+        "url": "https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026"
       }
     ]
   }
