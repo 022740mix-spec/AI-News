@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-08T15:00:00Z</updated>
+  <updated>2026-12-09T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】OpenAI、インド ANI 訴訟で控訴 — 海外サーバーでの学習にインド著作権法は及ばないと主張</title>
+    <link rel="alternate" type="text/html" href="?a=openai-ani-appeal-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-ani-appeal-2026:2026-12-09</id>
+    <updated>2026-12-09T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月8日、デリー高等裁判所の合議体（Chaudhary裁判官・Saxena裁判官）は、ANI側控訴への参加申請を認めた</summary>
+  </entry>
   <entry>
     <title>【追記】OpenAI の未公開モデル、4次元ポアンカレ予想の反証を主張 — 6本の原稿を公開、査読なし・Lean 未実行の注意点つき</title>
     <link rel="alternate" type="text/html" href="?a=openai-poincare-4d-disproof-claim-2026#article-history"/>
@@ -1195,14 +1203,6 @@
     <title>【取り下げ】【取り下げ】Runway Gen-5 レビュー — 動画生成のフロントランナー、映像制作者の新標準</title>
     <link rel="alternate" type="text/html" href="?a=runway-gen5-review#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:runway-gen5-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="retraction" label="取り下げ"/>
-    <summary>本記事を取り下げました。理由: 中心的な事実（Runway Gen-5 の発表・提供）を、Runway の公式資料と独立した報道のいずれでも確認できなかったため</summary>
-  </entry>
-  <entry>
-    <title>【取り下げ】【取り下げ】Runway Gen-5 発表 — 最大2分の高品質動画生成、物理シミュレーションとカメラ制御が大幅進化</title>
-    <link rel="alternate" type="text/html" href="?a=runway-gen5-video-generation-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:runway-gen5-video-generation-2026:2026-10-03</id>
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="retraction" label="取り下げ"/>
     <summary>本記事を取り下げました。理由: 中心的な事実（Runway Gen-5 の発表・提供）を、Runway の公式資料と独立した報道のいずれでも確認できなかったため</summary>
