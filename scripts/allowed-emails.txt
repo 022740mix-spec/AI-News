@@ -23,3 +23,8 @@ gemini@google.com
 # 月之暗面のプログラム公式ページに掲載されている公開の連絡先。応募の問い合わせ方法の説明に必要。
 # 企業の公開窓口アドレスであり、個人の連絡先ではない。
 ai4science@moonshot.ai
+
+# Interoperable Context 作業部会への参加連絡先（interoperable-context-2026）
+# 4社の共同書簡が参加希望の連絡先として公表しているアドレス。参加方法の説明に必要。
+# 作業部会の公開窓口アドレスであり、個人の連絡先ではない。
+join@interoperable-context.org

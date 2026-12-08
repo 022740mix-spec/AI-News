@@ -56,6 +56,38 @@
     <summary>Claude Code 2.1.339が公開された。Bedrock／Vertex／Foundryの/modelにHaiku 5.5を追加し、Code ModeにRemote Controlや/background、/forkを入れた。Copilot CLI 1.0.122はallow-allモードのサンドボックス強制に対応。Codex安定版0.174.0とOpenClaw 2026.12.4も取り上げる。</summary>
   </entry>
   <entry>
+    <title>カリフォルニア州、フロンティアAI開発企業への監査官常駐法案「ASSURE法」を提出 — Amodei氏は漏洩した連邦法案草案の行き過ぎを認める</title>
+    <link rel="alternate" type="text/html" href="?a=california-assure-act-2026"/>
+    <id>tag:ai-tool-news.jp,2026:california-assure-act-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>カリフォルニア州議会で、フロンティアAIの開発企業に州が任命する監査官を常駐させ、緊急時には訓練・利用・公開の停止を命じられる「ASSURE法案（AB 1）」が提出された。同日、AnthropicのAmodei CEOは、漏洩した連邦法案草案について「連邦法の州法優先が広すぎた」「自分は全文を読んでいなかった」と認め、5つの安全措置の支持を表明した。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI・Microsoft・NVIDIA・Notion、エージェントの「文脈」を持ち運べる共通基盤へ — 「Interoperable Context」作業部会を発足</title>
+    <link rel="alternate" type="text/html" href="?a=interoperable-context-2026"/>
+    <id>tag:ai-tool-news.jp,2026:interoperable-context-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>OpenAI、Microsoft、NVIDIA、Notionの4社は12月7日、エージェントが持つ知識ベースやスキル、指示、成果物といった「文脈」を共通の形式と手順でほかのエージェントへ持ち運べるようにする作業部会「Interoperable Context」を発足したと共同書簡で発表した。会話履歴や記憶、パーソナライゼーションは対象外としうる。仕様や期限の発表はない。</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA、NeurIPS 2026でオープンモデル群を公開 — Nemotron-CascadeがBest Paperを受賞</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-neurips-open-models-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nvidia-neurips-open-models-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>NVIDIAは12月7日、NeurIPS 2026でオープンモデル群を公開したと発表した。領域ごとに段階的に学習する推論モデル「Nemotron-Cascade」がBest Paperを受賞し、14Bモデルが教師モデルのDeepSeek-R1-0528をコーディングで上回ったとしている。ブロック単位で文章を生成する「Nemotron-Labs-Sigma」や大気シミュレーションの「STRATA」も公開した。</summary>
+  </entry>
+  <entry>
+    <title>DeepSeek、公開翌日に消えた最上位モデルの公開制限ポリシー — 「フロンティア到達モデルは安全余裕なしに重み公開せず」</title>
+    <link rel="alternate" type="text/html" href="?a=deepseek-systemic-risk-policy-2026"/>
+    <id>tag:ai-tool-news.jp,2026:deepseek-systemic-risk-policy-2026</id>
+    <published>2026-12-08T15:00:00Z</published>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <summary>DeepSeekは12月3日、システムリスク管理ポリシーをTransparency Centerで公開し、最上位モデルは文書化された安全余裕なしに重みを公開しないとする枠組みを示した。翌12月4日には文書へのリンクが消え、PDFは現在アクセスできない。DeepSeekから撤回・改訂・移転の説明はない。</summary>
+  </entry>
+  <entry>
     <title>Claude Codeを使った内部者のコード窃取、デンマークのFloatで発覚 — Anthropicは利用規約違反と回答</title>
     <link rel="alternate" type="text/html" href="?a=float-claude-code-insider-theft-2026"/>
     <id>tag:ai-tool-news.jp,2026:float-claude-code-insider-theft-2026</id>

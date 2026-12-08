@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-07T15:00:00Z</updated>
+  <updated>2026-12-08T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】OpenAI の未公開モデル、4次元ポアンカレ予想の反証を主張 — 6本の原稿を公開、査読なし・Lean 未実行の注意点つき</title>
+    <link rel="alternate" type="text/html" href="?a=openai-poincare-4d-disproof-claim-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-poincare-4d-disproof-claim-2026:2026-12-08</id>
+    <updated>2026-12-08T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>独立監査団体Go Check Yourself（GCY）の監査で、OpenAIのLean形式証明が3種のカーネルチェッカーで確認された</summary>
+  </entry>
   <entry>
     <title>【追記】Google、Antigravity の Gemini 利用枠をリセット — 3.8 Flash と 4 Argon を選択肢から削除</title>
     <link rel="alternate" type="text/html" href="?a=antigravity-gemini-quota-reset-2026#article-history"/>
@@ -1198,13 +1206,5 @@
     <updated>2026-10-03T15:00:00Z</updated>
     <category term="retraction" label="取り下げ"/>
     <summary>本記事を取り下げました。理由: 中心的な事実（Runway Gen-5 の発表・提供）を、Runway の公式資料と独立した報道のいずれでも確認できなかったため</summary>
-  </entry>
-  <entry>
-    <title>【訂正】【分析】Academy が Oscar の AI ルールを明確化 — AI 出演・AI 脚本は対象外、「人間の同意」と「人間の著作」を必須要件に</title>
-    <link rel="alternate" type="text/html" href="?a=academy-oscars-ai-acting-screenplay-ineligible-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:academy-oscars-ai-acting-screenplay-ineligible-2026:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Sora 2、Runway Gen5、Pika 等の生成動画 →（正）Sora 2、Runway（Gen-4.5）、Pika 等の生成動画 「Runway Gen-5」は、Runway…</summary>
   </entry>
 </feed>
