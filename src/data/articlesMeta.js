@@ -21371,6 +21371,24 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "microsoft-clickfix-opencode-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ClickFix攻撃が正規AIコーディングエージェント「OpenCode」を情報窃取に悪用 — Microsoftが確認",
+    "excerpt": "Microsoft Threat Intelligenceは12月8日、暗号資産ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に使われたと公表した。偽のreCAPTCHAからPowerShell経由で悪意ある拡張機能を仕込み、攻撃者管理のプロンプトでエージェントにCookieなどを盗ませる。拡張機能の削除だけでは除去できない。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "セキュリティ",
+      "エージェント",
+      "OpenCode"
+    ]
+  },
+  {
     "id": "google-nano-banana-3-2026",
     "type": "news",
     "category": "model",
@@ -21494,24 +21512,6 @@ export const ARTICLES_META = [
       "規制",
       "暗号",
       "モデル"
-    ]
-  },
-  {
-    "id": "microsoft-clickfix-opencode-2026",
-    "type": "news",
-    "category": "regulation",
-    "title": "ClickFix攻撃が正規AIコーディングエージェント「OpenCode」を情報窃取に悪用 — Microsoftが確認",
-    "excerpt": "Microsoft Threat Intelligenceは12月8日、暗号資産ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に使われたと公表した。偽のreCAPTCHAからPowerShell経由で悪意ある拡張機能を仕込み、攻撃者管理のプロンプトでエージェントにCookieなどを盗ませる。拡張機能の削除だけでは除去できない。",
-    "date": "2026-12-09",
-    "newsDate": "2026-12-08",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "Microsoft",
-      "セキュリティ",
-      "エージェント",
-      "OpenCode"
     ]
   },
   {

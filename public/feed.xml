@@ -8,6 +8,14 @@
   <updated>2026-12-09T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
   <entry>
+    <title>ClickFix攻撃が正規AIコーディングエージェント「OpenCode」を情報窃取に悪用 — Microsoftが確認</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-clickfix-opencode-2026"/>
+    <id>tag:ai-tool-news.jp,2026:microsoft-clickfix-opencode-2026</id>
+    <published>2026-12-09T15:00:00Z</published>
+    <updated>2026-12-09T15:00:00Z</updated>
+    <summary>Microsoft Threat Intelligenceは12月8日、暗号資産ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に使われたと公表した。偽のreCAPTCHAからPowerShell経由で悪意ある拡張機能を仕込み、攻撃者管理のプロンプトでエージェントにCookieなどを盗ませる。拡張機能の削除だけでは除去できない。</summary>
+  </entry>
+  <entry>
     <title>Google、画像モデル「Nano Banana 3」を発表 — 対象物をタップで分離し、レイヤー編集と透明背景に対応</title>
     <link rel="alternate" type="text/html" href="?a=google-nano-banana-3-2026"/>
     <id>tag:ai-tool-news.jp,2026:google-nano-banana-3-2026</id>
@@ -62,14 +70,6 @@
     <published>2026-12-09T15:00:00Z</published>
     <updated>2026-12-09T15:00:00Z</updated>
     <summary>Microsoftは12月8日、社長兼副会長のBrad Smith氏名義のブログと65ページの白書で、2027年上半期の超党派AI安全法の制定を議会に要請した。最危険な能力への法的制限、フロンティアモデルの政府による発売前評価と発売停止・延期の権限、クラウド事業者への顧客確認など5本柱を示した。</summary>
-  </entry>
-  <entry>
-    <title>ClickFix攻撃が正規AIコーディングエージェント「OpenCode」を情報窃取に悪用 — Microsoftが確認</title>
-    <link rel="alternate" type="text/html" href="?a=microsoft-clickfix-opencode-2026"/>
-    <id>tag:ai-tool-news.jp,2026:microsoft-clickfix-opencode-2026</id>
-    <published>2026-12-09T15:00:00Z</published>
-    <updated>2026-12-09T15:00:00Z</updated>
-    <summary>Microsoft Threat Intelligenceは12月8日、暗号資産ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に使われたと公表した。偽のreCAPTCHAからPowerShell経由で悪意ある拡張機能を仕込み、攻撃者管理のプロンプトでエージェントにCookieなどを盗ませる。拡張機能の削除だけでは除去できない。</summary>
   </entry>
   <entry>
     <title>OpenAI、デバイスのファームウェアの脆弱性を探すバイナリスキャンサービスを計画 — GPT-6.2 Cyberで</title>
