@@ -21585,5 +21585,131 @@ export const ARTICLES_META = [
       "セキュリティ",
       "オープンウェイト"
     ]
+  },
+  {
+    "id": "nvidia-10q-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NVIDIA、遅延していた10-Qを提出 — 売上1158億ドルで過去最高、内部統制の重大な不備も公表",
+    "excerpt": "NVIDIAは12月9日（米時間）、遅れていた2027年度第3四半期の10-QをSECに提出した。売上高は1158億ドルで前年同期比103%増と過去最高だったが、内部統制の重大な不備も認めた。フアンCEOの辞任と復職をめぐる経緯や、年俸1ドルへの減額も同日の8-Kで明らかになった。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "NVIDIA",
+      "決算",
+      "内部統制",
+      "ガバナンス"
+    ]
+  },
+  {
+    "id": "google-gemini-agent-minis-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google、Gemini agentを世界展開 — 専門エージェント「minis」とClaude・OpenAIモデルの選択肢も",
+    "excerpt": "Googleは12月9日、業務向けAIエージェント「Gemini agent」を世界展開すると発表した。専門特化した同僚エージェント「minis」がプレビューで始まり、Claude Opus 5.5とSonnet 5.5を管理者がオプトインで追加できる。OpenAIのモデルは来週からプレビューで提供される。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "エージェント",
+      "Workspace"
+    ]
+  },
+  {
+    "id": "openai-moonshot-violence-interventions-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、ChatGPTに暴力関連の早期介入を導入 — 警告・会話終了・24時間停止の3段階",
+    "excerpt": "OpenAIは12月9日、ChatGPTに暴力関連の早期介入策を導入すると発表した。暴力への持続的な関心を示す会話に、チャット内の自動警告、会話の終了、24時間のアカウント一時停止で対応する。暴力防止団体Moonshotとの共同開発で、介入策があるアカウントは危害の可能性を示すメッセージが平均43%少なかった。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "安全",
+      "Moonshot"
+    ]
+  },
+  {
+    "id": "meta-muse-messenger-2026",
+    "type": "news",
+    "category": "product",
+    "title": "MetaのMuse、MessengerとFacebookのチャットに拡大 — 利用者は1000万人超",
+    "excerpt": "Metaは12月9日、個人AIエージェント「Muse」をMessengerとFacebookのチャットで使えるようにした。InstagramのDM、WhatsAppに続く展開で、Metaの主要メッセージアプリへの対応が一巡した。利用者は1000万人を超え、最も多い用途はショッピングだという。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Meta",
+      "Muse",
+      "Messenger",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "claude-async-tools-risk-detection-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claudeに非同期ツールとエージェントのリスク検出 — 長時間の処理を待たずに作業を続け、危険な振る舞いを毎日点検",
+    "excerpt": "Anthropicは12月9日、ClaudeのMessages APIで「非同期ツール」を提供開始し、セルフホスト版Claude Managed Agentsにエージェントの危険な振る舞いを毎日点検する「リスク検出」を加えた。長時間のテスト実行などを待たずにClaudeが作業を続けられるようになり、資格情報の不正使用やデータの外部送信をHaiku 5.5が日次で点検する。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Messages API",
+      "Managed Agents"
+    ]
+  },
+  {
+    "id": "cohere-transcribe-2-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Cohere、オープンな音声認識モデル「Transcribe 2」を公開 — 英語WER 4.39%でオープン最速",
+    "excerpt": "Cohereは12月7日、オープンウェイトの音声認識モデル「Transcribe 2」と小型版「Transcribe 2 Nano」を公開した。英語の平均WERはTranscribe 2が4.39%でオープンウェイト最速、Nanoも5.22%で商用APIを上回る。14言語に対応し、単語レベルのタイムスタンプや自動言語検出も備える。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-07",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Cohere",
+      "音声認識",
+      "オープンモデル",
+      "Transcribe"
+    ]
+  },
+  {
+    "id": "uk-national-cyber-action-plan-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "英国、国家サイバー行動計画を発表 — 公共部門のランサムウェア支払いを世界初禁止、エージェント型AI防御に6000万ポンド",
+    "excerpt": "英国政府は12月9日、国家サイバー行動計画を発表した。公共部門と重要インフラ事業者へのランサムウェア支払いを世界初として禁止し、中・大企業に被害の報告を義務づける。エージェント型AIによる防御に6000万ポンド、エージェント型AIインシデントへの対応組織に4000万ポンドを投じる。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "英国",
+      "サイバーセキュリティ",
+      "AI安全",
+      "ランサムウェア"
+    ]
   }
 ];
