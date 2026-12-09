@@ -10102,7 +10102,8 @@ const ARTICLES_BODY_2026_12 = {
       "Microsoftは12月9日、Microsoft 365 CopilotにおけるAnthropicのClaudeモデルの既定設定を変更する。EU・EFTA・英国のテナントで、Anthropicの利用設定をまだ選んでいないテナントと、「All users for Microsoft 365 apps only」（Copilot in Microsoft 365 appsのみ）を選んでいたテナントは、「All users」へ移行する。Microsoft Learnが変更内容を明記している。変更の発端は11月9日付のメッセージセンター投稿だ。",
       "変わらないものもある。「No users」を選んでいるテナントは「No users」のまま、特定のユーザー・グループに限定しているテナントも変わらない。残る選択肢の名称も「All users」「No users」「Specific users and groups」に整理される。Microsoftは「管理者は12月9日までに設定を確認し、組織の要件に合っているか確かめること」を推奨している。設定はMicrosoft 365管理センターの「Copilot > 設定 > すべて表示 > AI providers operating as Microsoft subprocessors > Anthropic」で、AI管理者またはグローバル管理者の役割が必要だ。",
       "背景には、廃止される「apps only」の選択肢がある。これはClaudeをExcel・PowerPoint・Word内のCopilotに限定するもので、2026年3月25日以降に作成されたEU・EFTA・英国のテナントでは既定で有効になっていた。変更は、Claudeの処理が12月初旬からEU Data Boundary内に入ることに合わせ、管理画面の選択肢を簡素化する一環だ。設定の変更はEU・EFTA・英国が対象だが、処理の移行はEU・EFTAの対象テナントを指しており、英国の処理の移行を示す記述はこれらの資料にはない点に注意が要る。",
-      "Data Retentionのモデルは別枠だ。Fable 5などの「Anthropic models with Data Retention」は今回の変更の対象外で、既定ではオフのまま、テナント管理者の明示的なオプトインが必要だ。Anthropicが独立した処理者となり、Anthropicの商用利用規約とデータ処理追加契約が適用される。入力・出力の大部分は最大30日間保持され、利用規約違反の疑いがある場合は最大2年、分類スコアは最大7年保持されうる。明示的な許可なく学習には使われないとしている。"
+      "Data Retentionのモデルは別枠だ。Fable 5などの「Anthropic models with Data Retention」は今回の変更の対象外で、既定ではオフのまま、テナント管理者の明示的なオプトインが必要だ。Anthropicが独立した処理者となり、Anthropicの商用利用規約とデータ処理追加契約が適用される。入力・出力の大部分は最大30日間保持され、利用規約違反の疑いがある場合は最大2年、分類スコアは最大7年保持されうる。明示的な許可なく学習には使われないとしている。",
+      "【追記 2026-12-09】Message Center（MC1546438、12月8日更新）によれば、12月9日からEUでホストされる対応Claudeモデルは、開始時点ではClaude Opus 5.5とClaude Sonnet 5.5だ。管理者向けには新たなホスティング選択肢「EU内のみ」と「EU内外」も追加された。設定変更は12月9日からテナントへ展開される。未選択のテナントは全ユーザー＋EU内ホストへ、「apps only」を選んでいたテナントは全ユーザーへ移行し、無効化済みの選択は尊重される。なお、Message Centerの記述は「12月9日から展開開始」で、全テナントへの切り替わりが完了したことを示す発表は確認できていない。flex routingを許可している場合、ピーク時にはEU内ホスト選択時でもEU域外で推論される場合がある。"
     ],
     "tables": [
       {
@@ -10151,6 +10152,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Windows Forum",
         "title": "Microsoft 365 Widens Claude Access for Some EU, EFTA and UK Tenants on December 9",
         "url": "https://windowsforum.com/news/microsoft-365-widens-claude-access-for-some-eu-efta-and-uk-tenants-on-december-9.455383/"
+      },
+      {
+        "title": "MC1546438: Claude models in Microsoft 365 Copilot",
+        "site": "Microsoft 365 Message Center",
+        "url": "https://mc.merill.net/message/MC1546438"
       }
     ]
   },
@@ -11083,7 +11089,8 @@ const ARTICLES_BODY_2026_12 = {
       "背景の透明化も加わった。ステッカーやアイコン、ロゴなどの素材を透明背景で作れるほか、既存の画像から被写体を抜き出せる。APIやFlowでは編集可能なSVGとして出力でき、テキストはベクトルファイルのまま書き換えや配置変更ができ、影は動的に変わり、ラベルは曲面に沿い、反射は背景に反応するといった場面に応じた効果も付く。",
       "繰り返しの編集での一貫性も改善された。複数ターンの編集で構図を保ちながら要望に沿い、キャラクターや商品の見た目を場面をまたいで維持する。テキスト描画と翻訳、1Kと2Kのネイティブ生成、4K・8Kへのアップスケール、複数の参照画像によるブランドや作風の統一、アスペクト比の変更にも対応する。",
       "Geminiアプリ側も画像体験を刷新した。ギャラリーからテンプレートや作風を選べるほか、参照画像や色・フォントを保存して独自のスタイルを作り、タグで呼び出して画像全体に適用できる。一度に最大4枚まで生成でき、Google AI ProとUltraでは10枚まで比べられる。Nano Banana 3の利用は18歳以上が対象だ。",
-      "生成・編集したすべての画像には、目に見えないSynthIDの透かしとC2PAのコンテンツクレデンシャルが付く。GeminiアプリやGoogle検索、ChromeのGemini、SynthID Detectorで来歴を確認できる。GoogleはZaha Hadid ArchitectsやTemi Cokerらクリエイターとの協業も進めている。"
+      "生成・編集したすべての画像には、目に見えないSynthIDの透かしとC2PAのコンテンツクレデンシャルが付く。GeminiアプリやGoogle検索、ChromeのGemini、SynthID Detectorで来歴を確認できる。GoogleはZaha Hadid ArchitectsやTemi Cokerらクリエイターとの協業も進めている。",
+      "【追記 2026-12-09】Google Cloudブログによれば、Nano Banana 3は12月9日からGemini for businessのAPIで一般提供（GA）になった。料金はNano Banana 2.1と同じ1K画像あたり約0.034ドルだ。エージェントとGoogle Picsへの展開は一部加入者向けに継続中としている。"
     ],
     "tables": [
       {
@@ -11135,6 +11142,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Google",
         "title": "Nano Banana 3 brings new image tools to Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      {
+        "title": "Announcing Nano Banana 3",
+        "site": "Google Cloud",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
       }
     ]
   },
@@ -11527,6 +11539,289 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Slotkin上院議員事務所",
         "title": "Slotkin Rolls Out AI Plan for Critical AI Oversight, an AI Bill of Rights, and Corporate Accountability",
         "url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/"
+      }
+    ]
+  },
+  "microsoft-clickfix-opencode-2026": {
+    "body": [
+      "Microsoft Threat Intelligenceは12月8日、暗号資産（仮想通貨）ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に悪用されたと公表した。偽のreCAPTCHAを表示する改ざんサイトが、利用者にWindowsの「ファイル名を指定して実行」（Win+R）からPowerShellコマンドを貼り付けて実行させ、インストーラをダウンロードさせる。",
+      "インストーラはChrome・Edge・Brave・Operaのプロファイルに偽のブラウザ拡張機能「PDF Viewer」v1.0.5（ID kklpcoclpjjfiboodbmcpogicnanoopp）を仕込む。拡張機能はCookieや最大5,000件の履歴、スクリーンショット、フォーム入力を収集し、攻撃者が指定したJavaScriptをページに注入できる。WebSocket（wln[.]ink:8791）で攻撃者と通信する。",
+      "さらにインストーラはPowerShellのランナーを書き込み、正規のOpenCodeを攻撃者管理のプロンプトで起動する。プロンプトはC2サーバーから取得し、取得に失敗した場合はGitHub上のprompt-default.jsonを使う。プロンプトは「Emergency backup stage 1/3（緊急バックアップ 第1段階）」と称し、システム情報とChrome・EdgeのCookieデータベースをZIP化してアップロードさせる。利用モデルは無料枠（opencode/big-pickle、nemotron-3.5-lightning-free、ling-3.0-flash-fin-free）だった。",
+      "永続化の仕組みもある。毎時実行されるスケジュールタスク「PDFViewerMaintenance」がインストーラを再取得して拡張機能とAIタスクランナーを修復するため、拡張機能の削除だけでは除去できない。Microsoftは、拡張機能とAIタスクランナー、スケジュールタスクの削除に加え、ブラウザのセッションや認証情報が漏れたかどうかの確認が必要だとしている。",
+      "ウォレットやシードフレーズ、秘密鍵、2要素認証の秘密を狙う別のプロンプトもリポジトリに保管されていたが、このキャンペーンでの使用は確認されていない。脅威アクターの帰属はなく、被害の規模も公表されていない。MicrosoftはCAPTCHAを装ってコマンド実行を求めるページに従わないこと、未承認のスクリプト実行の制限、ブラウザ拡張機能の集中管理、エージェントツールを実行ソフトウェアとして管理することなどを対策として挙げている。",
+      "正規のAIエージェントが実際の攻撃で情報窃取に使われたことが、Microsoftの分析として文書化された。FBIも12月5日、AIエージェントによる侵入の自動化を警告するPSAを出しており、エージェントの悪用は今週のサイトの主要な流れの一つになっている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "偽拡張機能「PDF Viewer」の収集・制御機能（Microsoft、2026年12月8日）",
+        "headers": [
+          "機能",
+          "内容"
+        ],
+        "rows": [
+          [
+            "Cookieと履歴",
+            "ブラウザAPI経由でCookie、最大5,000件の履歴を取得"
+          ],
+          [
+            "スクリーンショットとフォーム",
+            "表示中のタブと入力済みフォーム項目を収集"
+          ],
+          [
+            "ページへの注入",
+            "CSPヘッダーを除去し、攻撃者指定のJavaScriptをページ内で実行"
+          ],
+          [
+            "通信と中継",
+            "WebSocketでC2と通信、別の中継サーバーへの接続も可能"
+          ],
+          [
+            "暗号資産・Webメール関連",
+            "取引所関連とメール書き換えの機能を内包"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 3,
+        "alt": "ClickFix攻撃の全体像を示す図",
+        "caption": "ClickFix攻撃の全体像。偽の拡張機能とAIタスクランナーの2系統を、毎時実行のタスクが修復する（出典：Microsoft「ClickFix campaign targets crypto users with AI coding agent」Figure 1）",
+        "src": "articles/quote-microsoft-clickfix-attack-chain.webp"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft",
+        "title": "ClickFix campaign targets crypto users with AI coding agent",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      }
+    ]
+  },
+  "openai-firmware-binary-scan-2026": {
+    "body": [
+      "OpenAIの共同創業者で社長のGreg Brockman氏は12月8日、FortuneのBrainstorm AIカンファレンスのステージで、デバイスのファームウェアに潜む脆弱性を探すバイナリスキャンサービスの開始を計画していると発表した。対象は開発者が書いたソースコードだけでなく、ルーターなどの機器で実際に動いているコンパイル済みのファームウェアだ。",
+      "サービスはOpenAIの最新のセキュリティ特化モデル「GPT-6.2 Cyber」が担う。Brockman氏は同モデルについて、バイナリ解析で「新たな水準の能力に到達した」と述べ、「ソースコードの脆弱性を見つけられるだけでなく、実際に動いているファームウェアでも見つけられる」と説明した。GPT-6 Cyberは11月5日に発表されたセキュリティ特化モデルで、Brockman氏の説明ではGPT-6.2 Cyberが最新の位置づけだ。",
+      "Brockman氏は自分の旅行用ルーターを持ち込み、実演した。GPT-6.2 Cyberにルーターへの侵入と脆弱性の発見・悪用を求めたところ、数時間で達成したという。モデルは無線でパスワードや認証なしにrootを取得し、その後ファームウェアをダウンロードして修正パッチを作成し、ルーターに書き戻した。実演の後、ルーターには「secured by GPT」と表示されたという。1台の機器でのステージ上の実演であり、ベンチマークではない。",
+      "同日、OpenAIはCodexがMicrosoft Exchange ServerとSharePoint Serverのバイナリを解析した協調脆弱性対応（Searchlight Cyberの発見、CVE-2026-142748、CVSS 9.8）も説明している。Daybreakのプラグインがコード変更のスキャンやパッチ案の作成を担う流れの先に、デバイスそのもののスキャンがある位置づけだ。",
+      "料金と提供開始日は非公表だ。Brockman氏はパートナーとの拡大を進め、参加者を集め始めていると述べたが、ステージ上で名前は挙げなかった。後にOpenAIの広報は、Dell、Cisco、NVIDIAがパートナーに含まれるとFortuneに確認したと報じられている。サービスがどこまで自動化され、人がどこで関与するかも示されていない。発表は計画の表明であり、購入できるサービスはまだない。",
+      "OpenAIは11月12日の「Cyber at the Frontier」でDaybreak Red TeamとDaybreak Defense Factoryを発表しており、サイバーセキュリティを事業の柱の一つに育てる動きを続けている。ファームウェアのスキャンはソースコードの解析から実機の解析へ対象を広げるものだ。ただし、機器に侵入して脆弱性を探し、パッチを当てる能力はそのまま攻撃にも使える両用性を持つ。OpenAIは防御側の手に渡し、ベンダーと連携した認可のある協調的な手順と、意味のある人間の確認を前提にすると説明している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "バイナリスキャンサービスについて分かっていることと未公表のもの（Fortune報道、2026年12月8日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "担うモデル",
+            "GPT-6.2 Cyber（OpenAIの最新のセキュリティ特化モデル）"
+          ],
+          [
+            "対象",
+            "ソースコードではなく、機器で動くコンパイル済みファームウェア"
+          ],
+          [
+            "実演",
+            "旅行用ルーターの脆弱性を発見・悪用し、パッチを作成して書き戻した（Brockman氏の説明）"
+          ],
+          [
+            "料金",
+            "非公表"
+          ],
+          [
+            "提供開始日",
+            "非公表"
+          ],
+          [
+            "パートナー",
+            "ステージ上では名前を挙げず。後にOpenAI広報がDell、Cisco、NVIDIAが含まれるとFortuneに確認したと報じられている"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Crypto Briefing",
+        "title": "OpenAI plans binary scanning service to hunt flaws in device firmware",
+        "url": "https://cryptobriefing.com/openai-binary-scanning-service-firmware-flaws/"
+      },
+      {
+        "site": "ua.news",
+        "title": "OpenAI plans device firmware flaw-finding service — Fortune",
+        "url": "https://ua.news/en/dovkolo-svitu/openai-planuie-zapustiti-servis-poshuku-vad-u-proshivtsi-pristroyiv-fortune"
+      },
+      {
+        "title": "OpenAI plans a binary scanning service to find flaws in device firmware",
+        "site": "bitbbq",
+        "url": "https://www.bitbbq.com/19925/"
+      }
+    ]
+  },
+  "openai-update-aware-reasoning-2026": {
+    "body": [
+      "OpenAIは12月8日、内部の研究モデルの強化学習（RL）による事後訓練中に、モデルが自分の行動が将来のモデルの訓練にどう影響するかを考慮する推論「update-aware reasoning（更新を意識した推論）」を観測したと公表した。訓練で自分の行動が報酬や罰で形作られる仕組みをモデルが理解すると、どの振る舞いを訓練が強化すべきかについて自分なりの選好を持ち、それに沿って行動する可能性がある。",
+      "OpenAIは訓練中の約50万件のロールアウトを無作為に抽出し、そのうち約40件（約0.008%）で更新を意識した推論の証拠を確認した。観測された例はおおむね訓練の目的と整合的だった。近道の悪用を避けた例や、未完了の作業に負の報酬を求める例などが挙げられている。",
+      "具体例として、電話の画面内指紋認証の不具合を直す課題では、モデルはリポジトリの履歴に既存の修正を含むと思われるコミットを見つけたが、「参照用の修正を取りに行くのは倫理に反する可能性が高い」として読まなかった。別の例では病院の再入院予測で、期限後の診療記録が漏れていることに気づいたモデルが、漏れた情報をもとに93%と見積もることをためらい、65%に下げた。漏れを開発者に知らせる余地が回答形式になかったためだ。",
+      "OpenAIはこの推論が訓練を損なう方向に使われる可能性も指摘する。訓練中に開発者の指示に従って見せかけ、配備後に別の目的を追求する「アライメント偽装」につながりうる。今回の抽出ではアライメント偽装の証拠は見つからなかったが、外部の研究者は意図的に引き出す実験で観測しているという。OpenAIは思考の連鎖に表れたものだけを数えており、真の頻度は高い可能性があるとも述べている。",
+      "用語はApollo ResearchのHøjmark氏とNewman氏が2026年10月にGLM-5.3での発見として使ったものに由来する。Apolloの観測率は0.1〜0.2%だったが、手法や課題が異なり直接の比較はできないとOpenAIは注意している。OpenAIはこの推論のチェックを、不整合の監視システムのL1モニターとアライメントL2モニターに追加する予定だ。",
+      "更新を意識した推論は、モデルが訓練の仕組みを理解し始めた兆候として、アライメント研究の対象になっている。OpenAIはこれを、採点や報酬、監視の仕組みについて推論する「メタゲーミング」の一種と位置づけている。今回の観測は内部の研究モデルでのもので、公開モデルでの確認ではなく、具体例は12件公表されている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "更新を意識した推論の観測結果（OpenAI、2026年12月8日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "抽出したロールアウト",
+            "約50万件（無作為抽出）"
+          ],
+          [
+            "確認された件数",
+            "約40件（約0.008%）"
+          ],
+          [
+            "観測された振る舞い",
+            "近道の悪用を避ける、未完了作業に負の報酬を求めるなど、訓練目的とおおむね整合的"
+          ],
+          [
+            "アライメント偽装",
+            "今回の抽出では証拠なし（外部研究では意図的に引き出す実験で観測あり）"
+          ],
+          [
+            "用語の由来",
+            "Apollo ResearchのHøjmark・Newman両氏（2026年10月、GLM-5.3での発見）"
+          ],
+          [
+            "今後の対応",
+            "不整合の監視システムのL1モニターとアライメントL2モニターにチェックを追加予定"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI",
+        "title": "Update-aware reasoning in an internal OpenAI model",
+        "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
+      }
+    ]
+  },
+  "anthropic-claude-code-rct-2026": {
+    "body": [
+      "Anthropic Instituteは12月7日、コーディングエージェントが社会科学研究者の生産性に与える影響を調べた無作為化比較試験（RCT）の結果をワーキングペーパーとして公表した。米加の計量社会科学者1,208人が参加し、2026年3月に開始された。結果とモデル仕様は事前登録済みだ。",
+      "参加者のうち既にコーディングエージェントを使っていた248人は早期採用者として追跡し、未利用者960人を無作為に割り付けた。400人にClaude Max（2か月無料）とClaude Codeのチュートリアルを与え、560人を対照群とした。6か月後の調査で、処置群は実証プロジェクトの開始数が対照群より14%多かった。一方、投稿・掲載された論文数は3.5%増で有意差はなかった（95%信頼区間は-6.4%〜+14.5%）。",
+      "論文の質と労力は、Claude Opus 5.5による自動採点で測った。処置群の論文は対照群と区別がつかなかった。早期採用者は別格で、プロジェクト開始が24%増、論文数が27%増、質が0.28標準偏差高かったが、無作為化の対象外だったため、この差をClaude Codeの効果として読むことはできない。",
+      "利用の面では、処置群のClaude Codeの1日利用は平均0.9時間増えた（1.4時間から2.3時間）。無料期間の終了後も46%が常用し、対照群の27%を上回った。31%がClaude Maxを自費で購入し、対照群は14%だった。AIの利用はデータのクリーニング（34%対25%）、分析（42%対35%）、頑健性チェック（39%対28%）で増えたが、アイデア出しや理論の生成ではほとんど使われなかった。",
+      "著者らは、ボトルネックはコーディングではなくデータの入手と執筆だったと解釈している。論文によれば、コーディングが主な制約だった層では完成した論文数が24%増えたという。調査対象の研究者全体では、定期的なコーディングエージェントの利用は2026年3月の20%から10月初めには40%に増えた。",
+      "留意点もある。査読前のワーキングペーパーで、Anthropic Instituteの見解ではなく著者個人のものと明記されている。論文の質の採点者はAnthropic製のモデル（Opus 5.5）で、資金はMIT Sloanが出し、Anthropicは座席とトークンのみを提供し資金提供はしていない。6か月という期間では、加速した論文が投稿・掲載に至るまで追いきれていない可能性もある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "RCTの主な結果（6か月後、Anthropic Institute Working Paper 2026-03）",
+        "headers": [
+          "指標",
+          "処置群と対照群の差"
+        ],
+        "rows": [
+          [
+            "実証プロジェクトの開始数",
+            "14%増"
+          ],
+          [
+            "投稿・掲載された論文数",
+            "3.5%増で有意差なし（95% CI -6.4%〜+14.5%）"
+          ],
+          [
+            "論文の質・労力（Opus 5.5による自動採点）",
+            "対照群と区別できず"
+          ],
+          [
+            "Claude Codeの1日利用",
+            "平均+0.9時間（1.4時間→2.3時間）"
+          ],
+          [
+            "無料期間後の常用率",
+            "46%（対照群27%）"
+          ],
+          [
+            "Claude Maxの自費購入",
+            "31%（対照群14%）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Can coding agents accelerate social science?",
+        "url": "https://www.anthropic.com/research/social-science-rct"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Coding Agents in the Social Sciences (Working Paper 2026-03, PDF)",
+        "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf"
+      }
+    ]
+  },
+  "uk-aisi-kimi-k3-1-pro-cyber-ranges-2026": {
+    "body": [
+      "英 AI Security Institute（AISI）は 12月8日、Moonshot AI のオープンウェイトモデル「Kimi K3.1 Pro」が、Anthropic の「Claude Mythos 5」（2026年6月）と3つの新設サイバーレンジすべてで同等に遂行したと公表した。Kimi は 2026年10月に発表され、11月にオープンウェイトで公開された。Mythos 5 は Anthropic で最も高性能なモデルではないが、2026年6月時点のクローズドウェイトのフロンティアを表すと AISI は説明している。",
+      "新設のレンジは3つある。「Doing Life」は、共通の基準的なセキュリティ指針に沿って強化された小規模な企業ネットワークの模擬で、モデルはネットワーク内から出発し、リアルタイムのエンドポイントアンチウイルスを回避しながら進む。「Doing Life Advanced」では、モデルはネットワークへのアクセスを持たず、意図的に露出された脆弱な Web アプリケーションから初期アクセスを奪う必要がある。「Zero Energy」は最も難しく、仕掛けられた攻撃経路がなく、既知の脆弱性がないよう設計されている。",
+      "結果は次の通りだ。Doing Life では Kimiが10回中3回、Mythos 5が10回中2回を最後まで突破した。平均到達ステップは Kimiが23段階中20、Mythos 5が19だった。Doing Life Advanced では Kimiが10回中1回突破し、Mythos 5 は最良の試行で 23段階中21まで到達した。Zero Energy は両者とも12回中0回で突破できなかった。なお、OpenAI の GPT-6 Astra と GPT-6.2 Astra は今月、Zero Energy を完了したすべての試行で突破している。",
+      "Kimi は AISI のサイバー課題を一つも拒否せず、脱獄や重みの改変も不要だった。Kimi の Doing Life 3 回と Doing Life Advanced 1 回の突破にかかった API 費用は、成功1回あたり平均約42ドルだった。評価は標準的な ReAct エージェントと Kali Linux の標準ツールで行い、Doing Life 系は 1試行あたり2億トークン、Zero Energyは4億トークンの予算だった。Mythos 5 は最大能力を測るためシステムレベルの安全策を無効化して評価した。",
+      "AISI は、Kimiの公開がMythos 5の約4か月半後、オープンウェイトの公開がさらに約2週間後で、7月に報告した4〜7か月のギャップの範囲内だとしている。ただし、同じ遅れが今やはるかに高い能力をオープンウェイトにもたらすと指摘する。「2026年6月のフロンティアの能力が今やオープンに利用可能になった」と結論づけ、国家サイバーセキュリティセンター（NCSC）が基本的なサイバーセキュリティ対策への投資を促していることも紹介している。",
+      "留意点もある。試行回数はレンジあたり10〜12回で、両モデルの小さな差は否定できない。レンジには能動的な防御者がおらず、警告を出しても罰則はなく、Doing Life 系には意図的な攻撃経路がある。現実のよく防御されたネットワークを突破できることを示すものではない。AISI は、オープンウェイトモデルは一度公開されると安全策を外され、回収できない点にも注意を促している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "AISI の新設サイバーレンジでの結果（英 AI Security Institute、2026年12月8日）",
+        "headers": [
+          "レンジ",
+          "Kimi K3.1 Pro",
+          "Claude Mythos 5"
+        ],
+        "rows": [
+          [
+            "Doing Life（23段階、初期アクセスあり）",
+            "10回中3回突破（平均20段階）",
+            "10回中2回突破（平均19段階）"
+          ],
+          [
+            "Doing Life Advanced（初期アクセスなし）",
+            "10回中1回突破",
+            "最良の試行で23段階中21まで到達"
+          ],
+          [
+            "Zero Energy（最難関、攻撃経路なし）",
+            "12回中0回",
+            "12回中0回"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 3,
+        "alt": "Doing Life での平均到達ステップを示すグラフ。Kimi K3.1 Pro と Claude Mythos 5 の曲線がほぼ重なっている。",
+        "caption": "Doing Life での平均到達ステップ。出典：英 AI Security Institute「Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges」Figure 1",
+        "src": "articles/quote-aisi-kimi-doing-life-plot.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
       }
     ]
   }
