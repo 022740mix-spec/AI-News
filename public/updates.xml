@@ -8,6 +8,22 @@
   <updated>2026-12-09T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】Google、画像モデル「Nano Banana 3」を発表 — 対象物をタップで分離し、レイヤー編集と透明背景に対応</title>
+    <link rel="alternate" type="text/html" href="?a=google-nano-banana-3-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:google-nano-banana-3-2026:2026-12-09</id>
+    <updated>2026-12-09T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Google Cloudブログによれば、Nano Banana 3は12月9日からGemini for businessのAPIで一般提供（GA）になった</summary>
+  </entry>
+  <entry>
+    <title>【追記】M365 CopilotのClaude、12月9日に既定で全ユーザーへ — EU・EFTA・英国で未選択テナントが対象</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-365-copilot-claude-default-on-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:microsoft-365-copilot-claude-default-on-2026:2026-12-09</id>
+    <updated>2026-12-09T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Message Center（MC1546438、12月8日更新）によれば、12月9日からEUでホストされる対応Claudeモデルは、開始時点ではClaude Opus 5.5とClaude…</summary>
+  </entry>
+  <entry>
     <title>【追記】OpenAI、インド ANI 訴訟で控訴 — 海外サーバーでの学習にインド著作権法は及ばないと主張</title>
     <link rel="alternate" type="text/html" href="?a=openai-ani-appeal-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-ani-appeal-2026:2026-12-09</id>
@@ -1190,21 +1206,5 @@
     <updated>2026-10-21T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>出典の削除。掲載していた PC Watch 報道（Yahoo!ニュース配信）の URL が現在 404 で、正しい URL を確認できなかったため外した</summary>
-  </entry>
-  <entry>
-    <title>【追記】PHP が10/21（水）14:00 UTC に重大な脆弱性2件の修正版を公開予告 — CVSS v4.0 9.2、公開前に棚卸しと更新の準備を</title>
-    <link rel="alternate" type="text/html" href="?a=php-critical-security-release-2026-10-21#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:php-critical-security-release-2026-10-21:2026-10-21</id>
-    <updated>2026-10-21T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>セキュリティ企業 GMO Flatt Security が技術ブログで、今回の脆弱性を「php2shell」と呼び、CVE-2026-109618 と CVE-2026-109619…（同日に 追記・追記・追記・追記・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【取り下げ】【取り下げ】Runway Gen-5 レビュー — 動画生成のフロントランナー、映像制作者の新標準</title>
-    <link rel="alternate" type="text/html" href="?a=runway-gen5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:runway-gen5-review:2026-10-03</id>
-    <updated>2026-10-03T15:00:00Z</updated>
-    <category term="retraction" label="取り下げ"/>
-    <summary>本記事を取り下げました。理由: 中心的な事実（Runway Gen-5 の発表・提供）を、Runway の公式資料と独立した報道のいずれでも確認できなかったため</summary>
   </entry>
 </feed>

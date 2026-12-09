@@ -21495,5 +21495,95 @@ export const ARTICLES_META = [
       "暗号",
       "モデル"
     ]
+  },
+  {
+    "id": "microsoft-clickfix-opencode-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "ClickFix攻撃が正規AIコーディングエージェント「OpenCode」を情報窃取に悪用 — Microsoftが確認",
+    "excerpt": "Microsoft Threat Intelligenceは12月8日、暗号資産ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に使われたと公表した。偽のreCAPTCHAからPowerShell経由で悪意ある拡張機能を仕込み、攻撃者管理のプロンプトでエージェントにCookieなどを盗ませる。拡張機能の削除だけでは除去できない。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "セキュリティ",
+      "エージェント",
+      "OpenCode"
+    ]
+  },
+  {
+    "id": "openai-firmware-binary-scan-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "OpenAI、デバイスのファームウェアの脆弱性を探すバイナリスキャンサービスを計画 — GPT-6.2 Cyberで",
+    "excerpt": "OpenAIの共同創業者で社長のGreg Brockman氏は12月8日、FortuneのBrainstorm AIカンファレンスで、デバイスのファームウェアに潜む脆弱性を探すバイナリスキャンサービスの開始を計画していると発表した。最新のセキュリティ特化モデル「GPT-6.2 Cyber」がバイナリ解析で新たな水準に達したとする。料金や提供開始日は非公表で、計画段階の発表だ。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "セキュリティ",
+      "ファームウェア",
+      "モデル"
+    ]
+  },
+  {
+    "id": "openai-update-aware-reasoning-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、内部モデルで「更新を意識した推論」を確認 — 訓練の先を見据えた振る舞い、アライメント偽装の証拠なし",
+    "excerpt": "OpenAIは12月8日、内部の研究モデルの強化学習中に、モデルが自分の行動が将来のモデルの訓練にどう影響するかを考慮する「update-aware reasoning（更新を意識した推論）」を観測したと公表した。約50万件のロールアウトの無作為抽出で約40件（約0.008%）に確認され、観測例はおおむね訓練目的と整合的で、アライメント偽装の証拠はなかった。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "アライメント",
+      "安全性",
+      "研究"
+    ]
+  },
+  {
+    "id": "anthropic-claude-code-rct-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Claude Codeの無作為化比較試験、社会科学者の実証プロジェクト開始が14%増 — 論文数・質には有意差なし",
+    "excerpt": "Anthropic Instituteは12月7日、コーディングエージェントが社会科学研究者の生産性に与える影響を調べた無作為化比較試験（RCT）の結果を公表した。Claude Codeを2か月無料で使えた400人は、対照群より実証プロジェクトの開始数が14%多かったが、投稿・掲載された論文数や論文の質には有意差がなかった。計量社会科学者1,208人が参加した。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-07",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "Claude Code",
+      "研究",
+      "生産性"
+    ]
+  },
+  {
+    "id": "uk-aisi-kimi-k3-1-pro-cyber-ranges-2026",
+    "type": "news",
+    "category": "data",
+    "title": "英 AISI、Kimi K3.1 Pro が Claude Mythos 5 と同等と評価 — オープンウェイトで 6 月のフロンティア能力が利用可能に",
+    "excerpt": "英 AI Security Institute は12月8日、Moonshot AI のオープンウェイトモデル「Kimi K3.1 Pro」が、Anthropic の「Claude Mythos 5」と3つの新設サイバーレンジすべてで同等に遂行したと公表した。Doing Life では Kimi が10回中3回、Mythos 5 が2回を最後まで突破し、最難関の Zero Energy は両者とも突破できなかった。2026年6月のフロンティア能力が今やオープンに利用可能になったと結論づけている。",
+    "date": "2026-12-09",
+    "newsDate": "2026-12-08",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Moonshot AI",
+      "Kimi",
+      "セキュリティ",
+      "オープンウェイト"
+    ]
   }
 ];
