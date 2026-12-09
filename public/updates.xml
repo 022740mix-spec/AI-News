@@ -24,6 +24,14 @@
     <summary>Message Center（MC1546438、12月8日更新）によれば、12月9日からEUでホストされる対応Claudeモデルは、開始時点ではClaude Opus 5.5とClaude…</summary>
   </entry>
   <entry>
+    <title>【追記】Huang 氏証言の続報 — 下院委員長らが「意図的な盲目」と批判、米上院銀行委は Lutnick 商務長官に召喚状</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-huang-house-testimony-followup-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:nvidia-huang-house-testimony-followup-2026:2026-12-09</id>
+    <updated>2026-12-09T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>米司法省は12月8日（米時間）、MegaspeedへのNVIDIA製チップ搭載サーバーの迂回をめぐり、中国籍の実業家シュウウェイ・サム・シャオ氏を起訴状の追加で起訴したと発表した</summary>
+  </entry>
+  <entry>
     <title>【追記】OpenAI、インド ANI 訴訟で控訴 — 海外サーバーでの学習にインド著作権法は及ばないと主張</title>
     <link rel="alternate" type="text/html" href="?a=openai-ani-appeal-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-ani-appeal-2026:2026-12-09</id>
@@ -1198,13 +1206,5 @@
     <updated>2026-10-21T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>出典の差し替え。ABC News の配信記事（URL）が現在 404 のため、同じ AP 配信記事を掲載した KATU のページに置き換えた</summary>
-  </entry>
-  <entry>
-    <title>【追記】Claude Code、5時間の上限に達しても区切りのよいところまで進める——週次枠から小さな固定分を使い、Pro は週1回・Max は毎回</title>
-    <link rel="alternate" type="text/html" href="?a=claude-code-wrap-up-allowance-5-hour-limit-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-code-wrap-up-allowance-5-hour-limit-2026:2026-10-21</id>
-    <updated>2026-10-21T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>出典の削除。掲載していた PC Watch 報道（Yahoo!ニュース配信）の URL が現在 404 で、正しい URL を確認できなかったため外した</summary>
   </entry>
 </feed>

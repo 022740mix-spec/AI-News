@@ -28,3 +28,8 @@ ai4science@moonshot.ai
 # 4社の共同書簡が参加希望の連絡先として公表しているアドレス。参加方法の説明に必要。
 # 作業部会の公開窓口アドレスであり、個人の連絡先ではない。
 join@interoperable-context.org
+
+# チームminisのメールアドレス形式（google-gemini-agent-minis-2026）
+# Google Workspaceブログが示すチームminis専用アドレスの形式例（name@agents.yourcompany.com）。
+# プレースホルダーであり、実在の連絡先ではない。
+name@agents.yourcompany.com

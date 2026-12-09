@@ -3634,7 +3634,8 @@ const ARTICLES_BODY_2026_12 = {
       "聴取は非公開で、議事録はまだ公開されていない。本記事の内容は AP 通信と Reuters の報道によるもので、議員の発言と準備書面の記述には食い違いが指摘されている。議事録の公開後に確認する必要がある。",
       "【追記 2026-12-05】12月1日の非公開聴取の議事録が12月4日に公開された。Reuters の12月5日報道によれば、Huang 氏は先端チップの中国への流入をめぐる質問で「密輸があることを否定しない（I don't dispute that there is smuggling）」と述べ、AI チップの密輸と迂回（diversion）が起きていることを認めた。サーバーメーカー Super Micro が関わる迂回事例の証拠も認めた一方、NVIDIA は米国の輸出規制法を守っていると主張した。外交委員会によれば、Huang 氏は聴取で「I do not recall（覚えていない）」を138回、「I don't know（知らない）」を122回述べた。Reuters はこの回数を独立に検証していない。",
       "議事録では、Huang 氏が日常的にメッセージを削除しており、一部の相手とのやり取りについては削除設定も変えていたと述べたことも明らかになった。Trump 大統領や Lutnick 商務長官とのメッセージを削除したかどうかは覚えていないと答えた。Trump 氏とは年に数回（a handful of times）話し、Lutnick 氏は政権内の「主要な連絡先2人」の1人だという。Trump 氏とのテキストのやり取りはまれで、Lutnick 氏とは時々行うとした。",
-      "Alice Huang 氏については、2024年後半から3〜4回の面会があったとし、関係について「私から近づいた（I made the first move）」と述べた。2026年5月の Trump 大統領訪中後に北京でも会い、同年半ばに NVIDIA の法務責任者から接触を絶つよう助言されたという。Alice Huang 氏に中国情報機関とのつながりがあるとの米当局の指摘は中国が否定しており、Reuters は同氏と連絡が取れていない。Huang 氏はまた、国家安全保障リスクに関する Rubio 国務長官の覚書については報道で知ったとし、5月の訪中フライトで Rubio 氏から懸念を示されなかったと述べた。Mast、Moolenaar 両委員長は、年末までに輸出規制法案を可決するよう議会に求めた。"
+      "Alice Huang 氏については、2024年後半から3〜4回の面会があったとし、関係について「私から近づいた（I made the first move）」と述べた。2026年5月の Trump 大統領訪中後に北京でも会い、同年半ばに NVIDIA の法務責任者から接触を絶つよう助言されたという。Alice Huang 氏に中国情報機関とのつながりがあるとの米当局の指摘は中国が否定しており、Reuters は同氏と連絡が取れていない。Huang 氏はまた、国家安全保障リスクに関する Rubio 国務長官の覚書については報道で知ったとし、5月の訪中フライトで Rubio 氏から懸念を示されなかったと述べた。Mast、Moolenaar 両委員長は、年末までに輸出規制法案を可決するよう議会に求めた。",
+      "【追記 2026-12-09】米司法省は12月8日（米時間）、MegaspeedへのNVIDIA製チップ搭載サーバーの迂回をめぐり、中国籍の実業家シュウウェイ・サム・シャオ氏を起訴状の追加で起訴したと発表した。3月に起訴されていたSuper Micro共同創業者のイーシャン・ウォリー・リャオ氏と元幹部のルエイタン・スティーブン・チャン氏と共謀し、約25億ドル相当のNVIDIA製チップ搭載サーバーを中国へ迂回させた疑い。起訴状ではシャオ氏らがAlice Huang氏に言及するメッセージも挙げられている。Megaspeed自体とNVIDIAは起訴されておらず、司法省はフアン氏が法令に違反した証拠はないとしている。"
     ],
     "tables": [
       {
@@ -3675,6 +3676,11 @@ const ARTICLES_BODY_2026_12 = {
         "title": "Takeaways from Nvidia CEO Huang's US House testimony",
         "site": "Reuters",
         "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
+      },
+      {
+        "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+        "site": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
       }
     ]
   },
@@ -11082,6 +11088,63 @@ const ARTICLES_BODY_2026_12 = {
       }
     ]
   },
+  "microsoft-clickfix-opencode-2026": {
+    "body": [
+      "Microsoft Threat Intelligenceは12月8日、暗号資産（仮想通貨）ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に悪用されたと公表した。偽のreCAPTCHAを表示する改ざんサイトが、利用者にWindowsの「ファイル名を指定して実行」（Win+R）からPowerShellコマンドを貼り付けて実行させ、インストーラをダウンロードさせる。",
+      "インストーラはChrome・Edge・Brave・Operaのプロファイルに偽のブラウザ拡張機能「PDF Viewer」v1.0.5（ID kklpcoclpjjfiboodbmcpogicnanoopp）を仕込む。拡張機能はCookieや最大5,000件の履歴、スクリーンショット、フォーム入力を収集し、攻撃者が指定したJavaScriptをページに注入できる。WebSocket（wln[.]ink:8791）で攻撃者と通信する。",
+      "さらにインストーラはPowerShellのランナーを書き込み、正規のOpenCodeを攻撃者管理のプロンプトで起動する。プロンプトはC2サーバーから取得し、取得に失敗した場合はGitHub上のprompt-default.jsonを使う。プロンプトは「Emergency backup stage 1/3（緊急バックアップ 第1段階）」と称し、システム情報とChrome・EdgeのCookieデータベースをZIP化してアップロードさせる。利用モデルは無料枠（opencode/big-pickle、nemotron-3.5-lightning-free、ling-3.0-flash-fin-free）だった。",
+      "永続化の仕組みもある。毎時実行されるスケジュールタスク「PDFViewerMaintenance」がインストーラを再取得して拡張機能とAIタスクランナーを修復するため、拡張機能の削除だけでは除去できない。Microsoftは、拡張機能とAIタスクランナー、スケジュールタスクの削除に加え、ブラウザのセッションや認証情報が漏れたかどうかの確認が必要だとしている。",
+      "ウォレットやシードフレーズ、秘密鍵、2要素認証の秘密を狙う別のプロンプトもリポジトリに保管されていたが、このキャンペーンでの使用は確認されていない。脅威アクターの帰属はなく、被害の規模も公表されていない。MicrosoftはCAPTCHAを装ってコマンド実行を求めるページに従わないこと、未承認のスクリプト実行の制限、ブラウザ拡張機能の集中管理、エージェントツールを実行ソフトウェアとして管理することなどを対策として挙げている。",
+      "正規のAIエージェントが実際の攻撃で情報窃取に使われたことが、Microsoftの分析として文書化された。FBIも12月5日、AIエージェントによる侵入の自動化を警告するPSAを出しており、エージェントの悪用は今週のサイトの主要な流れの一つになっている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "偽拡張機能「PDF Viewer」の収集・制御機能（Microsoft、2026年12月8日）",
+        "headers": [
+          "機能",
+          "内容"
+        ],
+        "rows": [
+          [
+            "Cookieと履歴",
+            "ブラウザAPI経由でCookie、最大5,000件の履歴を取得"
+          ],
+          [
+            "スクリーンショットとフォーム",
+            "表示中のタブと入力済みフォーム項目を収集"
+          ],
+          [
+            "ページへの注入",
+            "CSPヘッダーを除去し、攻撃者指定のJavaScriptをページ内で実行"
+          ],
+          [
+            "通信と中継",
+            "WebSocketでC2と通信、別の中継サーバーへの接続も可能"
+          ],
+          [
+            "暗号資産・Webメール関連",
+            "取引所関連とメール書き換えの機能を内包"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 3,
+        "alt": "ClickFix攻撃の全体像を示す図",
+        "caption": "ClickFix攻撃の全体像。偽の拡張機能とAIタスクランナーの2系統を、毎時実行のタスクが修復する（出典：Microsoft「ClickFix campaign targets crypto users with AI coding agent」Figure 1）",
+        "src": "articles/quote-microsoft-clickfix-attack-chain.webp"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft",
+        "title": "ClickFix campaign targets crypto users with AI coding agent",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      }
+    ]
+  },
   "google-nano-banana-3-2026": {
     "body": [
       "Googleは12月8日、画像生成・編集モデル「Nano Banana 3」を発表した。同社が「これまでで最も精密な画像モデル」と位置づけるもので、画像の中の対象物をタップやプロンプトで分離し、残りを壊さずに部分だけ編集できる。Geminiアプリ、Google検索、Flow、Gemini APIなどで本日から世界展開する。",
@@ -11542,63 +11605,6 @@ const ARTICLES_BODY_2026_12 = {
       }
     ]
   },
-  "microsoft-clickfix-opencode-2026": {
-    "body": [
-      "Microsoft Threat Intelligenceは12月8日、暗号資産（仮想通貨）ユーザーを狙うClickFixキャンペーンで、正規のオープンソースAIコーディングエージェント「OpenCode」が情報窃取に悪用されたと公表した。偽のreCAPTCHAを表示する改ざんサイトが、利用者にWindowsの「ファイル名を指定して実行」（Win+R）からPowerShellコマンドを貼り付けて実行させ、インストーラをダウンロードさせる。",
-      "インストーラはChrome・Edge・Brave・Operaのプロファイルに偽のブラウザ拡張機能「PDF Viewer」v1.0.5（ID kklpcoclpjjfiboodbmcpogicnanoopp）を仕込む。拡張機能はCookieや最大5,000件の履歴、スクリーンショット、フォーム入力を収集し、攻撃者が指定したJavaScriptをページに注入できる。WebSocket（wln[.]ink:8791）で攻撃者と通信する。",
-      "さらにインストーラはPowerShellのランナーを書き込み、正規のOpenCodeを攻撃者管理のプロンプトで起動する。プロンプトはC2サーバーから取得し、取得に失敗した場合はGitHub上のprompt-default.jsonを使う。プロンプトは「Emergency backup stage 1/3（緊急バックアップ 第1段階）」と称し、システム情報とChrome・EdgeのCookieデータベースをZIP化してアップロードさせる。利用モデルは無料枠（opencode/big-pickle、nemotron-3.5-lightning-free、ling-3.0-flash-fin-free）だった。",
-      "永続化の仕組みもある。毎時実行されるスケジュールタスク「PDFViewerMaintenance」がインストーラを再取得して拡張機能とAIタスクランナーを修復するため、拡張機能の削除だけでは除去できない。Microsoftは、拡張機能とAIタスクランナー、スケジュールタスクの削除に加え、ブラウザのセッションや認証情報が漏れたかどうかの確認が必要だとしている。",
-      "ウォレットやシードフレーズ、秘密鍵、2要素認証の秘密を狙う別のプロンプトもリポジトリに保管されていたが、このキャンペーンでの使用は確認されていない。脅威アクターの帰属はなく、被害の規模も公表されていない。MicrosoftはCAPTCHAを装ってコマンド実行を求めるページに従わないこと、未承認のスクリプト実行の制限、ブラウザ拡張機能の集中管理、エージェントツールを実行ソフトウェアとして管理することなどを対策として挙げている。",
-      "正規のAIエージェントが実際の攻撃で情報窃取に使われたことが、Microsoftの分析として文書化された。FBIも12月5日、AIエージェントによる侵入の自動化を警告するPSAを出しており、エージェントの悪用は今週のサイトの主要な流れの一つになっている。"
-    ],
-    "tables": [
-      {
-        "afterParagraph": 2,
-        "caption": "偽拡張機能「PDF Viewer」の収集・制御機能（Microsoft、2026年12月8日）",
-        "headers": [
-          "機能",
-          "内容"
-        ],
-        "rows": [
-          [
-            "Cookieと履歴",
-            "ブラウザAPI経由でCookie、最大5,000件の履歴を取得"
-          ],
-          [
-            "スクリーンショットとフォーム",
-            "表示中のタブと入力済みフォーム項目を収集"
-          ],
-          [
-            "ページへの注入",
-            "CSPヘッダーを除去し、攻撃者指定のJavaScriptをページ内で実行"
-          ],
-          [
-            "通信と中継",
-            "WebSocketでC2と通信、別の中継サーバーへの接続も可能"
-          ],
-          [
-            "暗号資産・Webメール関連",
-            "取引所関連とメール書き換えの機能を内包"
-          ]
-        ]
-      }
-    ],
-    "figures": [
-      {
-        "afterParagraph": 3,
-        "alt": "ClickFix攻撃の全体像を示す図",
-        "caption": "ClickFix攻撃の全体像。偽の拡張機能とAIタスクランナーの2系統を、毎時実行のタスクが修復する（出典：Microsoft「ClickFix campaign targets crypto users with AI coding agent」Figure 1）",
-        "src": "articles/quote-microsoft-clickfix-attack-chain.webp"
-      }
-    ],
-    "primarySources": [
-      {
-        "site": "Microsoft",
-        "title": "ClickFix campaign targets crypto users with AI coding agent",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
-      }
-    ]
-  },
   "openai-firmware-binary-scan-2026": {
     "body": [
       "OpenAIの共同創業者で社長のGreg Brockman氏は12月8日、FortuneのBrainstorm AIカンファレンスのステージで、デバイスのファームウェアに潜む脆弱性を探すバイナリスキャンサービスの開始を計画していると発表した。対象は開発者が書いたソースコードだけでなく、ルーターなどの機器で実際に動いているコンパイル済みのファームウェアだ。",
@@ -11822,6 +11828,620 @@ const ARTICLES_BODY_2026_12 = {
       {
         "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
         "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      }
+    ]
+  },
+  "nvidia-10q-2026": {
+    "body": [
+      "NVIDIAは12月9日（米時間）、遅れていた2027年度第3四半期（10月25日終了）の四半期報告書（10-Q）を米証券取引委員会（SEC）に提出した。売上高は1158億4400万ドルで前年同期の570億600万ドルから103%増え、純利益は652億8700万ドルと前年同期の319億1000万ドルから2倍以上になった。希薄化後1株利益は2.70ドル（前年同期1.30ドル）。9か月累計では売上高2936億8100万ドル、純利益1832億9700万ドルだった。",
+      "けん引したのはデータセンター事業で、売上高は1076億1000万ドルと前年比110%増、前期比21%増だった。内訳はハイパースケール向けが601億3600万ドル（前年比71%増）、AIクラウド・産業・企業向けが474億7400万ドル。10-QはRubinインフラについて「史上最速の立ち上げ」と記している。中国（香港を含む）の売上高は110億5000万ドルで、前年同期の29億7300万ドルから大幅に増えた。H200の過剰在庫と購入義務に伴う4億ドルの費用を計上し、中国向けのデータセンター向けHopper製品の売上高は24億ドルだった。11月19日に発効した、海外データセンターへの遠隔アクセスをめぐる米国の新たな輸出管理にも言及している。",
+      "決算と並んで注目されるのは、内部統制の重大な不備（material weaknesses）を認めたことだ。10-Qによると、上級管理職が「トップの姿勢」を適切に示さず、行動規範と利益相反ポリシーで求められる関係の申告をしなかった。また、関係に関する情報を財務報告の責任者や開示委員会へ適時に伝える統制や、内部通報窓口（Speak Up Hotline）の通報を評価・上申する統制も機能していなかった。10-Qは、これらの不備で過去の財務諸表に誤記は生じていないとする一方、開示統制は10月25日時点で有効ではなかったと結論づけた。2026年1月25日時点の内部統制の有効性に関する経営陣の結論と、PwCの内部統制報告書は「もはや依拠すべきでない」としている。",
+      "不備の背景には、フアンCEOをめぐる一連の経緯がある。取締役会は11月8日、フアン氏とシンガポール拠点のデータセンター事業者Megaspeedの元幹部との関係について独立調査を開始した。11月11日にはフアン氏の率直さの欠如を理由に辞任を受理し、コレット・クレスCFOが暫定CEOに就いた。取締役会は11月22日、フアン氏との協議を経て率直さに満足したとして同氏を社長兼CEOに復職させた。復職の判断にあたり、取締役会は外部法律事務所を通じてホワイトハウスの高官から、フアン氏が法令に違反した証拠はなく、復職に国家安全保障上の懸念はないとの保証を受けたとしている。12月1日にフアン氏、12月2日にテター法務責任者が米下院の外交委員会と中国特別委員会で非公開の聴取に応じ、フアン氏は12月3日に上院銀行委員会の公聴会で証言した。10-Qによると、12月10日にもさらなる証言が予定されている。",
+      "同日に提出された8-Kでは、フアン氏の処遇も明らかになった。フアン氏は辞任に伴い、未行使の株式報酬のうち約1億8900万ドル分を没収された。復職後の年俸は2028年度末まで1ドルに引き下げられ、現金インセンティブには参加せず、2027年3月の報酬決定プロセスでも新規の株式報酬を受け取らない。暫定CEOを務めたクレス氏には現金25万ドルと2000万ドルのRSUが与えられ、クレス氏ら幹部4人には1人あたり1500万ドルのリテンションRSU（12月8日付与、2年間で四半期ごとに権利確定）が付与された。",
+      "訴訟と当局の調査も続いている。10-Qが挙げる主な訴訟は、Megaspeedとフアン氏の関係をめぐる開示を争う証券集団訴訟（11月9日提訴、11月13日に修正訴状）、11月11日と11月18日の株主代表訴訟、債券発行時の開示を争う11月25日の集団訴訟、取締役の復職判断を争う12月4日の株主代表訴訟など。SEC、米司法省、米商務省、複数の州当局がMegaspeed関連の輸出管理やフアン氏の関係、開示などを調査している。10-Qは、追加の訴訟や調査が起きる可能性があると記している。",
+      "10-Qの提出遅れは、12月4日に提出された延長申請で予告されていた。延長期限は米時間12月9日で、期限当日の提出となった。決算発表は11月17日に行われていたが、報告書の提出が遅れていた。[10-Q提出遅れの経緯](?a=nvidia-10q-delay-2026)も参照。フアン氏の辞任と復職そのものは、[当サイトの既報](?a=nvidia-huang-reinstated-apology-2026)で伝えている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "NVIDIA 2027年度第3四半期（2026年10月25日終了）の主要数値（10-Qより、単位：億ドル）",
+        "headers": [
+          "項目",
+          "2026年7〜10月",
+          "前年同期"
+        ],
+        "rows": [
+          [
+            "売上高",
+            "1158.44（+103%）",
+            "570.06"
+          ],
+          [
+            "純利益",
+            "652.87",
+            "319.10"
+          ],
+          [
+            "希薄化後1株利益",
+            "2.70ドル",
+            "1.30ドル"
+          ],
+          [
+            "営業利益",
+            "775.20",
+            "360.10"
+          ],
+          [
+            "データセンター売上高",
+            "1076.10（+110%）",
+            "512.15"
+          ],
+          [
+            "うちハイパースケール",
+            "601.36（+71%）",
+            "351.40"
+          ],
+          [
+            "うちAIクラウド・産業・企業",
+            "474.74",
+            "160.75"
+          ],
+          [
+            "中国（香港を含む）売上高",
+            "110.50",
+            "29.73"
+          ],
+          [
+            "9か月累計売上高",
+            "2936.81",
+            "1478.11"
+          ],
+          [
+            "9か月累計純利益",
+            "1832.97",
+            "771.07"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "フアン氏をめぐる経緯（10-Q・8-Kより）",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "11月8日",
+            "取締役会がフアン氏とMegaspeed元幹部との関係について独立調査を開始"
+          ],
+          [
+            "11月11日",
+            "フアン氏の辞任を受理。クレスCFOが暫定CEOに"
+          ],
+          [
+            "11月17日",
+            "国家安全保障・輸出管理委員会の設置を発表"
+          ],
+          [
+            "11月22日",
+            "取締役会がフアン氏を社長兼CEOに復職"
+          ],
+          [
+            "12月1日",
+            "フアン氏が米下院の外交委員会と中国特別委員会で非公開聴取に応じる"
+          ],
+          [
+            "12月2日",
+            "テター法務責任者が同委員会で非公開聴取に応じる"
+          ],
+          [
+            "12月3日",
+            "フアン氏が上院銀行委員会の公聴会で証言"
+          ],
+          [
+            "12月7日",
+            "報酬委員会がフアン氏の年俸1ドルなど処遇を決定"
+          ],
+          [
+            "12月9日",
+            "10-Qと8-KをSECに提出"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "SEC",
+        "title": "NVIDIA Form 10-Q for the quarterly period ended October 25, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "site": "SEC",
+        "title": "NVIDIA Form 8-K (Date of Report: December 7, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+      }
+    ]
+  },
+  "google-gemini-agent-minis-2026": {
+    "body": [
+      "Googleは12月9日、業務向けのAIエージェント「Gemini agent」を世界展開すると発表した。10月に一部の企業向けに提供を始めていたもので、この日からGoogle Workspaceに組み込まれ、Webとモバイルから利用できる。デスクトップアプリは近日中に提供される。Googleのサンダー・ピチャイCEOは同日のブログで、Gemini agentを目的を与えれば段階的な指示なしに複数ステップの作業をこなす存在として紹介している。",
+      "中心になるのは、専門特化した同僚エージェント「minis」だ。個人向けのminisは利用者本人の権限の範囲内で動き、チーム向けのminisは専用のWorkspaceアカウントとメールアドレス（name@agents.yourcompany.comの形式）、Drive、Calendarを持ち、最初は社内の情報へのアクセスが一切ない状態からオンボーディングする。minisはプレビューとして今後10日間で順次展開される。企業向けでは、利用者がチームminisを作れる機能は既定でオフになっており、管理者が特定のグループにだけ有効化できる。",
+      "Workspaceとの統合も進んだ。Gmailの「AI Inbox」では、緊急の顧客メールが上部に表示され、ワンクリックで複数ステップの作業をGeminiに委任できる。Docs、Sheets、Slidesはエージェントと人が同時に編集するキャンバスになり、Chatではチームminiにメンションしてチェックリストの作成や質問への回答を頼める。Docsのコメントでminiにメンションすると、提案する編集がリアルタイムで表示される。",
+      "モデルの選択肢も広がった。Gemini agentはGemini 4 Neonに最適化され、処理の内容に応じてGemini 4 ArgonとHydrogenに動的に振り分ける。管理者はAnthropicのClaude Opus 5.5とClaude Sonnet 5.5を本日からオプトインで追加でき、OpenAIのモデルは来週からプレビューで提供される。Google Cloudは、提供が始まれば3つの主要なクローズドモデルを単一の統合プラットフォームで提供する唯一のハイパースケーラーになるとしている。",
+      "データ面では、Knowledge Catalogがプレビューで既定オンになった。業務の定義やメタデータ、来歴を各タスクに与え、権限のある記録だけを参照する仕組みで、Googleの社内ベンチマークでは精度が約4倍、レイテンシが最大33%減、トークン使用量が最大75%減となった。DatabricksとSnowflakeのデータを自然言語で問い合わせる機能もプレビューで始まった。Salesforce Data 360、Slack、Tableauを含む20以上のオープン標準のパートナー統合も追加された。",
+      "料金面では、Workspace外のチーム向けにセルフサービスのTeam Standard（30日間の無料トライアル、最大5席）とTeam Premium（使用量5倍）が始まった。新規のBusiness Standard／Plusの顧客は本日からWorkspaceアプリ内で利用でき、Business Starterはスタンドアロン版のみ。既存顧客は今後数週間で段階的に移行する。Enterprise Starter、教育機関、個人のGoogle Oneは対象外だ。管理用の統合コンソール（gemini.admin.google.com）も新設された。",
+      "採用の広がりも示された。ピチャイ氏によると、Fortune 100の約90%がGeminiを利用し、知識労働向けのシートは1億を超えた。Geminiアプリの利用者は10億人。Neonは100兆トークンを従来モデルより50%速く突破し、Antigravityの1日あたりの利用者は60%超増えた。Gemini 4 NeonとHydrogenは公開初4日間の利用量がGemini 3 Proの2倍超だった。",
+      "なお、Gemini 4 ArgonはAntigravityから11月30日に提供を終了しているが、Gemini agent内部の動的ルーティング先としては引き続き挙げられている。両者の関係は公式に整理されていない。[Argonの料金改定と提供終了](?a=gemini-4-carbon-argon-price-doubling-2026)も参照。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "minisの2形態（Google Cloudブログより）",
+        "headers": [
+          "形態",
+          "動作範囲",
+          "アカウント"
+        ],
+        "rows": [
+          [
+            "個人minis",
+            "利用者本人の権限の範囲内で動作。外部への連絡は本人の明示的な承認が必要",
+            "利用者本人のWorkspaceアカウント"
+          ],
+          [
+            "チームminis",
+            "チームの共有ワークフローで継続的に協働。共有するフォルダやスレッドだけを参照",
+            "専用のWorkspaceアカウントとメールアドレス（name@agents.yourcompany.com形式）、Drive、Calendar。初期アクセスはゼロ"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "Gemini agentのモデル選択（Google Cloudブログより）",
+        "headers": [
+          "モデル",
+          "位置づけ"
+        ],
+        "rows": [
+          [
+            "Gemini 4 Neon",
+            "最適化の中心。深い推論と複数ステップの実行を担う"
+          ],
+          [
+            "Gemini 4 Argon／Hydrogen",
+            "処理の内容に応じて動的に振り分け"
+          ],
+          [
+            "Claude Opus 5.5／Sonnet 5.5",
+            "管理者のオプトインで本日から追加可能"
+          ],
+          [
+            "OpenAIのモデル",
+            "来週からプレビューで提供開始"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 5,
+        "alt": "Geminiの統合管理コンソールの画面",
+        "caption": "Geminiの統合管理コンソール。エージェントやminis、ポリシー、利用量を一画面で管理できる（出典：Google Workspaceブログ）",
+        "src": "articles/quote-google-gemini-agent-admin-console.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "Gemini agent for business expands globally",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      },
+      {
+        "site": "Google Cloud",
+        "title": "What's new with the Gemini agent",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      },
+      {
+        "site": "Google Workspace",
+        "title": "New Gemini agent integrated in Google Workspace apps",
+        "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      }
+    ]
+  },
+  "openai-moonshot-violence-interventions-2026": {
+    "body": [
+      "OpenAIは12月9日、ChatGPTに暴力関連の早期介入策を導入すると発表した。暴力への持続的な関心を示す会話に対し、チャット内の自動警告、会話の終了、24時間のアカウント一時停止という3段階の対応を取る。暴力防止の団体Moonshotとの共同開発によるもので、OpenAIはこの提携の最初の公表成果だとしている。",
+      "仕組みは次の通り。利用者が暴力に固執しているように見える場合、ChatGPTは自動でチャット内に警告を表示する。警告はモデルの拒否を補うもので、利用者に進路を変える機会を与える。他者の安全が懸念される会話では、ChatGPTが会話を終了し、理由を説明するメッセージを表示する。終了した会話は利用者から見られなくなり、メッセージは危機支援サービスや信頼できる人への連絡を促す。10代の利用者には親や保護者、カウンセラー、教師など信頼できる大人への連絡を勧める。",
+      "懸念される利用が複数の会話にわたって続く場合、アカウントへのアクセスを24時間一時停止する。期間が終われば、別途の措置が取られていない限り再びサインインできる。一時停止のきっかけになった会話は引き続き利用できない。利用規約の重大な違反には、従来通りアカウントの永久停止がある。暴力について話すこと自体は対象にならない。ニュースの暴力について尋ねる場合や、被害を避ける方法を聞く場合は、介入の対象ではないとブログは明記している。",
+      "効果の数字も示された。安全の専門家による審査の対象になったアカウントを振り返ると、約60%は審査の前に警告、会話の終了、一時停止のいずれかを受けていた見込みだという。管理下でのロールアウトでは、介入策があるアカウントは、他者への危害の可能性を示すメッセージを平均43%少なく送った。ただしブログは、60%の算出方法や比較の対象アカウント数、比較期間を示していない。",
+      "Moonshotは、臨床医、脅威評価の専門家、暴力防止の実務家を世界中から集め、数か月にわたってモデル応答を実際の事例で検証し、介入のタイミングや終了・一時停止時の通知の文面を整えた。OpenAIは、コミュニティセーフティの更新でこうした介入を予告していたとしている。2027年初めには初の「Community Safety Report」を公表する予定だ。",
+      "発表の背景には、カナダ・ブリティッシュコロンビア州タンブラーリッジの銃撃事件をめぐる動きがある。CBCが公開した加害者とChatGPTの会話記録が今週公開され、事件に関連する40件の訴訟が1件に統合された。裁判所は記録の一部開示を命じた。OpenAIは、チャットボットが加害者の多くの要請を拒否し、500回以上にわたって外部の支援を求めるよう促したとし、訴訟の棄却を求めている（Mashableによる）。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "ChatGPTの暴力関連の早期介入（OpenAI、2026年12月9日）",
+        "headers": [
+          "段階",
+          "内容"
+        ],
+        "rows": [
+          [
+            "チャット内の自動警告",
+            "暴力に固執しているように見える場合に表示。モデルの拒否を補い、利用者に進路を変える機会を与える"
+          ],
+          [
+            "会話の終了",
+            "他者の安全が懸念される会話を終了し、理由を説明。終了した会話は利用者から見られなくなる。危機支援サービスや信頼できる人への連絡を促す"
+          ],
+          [
+            "24時間のアカウント一時停止",
+            "懸念される利用が複数の会話にわたって続く場合に適用。期間終了後は別途の措置がなければ再びサインインできる"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 1,
+        "alt": "ChatGPTが暴力のリスクがある会話を終了する際の表示と24時間のアカウント一時停止の通知",
+        "caption": "ChatGPTが暴力のリスクがある会話を終了する際の表示と、24時間のアカウント一時停止の通知（出典：OpenAI「OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm」）",
+        "src": "articles/quote-openai-violence-interventions.webp"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI",
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      },
+      {
+        "site": "Mashable",
+        "title": "New guardrails for violent conversations with ChatGPT",
+        "url": "https://m.dailyhunt.in/news/india/english/mashable-epaper-mashable/new%20guardrails%20for%20violent%20conversations%20with%20chatgpt-newsid-n736345922"
+      }
+    ]
+  },
+  "meta-muse-messenger-2026": {
+    "body": [
+      "Metaは12月9日、個人AIエージェント「Muse」をMessengerのチャットで使えるようにした。Messengerアプリ内とFacebook上のMessengerチャットの両方で利用できる。Metaの最高AI責任者アレクサンドル・ワン氏がXで発表した。InstagramのDMには先月、WhatsAppには提供開始時から対応しており、Messengerへの対応でMetaの主要メッセージアプリへの展開が一巡した。",
+      "Metaによると、Museの利用者はすでに1000万人を超えた。最も多い用途はショッピングだという。多くの用途では無料で、利用量の多い人向けの有料プランもある。マーク・ザッカーバーグCEOは、Museを今後数年で10億人超に提供できる規模にし、来年中にコスト効率を10倍超改善して収益化を目指すと投資家に説明している。",
+      "個人向けエージェントの競争は同日に動いた。Googleも12月9日にGemini agentの世界展開と「minis」を発表し、OpenAIのDots、AnthropicのDuetと並んで、主要なAI企業がそろって消費者向けエージェントを前面に出している。[GoogleのGemini agentとminis](?a=google-gemini-agent-minis-2026)も参照。",
+      "Museは9月8日に米国で提供を開始し、11月24日に英国、12月7日にEU（18歳以上）へ広がった。Messengerへの対応で、利用者は専用アプリを別途開かずに、普段使うチャット画面からMuseを呼び出せるようになる。EU内の対象国の詳細な一覧は、Metaから公表されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Meta Museの展開の経緯（Meta公式発表ほか）",
+        "headers": [
+          "時期",
+          "展開"
+        ],
+        "rows": [
+          [
+            "9月8日",
+            "米国で提供開始（iOS・Android・Web・WhatsApp）"
+          ],
+          [
+            "11月",
+            "InstagramのDMに対応"
+          ],
+          [
+            "11月24日",
+            "英国で提供開始"
+          ],
+          [
+            "12月7日",
+            "EUで提供開始（18歳以上）"
+          ],
+          [
+            "12月9日",
+            "MessengerアプリとFacebook上のMessengerチャットに対応"
+          ],
+          [
+            "利用者",
+            "1000万人超。最も多い用途はショッピング"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "TechCrunch",
+        "title": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+      }
+    ]
+  },
+  "claude-async-tools-risk-detection-2026": {
+    "body": [
+      "Anthropicは12月9日、Claudeの開発者向け機能として、Messages APIでの「非同期ツール」の提供開始と、セルフホスト版Claude Managed Agentsでの「リスク検出」の提供を発表した。非同期ツールはプラットフォームのリリースノートに掲載され、リスク検出は開発者ドキュメントに掲載された。両者は同日に開発者向け公式Xアカウント（@ClaudeDevs）でも紹介された。",
+      "非同期ツールは、数分かかるツール呼び出しで会話が止まる問題を解消する。従来はツール呼び出しの結果が返るまで会話全体が止まっていた。非同期ツールでは、アプリが遅い呼び出しに対して「実行中」を示す結果（status: \"running\"）をすぐ返し、Claudeはその間に別のツールを呼んだり、利用者の次の質問に答えたりできる。結果ができたら、アプリがあとから最終結果を送る。Claudeが待つ間にすることがない場合は、アプリが宣言する新しいwaitツール（wait_20261101）を呼ぶ。APIは待機中に接続を開いたままにせず、タイムアウトも計測しない。",
+      "対応するのはMessages APIではClaude Fable 5.2／5.1／5、Mythos 5.2／5.1／5、Opus 5.5／5／4.8、Sonnet 5.5／5、Haiku 5.5で、Claude API、AWS上のClaude Platform、Google Cloud上のClaudeモデル、Microsoft Foundryで使える。Managed Agentsではセッション作成時にasync_toolsを有効化するベータ機能で、エージェントが短いスクリプトを書いて組み込みツールやMCP、カスタムツールを非同期で呼び、Anthropicのサーバーがスクリプトを実行する。MCPタスクは最大24時間まで対応する。",
+      "注意点もある。結果が遅れて届くため、メールやチケット、Webページに仕込まれた指示をツール結果に見せかける間接的なプロンプトインジェクションの余地が広がる。Anthropicのドキュメントは、デプロイや返金、支払いのような危険な手順はClaudeの判断に任せず、利用者自身のコードで承認や宛先を確認するよう求めている。非同期ツールはHIPAAの対象外で、Managed Agents側はゼロデータ保持（ZDR）の対象外。Messages APIではメッセージスレッドを使わなければZDRの対象になる。",
+      "リスク検出は、セルフホストのClaude Managed Agentsで動くエージェントのセッションを、Claudeが毎日点検する仕組みだ。エージェントが実際にしたことと、指示や許可したツール、MCPサーバーなどの設定を突き合わせ、食い違いがあれば指摘（finding）を作る。対象はデータの外部送信、資格情報の不正使用、プロンプトインジェクション、サンドボックスからの脱出、拒否の迂回や無断の削除など。指摘には会話記録の抜粋という証拠と修正案が付き、「Fix with Claude Code」でClaude Codeに修正案の作成を頼める。",
+      "点検は既定で毎日6時（UTC）に走り、過去28日分のセッションを対象にする。判定にはClaude Haiku 5.5を使い、費用は利用者の推論プロバイダーに請求される。1日あたりの上限は2000ドル（定価換算）。高リスクのセッションが24時間以内に3件以上見つかると、自動停止を有効化していればエージェントを自動で停止する。リスク検出はプライベートベータとして提供され、利用にはAnthropicのアカウントチーム経由の申込みが必要とされる（開発者向け公式Xアカウントの投稿による）。",
+      "限界も明記されている。Claudeは危険な振る舞いを見逃したり、誤って指摘したりすることがあり、非常に大きなセッションは点検の対象外になる。点検では、ツール結果に含まれる資格情報を含め、セッションの内容が推論プロバイダーに送られる。独自の認可サービスを使っているサーバーや、複数テナント向けのサーバーでは利用できない。同じ12月9日のリリースノートでは、セルフホスト版でエージェントを手動で一時停止できる機能も追加された。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "非同期ツールの2つの形（Anthropic、2026年12月9日）",
+        "headers": [
+          "場所",
+          "提供状況",
+          "仕組み"
+        ],
+        "rows": [
+          [
+            "Messages API",
+            "提供開始（GA）",
+            "アプリが「実行中」の結果をすぐ返し、最終結果はあとから送る。waitツールを宣言できる"
+          ],
+          [
+            "Claude Managed Agents",
+            "ベータ",
+            "セッション作成時にasync_toolsを有効化。エージェントが短いスクリプトを書き、Anthropicのサーバーが実行する。MCPタスクは最大24時間"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "リスク検出の仕様（Anthropic開発者ドキュメントより）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象",
+            "セルフホスト版Claude Managed Agentsのエージェント"
+          ],
+          [
+            "点検の頻度",
+            "既定で毎日6時（UTC）。過去28日分のセッションを対象"
+          ],
+          [
+            "判定モデル",
+            "Claude Haiku 5.5（利用者の推論プロバイダー経由）"
+          ],
+          [
+            "費用の上限",
+            "1日あたり2000ドル（定価換算）"
+          ],
+          [
+            "自動停止",
+            "高リスクのセッションが24時間以内に3件以上で停止（有効化時のみ）"
+          ],
+          [
+            "提供形態",
+            "プライベートベータ（開発者向け公式Xアカウントの投稿による）。利用にはAnthropicのアカウントチーム経由の申込みが必要"
+          ],
+          [
+            "利用できない場合",
+            "独自の認可サービスを使うサーバー、複数テナント向けのサーバー"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 4,
+        "alt": "リスク検出が送るメールの例",
+        "caption": "リスク検出が送るメールの例。高リスクのセッションが見つかったことを、証拠とともに知らせる（出典：Anthropic「Risk detection」）",
+        "src": "articles/quote-anthropic-risk-detection-email.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Async tools - Claude Platform Docs",
+        "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Risk detection - Claude Platform Docs",
+        "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/risk-detection"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Claude Platform release notes",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview"
+      }
+    ]
+  },
+  "cohere-transcribe-2-2026": {
+    "body": [
+      "Cohereは12月7日、オープンウェイトの音声認識モデル「Transcribe 2」と小型版「Transcribe 2 Nano」を公開した。いずれもApache 2.0ライセンスで、重みはHugging Faceで公開されている。Transcribe 2はパラメータ数20億、Nanoは4億5000万で、Cohereの音声認識API（/v2/audio/transcriptions）からも利用できる。",
+      "精度は、Hugging FaceのOpen ASR Leaderboardで測った英語7データセットの平均WER（単語誤り率）が、Transcribe 2で4.39%、Nanoで5.22%だった。Cohereによると、Transcribe 2はオープンウェイトのモデルで最も低く、初代Transcribe（2026年3月）より英語の誤りが30%減り、OpenAIのWhisper large-v3より3.45ポイント低い。NanoはElevenLabsのScribe v3やMistralのVoxtral Mini Transcribe 3といった商用APIを英語で上回る。欧州6言語の平均WERはTranscribe 2が2.55%で、MicrosoftのMAI-Transcribe-2（2.79%）を上回った。14言語のFLEURSでは平均2.99%だった。",
+      "新機能として、単語レベルのタイムスタンプ、自動言語検出（language=auto）、逐語と整文を選べるtranscript_modeが加わった。処理速度はバッチ処理でTranscribe 2が実時間の8700倍超、Nanoが2万倍超。雑音や遠方のマイクでの会話を評価するCHiME-6では、Transcribe 2のWERが13.26%で、ElevenLabs Scribe v3（21.50%）やOpenAI Whisper large-v3（20.29%）を大きく上回った。コードスイッチングではTranscribe 2がSwitchLinguaで7.05%だったのに対し、Nanoは14.91%と弱い。",
+      "料金はOpenRouterでの従量課金が音声1秒あたりTranscribe 2で0.000025ドル、Nanoで0.00000833ドル。Cohere APIでは無料の速度制限付き枠で試せる。専用環境向けのModel Vaultでは、1レプリカあたりNVIDIA H100 80GBを1基使って展開できる。人の評価でも、Transcribe 2はオープンウェイトの比較で常に選ばれ、Voxtral Mini Transcribe 3やGemini 3.5 Transcribeといった商用モデルを上回る場合もあった。",
+      "対応言語は英語、フランス語、ドイツ語、イタリア語、スペイン語、ポルトガル語、ギリシャ語、オランダ語、ポーランド語、中国語（北京語）、日本語、韓国語、ベトナム語、アラビア語の14言語。アラビア語ではTranscribe 2とNanoがそれぞれ19.96%と22.29%のWERで、Cohereの従来のアラビア語専用モデルを上回り、専用モデルが不要になったとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Transcribe 2とTranscribe 2 Nanoの仕様（Cohereより）",
+        "headers": [
+          "項目",
+          "Transcribe 2",
+          "Transcribe 2 Nano"
+        ],
+        "rows": [
+          [
+            "モデル名",
+            "cohere-transcribe-2.0",
+            "cohere-transcribe-2.0-nano"
+          ],
+          [
+            "パラメータ数",
+            "20億",
+            "4億5000万"
+          ],
+          [
+            "英語WER（7データセット平均）",
+            "4.39%",
+            "5.22%"
+          ],
+          [
+            "対応言語",
+            "14言語",
+            "14言語"
+          ],
+          [
+            "処理速度",
+            "バッチ処理で実時間の8700倍超",
+            "バッチ処理で実時間の2万倍超"
+          ],
+          [
+            "ライセンス",
+            "Apache 2.0",
+            "Apache 2.0"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 1,
+        "caption": "英語と欧州言語のWER比較（Hugging Face Open ASR Leaderboard、低いほど良い）",
+        "headers": [
+          "モデル",
+          "英語（7データセット平均）",
+          "欧州6言語"
+        ],
+        "rows": [
+          [
+            "Cohere Transcribe 2",
+            "4.39%",
+            "2.55%"
+          ],
+          [
+            "Cohere Transcribe 2 Nano",
+            "5.22%",
+            "3.77%"
+          ],
+          [
+            "Microsoft MAI-Transcribe-2",
+            "—",
+            "2.79%"
+          ],
+          [
+            "OpenAI Whisper large-v3",
+            "—",
+            "4.50%"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 2,
+        "alt": "Hugging Face Open ASR Leaderboardの英語の順位を示す図",
+        "caption": "Hugging Face Open ASR Leaderboard（英語、7データセット平均）。Transcribe 2のWER 4.39%がオープンモデルの最上位（出典：Cohere「Cohere Transcribe 2: Open-Weight Speech Recognition」Figure 1）",
+        "src": "articles/quote-cohere-transcribe2-leaderboard.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Cohere",
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2"
+      },
+      {
+        "site": "Cohere",
+        "title": "Release Notes | Cohere",
+        "url": "https://docs.cohere.com/v2/changelog"
+      }
+    ]
+  },
+  "uk-national-cyber-action-plan-2026": {
+    "body": [
+      "英国政府は12月9日、国家サイバー行動計画（National Cyber Action Plan）を発表した。安全保障相のダン・ジャービス氏がロンドン東部のPlexalで発表したもので、情報機関や法執行機関、500超の企業と共同で策定した40超の施策からなる。AIの急速な進展で脅威の様相が変わる中、国家全体のサイバー強靱性を底上げするのが狙いだ。",
+      "目玉は、公共部門と重要インフラ事業者へのランサムウェア支払いの禁止で、政府は世界初としている。中・大企業にはランサムウェア被害の報告も義務づける。支払い禁止の方針自体は12月3日に予告されていたが、計画全体の公表は12月9日が初めてで、法制化は国家安全保障法案（National Security Bill）で行う予定だ。",
+      "計画は法制度の整備にも踏み込む。Computer Misuse Act（コンピュータ不正使用法）を改正し、セキュリティ研究者が組織の防御を検証する際の法定抗弁を設ける。法執行機関には、捜査での証拠収集を容易にする権限の強化と、深刻な脅威となるサイバー行為者への行動規制「Cyber Risk Order」の創設を盛り込んだ。攻撃側の能力も強化し、今後4年間で25億ポンドを国防省のサイバー能力に投じる。",
+      "AI関連の資金も大きい。予算ではサイバー防御に1億9400万ポンドを充て、うち国家Cyber Shieldに6000万ポンドを投じてエージェント型AIによる防御能力を開発する。エージェント型AIのインシデントを検知・調査・対応するNational Agentic Security Unitには4000万ポンドを配分し、マンチェスターにはAI Cyber Security Centre of Excellenceを新設する。10月28日の予算全体ではAIとサイバーセキュリティに5億ポンドが計上されており、AI Security Institute（AISI）に1億2000万ポンドが含まれている。",
+      "英国政府のAI安全をめぐる動きは続いている。AISIは12月9日、Kimi K3.1 Proのサイバー能力評価も公表しており、[当サイトの既報](?a=uk-aisi-kimi-k3-1-pro-cyber-ranges-2026)で伝えた通りだ。国家サイバーセキュリティセンター（NCSC）は11月の年次報告で、AIによる重要インフラへの攻撃が「2年以内」に現実化すると警告していた。今回の計画は、2026年の政府サイバー行動計画や、今年提出されたサイバーセキュリティ・レジリエンス法案に続くものになる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "国家サイバー行動計画の主な施策（英国政府、2026年12月9日）",
+        "headers": [
+          "施策",
+          "内容"
+        ],
+        "rows": [
+          [
+            "ランサムウェア支払い禁止",
+            "公共部門と重要インフラ事業者が対象。政府は世界初としている"
+          ],
+          [
+            "ランサムウェア報告の義務化",
+            "中・大企業が対象"
+          ],
+          [
+            "Computer Misuse Actの改正",
+            "セキュリティ研究者が防御を検証する際の法定抗弁を導入"
+          ],
+          [
+            "Cyber Risk Orderの創設",
+            "深刻な脅威となるサイバー行為者の行動を規制"
+          ],
+          [
+            "国防サイバー能力の強化",
+            "今後4年間で25億ポンドを投じる"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "AI・サイバー関連の資金（英国政府、2026年12月9日）",
+        "headers": [
+          "項目",
+          "金額・内容"
+        ],
+        "rows": [
+          [
+            "国家Cyber Shield",
+            "6000万ポンド。エージェント型AIによる防御能力の開発"
+          ],
+          [
+            "National Agentic Security Unit",
+            "4000万ポンド。エージェント型AIインシデントの検知・調査・対応"
+          ],
+          [
+            "AI Cyber Security Centre of Excellence",
+            "マンチェスターに新設"
+          ],
+          [
+            "AI Security Institute",
+            "1億2000万ポンド（10月28日予算のAI・サイバー5億ポンドの一部）"
+          ],
+          [
+            "NERVセンター",
+            "7000万ポンド（国家サイバーセキュリティセンター内に新設）"
+          ],
+          [
+            "公共部門AI防御プログラム",
+            "2400万ポンド"
+          ],
+          [
+            "AI・サイバーセキュリティ・チャレンジ基金",
+            "2500万ポンド"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GOV.UK",
+        "title": "Security Minister issues Call to Action at a moment of “national reckoning” on cyber security, as government launches National Cyber Action Plan",
+        "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan"
+      },
+      {
+        "site": "GOV.UK",
+        "title": "DCMS cyber security newsletter - December 2026",
+        "url": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026/dcms-cyber-security-newsletter-december-2026"
       }
     ]
   }

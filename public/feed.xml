@@ -5,8 +5,64 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-09T15:00:00Z</updated>
+  <updated>2026-12-10T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>NVIDIA、遅延していた10-Qを提出 — 売上1158億ドルで過去最高、内部統制の重大な不備も公表</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-10q-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nvidia-10q-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>NVIDIAは12月9日（米時間）、遅れていた2027年度第3四半期の10-QをSECに提出した。売上高は1158億ドルで前年同期比103%増と過去最高だったが、内部統制の重大な不備も認めた。フアンCEOの辞任と復職をめぐる経緯や、年俸1ドルへの減額も同日の8-Kで明らかになった。</summary>
+  </entry>
+  <entry>
+    <title>Google、Gemini agentを世界展開 — 専門エージェント「minis」とClaude・OpenAIモデルの選択肢も</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-agent-minis-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-gemini-agent-minis-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>Googleは12月9日、業務向けAIエージェント「Gemini agent」を世界展開すると発表した。専門特化した同僚エージェント「minis」がプレビューで始まり、Claude Opus 5.5とSonnet 5.5を管理者がオプトインで追加できる。OpenAIのモデルは来週からプレビューで提供される。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、ChatGPTに暴力関連の早期介入を導入 — 警告・会話終了・24時間停止の3段階</title>
+    <link rel="alternate" type="text/html" href="?a=openai-moonshot-violence-interventions-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-moonshot-violence-interventions-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>OpenAIは12月9日、ChatGPTに暴力関連の早期介入策を導入すると発表した。暴力への持続的な関心を示す会話に、チャット内の自動警告、会話の終了、24時間のアカウント一時停止で対応する。暴力防止団体Moonshotとの共同開発で、介入策があるアカウントは危害の可能性を示すメッセージが平均43%少なかった。</summary>
+  </entry>
+  <entry>
+    <title>MetaのMuse、MessengerとFacebookのチャットに拡大 — 利用者は1000万人超</title>
+    <link rel="alternate" type="text/html" href="?a=meta-muse-messenger-2026"/>
+    <id>tag:ai-tool-news.jp,2026:meta-muse-messenger-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>Metaは12月9日、個人AIエージェント「Muse」をMessengerとFacebookのチャットで使えるようにした。InstagramのDM、WhatsAppに続く展開で、Metaの主要メッセージアプリへの対応が一巡した。利用者は1000万人を超え、最も多い用途はショッピングだという。</summary>
+  </entry>
+  <entry>
+    <title>Claudeに非同期ツールとエージェントのリスク検出 — 長時間の処理を待たずに作業を続け、危険な振る舞いを毎日点検</title>
+    <link rel="alternate" type="text/html" href="?a=claude-async-tools-risk-detection-2026"/>
+    <id>tag:ai-tool-news.jp,2026:claude-async-tools-risk-detection-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>Anthropicは12月9日、ClaudeのMessages APIで「非同期ツール」を提供開始し、セルフホスト版Claude Managed Agentsにエージェントの危険な振る舞いを毎日点検する「リスク検出」を加えた。長時間のテスト実行などを待たずにClaudeが作業を続けられるようになり、資格情報の不正使用やデータの外部送信をHaiku 5.5が日次で点検する。</summary>
+  </entry>
+  <entry>
+    <title>Cohere、オープンな音声認識モデル「Transcribe 2」を公開 — 英語WER 4.39%でオープン最速</title>
+    <link rel="alternate" type="text/html" href="?a=cohere-transcribe-2-2026"/>
+    <id>tag:ai-tool-news.jp,2026:cohere-transcribe-2-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>Cohereは12月7日、オープンウェイトの音声認識モデル「Transcribe 2」と小型版「Transcribe 2 Nano」を公開した。英語の平均WERはTranscribe 2が4.39%でオープンウェイト最速、Nanoも5.22%で商用APIを上回る。14言語に対応し、単語レベルのタイムスタンプや自動言語検出も備える。</summary>
+  </entry>
+  <entry>
+    <title>英国、国家サイバー行動計画を発表 — 公共部門のランサムウェア支払いを世界初禁止、エージェント型AI防御に6000万ポンド</title>
+    <link rel="alternate" type="text/html" href="?a=uk-national-cyber-action-plan-2026"/>
+    <id>tag:ai-tool-news.jp,2026:uk-national-cyber-action-plan-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>英国政府は12月9日、国家サイバー行動計画を発表した。公共部門と重要インフラ事業者へのランサムウェア支払いを世界初として禁止し、中・大企業に被害の報告を義務づける。エージェント型AIによる防御に6000万ポンド、エージェント型AIインシデントへの対応組織に4000万ポンドを投じる。</summary>
+  </entry>
   <entry>
     <title>ClickFix攻撃が正規AIコーディングエージェント「OpenCode」を情報窃取に悪用 — Microsoftが確認</title>
     <link rel="alternate" type="text/html" href="?a=microsoft-clickfix-opencode-2026"/>
