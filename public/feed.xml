@@ -8,6 +8,14 @@
   <updated>2026-12-10T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
   <entry>
+    <title>OpenAI、ChatGPT・Codexのクエリあたり水・電力・排出量の初の実測値を公開 — 中央値は0.33Wh・水0.002mL</title>
+    <link rel="alternate" type="text/html" href="?a=openai-water-electricity-per-query-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-water-electricity-per-query-2026</id>
+    <published>2026-12-10T15:00:00Z</published>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary>OpenAIは12月9日（米時間）、ChatGPTとCodexの1クエリあたりの水・電力・温室効果ガス排出量を実測した調査結果を公開した。2026年7月の実際のクエリとデータセンターの記録に基づくもので、中央値のクエリは電力0.33Wh、データセンターでの水0.002mLだった。3月から7月でクエリあたりの平均電力は27%減、水は49%減った。</summary>
+  </entry>
+  <entry>
     <title>NVIDIA、遅延していた10-Qを提出 — 売上1158億ドルで過去最高、内部統制の重大な不備も公表</title>
     <link rel="alternate" type="text/html" href="?a=nvidia-10q-2026"/>
     <id>tag:ai-tool-news.jp,2026:nvidia-10q-2026</id>
@@ -62,14 +70,6 @@
     <published>2026-12-10T15:00:00Z</published>
     <updated>2026-12-10T15:00:00Z</updated>
     <summary>英国政府は12月9日、国家サイバー行動計画を発表した。公共部門と重要インフラ事業者へのランサムウェア支払いを世界初として禁止し、中・大企業に被害の報告を義務づける。エージェント型AIによる防御に6000万ポンド、エージェント型AIインシデントへの対応組織に4000万ポンドを投じる。</summary>
-  </entry>
-  <entry>
-    <title>OpenAI、ChatGPT・Codexのクエリあたり水・電力・排出量の初の実測値を公開 — 中央値は0.33Wh・水0.002mL</title>
-    <link rel="alternate" type="text/html" href="?a=openai-water-electricity-per-query-2026"/>
-    <id>tag:ai-tool-news.jp,2026:openai-water-electricity-per-query-2026</id>
-    <published>2026-12-10T15:00:00Z</published>
-    <updated>2026-12-10T15:00:00Z</updated>
-    <summary>OpenAIは12月9日（米時間）、ChatGPTとCodexの1クエリあたりの水・電力・温室効果ガス排出量を実測した調査結果を公開した。2026年7月の実際のクエリとデータセンターの記録に基づくもので、中央値のクエリは電力0.33Wh、データセンターでの水0.002mLだった。3月から7月でクエリあたりの平均電力は27%減、水は49%減った。</summary>
   </entry>
   <entry>
     <title>Nscale、Anthropic向け450億ドルのデータセンター工事を一時停止 — 資金調達が未完了、2027年第1四半期の完了見込む</title>

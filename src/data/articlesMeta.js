@@ -21587,6 +21587,26 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "openai-water-electricity-per-query-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、ChatGPT・Codexのクエリあたり水・電力・排出量の初の実測値を公開 — 中央値は0.33Wh・水0.002mL",
+    "excerpt": "OpenAIは12月9日（米時間）、ChatGPTとCodexの1クエリあたりの水・電力・温室効果ガス排出量を実測した調査結果を公開した。2026年7月の実際のクエリとデータセンターの記録に基づくもので、中央値のクエリは電力0.33Wh、データセンターでの水0.002mLだった。3月から7月でクエリあたりの平均電力は27%減、水は49%減った。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "環境",
+      "エネルギー"
+    ]
+  },
+
+  {
     "id": "nvidia-10q-2026",
     "type": "news",
     "category": "business",
@@ -21710,25 +21730,6 @@ export const ARTICLES_META = [
       "サイバーセキュリティ",
       "AI安全",
       "ランサムウェア"
-    ]
-  },
-  {
-    "id": "openai-water-electricity-per-query-2026",
-    "type": "news",
-    "category": "research",
-    "title": "OpenAI、ChatGPT・Codexのクエリあたり水・電力・排出量の初の実測値を公開 — 中央値は0.33Wh・水0.002mL",
-    "excerpt": "OpenAIは12月9日（米時間）、ChatGPTとCodexの1クエリあたりの水・電力・温室効果ガス排出量を実測した調査結果を公開した。2026年7月の実際のクエリとデータセンターの記録に基づくもので、中央値のクエリは電力0.33Wh、データセンターでの水0.002mLだった。3月から7月でクエリあたりの平均電力は27%減、水は49%減った。",
-    "date": "2026-12-10",
-    "newsDate": "2026-12-09",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "OpenAI",
-      "ChatGPT",
-      "Codex",
-      "環境",
-      "エネルギー"
     ]
   },
   {
