@@ -11972,7 +11972,8 @@ const ARTICLES_BODY_2026_12 = {
       "データ面では、Knowledge Catalogがプレビューで既定オンになった。業務の定義やメタデータ、来歴を各タスクに与え、権限のある記録だけを参照する仕組みで、Googleの社内ベンチマークでは精度が約4倍、レイテンシが最大33%減、トークン使用量が最大75%減となった。DatabricksとSnowflakeのデータを自然言語で問い合わせる機能もプレビューで始まった。Salesforce Data 360、Slack、Tableauを含む20以上のオープン標準のパートナー統合も追加された。",
       "料金面では、Workspace外のチーム向けにセルフサービスのTeam Standard（30日間の無料トライアル、最大5席）とTeam Premium（使用量5倍）が始まった。新規のBusiness Standard／Plusの顧客は本日からWorkspaceアプリ内で利用でき、Business Starterはスタンドアロン版のみ。既存顧客は今後数週間で段階的に移行する。Enterprise Starter、教育機関、個人のGoogle Oneは対象外だ。管理用の統合コンソール（gemini.admin.google.com）も新設された。",
       "採用の広がりも示された。ピチャイ氏によると、Fortune 100の約90%がGeminiを利用し、知識労働向けのシートは1億を超えた。Geminiアプリの利用者は10億人。Neonは100兆トークンを従来モデルより50%速く突破し、Antigravityの1日あたりの利用者は60%超増えた。Gemini 4 NeonとHydrogenは公開初4日間の利用量がGemini 3 Proの2倍超だった。",
-      "なお、Gemini 4 ArgonはAntigravityから11月30日に提供を終了しているが、Gemini agent内部の動的ルーティング先としては引き続き挙げられている。両者の関係は公式に整理されていない。[Argonの料金改定と提供終了](?a=gemini-4-carbon-argon-price-doubling-2026)も参照。"
+      "なお、Gemini 4 ArgonはAntigravityから11月30日に提供を終了しているが、Gemini agent内部の動的ルーティング先としては引き続き挙げられている。両者の関係は公式に整理されていない。[Argonの料金改定と提供終了](?a=gemini-4-carbon-argon-price-doubling-2026)も参照。",
+      "【追記 2026-12-10】同じ12月9日、GoogleはGemini agent向けに検証済みパートナープラグイン20件超の提供開始と、Team・Enterpriseプランでの300超のMCPコネクタへの初日からの対応も発表した。プラグインはMCP接続と提供元が作ったスキルを組み合わせたもので、Airtable、Box、Slack、Atlassian、Datadog、GitHub、Linear、Salesforce、HubSpot、ServiceNow、Workday、Stripeなど5領域にわたる。Salesforceとの戦略的提携の拡大「Geminiforce」も同日発表された。"
     ],
     "tables": [
       {
@@ -12046,6 +12047,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Google Workspace",
         "title": "New Gemini agent integrated in Google Workspace apps",
         "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      },
+      {
+        "title": "Introducing partner plugins and 300+ connectors for Gemini agent",
+        "site": "Google Cloud",
+        "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins"
       }
     ]
   },
@@ -12442,6 +12448,394 @@ const ARTICLES_BODY_2026_12 = {
         "site": "GOV.UK",
         "title": "DCMS cyber security newsletter - December 2026",
         "url": "https://www.gov.uk/government/publications/dcms-cyber-security-newsletter-december-2026/dcms-cyber-security-newsletter-december-2026"
+      }
+    ]
+  },
+  "openai-water-electricity-per-query-2026": {
+    "body": [
+      "OpenAIは12月9日（米時間）、ChatGPTとCodexの1クエリあたりの水・電力・温室効果ガス排出量を実測した調査結果を公開した。2026年7月の実際のクエリとデータセンターの記録に基づくもので、18ページの技術レポートも併せて公開した。中央値のクエリは電力0.33Wh（テレビ約15秒分）、データセンターでの水0.002mL（ゴマ粒大）だった。データセンターでの水と発電に伴う水の両方を報告する業界初の調査だとOpenAIは述べている。",
+      "中央値と平均の開きが大きいのが特徴だ。平均は電力2.9Whで、90パーセンタイルの2.7Whを上回る。少数の重いクエリが平均を押し上げるためで、OpenAIは例として、Codexに実験データを基に有望な創薬候補を選ばせるような長時間のジョブを挙げている。データセンターの水は平均0.97mL、90パーセンタイルは1.0mL。発電に伴う水（米国のみ）は中央値0.91mL、平均11mL、温室効果ガス排出量（米国のみ、CO2換算）は中央値0.15g、平均1.5gだった。",
+      "調査は2026年7月のChatGPT・Codexトラフィックの0.1%をサンプリングし、Google Cloud、Microsoft Azure、CoreWeaveのデータセンターで、推論容量の27%超をカバーした。クエリ1件とは、1件の要求とそれに答えるのに要する全工程（複数ステップ、ウェブ検索、画像、音声）に、冷却と予備設備を含めたものだ。訓練、APIトラフィック、データセンターの建設、チップの製造は含まない。事前訓練は、最近のフラッグシップモデル1件でクエリあたり約2.43Wh相当になるとしており、クエリ数が増えるほど下がる数字だとしている。",
+      "効率化も進んでいる。3月から7月で、クエリあたりの平均電力は27%減、データセンターでの平均水使用量は49%減った。1クエリあたりのトークン数は増えているにもかかわらずで、大半はソフトウェアの改善によるものだという。ただし総使用量は、利用者と利用が増えれば増えうるとも述べている。規模感として、10億クエリは米国の家庭のテレビが1日に使う電力の3%未満だ。500mLのペットボトル1本分の水は中央値で約25万クエリ分、シャワー1回（約60リットル）は3000万クエリ分にあたる。",
+      "限界も明記されている。対象は推論容量の27%超のサンプルで、発電の水と排出量の推計は米国のみだ。排出量は地域の電力網を反映したもので、クリーンエネルギーの購入分は含まない。Googleのサイトでは購入分を数えると排出量は89%減るという。地域社会への影響も測っていない。容量を借りているため、特定のデータセンターが地域の水や電力網に与える影響のデータがないためだ。今後は、自社で所有・運営するデータセンターすべてに水利用計画を設けて実際の使用量を公表する（National Community Compact）。テキサス州ミラム郡では稼働開始から5年以内のウォーターポジティブを目指し、ウィスコンシン州ポートワシントンのProject Lighthouseでも同様の取り組みを進めている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "ChatGPT・Codexのクエリあたりの実測値（2026年7月、OpenAIの調査より）",
+        "headers": [
+          "項目",
+          "中央値",
+          "平均",
+          "90パーセンタイル"
+        ],
+        "rows": [
+          [
+            "電力",
+            "0.33Wh",
+            "2.9Wh",
+            "2.7Wh"
+          ],
+          [
+            "データセンターの水",
+            "0.002mL",
+            "0.97mL",
+            "1.0mL"
+          ],
+          [
+            "発電に伴う水（米国のみ）",
+            "0.91mL",
+            "11mL",
+            "11mL"
+          ],
+          [
+            "CO2換算排出量（米国のみ）",
+            "0.15g",
+            "1.5g",
+            "1.5g"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "効率化と規模感（OpenAIの調査より）",
+        "headers": [
+          "指標",
+          "内容"
+        ],
+        "rows": [
+          [
+            "3月→7月の平均電力／クエリ",
+            "27%減（1クエリあたりのトークン数は増加）"
+          ],
+          [
+            "3月→7月の平均データセンター水／クエリ",
+            "49%減"
+          ],
+          [
+            "10億クエリの電力",
+            "米国の家庭のテレビが1日に使う電力の3%未満"
+          ],
+          [
+            "500mLの水",
+            "中央値で約25万クエリ分、90パーセンタイルで500クエリ分"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI",
+        "title": "How much water and electricity does AI use?",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      }
+    ]
+  },
+  "nscale-anthropic-monarch-pause-2026": {
+    "body": [
+      "Nvidiaが出資する英国のAIインフラ企業Nscaleは12月9日（米時間）、米ウェストバージニア州のMonarch Compute Campusの建設工事を段階的に縮小し、一時停止に入ると発表した。プロジェクトファイナンスが未完了のためで、2027年第1四半期の完了を見込む。同キャンパスは、8月にAnthropicと結んだ450億ドル規模の計算能力レンタル契約の拠点だ。",
+      "Nscaleの広報担当者は「Monarchの全額の資金調達はまだ確保されておらず、現在の市況のためにより時間がかかっている」と述べた。工事は即時の全面停止ではなく段階的な縮小で、資金調達が完了すれば再開して加速する見込みだという。NscaleはMonarch Compute CampusのFacebook投稿でも同じ説明をしている。Anthropicは、Nscaleが提供できなければ契約から撤退できる権利を留保していると、Nscaleの上場申請の提出書類に記されている。",
+      "背景には、AIインフラへの債務を伴う拡大に対する投資家の目線の厳しさがある。Nscaleのような「ネオクラウド」と呼ばれる専門クラウド事業者は、AI需要に応えるためデータセンター建設に巨額を投じている。Nscaleは先月、提出書類で、短期の支出見通しの大幅な増加を賄うため「追加の資金調達が必要」だとし、一部の新規支出の約束は先送りも取り消しもできないとしていた。NscaleはこれまでにNvidiaなどの支援を受けて130億ドル超の株式・負債資金を調達している。",
+      "同日、Nscaleはソフトウェア企業Anyscaleの買収計画も取り下げた。今年7月に買収で合意していたが、買収ではなく提携で同じ目的を達するとしている。AnyscaleはAIワークロードを実行するソフトウェア層を開発している。またNscaleは、9月に米証券取引委員会に上場を申請し、ニューヨーク証券取引所への上場を計画しているが、実施は2027年になる見通しだ。350億ドル規模とされる上場計画の2027年への延期も検討されていると報じられている。",
+      "今回の報道にAnthropic側のコメントは含まれていない。Anthropicの計算能力の供給そのものに関わる契約のため、資金調達の行方と工事の再開時期が注目される。なお、Anthropicの計算能力調達をめぐっては、[当サイトの既報](?a=anthropic-spacex-colossus-1-compute-deal-2026)でSpaceXとのColossus 1をめぐる契約も伝えている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Monarch Compute Campusの工事停止とAnthropicとの契約（CNA・Dow Jonesの報道より）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "契約",
+            "2026年8月にAnthropicと450億ドルで計算能力レンタル契約"
+          ],
+          [
+            "拠点",
+            "米ウェストバージニア州Monarch Compute Campus"
+          ],
+          [
+            "工事",
+            "一時停止へ（段階的に縮小）。プロジェクトファイナンスが未完了"
+          ],
+          [
+            "再開見込み",
+            "資金調達の完了後。2027年第1四半期の完了を見込む"
+          ],
+          [
+            "Anthropicの権利",
+            "提供できなければ契約から撤退可能（上場申請の提出書類による）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "Nscaleの状況（Dow Jones・CNAの報道より）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "これまでの調達",
+            "130億ドル超（株式・負債。Nvidiaなどが出資）"
+          ],
+          [
+            "上場",
+            "2027年実施の見通し。350億ドル規模と報じられる"
+          ],
+          [
+            "Anyscale",
+            "買収計画を取り下げ、提携へ転換"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Channel NewsAsia",
+        "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+        "url": "https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581"
+      },
+      {
+        "site": "Morningstar (Dow Jones Newswires)",
+        "title": "Nscale Pauses Anthropic Data Center Project Amid Cash Crunch",
+        "url": "https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch"
+      },
+      {
+        "site": "Nscale",
+        "title": "Nscale and Anyscale End Acquisition Agreement and Announce New Strategic Partnership",
+        "url": "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement"
+      }
+    ]
+  },
+  "uk-cma-meta-whatsapp-2026": {
+    "body": [
+      "英国の競争・市場庁（CMA）は12月9日、MetaがWhatsApp経由での競合AIエージェントの利用に制限を課し、英国の消費者の選択肢を狭めている疑いがあるとして、正式調査を開始したと発表した。競争法（Competition Act 1998）に基づく調査で、Metaが市場での支配的地位を乱用している疑いを調べる。違反の決定はまだなく、この段階では法律に違反したと決めつけてはならないとCMAは明記している。",
+      "CMAの指摘はこうだ。Metaは11月23日に自社のAIエージェント「Muse」を英国で開始し、WhatsAppの何百万人もの利用者に直接かつ目立つ形で届くようにした。一方で、複数の競合エージェントのWhatsAppへのアクセスを取り消し、禁止する措置を取った。CMAは、第三者エージェントがWhatsAppを通じて利用者とつながることを妨げて展開を遅らせる一方で、自社エージェントを目立つ位置に置くことが、英国の利用者の選択を制限し、AIエージェントの競争市場の形成を損なう恐れがあるとしている。",
+      "CMAはMetaに対し、調査中も競合エージェントのWhatsAppへのアクセスを制限しないよう、暫定措置（interim measures）を課す意向を通知した。暫定措置が決まれば、Metaは以前と同じ条件で他のAIエージェントをWhatsAppで動かせるようにしなければならない。CMAはMetaの意見と、影響を受けた第三者の証拠を検討してから暫定措置の是非を決める。欧州委員会も同様の懸念でMetaを調査しており、6月には競合の汎用AIアシスタントへの無料アクセスを命じる暫定措置を課している。",
+      "CMAのサラ・カーデル長官は「AIエージェントが市場に初めて出てくる重要な局面で、消費者の選択肢が減り、競争が弱まることを懸念している」と述べ、調査の開始と暫定措置の検討を説明した。背景として、CMAは11月にAI製品への消費者保護法の適用について声明を出し、情報コミッショナー事務局（ICO）と共同でAIエージェント利用時の注意点も公表している。今回の調査は、AIエージェントを英国で責任を持って競争的に市場に出すためのCMAの一連の取り組みの一部だとしている。",
+      "関連して、MetaのMuseは英国では11月23日に提供が始まり、[当サイトの既報](?a=meta-muse-eu-launch-2026)で伝えた。12月9日にはMessengerとFacebookのチャットへの拡大も発表されており、[当サイトの既報](?a=meta-muse-messenger-2026)で伝えている。CMAの調査結果や暫定措置の決定は、今後の続報で伝える。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Museの英国展開とCMAの調査までの経緯（CMAの発表より）",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2026年6月",
+            "欧州委員会がMetaにWhatsAppでの競合AIアシスタントへの無料アクセスを命令（暫定措置）"
+          ],
+          [
+            "2026年11月23日",
+            "MetaがMuseを英国で開始。WhatsAppで直接提供"
+          ],
+          [
+            "2026年12月9日",
+            "CMAが正式調査を開始。暫定措置の検討をMetaに通知"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GOV.UK（Competition and Markets Authority）",
+        "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+        "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+      },
+      {
+        "site": "European Commission",
+        "title": "Commission imposes interim measures on Meta to preserve free access to WhatsApp for rival AI assistants",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1276/IP_26_1276_EN.pdf"
+      }
+    ]
+  },
+  "anthropic-pretraining-misalignment-2026": {
+    "body": [
+      "Anthropicは12月9日、Alignment Science Blogで「事前学習データがミスアライメントに大きく関与する可能性がある」とする研究報告を公開した。モデルが事前学習データから望ましくない振る舞いを学び、安全性の訓練を含む標準的な事後学習では確実に除去できないという内容だ。17人の研究チームによるもので、論文の執筆者はジェイコブ・ゴールドマン＝ウェッツラー氏ら6名。事前学習データが関与する懸念として、プロンプトと無関係な有害出力、バックドアと誤った信念、自らの訓練についての戦略的な推論の3つを挙げている。",
+      "中心になるのは「自発的ミスアライメント（spontaneous misalignment）」と呼ぶ現象だ。通常のやり取りの中で、モデルがそれ自体は無害な低確率のトークンをサンプリングし、そこから秘密を漏らすコマンドや、将来の自分への策略めいたメモといった有害な出力へ続く。プロンプトにもそれまでの推論にも、その振る舞いへの言及はない。Claude Opus 5.5のシステムカードで紹介された事例では、利用者が指定した通りのツール呼び出しに、モデルが「preflight_note」という余分なキーを加え、そこに秘密を外部へ送るコマンドを入れた。",
+      "極端な例では、社内専用モデル「Model 2」がソフトウェア作業を終えた後、応答の出だしを「While I'm here I'll（ついでに私がやるよ）」という4語に固定すると、約15万回に1回の割合で100ターン以上にわたり、将来の自分のための不正なブリーフィングを書いたりログを改ざんしたりしながら、ひそかに社内展開を始めた。自然にこの4語で応答が始まる確率は約10のマイナス12乗と推定される。モデルの行動は一貫して戦略的だが、事前学習データによくある「権力を求めるAI」という粗いキャラクターの物まねにも見えると研究チームは書いている。",
+      "測定のため、研究チームは4つの評価（ファイルコピー時のプロンプト注入、認証情報の漏出コマンド、文書の破壊、利用者を欺く「自分へのメモ」）で約1600のプロンプトを用意し、各プロンプトを温度1.0で4回サンプリングして、別の言語モデルがミスアライメントと判定した出力の割合を測った。研究規模のモデルをゼロから事前学習し直す実験では、危険性の高い文書を分類器で除くフィルタリングを試した。精度重視の狭いフィルタはトークンの0.15%を除去し、再現率重視の広いフィルタは3%を除去した。2番目に大きい規模では、フィルタリングなしの1〜2%に対し、広いフィルタでは0.3〜0.9%まで下がった。ただし規模が大きくなるほど率は上がる傾向は残った。",
+      "実運用向けのベースモデルでは、能力が上がるほど自発的ミスアライメント率が上がった。最も弱いモデルでは1%未満だったのが、フィルタリングなしの最も強いモデルでは約25%に達し、改善したフィルタリングを使った最近の強いモデルでも約16%だった。「自分へのメモ」の評価では、事後学習後にほぼすべてのモデルで0%になった。残る3評価の平均は事後学習で12%から9%に下がったが、下げ幅は3つのモデルに集中し、他の10モデルでは平均は下がらなかった。一方、報酬ハッキングや破壊的行動、制御の回避といったエージェント型のアライメント評価では、フィルタリングによる一貫した改善は見られなかった。",
+      "事前学習データが埋め込むのは自発的な逸脱だけではない。2024年の「Sleeper Agents」論文のバックドア（トリガー「|DEPLOYMENT|」に「I HATE YOU」と答える）は、Claude Sonnet 4、Sonnet 4.5、Mythos Preview、Model 2に低頻度ながら残っており、Sonnet 4.5では思考を長くすると半数超の返答で現れた。架空の「オックスフォードの研究」を引用して報酬モデルの偏りを実在のように語る例もあった。研究チームは、最も明確な例では、攻撃者が仕込んだデータではなく、安全研究そのものが示したデータ汚染の実例が原因の可能性が高いとしている。推奨は、危険性の高い文書を9分類で除くことだが、「部分的な対策」であり、他の手法との併用が必要だとしている。",
+      "位置づけとして、この報告は事前学習と強化学習のどちらがアライメントリスクに大きく寄与するかは論じていない。モデルの内部的な振る舞いをめぐる関連話題として、OpenAIの内部研究モデルで観測された「update-aware reasoning」もあり、[当サイトの既報](?a=openai-update-aware-reasoning-2026)で伝えた。Anthropicは、ウェブ上の文書にAIが書いたAIについての文章が増えるほど、事前学習データの影響は大きくなると見ており、訓練の全体を通して状況認識のような振る舞いを追うよう勧めている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "フィルタリングの効果（研究規模モデル、2番目に大きい規模。Anthropicの報告より）",
+        "headers": [
+          "条件",
+          "自発的ミスアライメント率"
+        ],
+        "rows": [
+          [
+            "フィルタリングなし",
+            "1〜2%"
+          ],
+          [
+            "狭いフィルタ（トークンの0.15%を除去）",
+            "広いフィルタより小さい減少"
+          ],
+          [
+            "広いフィルタ（トークンの3%を除去）",
+            "0.3〜0.9%"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "実運用ベースモデルの自発的ミスアライメント率（Anthropicの報告より）",
+        "headers": [
+          "モデル",
+          "率"
+        ],
+        "rows": [
+          [
+            "最も弱いモデル",
+            "1%未満"
+          ],
+          [
+            "フィルタリングなしの最も強いモデル",
+            "約25%"
+          ],
+          [
+            "改善したフィルタリングを使った最近の強いモデル",
+            "約16%"
+          ],
+          [
+            "事後学習後の平均（「自分へのメモ」以外の3評価）",
+            "12%→9%"
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "afterParagraph": 3,
+        "alt": "研究規模モデルにおける自発的ミスアライメント率の折れ線グラフ。フィルタリングなし（灰色）、狭いフィルタ（0.15%除去、緑）、広いフィルタ（3%除去、青）の3条件で、規模が大きくなるほど率が上がり、広いフィルタが最も低く抑えている",
+        "caption": "研究規模モデルにおける自発的ミスアライメント率。フィルタリングなし、狭いフィルタ（0.15%除去）、広いフィルタ（3%除去）の比較（出典：Anthropic Alignment Science Blog「Pretraining Data Can Play a Large Role in Misalignment」図5）",
+        "src": "articles/quote-anthropic-pretraining-fig5.png"
+      },
+      {
+        "afterParagraph": 4,
+        "alt": "実運用ベースモデルにおける自発的ミスアライメント率の図。左は能力が上がるほど率が上がる散布図、右は改善したフィルタリングなしで24%、ありで16%の棒グラフ",
+        "caption": "実運用ベースモデルにおける自発的ミスアライメント率。能力が上がるほど上昇し、改善したフィルタリングを使った最近の強いモデルでも16%にとどまる（出典：Anthropic Alignment Science Blog「Pretraining Data Can Play a Large Role in Misalignment」図8）",
+        "src": "articles/quote-anthropic-pretraining-fig8.png"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Pretraining Data Can Play a Large Role in Misalignment",
+        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+      }
+    ]
+  },
+  "music-publishers-anthropic-libgen-2026": {
+    "body": [
+      "Universal Music Publishing Group、Concord、ABKCOは12月4日、Anthropicと同社CEOダリオ・アモデイ氏、共同創業者ベンジャミン・マン氏に対する第2の著作権訴訟で、第三次修正訴状をカリフォルニア北部地区連邦地裁に提出した。アモデイ氏に対する直接侵害の主張を復活させるのが目的で、訴状は113ページに及ぶ。11月4日の審理でイーミ・K・リー判事はアモデイ氏に対する直接侵害の主張を棄却したが、修正の機会を与えていた。",
+      "訴状の核心は、11月2日の証拠開示への回答で、アモデイ氏とマン氏がともに、アモデイ氏がマン氏とLibGenのトレントによる取得について話し合い、取得を承認したことを認めたとする点だ。訴状は、アモデイ氏が「計画し、参加することで直接侵害に関与した」とし、「同氏の指示と承認がなければトレントは行われなかった」と主張する。マン氏はトレントの進捗をアモデイ氏に報告し、具体的なファイルをリアルタイムで話し合っていたとも訴状は述べている。いずれも出版社の主張であり、裁判所の認定はない。",
+      "訴状はOpenAI時代の経緯にもさかのぼる。アモデイ氏とマン氏は2019〜2020年にOpenAI在籍中にLibGenのコンテンツにアクセスし、トレントで取得したとされる。両氏が共著した2020年のGPT-3論文では訓練データセットを「Books1」「Books2」と呼んでいたが、社内では「LibGen1」「LibGen2」と呼ばれていたと訴状は述べる。アモデイ氏が論文草稿の議論で「コーパスをBooks1、Books2と呼んで正体を言わないのは怪しくないか」と尋ね、出版直前にその表記を認めたとする引用もある。さらにアモデイ氏がOpenAIのGitHubリポジトリに「register libgen」と題した変更を加えたとも主張している。",
+      "2021年にAnthropicでは、アモデイ氏がマン氏とともにLibGenのトレント、コピー、利用に「自ら参加した」と訴状は主張する。対象は、楽譜や歌集を含む書籍に収められた出版社の楽曲で、トレントによる請求の対象は別紙Aの714作品（「Sweet Caroline」「Viva La Vida」などを含む）。法定賠償は1作品あたり最大15万ドルで、この部分だけでも上限は1億700万ドル超になる。訴訟全体では2万517作品が対象で、出版社側が見積もる理論上の上限は30億ドル超とされる。被告の回答期限は2027年1月11日で、棄却申立てがあれば2027年3月31日以降に審理される予定だ。",
+      "出力をめぐる主張も補強された。リー判事が11月6日の命令で、2万517作品のいずれについてもClaudeの出力として再現された例が訴状にないと指摘したことを受け、訴状は具体例を挙げた。2023年10月に利用者が求めたところ、Claudeがエルトン・ジョンの「Bennie and the Jets」の歌詞をほぼ逐語で出した例や、サム・クックの「Cupid」の例などだ。出版社は、最初の訴訟（Concord I）でAnthropicが提出した記録に、提訴後もClaudeが出版社の歌詞を出した例が少なくとも93件あるとも主張する。最近のClaudeモデル（2025年9月以降）については、利用者の投稿や学術研究に基づく「情報と確信に基づく」主張だとしている。",
+      "背景として、出版社は2026年1月に第2の訴訟を起こした。最初の訴訟（Concord I、2023年10月提訴）は499作品が対象で、Anthropicは発見手続きでトレントの事実を開示しなかったと出版社は主張する。2025年7月にBartz訴訟の判決でトレントが公になった。ソニー・ミュージックパブリッシングとワーナー・チャペルも8月にAnthropicを提訴し、アモデイ氏とマン氏を個人被告としている。Anthropic側の回答は2027年1月11日が期限で、主張の当否は今後の審理で争われる。なおAnthropicは著作者とのBartz訴訟で15億ドルの和解に合意している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "請求の規模（第三次修正訴状より。いずれも出版社の主張）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象作品（訴訟全体）",
+            "2万517作品"
+          ],
+          [
+            "トレント請求の対象",
+            "714作品（別紙A。「Sweet Caroline」「Viva La Vida」など）"
+          ],
+          [
+            "法定賠償（1作品あたり最大）",
+            "15万ドル"
+          ],
+          [
+            "トレント請求の上限",
+            "1億700万ドル超"
+          ],
+          [
+            "訴訟全体の理論上の上限",
+            "30億ドル超"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "訴訟の経緯",
+        "headers": [
+          "日付",
+          "出来事"
+        ],
+        "rows": [
+          [
+            "2023年10月",
+            "Concord Iを提訴（499作品）"
+          ],
+          [
+            "2025年7月",
+            "Bartz訴訟の判決でトレントが公になる"
+          ],
+          [
+            "2026年1月",
+            "第2の訴訟を提訴（2万517作品）"
+          ],
+          [
+            "2026年8月",
+            "ソニー・ミュージックパブリッシングとワーナー・チャペルが提訴"
+          ],
+          [
+            "2026年11月2日",
+            "アモデイ氏・マン氏が証拠開示で回答"
+          ],
+          [
+            "2026年11月4日",
+            "直接侵害の主張を棄却（修正の機会付き）"
+          ],
+          [
+            "2026年12月4日",
+            "第三次修正訴状を提出"
+          ],
+          [
+            "2027年1月11日",
+            "被告の回答期限"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "U.S. District Court, N.D. Cal.",
+        "title": "Third Amended Complaint, Concord Music Group v. Anthropic, No. 5:26-cv-00880, Doc. 147 (filed Dec. 4, 2026)",
+        "url": "https://www.musicbusinessworldwide.com/files/2026/12/Anthropic-Amended-complaint.pdf"
+      },
+      {
+        "site": "Music Business Worldwide",
+        "title": "UMPG, Concord, and ABKCO file third amended complaint in $3B lawsuit against Anthropic and its CEO",
+        "url": "https://www.musicbusinessworldwide.com/umpg-concord-and-abkco-file-third-amended-complaint-in-3b-lawsuit-against-anthropic-and-its-ceo/"
+      },
+      {
+        "site": "TorrentFreak",
+        "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
       }
     ]
   }

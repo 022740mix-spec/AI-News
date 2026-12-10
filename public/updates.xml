@@ -5,8 +5,24 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-09T15:00:00Z</updated>
+  <updated>2026-12-10T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Claude の Microsoft 365 コネクターが全プラン開放 — Outlook・OneDrive・SharePoint・Teams を会話に直接接続</title>
+    <link rel="alternate" type="text/html" href="?a=claude-microsoft-365-connector-all-plans-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:claude-microsoft-365-connector-all-plans-2026:2026-12-10</id>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月9日から、既定でオフだったMicrosoft 365コネクタの書き込みツールが、段階的に「Always ask」でオンになり始めた</summary>
+  </entry>
+  <entry>
+    <title>【追記】Google、Gemini agentを世界展開 — 専門エージェント「minis」とClaude・OpenAIモデルの選択肢も</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-agent-minis-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:google-gemini-agent-minis-2026:2026-12-10</id>
+    <updated>2026-12-10T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>同じ12月9日、GoogleはGemini agent向けに検証済みパートナープラグイン20件超の提供開始と、Team・Enterpriseプランでの300超のMCPコネクタへの初日からの対応も発表し…</summary>
+  </entry>
   <entry>
     <title>【追記】Google、画像モデル「Nano Banana 3」を発表 — 対象物をタップで分離し、レイヤー編集と透明背景に対応</title>
     <link rel="alternate" type="text/html" href="?a=google-nano-banana-3-2026#article-history"/>
@@ -1190,21 +1206,5 @@
     <updated>2026-10-23T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>PHP 公式は10月23日、別の情報（CVE-2026-115560）についての Informational advisory を公開した（同日に 追記・追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Oracle Java に緊急セキュリティアラート（CVE-2026-91403）— 侵害された中間 CA 証明書8件、独立の Java ランタイムは早急な更新を</title>
-    <link rel="alternate" type="text/html" href="?a=java-cve-2026-91403-compromised-ca-certificates-2026-10-21#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:java-cve-2026-91403-compromised-ca-certificates-2026-10-21:2026-10-22</id>
-    <updated>2026-10-22T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>事業者の発表が確認できた</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic、Claude が自社AI研究開発の26%を「主導」していると報告 — 2月時点は1%未満、半年で急伸</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-claude-leads-26pct-rd-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-leads-26pct-rd-2026:2026-10-21</id>
-    <updated>2026-10-21T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>出典の差し替え。ABC News の配信記事（URL）が現在 404 のため、同じ AP 配信記事を掲載した KATU のページに置き換えた</summary>
   </entry>
 </feed>

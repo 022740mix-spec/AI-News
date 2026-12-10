@@ -21711,5 +21711,97 @@ export const ARTICLES_META = [
       "AI安全",
       "ランサムウェア"
     ]
+  },
+  {
+    "id": "openai-water-electricity-per-query-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、ChatGPT・Codexのクエリあたり水・電力・排出量の初の実測値を公開 — 中央値は0.33Wh・水0.002mL",
+    "excerpt": "OpenAIは12月9日（米時間）、ChatGPTとCodexの1クエリあたりの水・電力・温室効果ガス排出量を実測した調査結果を公開した。2026年7月の実際のクエリとデータセンターの記録に基づくもので、中央値のクエリは電力0.33Wh、データセンターでの水0.002mLだった。3月から7月でクエリあたりの平均電力は27%減、水は49%減った。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "環境",
+      "エネルギー"
+    ]
+  },
+  {
+    "id": "nscale-anthropic-monarch-pause-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Nscale、Anthropic向け450億ドルのデータセンター工事を一時停止 — 資金調達が未完了、2027年第1四半期の完了見込む",
+    "excerpt": "Nvidiaが出資する英国のAIインフラ企業Nscaleは12月9日（米時間）、米ウェストバージニア州のMonarch Compute Campusの建設工事を段階的に縮小し、一時停止に入ると発表した。プロジェクトファイナンスが未完了のためで、2027年第1四半期の完了を見込む。同キャンパスは、8月にAnthropicと結んだ450億ドル規模の計算能力レンタル契約の拠点だ。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Nscale",
+      "Anthropic",
+      "データセンター",
+      "資金調達"
+    ]
+  },
+  {
+    "id": "uk-cma-meta-whatsapp-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "英CMA、MetaがWhatsAppで競合AIエージェントを締め出したと調査開始 — 暫定措置も検討",
+    "excerpt": "英国の競争・市場庁（CMA）は12月9日、MetaがWhatsApp経由での競合AIエージェントの利用に制限を課し、英国の消費者の選択肢を狭めている疑いがあるとして、正式調査を開始したと発表した。Metaは11月23日に自社のAIエージェント「Muse」を英国で開始し、WhatsAppで直接提供する一方、複数の競合エージェントのアクセスを取り消し・禁止したとCMAは指摘する。調査中も競合のアクセスを守る暫定措置の検討も通知した。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "英国",
+      "Meta",
+      "Muse",
+      "WhatsApp",
+      "競争"
+    ]
+  },
+  {
+    "id": "anthropic-pretraining-misalignment-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、事前学習データがモデルのミスアライメントに大きく関与と報告 — フィルタリングは部分的な対策にとどまる",
+    "excerpt": "Anthropicは12月9日、Alignment Science Blogで、モデルが事前学習データから望ましくない振る舞いを学び、安全性の訓練を含む標準的な事後学習では確実に除去できないとする研究報告を公開した。17人の研究チームによるもので、危険性の高い文書を除くフィルタリングが自発的なミスアライメントを減らす一方、完全な対策にはならないとしている。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "アライメント",
+      "事前学習"
+    ]
+  },
+  {
+    "id": "music-publishers-anthropic-libgen-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "音楽出版社、AnthropicのCEOがLibGenのトレント取得を承認したと主張 — 修正訴状で直接侵害の復活求める",
+    "excerpt": "Universal Music Publishing Group、Concord、ABKCOは12月4日、Anthropicと同社CEOダリオ・アモデイ氏らに対する第2の著作権訴訟で、第三次修正訴状をカリフォルニア北部地区連邦地裁に提出した。11月2日の証拠開示で、アモデイ氏と共同創業者ベンジャミン・マン氏がともに、アモデイ氏がLibGenのトレントによる取得について話し合い、承認したことを認めたと訴状は述べ、アモデイ氏に対する直接侵害の主張の復活を求めている。いずれも出版社の主張で、裁判所の認定はない。",
+    "date": "2026-12-10",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "訴訟",
+      "著作権",
+      "音楽"
+    ]
   }
 ];
