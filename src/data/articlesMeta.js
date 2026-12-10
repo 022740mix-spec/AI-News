@@ -21605,7 +21605,6 @@ export const ARTICLES_META = [
       "エネルギー"
     ]
   },
-
   {
     "id": "nvidia-10q-2026",
     "type": "news",
@@ -21803,6 +21802,114 @@ export const ARTICLES_META = [
       "訴訟",
       "著作権",
       "音楽"
+    ]
+  },
+  {
+    "id": "claude-duet-general-availability-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude Duet、研究プレビューを終えて一般提供開始 — 150か国超、Pro・Max・Ultra・Teamで利用可",
+    "excerpt": "Anthropicは12月10日、常駐型の業務エージェント「Claude Duet」のウェイトリストを廃止し、150か国超で一般提供を始めた。対象はPro、Max、Ultra、Teamの各プランで、EEA・英国・スイスは未対応。確認の頻度は約3分の1減り、Claude Codeセッションの開始やメッセージ送信もアプリからできる。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Claude Duet",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "google-gemini-transcribe-1-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、音声認識モデル「Gemini Transcribe 1」と「Transcribe Live 1」を発表 — 最大8時間・93言語、カスタム語彙1000語",
+    "excerpt": "Googleは12月10日、新しい命名体系「Gemini Audio」の第1弾として、バッチ処理向けのGemini Transcribe 1とストリーミング向けのTranscribe Live 1を発表した。最大8時間の音声を1リクエストで処理し、93言語に対応する。Artificial Analysisでは非ストリーミングWER 2.2%、ストリーミングWER 2.6%だった。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "音声認識",
+      "DeepMind"
+    ]
+  },
+  {
+    "id": "deepmind-alphafold-kinome-2026",
+    "type": "news",
+    "category": "research",
+    "title": "DeepMind、キナーゼの信号伝達を予測する「AlphaFold Kinome」を発表 — 6種・1億5000万件超の予測を無料公開",
+    "excerpt": "Google DeepMindは12月10日、AlphaFold 3を基盤に、キナーゼが標的タンパク質をどう切り替えるかを予測する「AlphaFold Kinome」を発表した。EMBL-EBIと共同で、ヒトを含む6種について1億5000万件を超える予測をAlphaFold Databaseに無料公開した。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "AlphaFold",
+      "研究"
+    ]
+  },
+  {
+    "id": "weight-space-labs-theta-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Weight Space Labs、重みそのもので事前学習した基盤モデル「Theta」を公開 — 5万モデルで学習、潜在空間で訓練も",
+    "excerpt": "Weight Space Labsは12月8日、ニューラルネットワークの重みを直接の学習対象にした基盤モデル「Theta」を発表した。Hugging Faceの約320万モデルから厳選した50,000モデルで学習し、任意のネットワークを潜在表現に符号化して復号できる。数値はすべて開発元の自己報告で、独立した再現は確認できていない。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-08",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "研究",
+      "オープンソース",
+      "Hugging Face",
+      "基盤モデル"
+    ]
+  },
+  {
+    "id": "black-forest-labs-mimic-robotics-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Black Forest Labs、ロボット学習企業mimic roboticsを買収 — ロボティクス部門を新設し物理世界へ",
+    "excerpt": "Black Forest Labsは12月10日、チューリッヒのロボット学習企業mimic roboticsを買収したと発表した。60人超が加わり、Black Forest Labs Roboticsとして、製造業向けのロボットシステムの導入と、オープンウェイトやAPIでのFLUX world-actionモデルの提供を担う。買収額は公表されていない。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Black Forest Labs",
+      "ロボティクス",
+      "買収",
+      "FLUX"
+    ]
+  },
+  {
+    "id": "uk-aisi-technical-best-practices-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "英AISI、フロンティアAI開発の技術ベストプラクティス初版3件を公表 — 監視、R&D自動化の透明性、リスク文書化",
+    "excerpt": "英国のAI Security Institute（AISI）は12月10日、フロンティアAI開発に関する技術ベストプラクティスの初版3件を公表した。高リスクな内部デプロイの監視、AI研究開発の自動化に関する透明性、重大な活動のリスク文書化が対象で、最終版ではなく議論用の文書だと明記されている。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "英国",
+      "AISI",
+      "AI安全性",
+      "規制"
     ]
   }
 ];
