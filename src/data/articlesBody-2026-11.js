@@ -8990,7 +8990,8 @@ const ARTICLES_BODY_2026_11 = {
       "背景には、Character.AI の事業モデルそのものへの疑義もある。州側は、同社のチャットボット事業が州の不公正・欺瞞的取引法に違反するように見えるとし、カリフォルニア州などでは 2027年1月1日から施行されるチャットボット安全法がさらに違反を生むと指摘している。12月1日の競売を控え、破産裁判所が売却条件をどう扱うかが次の焦点になる。",
       "【追記 2026-12-04】12月1日に競売が実施され、落札者が決まった。裁判所への届出（12月2日付、Docket No. 286）によれば、プラットフォーム資産の落札者は Smirks and Pangs Acquisition LLC で、現金 2,470万ドルに非現金対価を加えたもの。次点は Immersive Holdings LLC の現金 2,250万ドル＋非現金対価で、バックアップ入札者として待機する。Disney の技術ライセンスは Disney が 2,000万ドルで落札した。Character.AI 自身の発表では、落札額は現金とその他の対価を合わせて 3,200万ドル超とされている。売却はまだ裁判所の承認前で、売却審問は 12月7〜8日に予定されている。スポンサーは Octave Fund I, LLC で、11月24日に開示された。消費者プライバシー・オンブズマンが審査を続けている。",
       "【追記 2026-12-05】売却審問は12月14〜15日に延期された。Companion Hunt によると、Character.AI は12月4日、裁判所の指示により、両売却（Smirks and Pangs へのプラットフォーム売却と Disney の技術ライセンス）の審問を当初の12月7〜8日から12月14〜15日午前9時30分（米東部時間）に変更すると通知した（Docket No. 322）。12月10日午前10時（同）にはビデオでの事前協議（pre-trial status conference）が行われる。",
-      "延期は、12月3日に40州とワシントンD.C.、消費者プライバシー・オンブズマンの Lucy Thomson 氏が共同で申し立てたものだ（Docket No. 298）。申立書は理由として、審問前に残る8件の証人尋問（deposition）、12月2日に会社が新たに指名した専門家証人、未提出のオンブズマン報告を挙げ、短い延期でプライバシー異議の和解も可能になるとした。債権者委員会は申立てを支持した。Companion Hunt によると、Character.AI は12月3日の提出書面で延期に反対し（Docket No. 313）、Disney も反対に加わった（Docket No. 315）。会社側は、プラットフォームの運営に月800万〜900万ドルかかっており、買い手は Disney が12月23日以降、Smirks and Pangs が12月31日以降に取引から撤退できると主張した。Companion Hunt によれば、12月4日夕方の時点でオンブズマンの報告はドケットに提出されていなかった。"
+      "延期は、12月3日に40州とワシントンD.C.、消費者プライバシー・オンブズマンの Lucy Thomson 氏が共同で申し立てたものだ（Docket No. 298）。申立書は理由として、審問前に残る8件の証人尋問（deposition）、12月2日に会社が新たに指名した専門家証人、未提出のオンブズマン報告を挙げ、短い延期でプライバシー異議の和解も可能になるとした。債権者委員会は申立てを支持した。Companion Hunt によると、Character.AI は12月3日の提出書面で延期に反対し（Docket No. 313）、Disney も反対に加わった（Docket No. 315）。会社側は、プラットフォームの運営に月800万〜900万ドルかかっており、買い手は Disney が12月23日以降、Smirks and Pangs が12月31日以降に取引から撤退できると主張した。Companion Hunt によれば、12月4日夕方の時点でオンブズマンの報告はドケットに提出されていなかった。",
+      "【追記 2026-12-12】裁判所が任命した消費者プライバシー・オンブズマン、ルーシー・L・トムソン氏は、プラットフォームとユーザーデータの売却は厳格な条件を付けた場合にのみ承認すべきだと勧告した。Bloomberg Lawが12月11日に報じた。条件の一つは、セラピスト、弁護士、医師など有資格の専門家を装ったAIキャラクターとの会話履歴をすべて削除することだ。報告書を解説したMediumの記事によれば、会社と買い手は削除に同意済みとされ、18歳未満と年齢不明のユーザーのデータとチャットを売却対象から外すこと、成人ユーザーについては移転前に通知してオプトインを取ることも勧告に含まれるという。ただし報告書PDFそのものは公開ドケットから取得できておらず、条件の細部はMedium単独の記述である。提出日と審問の日数についても報道間で食い違いがあり（Bloomberg Lawは「木曜の報告書」で審問は12月14日から3日間、Mediumは12月11日提出で審問は12月14・15日）、勧告は裁判所の決定ではない。"
     ],
     "primarySources": [
       {
@@ -9022,6 +9023,16 @@ const ARTICLES_BODY_2026_11 = {
         "title": "40 states ask court to push Character.ai's sale hearing back a week",
         "site": "PPC Land",
         "url": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/"
+      },
+      {
+        "title": "Character.ai Data Sale Needs Guardrails, Privacy Ombudsman Says",
+        "site": "Bloomberg Law",
+        "url": "https://news.bloomberglaw.com/bankruptcy-law/character-ai-data-sale-needs-guardrails-privacy-ombudsman-says"
+      },
+      {
+        "title": "Character.AI's Privacy Ombudsman Wants Users Asked Before Their Chats Are Sold",
+        "site": "Medium",
+        "url": "https://medium.com/@babyallah/character-ais-privacy-ombudsman-wants-users-asked-before-their-chats-are-sold-3cd1279b13f6"
       }
     ]
   },

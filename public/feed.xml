@@ -5,8 +5,56 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-11T15:00:00Z</updated>
+  <updated>2026-12-12T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表 — 音声・動画を直接知覚、数時間から1日超働くpersistent modeを新設</title>
+    <link rel="alternate" type="text/html" href="?a=openai-gpt-6-3-astra-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-gpt-6-3-astra-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>OpenAIは12月11日、新フラッグシップモデルGPT-6.3 Astraを発表した。音声と動画の動きを直接知覚できるようになり、CodexとResponses APIには1リクエストに数時間から1日超かけるpersistent modeが加わった。API価格はGPT-6.2 Astraから据え置きで、Plus・Pro・Businessの利用枠は3倍になる。</summary>
+  </entry>
+  <entry>
+    <title>Meta、長期パーソナルエージェント評価「PSIVal」を発表 — 最強モデルでも平均合格率27.6%、5回全合格は5.4%</title>
+    <link rel="alternate" type="text/html" href="?a=meta-psival-personal-agent-eval-2026"/>
+    <id>tag:ai-tool-news.jp,2026:meta-psival-personal-agent-eval-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>Meta Superintelligence Labsは12月11日、数週間から数か月のシミュレーションで個人エージェントを評価するPSIValを発表した。37シナリオで最強のMuse Wonder Fullでも平均合格率は27.6%にとどまり、5回すべて合格した割合は5.4%だった。失敗の主因は計算や検索ではなく、権限やタイミングといった判断だったという。</summary>
+  </entry>
+  <entry>
+    <title>暗号研究者100名超、AnthropicとOpenAIに公開書簡 — 「防御側だけを妨げる制限は攻撃者に有利」</title>
+    <link rel="alternate" type="text/html" href="?a=cryptography-researchers-open-letter-2026"/>
+    <id>tag:ai-tool-news.jp,2026:cryptography-researchers-open-letter-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>暗号研究者100名超が12月11日、AnthropicとOpenAIに宛てた公開書簡を発表した。両社が暗号の安全性調査へのモデル利用を制限したことへの反論で、誤用への狭い安全策の下で最先端モデルへのアクセスを暗号コミュニティに提供するよう求めている。署名者にはチューリング賞受賞者のマーティン・ヘルマン氏らが含まれる。</summary>
+  </entry>
+  <entry>
+    <title>Google、Gemini 4のキャッシュ書き込みを2027年1月12日から有料化 — 入力単価の1.25倍、既定オンのまま課金開始</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-4-cache-write-pricing-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-gemini-4-cache-write-pricing-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>Googleは12月11日、Gemini APIの全Gemini 4モデルで、2027年1月12日からキャッシュ書き込みを入力単価の1.25倍で課金すると告知した。キャッシュは既定で有効なままなので、繰り返さない単発プロンプト中心の利用者は、設定を変えなければキャッシュ対象の入力が25%高くなる。cache_controlで書き込みを止める回避策は今から設定できる。</summary>
+  </entry>
+  <entry>
+    <title>米超党派法案「TRACE Act」、オープンウェイト配布に本人確認義務 — Hugging FaceやGitHubでの登録制を提案</title>
+    <link rel="alternate" type="text/html" href="?a=trace-act-open-weights-kyc-2026"/>
+    <id>tag:ai-tool-news.jp,2026:trace-act-open-weights-kyc-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>米下院の超党派議員が12月9日に提出したTRACE Actは、外国懸念事業体のモデルを配布するプラットフォームに、アップロードとダウンロードの登録情報収集を義務づける。ダウンロード者は氏名・国・所属・認証済み連絡先、アップローダーは政府IDの提出が求められる。法案提出段階で、成立の見通しは立っていない。</summary>
+  </entry>
+  <entry>
+    <title>CLI更新まとめ — Claude Code 2.1.346のOTel拡張、Copilot CLI 1.0.125のACP追撃送信、Antigravity 1.5.29のセキュリティ硬化</title>
+    <link rel="alternate" type="text/html" href="?a=cli-updates-2026-12-12"/>
+    <id>tag:ai-tool-news.jp,2026:cli-updates-2026-12-12</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>12月11日夕方から12日朝にかけて、Claude Code v2.1.346、GitHub Copilot CLI v1.0.125、Antigravity CLI 1.5.29が公開された。観測性（OTel）の拡張、実行中の追撃メッセージ送信、設定ファイルの権限厳格化など、エージェント運用の統制に関わる変更が並ぶ。</summary>
+  </entry>
   <entry>
     <title>Anthropic、AI R&amp;D自動化の壊滅的リスク評価を「low」から「uncertain」へ — 次期フロンティアモデルの事前学習は1月まで延期</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-risk-report-update-2026"/>
