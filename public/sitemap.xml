@@ -6529,6 +6529,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://022740mix-spec.github.io/AI-News/?a=anthropic-risk-report-update-2026</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=claude-duet-general-availability-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -6560,6 +6566,24 @@
   </url>
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/?a=uk-aisi-technical-best-practices-2026</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/?a=nvidia-vera-rubin-retained-ownership-2026</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/?a=ideogram-4-6-dev-open-weights-2026</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/?a=getty-stability-appeal-dismissed-2026</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

@@ -21805,6 +21805,23 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "anthropic-risk-report-update-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、AI R&D自動化の壊滅的リスク評価を「low」から「uncertain」へ — 次期フロンティアモデルの事前学習は1月まで延期",
+    "excerpt": "Anthropicは12月10日、8月のRisk Reportの更新を公開し、自動化されたAI R&Dによる壊滅的リスクの評価を「low」から「uncertain」に引き上げた。「lowと自信を持って言えなくなったが、mediumやhighは誇張」と定義し、次期フロンティアモデルの事前学習を2027年1月まで延期することも明らかにした。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "AI安全性",
+      "透明性"
+    ]
+  },
+  {
     "id": "claude-duet-general-availability-2026",
     "type": "news",
     "category": "product",
@@ -21909,6 +21926,58 @@ export const ARTICLES_META = [
       "英国",
       "AISI",
       "AI安全性",
+      "規制"
+    ]
+  },
+  {
+    "id": "nvidia-vera-rubin-retained-ownership-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NVIDIA、地域クラウド向けVera Rubinは所有権を保持して供給 — 中国へのチップ流出対策を下院情報委員会で表明",
+    "excerpt": "NVIDIAのジェンスン・フアンCEOは12月10日、米下院情報委員会の非公開公聴会に向けた準備原稿で、地域クラウド事業者向けには完成システムを供給しつつ耐用期間中ずっと所有権を保持する新方式を表明した。最新のVera Rubinから即時適用し、物理検査や最終利用者の開示も義務付ける。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "NVIDIA",
+      "規制",
+      "半導体"
+    ]
+  },
+  {
+    "id": "ideogram-4-6-dev-open-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Ideogram 4.6 Dev、オープンウェイト版を公開 — 9.3B、量子化版は24GB GPU1枚、年間売上100万ドル未満の事業者は商用可",
+    "excerpt": "Ideogramは12月9日、画像編集モデルIdeogram 4.6のオープンウェイト版「Ideogram 4.6 Dev」を公開した。9.3Bパラメータで最大4096×4096に対応し、量子化した重みは24GB GPU1枚に収まる。重みは非商用ライセンスだが、関連会社込みの年間売上が100万ドル未満の事業者は商用利用できる。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Ideogram",
+      "画像生成",
+      "モデル",
+      "オープンウェイト"
+    ]
+  },
+  {
+    "id": "getty-stability-appeal-dismissed-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "英控訴院、Getty Imagesの控訴を棄却 — Stable Diffusionの重みは「侵害複製物」に当たらず、二次侵害は成立しない",
+    "excerpt": "英国控訴院は12月10日、Getty ImagesがStability AIを訴えた著作権訴訟の控訴を全員一致で棄却した。著作権法22条・23条の「article」は有体物を指し、電子的に送信されたモデル重みは該当しない。重みが著作物の複製を含まない以上「侵害複製物」にも当たらないと判断した。",
+    "date": "2026-12-11",
+    "newsDate": "2026-12-10",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "訴訟",
+      "著作権",
       "規制"
     ]
   }

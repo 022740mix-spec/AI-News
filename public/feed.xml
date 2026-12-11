@@ -8,6 +8,14 @@
   <updated>2026-12-11T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
   <entry>
+    <title>Anthropic、AI R&amp;D自動化の壊滅的リスク評価を「low」から「uncertain」へ — 次期フロンティアモデルの事前学習は1月まで延期</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-risk-report-update-2026"/>
+    <id>tag:ai-tool-news.jp,2026:anthropic-risk-report-update-2026</id>
+    <published>2026-12-11T15:00:00Z</published>
+    <updated>2026-12-11T15:00:00Z</updated>
+    <summary>Anthropicは12月10日、8月のRisk Reportの更新を公開し、自動化されたAI R&amp;Dによる壊滅的リスクの評価を「low」から「uncertain」に引き上げた。「lowと自信を持って言えなくなったが、mediumやhighは誇張」と定義し、次期フロンティアモデルの事前学習を2027年1月まで延期することも明らかにした。</summary>
+  </entry>
+  <entry>
     <title>Claude Duet、研究プレビューを終えて一般提供開始 — 150か国超、Pro・Max・Ultra・Teamで利用可</title>
     <link rel="alternate" type="text/html" href="?a=claude-duet-general-availability-2026"/>
     <id>tag:ai-tool-news.jp,2026:claude-duet-general-availability-2026</id>
@@ -54,6 +62,30 @@
     <published>2026-12-11T15:00:00Z</published>
     <updated>2026-12-11T15:00:00Z</updated>
     <summary>英国のAI Security Institute（AISI）は12月10日、フロンティアAI開発に関する技術ベストプラクティスの初版3件を公表した。高リスクな内部デプロイの監視、AI研究開発の自動化に関する透明性、重大な活動のリスク文書化が対象で、最終版ではなく議論用の文書だと明記されている。</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA、地域クラウド向けVera Rubinは所有権を保持して供給 — 中国へのチップ流出対策を下院情報委員会で表明</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-vera-rubin-retained-ownership-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nvidia-vera-rubin-retained-ownership-2026</id>
+    <published>2026-12-11T15:00:00Z</published>
+    <updated>2026-12-11T15:00:00Z</updated>
+    <summary>NVIDIAのジェンスン・フアンCEOは12月10日、米下院情報委員会の非公開公聴会に向けた準備原稿で、地域クラウド事業者向けには完成システムを供給しつつ耐用期間中ずっと所有権を保持する新方式を表明した。最新のVera Rubinから即時適用し、物理検査や最終利用者の開示も義務付ける。</summary>
+  </entry>
+  <entry>
+    <title>Ideogram 4.6 Dev、オープンウェイト版を公開 — 9.3B、量子化版は24GB GPU1枚、年間売上100万ドル未満の事業者は商用可</title>
+    <link rel="alternate" type="text/html" href="?a=ideogram-4-6-dev-open-weights-2026"/>
+    <id>tag:ai-tool-news.jp,2026:ideogram-4-6-dev-open-weights-2026</id>
+    <published>2026-12-11T15:00:00Z</published>
+    <updated>2026-12-11T15:00:00Z</updated>
+    <summary>Ideogramは12月9日、画像編集モデルIdeogram 4.6のオープンウェイト版「Ideogram 4.6 Dev」を公開した。9.3Bパラメータで最大4096×4096に対応し、量子化した重みは24GB GPU1枚に収まる。重みは非商用ライセンスだが、関連会社込みの年間売上が100万ドル未満の事業者は商用利用できる。</summary>
+  </entry>
+  <entry>
+    <title>英控訴院、Getty Imagesの控訴を棄却 — Stable Diffusionの重みは「侵害複製物」に当たらず、二次侵害は成立しない</title>
+    <link rel="alternate" type="text/html" href="?a=getty-stability-appeal-dismissed-2026"/>
+    <id>tag:ai-tool-news.jp,2026:getty-stability-appeal-dismissed-2026</id>
+    <published>2026-12-11T15:00:00Z</published>
+    <updated>2026-12-11T15:00:00Z</updated>
+    <summary>英国控訴院は12月10日、Getty ImagesがStability AIを訴えた著作権訴訟の控訴を全員一致で棄却した。著作権法22条・23条の「article」は有体物を指し、電子的に送信されたモデル重みは該当しない。重みが著作物の複製を含まない以上「侵害複製物」にも当たらないと判断した。</summary>
   </entry>
   <entry>
     <title>OpenAI、ChatGPT・Codexのクエリあたり水・電力・排出量の初の実測値を公開 — 中央値は0.33Wh・水0.002mL</title>
