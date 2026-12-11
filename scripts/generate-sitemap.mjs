@@ -1,7 +1,8 @@
 /**
  * ARTICLES から sitemap.xml を public/sitemap.xml に出力する（vite build 前に実行）。
  * GitHub Pages の本番 URL（SITE_URL）を絶対パスで含める。SPA でも検索エンジンが
- * 個別記事 URL（?a=xxx 形式）をクロールできるようにする。
+ * 個別記事の静的 HTML URL（/a/<記事id>/ 形式、scripts/prerender.mjs が生成）を
+ * クロールできるようにする。
  *
  * 取り下げ記事（status: "retracted"）は除外する。
  */
@@ -43,7 +44,7 @@ function main() {
       priority: "1.0",
     },
     ...liveArticles.map((article) => ({
-      loc: `${baseUrl}/?a=${encodeURIComponent(article.id)}`,
+      loc: `${baseUrl}/a/${encodeURIComponent(article.id)}/`,
       lastmod: getArticlePublishYmd(article) || today,
       changefreq: article.type === "review" ? "monthly" : "weekly",
       priority: article.type === "feature" ? "0.9" : article.type === "review" ? "0.7" : "0.8",
