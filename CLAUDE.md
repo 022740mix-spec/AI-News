@@ -1282,3 +1282,8 @@ AI News の差別化は**速報だけでなく、新興発掘と社会分析を�
 - 記事データ: `src/data/aiToolsData.js`（`articlesMeta.js` + `articlesBody.js` に分割管理）
 - デプロイ: main ブランチへの push（直接 or PR merge 経由）で GitHub Pages に自動デプロイ
 - 言語: 日本語
+- プリレンダリング（2026-12-11 導入）: `npm run build` の最後に `scripts/prerender.mjs` が
+  記事ごとの静的 HTML を `dist/a/<記事id>/index.html` に生成し、トップの `#root` に
+  最新記事の静的見出しを注入、`dist/llms.txt` も生成する。JS を実行しない
+  クローラー／AI 取得ツールでも本文が読めるようにするため。`?a=<記事id>` 形式の
+  SPA リンクは従来どおり有効。sitemap は静的 HTML の URL を載せる
