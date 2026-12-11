@@ -5,8 +5,32 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-10T15:00:00Z</updated>
+  <updated>2026-12-12T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】MiniMax がフラッグシップ M4 を公開 — 2.74兆パラメータで中国製アクセラレータに最適化、重みは未公開</title>
+    <link rel="alternate" type="text/html" href="?a=minimax-m4-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:minimax-m4-2026:2026-12-12</id>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>MiniMaxは12月11日、M4とは別に「MIM（MiniMax Internal Model）」の小規模な内測（クローズドテスト）を開始し…</summary>
+  </entry>
+  <entry>
+    <title>【追記】42人の司法長官が Character.AI のチャット競売に反対 — 2,100万人分の会話が競売対象に</title>
+    <link rel="alternate" type="text/html" href="?a=state-ags-oppose-character-ai-chat-auction-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:state-ags-oppose-character-ai-chat-auction-2026:2026-12-12</id>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>裁判所が任命した消費者プライバシー・オンブズマン、ルーシー・L・トムソン氏は、プラットフォームとユーザーデータの売却は厳格な条件を付けた場合にのみ承認すべきだと勧告した</summary>
+  </entry>
+  <entry>
+    <title>【追記】英CMA、MetaがWhatsAppで競合AIエージェントを締め出したと調査開始 — 暫定措置も検討</title>
+    <link rel="alternate" type="text/html" href="?a=uk-cma-meta-whatsapp-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:uk-cma-meta-whatsapp-2026:2026-12-12</id>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Metaによる競合エージェントの遮断は、具体的な日付と対象が明らかになった</summary>
+  </entry>
   <entry>
     <title>【追記】Claude の Microsoft 365 コネクターが全プラン開放 — Outlook・OneDrive・SharePoint・Teams を会話に直接接続</title>
     <link rel="alternate" type="text/html" href="?a=claude-microsoft-365-connector-all-plans-2026#article-history"/>
@@ -1182,29 +1206,5 @@
     <updated>2026-11-12T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>Anthropic は11月10日、IPO のロードショーを開始したと発表し、本記事の時点で未定だった募集株数（Class A 普通株 825,000,000 株）と想定価格帯（1株…</summary>
-  </entry>
-  <entry>
-    <title>【追記】【分析】Claude が CRISPR に似た未知の酵素系「ART」を発見 — 医療への影響は未知数。論文が示した本題は「道具を与えるほど見落とした」ほうだった</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-claude-discovers-art-crispr-like-enzyme-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-discovers-art-crispr-like-enzyme-2026:2026-10-23</id>
-    <updated>2026-10-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>出典の再確認。FDA のページ（2023年12月8日の Casgevy と Lyfgenia の承認）は、直接確認できた</summary>
-  </entry>
-  <entry>
-    <title>【追記】Claude Code、5時間の上限に達しても区切りのよいところまで進める——週次枠から小さな固定分を使い、Pro は週1回・Max は毎回</title>
-    <link rel="alternate" type="text/html" href="?a=claude-code-wrap-up-allowance-5-hour-limit-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-code-wrap-up-allowance-5-hour-limit-2026:2026-10-23</id>
-    <updated>2026-10-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>出典の補足。以前に出典から外した PC Watch の報道（2026年9月28日）を、同じ主張の報道として再び追加した</summary>
-  </entry>
-  <entry>
-    <title>【追記】PHP が10/21（水）14:00 UTC に重大な脆弱性2件の修正版を公開予告 — CVSS v4.0 9.2、公開前に棚卸しと更新の準備を</title>
-    <link rel="alternate" type="text/html" href="?a=php-critical-security-release-2026-10-21#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:php-critical-security-release-2026-10-21:2026-10-23</id>
-    <updated>2026-10-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>PHP 公式は10月23日、別の情報（CVE-2026-115560）についての Informational advisory を公開した（同日に 追記・追記 もあり）</summary>
   </entry>
 </feed>
