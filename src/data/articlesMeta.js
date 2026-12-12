@@ -21999,7 +21999,7 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "Codex"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "meta-psival-personal-agent-eval-2026",
@@ -22092,6 +22092,77 @@ export const ARTICLES_META = [
       "GitHub Copilot",
       "Antigravity",
       "開発ツール"
+    ]
+  },
+  {
+    "id": "california-executive-order-n-16-26-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず",
+    "excerpt": "カリフォルニア州のニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案（独立検証、緊急時のモデル停止、再帰的自己改善への上限）が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容だ。知事令自体は停止権限もRSI上限も開発者の義務も創設せず、執行可能な権利を創設しない旨の条項も明記されている。唯一の期限付き指示は、州機関への暗号移行指示を72時間以内に出すことである。",
+    "date": "2026-12-12",
+    "newsDate": "2026-12-11",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "米国",
+      "セキュリティ"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "spacex-colossus-3-arizona-approval-2026",
+    "type": "news",
+    "category": "business",
+    "title": "SpaceX、アリゾナの最大6GWデータセンター「Colossus 3」の特別使用許可を取得 — 投資約500億ドル、建設許可はこれから",
+    "excerpt": "アリゾナ州コチセ郡の計画・ゾーニング委員会は12月9日、SpaceX子会社が申請したデータセンター計画の特別使用許可を7対2で条件付き承認した。最大9棟・4フェーズ、フル稼働時最大6GW、蓄電池24GWh、投資約500億ドルという規模である。ただしこれは土地利用の判断であり、建設・操業の許可ではない。不服申立ての期限は12月24日で、開発協定の締結や各フェーズの電力確認など、残る手続きは多い。",
+    "date": "2026-12-12",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "SpaceX",
+      "AI インフラ",
+      "米国"
+    ]
+  },
+  {
+    "id": "unreal-engine-5-9-agents-eula-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Unreal Engine 5.9公開 — Claude Code・Codex等をエディタ内で使えるUnreal Assistant、ソース公開配布を認める新EULA",
+    "excerpt": "Epic Gamesは12月10日、Unreal Engine 5.9を公開した。Claude Code、Codex、Cursor、OpenCodeをエディタ内で直接使えるUnreal Assistant、エディタと同時起動するUnreal MCP（Experimental）、生成AIキャンバスのUnreal Canvas（Experimental）が入る。あわせて同日付の新EULAでは、改変版を含むエンジンソースコードの公開配布が認められた。ロイヤリティ5%は不変で、シート免除の範囲が広がっている。",
+    "date": "2026-12-12",
+    "newsDate": "2026-12-10",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "開発ツール",
+      "エージェント",
+      "Claude Code",
+      "Codex"
+    ]
+  },
+  {
+    "id": "midjourney-v9-default-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Midjourney V9が既定バージョンに — 段落級テキスト描画、ライブプレビュー、4Kアップスケーラー",
+    "excerpt": "Midjourneyは12月9日、画像モデルV9を既定バージョンとして公開し、コミュニティ全体を次世代モデルへ移行させた。プロンプトはV8.2比で最大4倍長く受け付け、段落の長さのテキストや簡単な図表の描画、入力中レンダリングのライブプレビュー、4096pxへの4Kアップスケーラーが入る。公式ベンチマークは公表されていない。HD生成のGPU消費はV8.2の1.3分から2分に増えた。",
+    "date": "2026-12-12",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Midjourney",
+      "画像生成",
+      "モデル"
     ]
   }
 ];

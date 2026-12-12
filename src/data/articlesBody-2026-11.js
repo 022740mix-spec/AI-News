@@ -6599,7 +6599,8 @@ const ARTICLES_BODY_2026_11 = {
       "ベンチマークでは、**DeepSWE v1.1** で48.2%を記録し、100B 未満のオープンウェイトで首位と主張する。**Vals Index v2.2** では46.5%、**AA Intelligence Index v5.0** では20.1。SWE-bench Verified では79.2%、SWE-bench Pro v2 Hard では77.9%、Terminal-Bench v2.1 では71.6%だった。検索とツールを使う知識系のベンチマークでも強く、BrowseComp では79.0%（compaction あり）、DeepSearchQA では85.3%を記録した。",
       "重みの大半は NVFP4 でネイティブに訓練・展開され、最後の4層は MXFP8 だ。メモリ使用量は約20GBで、ノートPCでも動作する。研究チームは機内で **MacBook Pro**（M5 Pro、48GB）を使い、オフラインでフライトシミュレーターを数分で作らせたとしている。1M コンテキストとマルチモーダルに対応し、**Tinker** で推論とカスタマイズができ、Hugging Face で重みが公開された。",
       "ループの研究面も注目される。ループ回数を変えられる変種モデル TML-d24-varloop-research も同時に公開され、推論の監視可能性（monitorability）を測る実験に使われた。同モデルでの測定では、CoT（思考の連鎖）なしでの時間的な地平は、1回パスで16秒から3回で37秒に延び、推論の連鎖はループを重ねても読みやすいままだった。エージェント型の妨害行為のテストでは、ループを増やしてもスコアは上がらなかったという。",
-      "弱点も明記されている。複数ターンの会話や、多くの制約がある指示には強くなく、MultiChallenge では50.0%、ComplexConstraints v1.1 では33.4%で、どちらも Qwen3.8-27B に及ばない。知識そのものはパラメータ数に依存するため、事実性を測る AA-Omniscience では同サイズのモデル並みだ。スタンフォード大学の「1ジュールあたりの知能」の計測では、DGX Spark 上で0.703を記録し、Qwen3.6-35B-A3B の0.430や Gemma-4-26B-A4B の0.159を大きく上回った。"
+      "弱点も明記されている。複数ターンの会話や、多くの制約がある指示には強くなく、MultiChallenge では50.0%、ComplexConstraints v1.1 では33.4%で、どちらも Qwen3.8-27B に及ばない。知識そのものはパラメータ数に依存するため、事実性を測る AA-Omniscience では同サイズのモデル並みだ。スタンフォード大学の「1ジュールあたりの知能」の計測では、DGX Spark 上で0.703を記録し、Qwen3.6-35B-A3B の0.430や Gemma-4-26B-A4B の0.159を大きく上回った。",
+      "【追記 2026-12-12】Thinking Machines Labは12月11日、Inkling 2 Miniのpost-training前のbase checkpoint「Inkling 2 Mini Base」をopen weightsで公開した。26.4Bパラメータのlooped MoEで、1トークン当たりのactiveは3.4B、3 passes合計で5.4Bとされる。Hugging FaceではApache 2.0で公開され、TinkerでもsamplingとLoRA fine-tuningが可能である。事前学習後にexpertsの3分の2をpruningし、より大きな内部base modelから蒸留するhealingを行ったチェックポイントで、SFT・midtraining・RLの前段階のためchat templateはない。研究とpost-training用途を想定した公開である。"
     ],
     "primarySources": [
       {
@@ -6609,6 +6610,11 @@ const ARTICLES_BODY_2026_11 = {
       {
         "title": "thinkingmachines/Inkling-2-Mini（Hugging Face、モデルカード）",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      },
+      {
+        "title": "Inkling 2 Mini Base",
+        "site": "Thinking Machines Lab",
+        "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
       }
     ]
   },
@@ -8991,7 +8997,8 @@ const ARTICLES_BODY_2026_11 = {
       "【追記 2026-12-04】12月1日に競売が実施され、落札者が決まった。裁判所への届出（12月2日付、Docket No. 286）によれば、プラットフォーム資産の落札者は Smirks and Pangs Acquisition LLC で、現金 2,470万ドルに非現金対価を加えたもの。次点は Immersive Holdings LLC の現金 2,250万ドル＋非現金対価で、バックアップ入札者として待機する。Disney の技術ライセンスは Disney が 2,000万ドルで落札した。Character.AI 自身の発表では、落札額は現金とその他の対価を合わせて 3,200万ドル超とされている。売却はまだ裁判所の承認前で、売却審問は 12月7〜8日に予定されている。スポンサーは Octave Fund I, LLC で、11月24日に開示された。消費者プライバシー・オンブズマンが審査を続けている。",
       "【追記 2026-12-05】売却審問は12月14〜15日に延期された。Companion Hunt によると、Character.AI は12月4日、裁判所の指示により、両売却（Smirks and Pangs へのプラットフォーム売却と Disney の技術ライセンス）の審問を当初の12月7〜8日から12月14〜15日午前9時30分（米東部時間）に変更すると通知した（Docket No. 322）。12月10日午前10時（同）にはビデオでの事前協議（pre-trial status conference）が行われる。",
       "延期は、12月3日に40州とワシントンD.C.、消費者プライバシー・オンブズマンの Lucy Thomson 氏が共同で申し立てたものだ（Docket No. 298）。申立書は理由として、審問前に残る8件の証人尋問（deposition）、12月2日に会社が新たに指名した専門家証人、未提出のオンブズマン報告を挙げ、短い延期でプライバシー異議の和解も可能になるとした。債権者委員会は申立てを支持した。Companion Hunt によると、Character.AI は12月3日の提出書面で延期に反対し（Docket No. 313）、Disney も反対に加わった（Docket No. 315）。会社側は、プラットフォームの運営に月800万〜900万ドルかかっており、買い手は Disney が12月23日以降、Smirks and Pangs が12月31日以降に取引から撤退できると主張した。Companion Hunt によれば、12月4日夕方の時点でオンブズマンの報告はドケットに提出されていなかった。",
-      "【追記 2026-12-12】裁判所が任命した消費者プライバシー・オンブズマン、ルーシー・L・トムソン氏は、プラットフォームとユーザーデータの売却は厳格な条件を付けた場合にのみ承認すべきだと勧告した。Bloomberg Lawが12月11日に報じた。条件の一つは、セラピスト、弁護士、医師など有資格の専門家を装ったAIキャラクターとの会話履歴をすべて削除することだ。報告書を解説したMediumの記事によれば、会社と買い手は削除に同意済みとされ、18歳未満と年齢不明のユーザーのデータとチャットを売却対象から外すこと、成人ユーザーについては移転前に通知してオプトインを取ることも勧告に含まれるという。ただし報告書PDFそのものは公開ドケットから取得できておらず、条件の細部はMedium単独の記述である。提出日と審問の日数についても報道間で食い違いがあり（Bloomberg Lawは「木曜の報告書」で審問は12月14日から3日間、Mediumは12月11日提出で審問は12月14・15日）、勧告は裁判所の決定ではない。"
+      "【追記 2026-12-12】裁判所が任命した消費者プライバシー・オンブズマン、ルーシー・L・トムソン氏は、プラットフォームとユーザーデータの売却は厳格な条件を付けた場合にのみ承認すべきだと勧告した。Bloomberg Lawが12月11日に報じた。条件の一つは、セラピスト、弁護士、医師など有資格の専門家を装ったAIキャラクターとの会話履歴をすべて削除することだ。報告書を解説したMediumの記事によれば、会社と買い手は削除に同意済みとされ、18歳未満と年齢不明のユーザーのデータとチャットを売却対象から外すこと、成人ユーザーについては移転前に通知してオプトインを取ることも勧告に含まれるという。ただし報告書PDFそのものは公開ドケットから取得できておらず、条件の細部はMedium単独の記述である。提出日と審問の日数についても報道間で食い違いがあり（Bloomberg Lawは「木曜の報告書」で審問は12月14日から3日間、Mediumは12月11日提出で審問は12月14・15日）、勧告は裁判所の決定ではない。",
+      "【追記 2026-12-12】売却審問の日程が確定した。12月11日付の修正議題（Dkt. 361）により、審問は12月14日09:30（米東部時間）に開始し、裁判所は12月14日から16日までの3日間を確保した。朝刊追記で触れた審問日数の不一致（2日か3日か）はこれで解消する。12月10日の事前協議では冒頭陳述を省略して証拠調べから入ること、初日は技術的プライバシー証言に充てることが決まったとされる。売却自体は未承認である。"
     ],
     "primarySources": [
       {
@@ -9033,6 +9040,11 @@ const ARTICLES_BODY_2026_11 = {
         "title": "Character.AI's Privacy Ombudsman Wants Users Asked Before Their Chats Are Sold",
         "site": "Medium",
         "url": "https://medium.com/@babyallah/character-ais-privacy-ombudsman-wants-users-asked-before-their-chats-are-sold-3cd1279b13f6"
+      },
+      {
+        "title": "Character Technologies, Inc. case analysis",
+        "site": "ElevenFlo",
+        "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
       }
     ]
   },

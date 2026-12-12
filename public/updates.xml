@@ -8,6 +8,14 @@
   <updated>2026-12-12T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】Anthropic、Claude Dispatch を 12月7日から段階廃止 — スマホから PC の Claude を操る機能、Projects へ移行</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-claude-dispatch-sunset-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-dispatch-sunset-2026:2026-12-12</id>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropicは12月11日、Claude CoworkのDispatchがすべてのユーザーを対象に提供を終了したと変更ログで告知した</summary>
+  </entry>
+  <entry>
     <title>【追記】MiniMax がフラッグシップ M4 を公開 — 2.74兆パラメータで中国製アクセラレータに最適化、重みは未公開</title>
     <link rel="alternate" type="text/html" href="?a=minimax-m4-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:minimax-m4-2026:2026-12-12</id>
@@ -21,7 +29,15 @@
     <id>tag:ai-tool-news.jp,2026:update:state-ags-oppose-character-ai-chat-auction-2026:2026-12-12</id>
     <updated>2026-12-12T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
-    <summary>裁判所が任命した消費者プライバシー・オンブズマン、ルーシー・L・トムソン氏は、プラットフォームとユーザーデータの売却は厳格な条件を付けた場合にのみ承認すべきだと勧告した</summary>
+    <summary>裁判所が任命した消費者プライバシー・オンブズマン、ルーシー・L・トムソン氏は、プラットフォームとユーザーデータの売却は厳格な条件を付けた場合にのみ承認すべきだと勧告した（同日に 追記 もあり）</summary>
+  </entry>
+  <entry>
+    <title>【追記】Thinking Machines が Inkling 2 Mini をオープンウェイトで公開、ループ型トランスフォーマーで 100B 未満の最速クラス</title>
+    <link rel="alternate" type="text/html" href="?a=thinking-machines-inkling-2-mini-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:thinking-machines-inkling-2-mini-2026:2026-12-12</id>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Thinking Machines Labは12月11日、Inkling 2 Miniのpost-training前のbase checkpoint「Inkling 2 Mini Base」…</summary>
   </entry>
   <entry>
     <title>【追記】英CMA、MetaがWhatsAppで競合AIエージェントを締め出したと調査開始 — 暫定措置も検討</title>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-17T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>API リリースノートの2026年11月16日付の項目は、Claude Opus 4.6、Claude Opus 4.5、Claude Sonnet 4.5、Claude Haiku 4.5…</summary>
-  </entry>
-  <entry>
-    <title>【訂正】【分析】Anthropic が METR の6人に「従業員並みのアクセス」— 公表は拒否できないが、伏せる範囲を決めるのは Anthropic。評価者のアクセスを3段階に分ける設計を読む</title>
-    <link rel="alternate" type="text/html" href="?a=feature-anthropic-metr-employee-like-access-three-tiers-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:feature-anthropic-metr-employee-like-access-three-tiers-2026:2026-11-15</id>
-    <updated>2026-11-15T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）冒頭の段落が「METR の公表物は読めていない」「事実は発表文1本に基づく」としたまま、後段に METR… →（正）冒頭の段落を、発表文に基づく部分と METR の公表物に基づく部分を分けて書く形に直した</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic が S-1 を SEC に提出したと発表 — Nasdaq に Class A 普通株を「ANT」で上場する計画、株数と価格は未定</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-s1-nasdaq-ant-filing-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-s1-nasdaq-ant-filing-2026:2026-11-12</id>
-    <updated>2026-11-12T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Anthropic は11月10日、IPO のロードショーを開始したと発表し、本記事の時点で未定だった募集株数（Class A 普通株 825,000,000 株）と想定価格帯（1株…</summary>
   </entry>
 </feed>
