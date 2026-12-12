@@ -21998,7 +21998,7 @@ export const ARTICLES_META = [
       "米国",
       "セキュリティ"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "openai-gpt-6-3-astra-2026",
@@ -22163,6 +22163,110 @@ export const ARTICLES_META = [
       "Midjourney",
       "画像生成",
       "モデル"
+    ]
+  },
+  {
+    "id": "openai-math-riemann-abc-schanuel-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、数学原稿12本を追加 — 拡張リーマン予想・abc予想・Schanuel予想の証明を主張、Leanは未実行と明記",
+    "excerpt": "OpenAIは12月12日、公開リポジトリopenai/mathに数学原稿12本（計1,249頁）を追加した。拡張リーマン予想、abc予想、Schanuel予想などの証明を主張するが、著者は「OpenAI」のみで査読はなく、PR本文は「LeanとComparatorは準備中に実行していない」と明記している。主張と検証は分けて読む必要がある。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-12",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "OpenAI",
+      "数学",
+      "研究"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "openai-revenue-slowdown-wsj-2026",
+    "type": "news",
+    "category": "business",
+    "title": "OpenAIの売上成長が減速とWSJ報道 — 企業向けはQ4目標に42%未達、年換算約500億ドルで横ばい",
+    "excerpt": "WSJは12月11日（米時間）、OpenAIの企業向け製品の売上が11月時点で社内の第4四半期目標に42%届かず、全体の前月比も3%増にとどまったと報じた。年換算売上は約500億ドルで2か月前と同水準とされる。数値はWSJが見た社内資料に基づくもので、OpenAIは公表も確認もしていない。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-12",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "売上"
+    ]
+  },
+  {
+    "id": "huawei-ascend-shipments-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Huawei、Ascend出荷が2026年に100万超と発表 — 5年で10倍見込み、単位の内訳は不明",
+    "excerpt": "Huaweiの輪番会長・徐直軍氏は12月12日に報じられた講演で、Ascend AIチップの2026年の出荷が100万を超え、年初の予測を上回ったと述べた。今後5年で出荷は10倍になる見込みという。数値は自己申告で、チップ単体か製品単位かの内訳は開示されていない。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-12",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "中国AI",
+      "半導体"
+    ]
+  },
+  {
+    "id": "encode-safety-staff-sb27-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "元Anthropic・OpenAIの安全担当がEncodeへ — カリフォルニアSB 27は計算上限と待機期間が未定のまま提出段階",
+    "excerpt": "元AnthropicのGavin Weinberg氏と元OpenAIのJasmine Wang氏が、AI政策の非営利団体Encodeに加入したとTechCrunchが12月12日に報じた。両氏が支持するカリフォルニア州SB 27は、フロンティアAI開発に計算上限と月次報告を求める法案だが、上限の割合と待機日数は空白のまま提出されている。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-12",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "米国",
+      "Anthropic",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "maryland-ai-cyber-emergency-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "メリーランド州、「AI駆動」のサイバー攻撃で非常事態宣言 — 失業保険ポータル停止、AI関与の証拠は未公表",
+    "excerpt": "メリーランド州のMoore知事は12月11日、AI駆動とされるサイバー攻撃を受けて非常事態を宣言し、州兵のサイバー要員を招集した。失業保険ポータルBEACONは12月8日から停止が続く。ただしAI関与を示す技術的証拠は公表されておらず、Bloombergは攻撃者がAIを使ったかは不明だと報じている。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-11",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "セキュリティ",
+      "米国",
+      "規制"
+    ]
+  },
+  {
+    "id": "ai-hulud-agent-config-worm-2026",
+    "type": "news",
+    "category": "product",
+    "title": "「AI Hulud」— 盗んだGitHubトークンでエージェント設定を汚染し、約385リポジトリに認証情報窃取コードを仕込む手口が報告",
+    "excerpt": "セキュリティ企業AIRは12月10日、盗んだGitHubトークンで被害者自身のリポジトリにClaude CodeやGemini CLI、Cursor、VS Codeの設定ファイルを書き込み、開くことが認証情報窃取コード実行のきっかけになり得るキャンペーン「AI Hulud」を報告した。約385リポジトリが対象とされるが、実害の証拠はなく、独立した確認も得られていない。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-10",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "セキュリティ",
+      "エージェント",
+      "Claude Code",
+      "GitHub"
     ]
   }
 ];

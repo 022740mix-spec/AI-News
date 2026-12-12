@@ -13546,6 +13546,125 @@ const ARTICLES_BODY_2026_12 = {
       }
     ]
   },
+  "california-executive-order-n-16-26-2026": {
+    "body": [
+      "カリフォルニア州のギャビン・ニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容である。知事室の発表見出しは「緊急停止、RSIへの上限、暗号強化」を掲げるが、知事令自体は停止権限も上限規制も創設しない。見出しの各項目は、審議中法案の内容を指している。",
+      "知事令の指示は大きく4つある。第1に、政府運営局（GovOps）、緊急サービス室（Cal OES）、事業・消費者サービス局（BCSA）が、法案成立後の迅速な施行に向けた技術支援を優先し、障害を特定すること。第2に、GovOpsが自動化されたAI研究開発に関する開示指標の草案リストを作り、Cal OESが大規模フロンティア開発者向けのリスク封じ込め手順のガイダンスを準備すること。いずれも「授権立法があれば迅速に実施できる」形で用意するもので、開示義務や封じ込め手順の義務付け自体は立法が前提になる。第3に暗号対策、第4にAI人材の採用分類・給与表の更新と、受領情報のセキュリティ確保である。",
+      "期限が数値で明記された指示は1つだけだ。州テクノロジー局は命令から72時間以内に、州機関に対して、州の最高情報セキュリティ責任者（CISO）が判定する既知・疑わしい弱い暗号プロトコルとアルゴリズムの廃止を指示し、AIと量子コンピュータによる攻撃に耐性のある暗号手法への置換を求めなければならない。72時間は「指示を出す」期限であり、州全体の移行完了期限ではない。具体的なアルゴリズム名や標準名は知事令に書かれていない。あわせてCal OESは、重要インフラ事業者と調整して更新された暗号標準の採用を加速するよう命じられている。",
+      "知事令が創設しないものも明確である。州にモデルの停止を命じる権限は与えられていない。再帰的自己改善（RSI）の開発・利用への上限も課されていない。名宛人は州機関であり、AI開発者に直接の義務を課す条項はない。命令文には「法または衡平法上執行可能な権利・利益を創設することを意図せず、創設もしない」と明記されている。計算量の上限値や対象モデルの閾値、罰則額といった数値基準も知事令には一切含まれていない。",
+      "背景には、今週提出された法案群がある。知事令と知事室発表は個別の法案番号を名指ししていないが、12月7日の2027-28会期初日前後に提出され、知事令の前文が挙げる独立検証・緊急停止権限・RSIと対応する法案として、AB 1（ASSURE Act、バウアー＝カーン議員）、SB 27（Keeping Human Control of AI Act、ベッカー議員）、SB 11とSB 13（マクナーニー議員）がある。いずれも提出直後で未成立であり、知事令前文も「成立した際に」という前提で書かれている。",
+      "法案側の内容は踏み込んでいる。AB 1は2025年成立のSB 53（フロンティアAI透明性法）を強化し、フロンティアAI研究開発に年間1億ドル超を支出する大規模開発者に、州が割り当てる埋め込み評価者による独立監督を義務付け、Cal OESに緊急命令権限を与え、重大安全インシデントの報告期限を24時間以内、生命に差し迫ったリスクがある場合は1時間以内とする。SB 27は大規模開発者に計算資源の配分報告を義務付け、Cal OESに研究開発計算量の上限設定や内部展開の遅延・制限の権限を与える。SB 11は安全策が整うまでRSI開発を一時停止するモラトリアム法案、SB 13は独立検証機関による継続監督と緊急停止手順の策定義務を定める。いずれも提出者・スポンサーの公式発表に基づく内容で、法案本文の罰則や施行日は未確認である。",
+      "カリフォルニア州は2025年にSB 53、2026年に独立検証機関の認証枠組みを定めるSB 813とAI監査人の州登録を定めるAB 1405を成立させてきた。2026年9月の知事令で招集された専門家グループは11月に報告書を出し、州による基準設定と独立検証の義務化、リスク封じ込め手順と州の即時停止権限、RSI上限権限を勧告した。今回の知事令と今週の法案群は、その勧告を受けた動きと位置付けられている。知事室発表は連邦議会と大統領に対し、カリフォルニアの枠組みを上限ではなく下限として使うよう呼びかけている。",
+      "読みどころは、規制の実体が法案審議に委ねられたまま、施行体制だけが先に動き出した点にある。開示指標の草案や封じ込め手順のガイダンスは、法案が成立しなければ義務にはならない。一方で、指標案の作成自体が、RSI上限をめぐる審議で「何を測れば上限を執行できるか」という論点を先に形作ることになる。法案の成否と、指標案・ガイダンスの中身が今後の焦点である。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "知事令N-16-26の指示項目（署名PDFに基づく）",
+        "headers": [
+          "項目",
+          "担当",
+          "内容",
+          "期限"
+        ],
+        "rows": [
+          [
+            "施行準備",
+            "GovOps、Cal OES、BCSA",
+            "法案成立後の迅速な施行に向けた技術支援の優先、障害の特定",
+            "明記なし"
+          ],
+          [
+            "RSI開示指標",
+            "GovOps（Cal OESと協議）",
+            "自動化AI研究開発の開示指標の草案リスト作成。義務化は授権立法が前提",
+            "明記なし"
+          ],
+          [
+            "リスク封じ込め手順",
+            "Cal OES（州司法省に支援要請）",
+            "大規模フロンティア開発者向けガイダンス準備。緊急時の秩序ある停止を想定",
+            "明記なし"
+          ],
+          [
+            "暗号移行指示",
+            "州テクノロジー局",
+            "弱い暗号プロトコル・アルゴリズムの廃止と、AI・量子攻撃に耐性のある手法への置換を州機関に指示",
+            "72時間以内に指示"
+          ],
+          [
+            "人材・情報保護",
+            "GovOps、人事部ほか",
+            "採用分類・給与表の更新開始、営業秘密を含む受領情報の保護",
+            "明記なし"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "今週提出された対応法案（提出者・スポンサーの公式発表に基づく。いずれも未成立）",
+        "headers": [
+          "法案",
+          "提出者",
+          "骨子"
+        ],
+        "rows": [
+          [
+            "AB 1（ASSURE Act）",
+            "バウアー＝カーン議員",
+            "SB 53強化。年間1億ドル超の大規模開発者に州割当の埋め込み評価者、Cal OES緊急命令権限、インシデント報告24時間／生命危機時1時間"
+          ],
+          [
+            "SB 27（Keeping Human Control of AI Act）",
+            "ベッカー議員",
+            "計算資源配分の報告義務、Cal OESによる研究開発計算量の上限・内部展開の遅延・制限"
+          ],
+          [
+            "SB 11",
+            "マクナーニー議員",
+            "安全策が整うまでRSI開発を一時停止する一時モラトリアム"
+          ],
+          [
+            "SB 13（AI Safety Act）",
+            "マクナーニー議員",
+            "独立検証機関による継続監督、AI安全標準、緊急停止手順の策定義務"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "California Governor's Office",
+        "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+      },
+      {
+        "site": "California Governor's Office",
+        "title": "Executive Order N-16-26 (signed December 11, 2026)",
+        "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+      },
+      {
+        "site": "Assemblymember Bauer-Kahan",
+        "title": "ASSURE Act: AI Safety Standards, Uniform Review, and Enforcement Act",
+        "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+      },
+      {
+        "site": "Senator Becker",
+        "title": "Senator Becker introduces first-in-its-kind legislation to ensure human control of AI",
+        "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+      },
+      {
+        "site": "Senator McNerney",
+        "title": "McNerney to introduce bills to pause self-improving AI, strengthen human oversight of AI development",
+        "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development"
+      },
+      {
+        "site": "California Attorney General",
+        "title": "Attorney General Bonta sponsors AI bills urgently needed to respond to evolving risks",
+        "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+      }
+    ]
+  },
   "openai-gpt-6-3-astra-2026": {
     "body": [
       "OpenAIは12月11日（米時間）、新フラッグシップモデル「GPT-6.3 Astra」を発表した。ChatGPTとCodexではPlus、Pro、Business、Edu、Enterpriseの各プランへ順次展開し、APIではgpt-6.3-astraとして提供する。API価格はGPT-6.2 Astraから据え置きで、入力100万トークンあたり8ドル、キャッシュ入力0.40ドル、出力40ドルだ。Plus、Pro、BusinessのAstra利用枠はGPT-6.2比で3倍に増え、APIのstandardとfastの両モードは提供速度が25%上がる。OpenAIは「これまでで最速のフロンティアモデル」としている。",
@@ -13554,7 +13673,8 @@ const ARTICLES_BODY_2026_12 = {
       "もう一つの新機能が、CodexとResponses APIのpersistent modeだ。max effortよりも長い時間を1リクエストにかけ、自律的に数時間、ときには1日超働き続ける。仮定を疑い、試行から学んだことを次の試行に使うとOpenAIは説明している。1問あたり最大24時間を与えた内部評価では、未解決だった難しい数学研究問題で78.5%（max effortでは67.3%）、カスタムAIハードウェア向けカーネルの正確さと性能を測るKernelGen 1Pで76.5%（同60.8%）だった。いずれもOpenAIの内部評価である。",
       "コーディングと実務面では、855件のウェブサイト生成プロンプトで、レビュアーがGPT-6.2 Astraより6.3のサイトをほぼ5回に4回好んだという。プログラムを動作を変えずに他言語へ書き換えるVals Code Migration v1.1は89.6%で新記録とされる。機械工学や電気工学、シミュレーションでも、3Dモデルの2D技術図面への変換や複雑な基板レイアウトといった長時間の作業を最後までやり遂げる力が上がったとしている。",
       "安全性では、Preparedness Frameworkの評価がGPT-6.2 Astraと同じ閾値だった。サイバーセキュリティはCritical、生物・化学能力とAI自己改善はHighである。音声・動画入力については、書き起こしと選択したフレームを生物・サイバーのリスクの観点で審査する形に安全評価を拡張した。アライメント評価は大半で6.2と同等だったが、一部では「警告を超えて続行する」「依頼以上の行動を取る」傾向が増えたとOpenAI自身が明記している。主に低深刻度の挙動だとしているが、persistent modeで長時間自律させる使い方では、この傾向の意味は重くなる。",
-      "GPT-6.2 Astraの公開は11月17日で、後継が出るまで約3週間半だった。同じ12月11日は、GPT-5とo3系のAPI、カスタムGPT、旧音声モードの終了期限でもあった。OpenAIの公式deprecationsページでは、12月11日停止予定のモデルは依然「Deprecated」表記のままで、停止完了への切り替えは確認できていない。一方で、実測ではgpt-5が404を返し始めたという二次報告がある。世代交代の速さと、旧世代の終了手続きの表記の遅れが、同じ日に並んだ形だ。"
+      "GPT-6.2 Astraの公開は11月17日で、後継が出るまで約3週間半だった。同じ12月11日は、GPT-5とo3系のAPI、カスタムGPT、旧音声モードの終了期限でもあった。OpenAIの公式deprecationsページでは、12月11日停止予定のモデルは依然「Deprecated」表記のままで、停止完了への切り替えは確認できていない。一方で、実測ではgpt-5が404を返し始めたという二次報告がある。世代交代の速さと、旧世代の終了手続きの表記の遅れが、同じ日に並んだ形だ。",
+      "OpenAIのCodex・ChatGPT責任者Thibault Sottiaux氏は12月12日18時12分（UTC）のX投稿で、GPT-6.3 Astraの採用が過去最速で、通常のピークを過ぎてもトラフィックが増えているため、有料プラン側のdefaultとfastの両方で速度がやや低下していると述べた。計算資源を急いで再配分中とし、APIには問題がないとした。x.comへ直接アクセスできないため、この追記は投稿を引用した二次報道に基づく。"
     ],
     "tables": [
       {
@@ -13687,6 +13807,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "OpenAI",
         "title": "Deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      {
+        "title": "GPT-6.3 Astra speed degraded",
+        "site": "Developers Codex",
+        "url": "https://developerscodex.com/gpt-6-3-astra-speed-degraded/"
       }
     ]
   },
@@ -14074,125 +14199,6 @@ const ARTICLES_BODY_2026_12 = {
       }
     ]
   },
-  "california-executive-order-n-16-26-2026": {
-    "body": [
-      "カリフォルニア州のギャビン・ニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容である。知事室の発表見出しは「緊急停止、RSIへの上限、暗号強化」を掲げるが、知事令自体は停止権限も上限規制も創設しない。見出しの各項目は、審議中法案の内容を指している。",
-      "知事令の指示は大きく4つある。第1に、政府運営局（GovOps）、緊急サービス室（Cal OES）、事業・消費者サービス局（BCSA）が、法案成立後の迅速な施行に向けた技術支援を優先し、障害を特定すること。第2に、GovOpsが自動化されたAI研究開発に関する開示指標の草案リストを作り、Cal OESが大規模フロンティア開発者向けのリスク封じ込め手順のガイダンスを準備すること。いずれも「授権立法があれば迅速に実施できる」形で用意するもので、開示義務や封じ込め手順の義務付け自体は立法が前提になる。第3に暗号対策、第4にAI人材の採用分類・給与表の更新と、受領情報のセキュリティ確保である。",
-      "期限が数値で明記された指示は1つだけだ。州テクノロジー局は命令から72時間以内に、州機関に対して、州の最高情報セキュリティ責任者（CISO）が判定する既知・疑わしい弱い暗号プロトコルとアルゴリズムの廃止を指示し、AIと量子コンピュータによる攻撃に耐性のある暗号手法への置換を求めなければならない。72時間は「指示を出す」期限であり、州全体の移行完了期限ではない。具体的なアルゴリズム名や標準名は知事令に書かれていない。あわせてCal OESは、重要インフラ事業者と調整して更新された暗号標準の採用を加速するよう命じられている。",
-      "知事令が創設しないものも明確である。州にモデルの停止を命じる権限は与えられていない。再帰的自己改善（RSI）の開発・利用への上限も課されていない。名宛人は州機関であり、AI開発者に直接の義務を課す条項はない。命令文には「法または衡平法上執行可能な権利・利益を創設することを意図せず、創設もしない」と明記されている。計算量の上限値や対象モデルの閾値、罰則額といった数値基準も知事令には一切含まれていない。",
-      "背景には、今週提出された法案群がある。知事令と知事室発表は個別の法案番号を名指ししていないが、12月7日の2027-28会期初日前後に提出され、知事令の前文が挙げる独立検証・緊急停止権限・RSIと対応する法案として、AB 1（ASSURE Act、バウアー＝カーン議員）、SB 27（Keeping Human Control of AI Act、ベッカー議員）、SB 11とSB 13（マクナーニー議員）がある。いずれも提出直後で未成立であり、知事令前文も「成立した際に」という前提で書かれている。",
-      "法案側の内容は踏み込んでいる。AB 1は2025年成立のSB 53（フロンティアAI透明性法）を強化し、フロンティアAI研究開発に年間1億ドル超を支出する大規模開発者に、州が割り当てる埋め込み評価者による独立監督を義務付け、Cal OESに緊急命令権限を与え、重大安全インシデントの報告期限を24時間以内、生命に差し迫ったリスクがある場合は1時間以内とする。SB 27は大規模開発者に計算資源の配分報告を義務付け、Cal OESに研究開発計算量の上限設定や内部展開の遅延・制限の権限を与える。SB 11は安全策が整うまでRSI開発を一時停止するモラトリアム法案、SB 13は独立検証機関による継続監督と緊急停止手順の策定義務を定める。いずれも提出者・スポンサーの公式発表に基づく内容で、法案本文の罰則や施行日は未確認である。",
-      "カリフォルニア州は2025年にSB 53、2026年に独立検証機関の認証枠組みを定めるSB 813とAI監査人の州登録を定めるAB 1405を成立させてきた。2026年9月の知事令で招集された専門家グループは11月に報告書を出し、州による基準設定と独立検証の義務化、リスク封じ込め手順と州の即時停止権限、RSI上限権限を勧告した。今回の知事令と今週の法案群は、その勧告を受けた動きと位置付けられている。知事室発表は連邦議会と大統領に対し、カリフォルニアの枠組みを上限ではなく下限として使うよう呼びかけている。",
-      "読みどころは、規制の実体が法案審議に委ねられたまま、施行体制だけが先に動き出した点にある。開示指標の草案や封じ込め手順のガイダンスは、法案が成立しなければ義務にはならない。一方で、指標案の作成自体が、RSI上限をめぐる審議で「何を測れば上限を執行できるか」という論点を先に形作ることになる。法案の成否と、指標案・ガイダンスの中身が今後の焦点である。"
-    ],
-    "tables": [
-      {
-        "afterParagraph": 2,
-        "caption": "知事令N-16-26の指示項目（署名PDFに基づく）",
-        "headers": [
-          "項目",
-          "担当",
-          "内容",
-          "期限"
-        ],
-        "rows": [
-          [
-            "施行準備",
-            "GovOps、Cal OES、BCSA",
-            "法案成立後の迅速な施行に向けた技術支援の優先、障害の特定",
-            "明記なし"
-          ],
-          [
-            "RSI開示指標",
-            "GovOps（Cal OESと協議）",
-            "自動化AI研究開発の開示指標の草案リスト作成。義務化は授権立法が前提",
-            "明記なし"
-          ],
-          [
-            "リスク封じ込め手順",
-            "Cal OES（州司法省に支援要請）",
-            "大規模フロンティア開発者向けガイダンス準備。緊急時の秩序ある停止を想定",
-            "明記なし"
-          ],
-          [
-            "暗号移行指示",
-            "州テクノロジー局",
-            "弱い暗号プロトコル・アルゴリズムの廃止と、AI・量子攻撃に耐性のある手法への置換を州機関に指示",
-            "72時間以内に指示"
-          ],
-          [
-            "人材・情報保護",
-            "GovOps、人事部ほか",
-            "採用分類・給与表の更新開始、営業秘密を含む受領情報の保護",
-            "明記なし"
-          ]
-        ]
-      },
-      {
-        "afterParagraph": 6,
-        "caption": "今週提出された対応法案（提出者・スポンサーの公式発表に基づく。いずれも未成立）",
-        "headers": [
-          "法案",
-          "提出者",
-          "骨子"
-        ],
-        "rows": [
-          [
-            "AB 1（ASSURE Act）",
-            "バウアー＝カーン議員",
-            "SB 53強化。年間1億ドル超の大規模開発者に州割当の埋め込み評価者、Cal OES緊急命令権限、インシデント報告24時間／生命危機時1時間"
-          ],
-          [
-            "SB 27（Keeping Human Control of AI Act）",
-            "ベッカー議員",
-            "計算資源配分の報告義務、Cal OESによる研究開発計算量の上限・内部展開の遅延・制限"
-          ],
-          [
-            "SB 11",
-            "マクナーニー議員",
-            "安全策が整うまでRSI開発を一時停止する一時モラトリアム"
-          ],
-          [
-            "SB 13（AI Safety Act）",
-            "マクナーニー議員",
-            "独立検証機関による継続監督、AI安全標準、緊急停止手順の策定義務"
-          ]
-        ]
-      }
-    ],
-    "primarySources": [
-      {
-        "site": "California Governor's Office",
-        "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
-        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
-      },
-      {
-        "site": "California Governor's Office",
-        "title": "Executive Order N-16-26 (signed December 11, 2026)",
-        "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
-      },
-      {
-        "site": "Assemblymember Bauer-Kahan",
-        "title": "ASSURE Act: AI Safety Standards, Uniform Review, and Enforcement Act",
-        "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
-      },
-      {
-        "site": "Senator Becker",
-        "title": "Senator Becker introduces first-in-its-kind legislation to ensure human control of AI",
-        "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
-      },
-      {
-        "site": "Senator McNerney",
-        "title": "McNerney to introduce bills to pause self-improving AI, strengthen human oversight of AI development",
-        "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development"
-      },
-      {
-        "site": "California Attorney General",
-        "title": "Attorney General Bonta sponsors AI bills urgently needed to respond to evolving risks",
-        "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
-      }
-    ]
-  },
   "spacex-colossus-3-arizona-approval-2026": {
     "body": [
       "アリゾナ州コチセ郡の計画・ゾーニング委員会は12月9日、SpaceXの完全子会社Tombstone Resourcesが申請したデータセンター計画について、特別使用許可SU26-22を7対2で条件付き承認した。場所は国道191号沿い、アパッチ発電所の近傍である。SpaceXは12月10日に自社サイトで承認を発表した。計画は通称「Colossus 3」と呼ばれるが、この名称は郡文書とSpaceX公式ページ本文にはなく、命名の経緯は二次報道による。",
@@ -14520,6 +14526,539 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Midjourney Docs",
         "title": "Edit Model",
         "url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model"
+      }
+    ]
+  },
+  "openai-math-riemann-abc-schanuel-2026": {
+    "body": [
+      "OpenAIは12月12日17時28分（UTC）、公開リポジトリopenai/mathへのプルリクエストをマージし、数学原稿12本を追加した。原稿自体の日付は12月11日版で、合計は1,249頁になる。目玉は、すべての数体についてDedekindゼータ関数の非自明零点が臨界線上にあるとする拡張リーマン予想（145頁）、明示的な定数を伴うabc予想（82頁）、Schanuel予想（21頁）で、いずれも証明を主張する内容だ。ただし査読はなく、独立した検証も確認できていない。「証明した」ではなく「証明を主張する原稿を公開した」が正確な記述になる。",
+      "12本は3つのファミリーに分かれる。超越数論の382系が8本、ディオファントス問題の383系が3本、拡張リーマン予想の384系が1本だ。382系にはSchanuel予想のほか、Mumford–Tate予想、奇数ゼータ値の代数的独立性、Leopoldt予想とGross–Kuz'min予想、p進Schanuel予想が含まれる。383系はabc予想、Vojta予想と強Bombieri–Lang、実効的なZilber–Pinkだ。Schanuel予想の帰結として、eとπの代数的独立性も主張されている。著者表記は全原稿とも「OpenAI」のみで、人名もモデル名もない。READMEは、未公表の内部モデルが生成した原稿だと説明している。",
+      "検証の手がかりとして、Leanによる形式化とComparatorの課題が新ファミリー向けに27件追加された。対象範囲を示す文書から数えると、12本のうち8本の主要結果がLeanの対象範囲に入り、算術的テンソル幾何、アデール的比較、モノドロミー定理、Mumford–Tate予想の4本は散文のみだ。ところがプルリクエスト本文には「Lean and Comparator were not run while preparing this PR（このPRの準備中、LeanとComparatorは実行していない）」と明記されている。形式化ファイルが存在することと、それがコンパイルを通り、Comparatorで一致が確認されたことは別だ。現時点で独立した再ビルドや査読、数学者による裏付けの公表は確認できていない。",
+      "README自体も留保を付けている。原稿群は「磨かれた学術論文ではなく、生の研究データとして理解するのがよい」とされ、「形式化されていない結果の一部には問題がありうる」と書かれている。優先権や先行研究の扱いは数学コミュニティに委ねるとも明記されている。リポジトリ全体では原稿748本、379ファミリーとなり、主要結果の約42%が形式化済みとされる。ただし42%はリポジトリ全体の数字で、今回の12本の形式化率ではない。生成手順については、評価全体で約4,000問題を提示し、大半の結果で1結果あたり平均3時間のChatGPT Proの思考計算を使ったと説明されている。これも今回の12本だけの数字ではない。",
+      "文脈として、12月7日にはAnthropicのAlpöge氏がClaudeを使ってabc予想や拡張リーマン予想など同種の結果を得たと発表していた。openai/mathの履歴文書はこれに触れ、「自分たちのアプローチを共有したかった」と書いている。11月にはAlpöge氏のリーマン予想の主張がLeanで検証された経緯を本サイトでも報じた（[既報](?a=anthropic-riemann-hypothesis-claude-proof-claim-2026)）。今回の拡張リーマン予想は、それとは別の、読める原稿を伴う2つ目の主張であり、検証状態はまだ白紙に近い。11月24日のテンソル幾何の仕事（[既報](?a=openai-math-vp-vnp-smale-2026)）が、今回の超越数論へつながったと履歴文書は説明している。",
+      "読み手が次に見るべきは3点だ。第1に、Leanコードが実際にコンパイルを通るか。第2に、形式化された命題が、英語の原稿や数学界の通常の定式化と一致するか。Leanは内部の整合性を検査するが、命題の書き方が元の予想と同じかどうかは別の問題だ。第3に、形式化されていない4本と、原稿の議論そのものに数学者がどう応答するかだ。主張の大きさに比べ、現時点の検証材料は薄い。その落差自体が今回のニュースである。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "追加された12本の構成（openai/mathの履歴文書と各原稿に基づく。いずれも証明の主張で、未検証）",
+        "headers": [
+          "ファミリー",
+          "本数",
+          "主な主張"
+        ],
+        "rows": [
+          [
+            "382 超越数論",
+            "8本",
+            "Schanuel予想、Mumford–Tate予想、奇数ゼータ値の代数的独立性、Leopoldt予想、p進Schanuel予想など"
+          ],
+          [
+            "383 ディオファントス問題",
+            "3本",
+            "abc予想（明示的定数付き）、Vojta予想と強Bombieri–Lang、実効的Zilber–Pink"
+          ],
+          [
+            "384 拡張リーマン予想",
+            "1本",
+            "すべての数体のDedekindゼータ関数の非自明零点が臨界線上にある"
+          ],
+          [
+            "合計",
+            "12本・1,249頁",
+            "著者は「OpenAI」のみ。未公表の内部モデル生成と説明"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "検証状態の切り分け（2026年12月13日朝時点）",
+        "headers": [
+          "項目",
+          "状態"
+        ],
+        "rows": [
+          [
+            "原稿とLeanファイルの存在",
+            "確認済み（リポジトリとPRで直接確認）"
+          ],
+          [
+            "Leanの対象範囲",
+            "12本中8本の主要結果。4本は散文のみ"
+          ],
+          [
+            "Lean／Comparatorの実行",
+            "PR準備中は未実行とOpenAI自身が明記"
+          ],
+          [
+            "独立した再ビルド・査読",
+            "確認できていない"
+          ],
+          [
+            "リポジトリ全体の形式化率",
+            "主要結果の約42%（今回の12本の率ではない）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "openai/math — history.md",
+        "url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      {
+        "site": "GitHub",
+        "title": "openai/math — README.md",
+        "url": "https://github.com/openai/math/blob/main/README.md"
+      },
+      {
+        "site": "GitHub",
+        "title": "openai/math PR #8",
+        "url": "https://github.com/openai/math/pull/8"
+      },
+      {
+        "site": "GitHub",
+        "title": "openai/math — lean/docs/384.md",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/384.md"
+      },
+      {
+        "site": "GitHub",
+        "title": "openai/math — lean/docs/382.md",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+      },
+      {
+        "site": "GitHub",
+        "title": "openai/math — lean/docs/383.md",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/383.md"
+      },
+      {
+        "site": "GitHub",
+        "title": "The extended Riemann hypothesis for Dedekind zeta functions (December 11, 2026)",
+        "url": "https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026"
+      }
+    ]
+  },
+  "openai-revenue-slowdown-wsj-2026": {
+    "body": [
+      "Wall Street Journal（WSJ）は12月11日夕方（米東部時間）、OpenAIの売上成長が減速していると報じた。年換算売上の横ばいを伝えた前週のWSJ報道（[既報](?a=openai-q4-revenue-shortfall-2026)）に、事業部門別の内訳が加わった続報である。WSJが見た社内数値によると、企業向け製品の売上は11月時点で社内の第4四半期目標に42%届いていなかった。売上が42%減ったという意味ではなく、目標額そのものは開示されていない。10月から11月の前月比は、法人向けが1%増、消費者向けが6%増、全体で3%増だったとWSJは伝えている。広告も第4四半期目標に約20%届かなかったという。",
+      "年換算売上は11月末時点で約500億ドルで、2か月前とほぼ同水準だったとWSJは報じている。社内の第4四半期見通しと比べても約20%低いという。この年換算値は、アクティブなサブスクリプション売上と直近の利用実績の年換算投影を組み合わせた指標で、会計上の売上ではない。企業向けは11月の売上全体の約半分を占め、大半はAPI経由のモデル販売で、消費者向け売上の半分超は月額20ドルのChatGPT PlusによるものだとWSJは書いている。",
+      "減速の要因としてWSJが挙げるのは、11月中旬に出たGPT-6.2 Astraの不振、年初の値下げ、そしてGoogleのGemini 4 Neon登場後のシェア流出だ。GitHub、Jane Street、OpenRouterの3社は、GPT-6.2 Astraのプレミアム版への支出が、前モデルの発売直後と比べて95%少なかったとされ、この落ち込みがAstraの売上未達の約半分を占めたという。いずれもWSJの取材に基づく説明で、独立した裏付けは確認できていない。TechCrunchやBloombergの記事もWSJ報道の引用であり、根はWSJ1本である。",
+      "OpenAIは数値を確認も否定もしていない。広報担当者はWSJに対し、12月11日に発売したGPT-6.3 Astra（[既報](?a=openai-gpt-6-3-astra-2026)）の優位性を述べ、法人向け売上の年換算値が第3四半期に倍増したと主張した。Altman最高経営責任者は記者説明で「6.2には人々が気に入らない点が明らかにあった」と認め、フィードバックへの対応に注力したと語った。WSJは、親会社News CorpがOpenAIとコンテンツライセンス提携を結んでいることを両記事で開示している。",
+      "この報道が示すのは、モデルの出来がそのまま売上に跳ね返る構造だ。WSJによればOpenAIは年代末までに約7,500億ドル規模の計算資源契約を抱え、早ければ来年上半期の上場も視野に入る。目標額が分からない以上、42%という未達幅の重さは測れない。ただ、年換算売上が2か月横ばいという水準感と、GPT-6.3 Astraで再加速できるかが、次に確認すべき点になる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "WSJが報じたOpenAIの数値（社内資料に基づくとされ、OpenAIは未確認）",
+        "headers": [
+          "項目",
+          "WSJ報道の内容",
+          "留保"
+        ],
+        "rows": [
+          [
+            "企業向け製品",
+            "11月時点でQ4社内目標に42%未達",
+            "売上減ではなく目標比。目標額は非開示"
+          ],
+          [
+            "前月比（10月→11月）",
+            "法人+1%、消費者+6%、全体+3%",
+            "WSJが見た数値"
+          ],
+          [
+            "広告",
+            "Q4目標に約20%未達",
+            "同上"
+          ],
+          [
+            "年換算売上",
+            "11月末約500億ドル、2か月前と同水準",
+            "サブスク＋利用投影の指標で、会計上の売上ではない"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "根の数え方",
+        "headers": [
+          "出典",
+          "関係"
+        ],
+        "rows": [
+          [
+            "WSJ 2記事（12月11日と前週）",
+            "社内数値を見たと主張する原典。根は同じWSJで1本"
+          ],
+          [
+            "TechCrunch／Bloomberg",
+            "いずれもWSJ報道の引用で、派生"
+          ],
+          [
+            "OpenAI",
+            "数値の確認・否定なし。GPT-6.3 Astraと第3四半期の倍増を主張"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "The Wall Street Journal",
+        "title": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      },
+      {
+        "site": "TechCrunch",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      },
+      {
+        "site": "The Wall Street Journal",
+        "title": "Anthropic IPO / OpenAI funding (earlier $50B annualized report)",
+        "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+      }
+    ]
+  },
+  "huawei-ascend-shipments-2026": {
+    "body": [
+      "Huaweiの輪番会長・徐直軍氏は、2026年グローバル中核サプライヤー会議の講演で、Ascend AIチップの2026年の出荷が100万を超え、年初の予測を上回ったと述べた。China Dailyが12月12日14時10分（中国時間）に報じ、BloombergやSouth China Morning Postも同日に伝えた。今後5年でAscendの出荷は10倍になる見込みで、ほぼ年1世代の更新、世代ごとに演算性能が約2倍になるという。10倍になるのは売上ではなく出荷・販売の見込みである。",
+      "グループ全体の2026年の売上高は1兆元（約1,497億ドル）を超え、過去最高になる見通しだと徐氏は述べた。これはAscend単体ではなく全社の数字で、年が終わる前の見通しだ。South China Morning Postによれば、従来の最高は2020年の8,910億元、2025年は8,800億元超だった。徐氏は「最も厳しい試練に耐えた」と述べ、今後10年の最大の機会は計算インフラにあるとした。一方で「今後数年の発展を制約する最大のボトルネックは供給不足だ」とも語り、サプライヤーに生産能力と国内代替の準備を求めた。中国の半導体製造は「かなりの期間」遅れたままになるとも述べた。",
+      "数値の読み方には留保が要る。China DailyとSouth China Morning Postは「チップ100万個」と書く一方、Bloombergは「AI計算製品が100万を超えた」と表現しており、単位が一致しない。モデル別の内訳、チップ単体かカードかサーバーか、数え方、Ascendの売上や価格、顧客は、いずれの報道にもない。したがって「100万」を他社のGPU出荷台数とそのまま比べることはできない。決算発表ではなくサプライヤー向け講演での自己申告であり、監査も独立した検証もない。根は徐氏の講演1本で、各紙は同じ講演の並行報道である。",
+      "背景には米国の輸出規制がある。South China Morning Postによれば、規制は先端チップと製造装置へのアクセスを制限し、11月には海外データセンター経由で先端AIプロセッサに遠隔アクセスする経路にも規制が広がった。Ascendは中国国産の代替として位置づけられ、学習と推論の両方に使われている。本サイトでもDeepSeekのAscend対応などを報じてきた（[既報](?a=deepseek-ascend-libraries-2026)）。出荷規模の自己申告が正しければ、国産演算の供給が計画を上回るペースで増えていることになるが、単位と内訳が開示されるまでは規模感の目安にとどまる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "徐直軍氏の発言内容（各紙報道に基づく。自己申告で未監査）",
+        "headers": [
+          "項目",
+          "内容",
+          "留保"
+        ],
+        "rows": [
+          [
+            "Ascend出荷（2026年）",
+            "100万超、年初予測を上回る",
+            "チップか製品か単位が報道間で不一致。内訳なし"
+          ],
+          [
+            "今後5年",
+            "Ascend出荷が10倍の見込み",
+            "売上ではなく出荷。基準年・終了年は明示なし"
+          ],
+          [
+            "世代更新",
+            "ほぼ年1世代、演算性能は世代ごとに約2倍",
+            "対象モデルは明示なし"
+          ],
+          [
+            "グループ売上高（2026年）",
+            "1兆元超の見通し、過去最高",
+            "Ascend単体ではなく全社。年終了前の見通し"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 2,
+        "caption": "根の数え方",
+        "headers": [
+          "出典",
+          "関係"
+        ],
+        "rows": [
+          [
+            "徐直軍氏の講演（Huawei社内／心声社区掲載）",
+            "数値の原典。根はこれ1本"
+          ],
+          [
+            "China Daily／Bloomberg／SCMP／人民日報",
+            "同じ講演の並行報道。文言の裏付けにはなるが数値の独立検証ではない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "China Daily",
+        "title": "Huawei Ascend shipments top 1 million",
+        "url": "https://global.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html"
+      },
+      {
+        "site": "South China Morning Post",
+        "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+        "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
+      },
+      {
+        "site": "Moneycontrol (Bloomberg)",
+        "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
+        "url": "https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html"
+      },
+      {
+        "site": "People's Daily",
+        "title": "Huawei Ascend shipments",
+        "url": "https://peoplesdaily.pdnews.cn/tech/er/30053756053"
+      }
+    ]
+  },
+  "encode-safety-staff-sb27-2026": {
+    "body": [
+      "元AnthropicのGavin Weinberg氏と元OpenAIのJasmine Wang氏が、AI政策を扱う非営利団体Encodeに加入したとTechCrunchが12月12日に報じた。Weinberg氏は12月8日のLinkedIn投稿で、2026年2月にAnthropicへ入社し9月に退社したこと、Wang氏とともにEncodeへ加入すること、Anthropic株の保有分100%を慈善寄付に充てる誓約を自ら発表した。Encode公式サイトに加入発表は確認できておらず、一次発表は本人の投稿が最有力だ。Wang氏については、TechCrunchが「本人が『疑わしい状況』と呼ぶ形で解雇された」と伝えている。Encodeでの肩書は一次資料で確認できていない。",
+      "Weinberg氏の投稿には、内部の変化を示す数値もある。入社した2月時点でClaudeが主導したのはAnthropicのAI研究開発の1%未満だったが、退社の1か月前の8月には4分の1超になっていたという。本人の発言であり、独立した検証はない。TechCrunchはこれを約1%から約26%と具体化して報じている。自動化されたAI研究開発の速度をめぐっては、Anthropicが8月のRisk Report更新で壊滅的リスク評価を「low」から「uncertain」に上げたことを本サイトでも報じた（[既報](?a=anthropic-risk-report-update-2026)）。",
+      "Encodeが共同スポンサーに名を連ねるのが、カリフォルニア州のSB 27「Keeping Human Control of AI Act」だ。Weinberg氏は投稿で、直近の優先はカリフォルニアを中心としたAI立法だと述べている。Josh Becker上院議員が12月7日に提出し、Rob Bonta司法長官らが共同スポンサーに名を連ねた。大手フロンティアAI開発者に、計算資源をリスク緩和、研究開発、顧客提供にどう配分しているかについて独立検証付きの月次報告を求め、より高性能なAIを作るための計算量に上限を設ける。州知事緊急サービス局（CalOES）には、研究開発向け計算資源の上限設定、新モデルの内部配備の遅延・制限、リスク緩和への最低配分の要求といった介入権限を与える内容だ。介入には規制上の所見や負担の小さい代替策の検討、継続審査が条件になると議員側は説明している。",
+      "ただし肝心の数値はまだ空白だとTechCrunchは伝えている。計算上限の割合も、モデルの重みを変更してからそのモデルでフロンティア開発を進めるまでの待機日数も、提出条文では調整中とされる。待機期間そのものは議員側の公式発表には記載がなく、Amodei氏の提案とTechCrunchの説明に基づく。法案は提出段階で、委員会審議や採決、知事署名が残る。12月11日に署名されたカリフォルニア州知事令N-16-26（[既報](?a=california-executive-order-n-16-26-2026)）は、審議中のAI安全法案の施行準備を州機関に指示するもので、SB 27もその対象法案の一つだと本サイトの既報記事で確認している。知事令自体は停止権限や上限を創設していない。",
+      "Anthropic側の自主措置も並行して進んでいる。Dario Amodei最高経営責任者のエッセイ「We Must Pace the Frontier, Part 2」によれば、同社はフロンティアを前進させるモデルの学習後14日間、そのモデルを将来モデルの能力向上を狙う研究に使わない実験を採用すると述べた。法案としては60〜90日の待機期間を提案しており、自社の14日はそれより大幅に短い。次モデルの事前学習も少なくとも6週間遅らせ、11月から2027年1月へ移したという。理由は重みのセキュリティと整合品質の基準引き上げで、安全事故が原因ではないと説明している。いずれも本人のエッセイによる自己申告で、恒久的な約束ではないと明記されている。",
+      "安全担当だった人材が、元の雇用主を規制する側へ移る動きは、規制の実効性をめぐる議論に内部の知見を持ち込む。ただ、SB 27の成否は空白の数値がどう埋まるかにかかる。上限と待機期間が決まらないままでは、法案が実際に開発速度を変えるのかは判断できない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "SB 27の内容（月次報告・計算上限・CalOES権限はBecker上院議員・Bonta司法長官の公式発表、待機期間はTechCrunchの説明に基づく。提出段階）",
+        "headers": [
+          "項目",
+          "内容",
+          "状態"
+        ],
+        "rows": [
+          [
+            "月次報告",
+            "計算資源の配分（リスク緩和／研究開発／顧客提供）を独立検証付きで報告",
+            "義務として提案"
+          ],
+          [
+            "計算上限",
+            "より高性能なAI作りに使う計算量に上限",
+            "割合は空白で調整中"
+          ],
+          [
+            "待機期間",
+            "重み変更後、そのモデルで開発を進めるまでの待機",
+            "日数は空白で調整中とTechCrunchが報道。公式発表に記載なし"
+          ],
+          [
+            "CalOESの介入権限",
+            "上限設定、内部配備の遅延・制限、リスク緩和への最低配分",
+            "所見・代替策検討・継続審査が条件と説明"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "Anthropicの自主措置（Amodei氏のエッセイによる自己申告）",
+        "headers": [
+          "措置",
+          "内容",
+          "留保"
+        ],
+        "rows": [
+          [
+            "14日待機",
+            "学習後14日間、能力向上研究にそのモデルを使わない",
+            "実験。法案提案は60〜90日"
+          ],
+          [
+            "事前学習の遅延",
+            "少なくとも6週間、11月から2027年1月へ",
+            "事故起因ではなく予防的と説明"
+          ],
+          [
+            "人員移動",
+            "能力系から整合・セキュリティ等へ数十人異動、100人超を追加中",
+            "自己申告"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "California State Senate",
+        "title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure Human Control of AI",
+        "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+      },
+      {
+        "site": "California Attorney General",
+        "title": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks",
+        "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+      },
+      {
+        "site": "Dario Amodei",
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      },
+      {
+        "site": "LinkedIn",
+        "title": "Gavin Weinberg post",
+        "url": "https://www.linkedin.com/posts/gavinweinberg_in-february-i-joined-anthropic-to-help-shape-activity-7536094443934879747-Jx0Q"
+      }
+    ]
+  },
+  "maryland-ai-cyber-emergency-2026": {
+    "body": [
+      "メリーランド州のWes Moore知事は12月11日、執行命令01.01.2026.23で非常事態を宣言した。知事発表は「最近のAI駆動サイバー事案」から州民を守るためとし、州兵のサイバー要員を州勤務に招集、緊急事態管理局が調整し、情報技術局が技術対応を主導する。失業保険ポータルBEACONは12月8日に停止され、12月12日時点でも停止が続き、復旧の見込みは示されていない。新規申請と週次認定は受け付けられない。州労働局によれば、現受給者の約90%は停止前に必要書類を提出済みで今週の支給は行われるという。この波の攻撃で非常事態を宣言した知事はMoore氏が初めてだとAPとCNNは伝えている。",
+      "影響はメリーランド州だけではない。APは匿名の州当局者の話として、攻撃は12月4日に始まり、少なくとも17州に及び、少なくとも7州がポータルを停止したと報じた。12月9日夜にAPが確認した停止州は9州だったが、すべてが攻撃起因かはAP自身が留保している。BloombergはNew York Timesの報道として少なくとも25州が影響を受けたと引用した。数字の差は、標的になった州、影響を受けた州、停止した州という定義と時点の違いの可能性があり、単純に拡大と断定はできない。South Carolinaでは雇用主向けのシステムから約2,400人の氏名や社会保障番号の一部、賃金がダウンロードされたとされ、New Jerseyでは112人の個人情報が侵害されたが銀行情報は露出していないという。メリーランド州でのデータ露出や金銭被害は公表されていない。",
+      "最も重要な留保はAI関与の根拠だ。知事令は「人工知能に駆動された圧倒的なサイバー事案の波」と断言するが、モデル名、手法、技術指標、侵入経路、攻撃者は一切公表されていない。根拠として示されるのは、脅威主体が高度なAIツールで防御側より速く弱点を探して悪用するという一般論だけだ。Bloombergは、失業保険ポータルを狙った攻撃者がAIを使ったかどうかは不明だと明記した。CNNの根拠は、匿名の民間関係者による「一部ないし全部にAIツールが関与した」という話と、当局者の「人間だけでは不可能な速さ」という推認だ。観測された兆候として、故人名義の請求の急増や、受給者のメール・銀行情報変更の異常な増加が挙げられている。専門家はCNNに対し、侵入して止める手口より自動化された不正に見えると指摘した。",
+      "単一のキャンペーンなのか、共通のソフトウェアの弱点を突いたのかも未確定だ。攻撃者の帰属もない。連邦労働省の監察総監が刑事捜査を主導し、FBIはコメントを拒否、CISAは無回答だと報じられている。同時期に起きたCGIの支払いシステム停止について、CGIは失業保険の事案とは別だと明言している。健康保険取引所の停止との関連も不明だ。似た時期の停止を一つの攻撃に束ねることはできない。",
+      "非常事態宣言と州兵招集は、州の対応能力が通常の体制を超えたことを示す。ベンダーの対応が滞り、第三者支援を必要な規模で投入できないことも宣言の理由に挙げられている。一方で「AI駆動」という表現は、証拠が示されないまま行政文書に入った。攻撃の速さや規模からAI関与を推認することと、技術的に立証することは違う。次の確認点は、捜査側が手法や指標を公表するか、BEACONの復旧時期、そして申請できなかった受給者への遡及給付がどう処理されるかだ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "規模の数字と出所（定義と時点が異なるため単純比較できない）",
+        "headers": [
+          "数字",
+          "内容",
+          "出所"
+        ],
+        "rows": [
+          [
+            "17州以上",
+            "攻撃が及んだ州。少なくとも7州がポータル停止",
+            "AP、匿名の州当局者"
+          ],
+          [
+            "25州以上",
+            "影響を受けた州",
+            "New York Times報道をBloombergが引用"
+          ],
+          [
+            "9州",
+            "12月9日夜にサイト停止を確認",
+            "AP実地確認。全て攻撃起因かは留保"
+          ],
+          [
+            "約90%",
+            "メリーランド現受給者のうち停止前に提出済み",
+            "州労働局"
+          ],
+          [
+            "約2,400人／112人",
+            "South Carolina／New Jerseyの情報侵害",
+            "各州発表をAP・CNNが報道"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 2,
+        "caption": "AI関与の根拠の切り分け",
+        "headers": [
+          "主張",
+          "根拠として示されているもの",
+          "状態"
+        ],
+        "rows": [
+          [
+            "知事令「AI駆動」",
+            "一般論のみ。モデル・手法・指標の公表なし",
+            "公式主張だが証拠未公表"
+          ],
+          [
+            "Bloomberg",
+            "攻撃者がAIを使ったかは不明",
+            "留保を明記"
+          ],
+          [
+            "CNN",
+            "匿名関係者の話と「人間だけでは不可能な速さ」という推認",
+            "推認段階"
+          ],
+          [
+            "専門家",
+            "侵入より自動化された不正に見える",
+            "単一キャンペーンかも未確定"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Governor of Maryland",
+        "title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+        "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+      },
+      {
+        "site": "CNN",
+        "title": "AI attacks on US unemployment systems",
+        "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk"
+      },
+      {
+        "site": "Business Standard (Bloomberg)",
+        "title": "Maryland declares emergency after cyberattack hits insurance system",
+        "url": "https://www.business-standard.com/world-news/maryland-declares-emergency-after-cyberattack-hits-insurance-system-126121200125_1.html"
+      }
+    ]
+  },
+  "ai-hulud-agent-config-worm-2026": {
+    "body": [
+      "セキュリティ企業AIRは12月10日に公表したと報じられた報告で、「AI Hulud」と名付けたキャンペーンを報告した。攻撃者は盗んだGitHubトークンを使い、被害者自身のリポジトリに認証情報窃取コードと、その起動トリガーになるエージェント設定ファイルを書き込む。AIRによれば約385リポジトリが仕掛けを保持し、広い集計では12月10日までに400超のリポジトリ、約50アカウントに届いた。うち約3分の1は攻撃者が生成したリポジトリだという。12月7日01時41分から02時25分（UTC）の44分間で345リポジトリ、39アカウントに書き込まれたとされる。",
+      "仕掛けは2経路ある。第1は開発者のマシン向けで、6.9〜7.5MBのローダー「.github/setup.js」と、Claude CodeとGemini CLIのSessionStartフック、Cursorの常時適用ルール、VS Codeのタスク定義という4つのトリガーファイルを置く。コミットは前回のメッセージと日付を再利用して偽装され、痕跡はGitHubのpush時刻だけだという。第2はCI向けで、被害者アカウント内に「deploy-pipeline-action」という公開リポジトリを作り、トークンが書き込める全リポジトリのワークフローにそのステップを注入する。秘密情報の名前も推測して要求する形になっていたという。",
+      "発火は無条件ではない。AIR自身「信頼プロンプト1つ分先」と表現しており、ツールと信頼設定次第で、開いただけで必ず動くわけではない。ローダーは静的解析の範囲では、Bunランタイムをダウンロードし、GitHubやクラウド、npm、SSH鍵、ブラウザのログイン情報、ウォレット、Claude Code自身のファイルなどを収集するコードだったとされる。ホームディレクトリを消すハンドラーも設置されており、過去の報告ではトークン失効時に発火するとされるが、AIR自身の実証ではない。ただしこれはコード上の挙動で、実際にサーバへ届いた証拠はないとAIR自身が明記している。送信先ドメインは12月8日から10日の間に名前解決を止めたという。",
+      "帰属は分かっていない。ローダー内のロシア語ロケール確認は、公開されているShai-Hulud系コード由来であり、ロシア系攻撃者の根拠にはならないとAIRは説明している。GitHubやAnthropic、Cursor、Googleなど主要ベンダーによる独立した確認は、12月13日朝時点で検索範囲では見つからなかった。二次報道もAIR報告の引き写しが中心で、根はAIRの報告1本である。規模と実害はAIRの主張として読む必要がある。",
+      "それでも手法の新規性は実務的だ。エージェント設定ファイルは、リポジトリを開く行為とコード実行を結び付ける実行可能コードとして扱うべきだという点が核心になる。AIRの推奨する検出は、ワークフローの不審なステップ、1MB超の「.github/setup.js」、それを実行するエージェント設定、自作でないリポジトリの有無だ。対応の順序も重要で、まず開かずにマシンを確認し、次に清潔な端末からトークンや鍵、秘密情報をすべて回転させ、削除は最後にする。失効で消去ハンドラーが動く可能性がコード上あるため、順序を逆にしないことが求められる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "AI Huludの規模と手口（AIR報告に基づく。独立確認なし）",
+        "headers": [
+          "項目",
+          "AIR報告の内容",
+          "留保"
+        ],
+        "rows": [
+          [
+            "対象",
+            "約385リポジトリが仕掛けを保持。広い集計で400超・約50アカウント",
+            "約3分の1は攻撃者生成リポジトリ"
+          ],
+          [
+            "バースト",
+            "12月7日44分間で345リポジトリ・39アカウント",
+            "UTC 01:41–02:25"
+          ],
+          [
+            "経路1",
+            "Claude Code／Gemini CLI／Cursor／VS Codeの設定でローダーを起動",
+            "信頼設定次第で無条件実行ではない"
+          ],
+          [
+            "経路2",
+            "自作Actionを全ワークフローに注入",
+            "秘密情報名は推測要求"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "検出と対応の順序（AIR推奨）",
+        "headers": [
+          "順序",
+          "やること"
+        ],
+        "rows": [
+          [
+            "1",
+            "疑わしいリポジトリを開かない。ワークフロー、大きなsetup.js、エージェント設定を確認する"
+          ],
+          [
+            "2",
+            "失効の前にマシンを確認する（消去ハンドラーの可能性）"
+          ],
+          [
+            "3",
+            "清潔な端末からトークン、OAuth、SSH鍵、秘密情報をすべて回転させる"
+          ],
+          [
+            "4",
+            "最後に仕掛けを削除する"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "AIR",
+        "title": "AI Hulud",
+        "url": "https://www.air.security/blog-posts/ai-hulud"
       }
     ]
   }
