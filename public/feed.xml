@@ -56,6 +56,38 @@
     <summary>12月11日夕方から12日朝にかけて、Claude Code v2.1.346、GitHub Copilot CLI v1.0.125、Antigravity CLI 1.5.29が公開された。観測性（OTel）の拡張、実行中の追撃メッセージ送信、設定ファイルの権限厳格化など、エージェント運用の統制に関わる変更が並ぶ。</summary>
   </entry>
   <entry>
+    <title>カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず</title>
+    <link rel="alternate" type="text/html" href="?a=california-executive-order-n-16-26-2026"/>
+    <id>tag:ai-tool-news.jp,2026:california-executive-order-n-16-26-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>カリフォルニア州のニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案（独立検証、緊急時のモデル停止、再帰的自己改善への上限）が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容だ。知事令自体は停止権限もRSI上限も開発者の義務も創設せず、執行可能な権利を創設しない旨の条項も明記されている。唯一の期限付き指示は、州機関への暗号移行指示を72時間以内に出すことである。</summary>
+  </entry>
+  <entry>
+    <title>SpaceX、アリゾナの最大6GWデータセンター「Colossus 3」の特別使用許可を取得 — 投資約500億ドル、建設許可はこれから</title>
+    <link rel="alternate" type="text/html" href="?a=spacex-colossus-3-arizona-approval-2026"/>
+    <id>tag:ai-tool-news.jp,2026:spacex-colossus-3-arizona-approval-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>アリゾナ州コチセ郡の計画・ゾーニング委員会は12月9日、SpaceX子会社が申請したデータセンター計画の特別使用許可を7対2で条件付き承認した。最大9棟・4フェーズ、フル稼働時最大6GW、蓄電池24GWh、投資約500億ドルという規模である。ただしこれは土地利用の判断であり、建設・操業の許可ではない。不服申立ての期限は12月24日で、開発協定の締結や各フェーズの電力確認など、残る手続きは多い。</summary>
+  </entry>
+  <entry>
+    <title>Unreal Engine 5.9公開 — Claude Code・Codex等をエディタ内で使えるUnreal Assistant、ソース公開配布を認める新EULA</title>
+    <link rel="alternate" type="text/html" href="?a=unreal-engine-5-9-agents-eula-2026"/>
+    <id>tag:ai-tool-news.jp,2026:unreal-engine-5-9-agents-eula-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>Epic Gamesは12月10日、Unreal Engine 5.9を公開した。Claude Code、Codex、Cursor、OpenCodeをエディタ内で直接使えるUnreal Assistant、エディタと同時起動するUnreal MCP（Experimental）、生成AIキャンバスのUnreal Canvas（Experimental）が入る。あわせて同日付の新EULAでは、改変版を含むエンジンソースコードの公開配布が認められた。ロイヤリティ5%は不変で、シート免除の範囲が広がっている。</summary>
+  </entry>
+  <entry>
+    <title>Midjourney V9が既定バージョンに — 段落級テキスト描画、ライブプレビュー、4Kアップスケーラー</title>
+    <link rel="alternate" type="text/html" href="?a=midjourney-v9-default-2026"/>
+    <id>tag:ai-tool-news.jp,2026:midjourney-v9-default-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>Midjourneyは12月9日、画像モデルV9を既定バージョンとして公開し、コミュニティ全体を次世代モデルへ移行させた。プロンプトはV8.2比で最大4倍長く受け付け、段落の長さのテキストや簡単な図表の描画、入力中レンダリングのライブプレビュー、4096pxへの4Kアップスケーラーが入る。公式ベンチマークは公表されていない。HD生成のGPU消費はV8.2の1.3分から2分に増えた。</summary>
+  </entry>
+  <entry>
     <title>Anthropic、AI R&amp;D自動化の壊滅的リスク評価を「low」から「uncertain」へ — 次期フロンティアモデルの事前学習は1月まで延期</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-risk-report-update-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-risk-report-update-2026</id>

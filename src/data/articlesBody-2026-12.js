@@ -946,7 +946,8 @@ const ARTICLES_BODY_2026_12 = {
       "移行方法は 2つある。「Copy to project」は Dispatch のメモリ・チャット履歴・スケジュール済みタスクを引き継いだ「Claude Dispatch」というプライベートプロジェクトを作る（Pro／Max／Ultra）。「Download files」は同じ 3点を zip ファイルで保存する。Team／Enterprise／Free はダウンロードのみ。停止後 30日間はコピー／ダウンロードが可能で、Settings → Desktop app から選べる。",
       "停止するのは Dispatch へのメッセージ送信、新規のスマホ連携、アラート／通知、ローカルタスクの実行だ。クラウドタスクは継続し、Claude Code のリモートコントロールは影響を受けない。Dispatch を使ったことがあるユーザーには、Claude 内にリマインダーのバナーが表示される。",
       "背景にはセキュリティの開示がある。Forever Security の Gal Weizman 氏は 11月4日、claude.ai でスクリプトを実行できるブラウザ拡張が Dispatch 経由で Claude Desktop を操作し、承認プロンプトをクリックさせて npm install を実行できたと公表した（The Hacker News が 11月6日に報じた）。Weizman 氏は 5月に Anthropic へ報告しており、Anthropic は有効な指摘と認めつつ既知の問題の重複として扱い、Dispatch を 10月末をめどに廃止すると伝えていた。修正や勧告は公表されていない。研究者は、Claude Code のリモートコントロールと Claude Cowork のセッションでも同じ手口が使えると指摘しているが、実証はしておらず、続報を予定している。なお本稿は、Anthropic がユーザーに送ったメールそのものではなく、XDA Developers の報道を中心に、Anthropic の通知文を引用する二次報道に基づいて書いている。",
-      "【追記 2026-12-03】Dispatch からの移行方法をまとめた表を追加した。"
+      "【追記 2026-12-03】Dispatch からの移行方法をまとめた表を追加した。",
+      "【追記 2026-12-12】Anthropicは12月11日、Claude CoworkのDispatchがすべてのユーザーを対象に提供を終了したと変更ログで告知した。Dispatchのメッセージ送信はできなくなり、Dispatchで作成したスケジュール済みタスクはコンピューター上で実行されなくなった。メモリとチャットは自動移行されず、保存オプション（ダウンロードは全プラン、プライベートプロジェクトへのコピーはPro／Max／Ultra）は廃止のお知らせ表示から少なくとも30日間利用できる。代替はクラウドCoworkまたはプロジェクト（ベータ）とされている。同日付で、ステータスページの稼働率は成功したリクエストの割合から算出し、Claude APIの各モデルクラス、claude.ai、Claude Codeごとに個別表示する方式に変わった。"
     ],
     "tables": [
       {
@@ -986,6 +987,11 @@ const ARTICLES_BODY_2026_12 = {
         "site": "RedSide Security",
         "title": "Claude Dispatch Abused by Malicious Browser Extensions to Execute Code Locally",
         "url": "https://blog.redsidesecurity.com/post/claude-dispatch-abused-by-malicious-browser-extensions-to-execute-code-locally"
+      },
+      {
+        "title": "Dispatch is now retired (Claude changelog, December 11, 2026)",
+        "site": "Anthropic",
+        "url": "https://claude.com/ja/changelog/dispatch-is-now-retired"
       }
     ]
   },
@@ -14065,6 +14071,455 @@ const ARTICLES_BODY_2026_12 = {
         "site": "GitHub",
         "title": "Antigravity CLI 1.5.29",
         "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29"
+      }
+    ]
+  },
+  "california-executive-order-n-16-26-2026": {
+    "body": [
+      "カリフォルニア州のギャビン・ニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容である。知事室の発表見出しは「緊急停止、RSIへの上限、暗号強化」を掲げるが、知事令自体は停止権限も上限規制も創設しない。見出しの各項目は、審議中法案の内容を指している。",
+      "知事令の指示は大きく4つある。第1に、政府運営局（GovOps）、緊急サービス室（Cal OES）、事業・消費者サービス局（BCSA）が、法案成立後の迅速な施行に向けた技術支援を優先し、障害を特定すること。第2に、GovOpsが自動化されたAI研究開発に関する開示指標の草案リストを作り、Cal OESが大規模フロンティア開発者向けのリスク封じ込め手順のガイダンスを準備すること。いずれも「授権立法があれば迅速に実施できる」形で用意するもので、開示義務や封じ込め手順の義務付け自体は立法が前提になる。第3に暗号対策、第4にAI人材の採用分類・給与表の更新と、受領情報のセキュリティ確保である。",
+      "期限が数値で明記された指示は1つだけだ。州テクノロジー局は命令から72時間以内に、州機関に対して、州の最高情報セキュリティ責任者（CISO）が判定する既知・疑わしい弱い暗号プロトコルとアルゴリズムの廃止を指示し、AIと量子コンピュータによる攻撃に耐性のある暗号手法への置換を求めなければならない。72時間は「指示を出す」期限であり、州全体の移行完了期限ではない。具体的なアルゴリズム名や標準名は知事令に書かれていない。あわせてCal OESは、重要インフラ事業者と調整して更新された暗号標準の採用を加速するよう命じられている。",
+      "知事令が創設しないものも明確である。州にモデルの停止を命じる権限は与えられていない。再帰的自己改善（RSI）の開発・利用への上限も課されていない。名宛人は州機関であり、AI開発者に直接の義務を課す条項はない。命令文には「法または衡平法上執行可能な権利・利益を創設することを意図せず、創設もしない」と明記されている。計算量の上限値や対象モデルの閾値、罰則額といった数値基準も知事令には一切含まれていない。",
+      "背景には、今週提出された法案群がある。知事令と知事室発表は個別の法案番号を名指ししていないが、12月7日の2027-28会期初日前後に提出され、知事令の前文が挙げる独立検証・緊急停止権限・RSIと対応する法案として、AB 1（ASSURE Act、バウアー＝カーン議員）、SB 27（Keeping Human Control of AI Act、ベッカー議員）、SB 11とSB 13（マクナーニー議員）がある。いずれも提出直後で未成立であり、知事令前文も「成立した際に」という前提で書かれている。",
+      "法案側の内容は踏み込んでいる。AB 1は2025年成立のSB 53（フロンティアAI透明性法）を強化し、フロンティアAI研究開発に年間1億ドル超を支出する大規模開発者に、州が割り当てる埋め込み評価者による独立監督を義務付け、Cal OESに緊急命令権限を与え、重大安全インシデントの報告期限を24時間以内、生命に差し迫ったリスクがある場合は1時間以内とする。SB 27は大規模開発者に計算資源の配分報告を義務付け、Cal OESに研究開発計算量の上限設定や内部展開の遅延・制限の権限を与える。SB 11は安全策が整うまでRSI開発を一時停止するモラトリアム法案、SB 13は独立検証機関による継続監督と緊急停止手順の策定義務を定める。いずれも提出者・スポンサーの公式発表に基づく内容で、法案本文の罰則や施行日は未確認である。",
+      "カリフォルニア州は2025年にSB 53、2026年に独立検証機関の認証枠組みを定めるSB 813とAI監査人の州登録を定めるAB 1405を成立させてきた。2026年9月の知事令で招集された専門家グループは11月に報告書を出し、州による基準設定と独立検証の義務化、リスク封じ込め手順と州の即時停止権限、RSI上限権限を勧告した。今回の知事令と今週の法案群は、その勧告を受けた動きと位置付けられている。知事室発表は連邦議会と大統領に対し、カリフォルニアの枠組みを上限ではなく下限として使うよう呼びかけている。",
+      "読みどころは、規制の実体が法案審議に委ねられたまま、施行体制だけが先に動き出した点にある。開示指標の草案や封じ込め手順のガイダンスは、法案が成立しなければ義務にはならない。一方で、指標案の作成自体が、RSI上限をめぐる審議で「何を測れば上限を執行できるか」という論点を先に形作ることになる。法案の成否と、指標案・ガイダンスの中身が今後の焦点である。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "知事令N-16-26の指示項目（署名PDFに基づく）",
+        "headers": [
+          "項目",
+          "担当",
+          "内容",
+          "期限"
+        ],
+        "rows": [
+          [
+            "施行準備",
+            "GovOps、Cal OES、BCSA",
+            "法案成立後の迅速な施行に向けた技術支援の優先、障害の特定",
+            "明記なし"
+          ],
+          [
+            "RSI開示指標",
+            "GovOps（Cal OESと協議）",
+            "自動化AI研究開発の開示指標の草案リスト作成。義務化は授権立法が前提",
+            "明記なし"
+          ],
+          [
+            "リスク封じ込め手順",
+            "Cal OES（州司法省に支援要請）",
+            "大規模フロンティア開発者向けガイダンス準備。緊急時の秩序ある停止を想定",
+            "明記なし"
+          ],
+          [
+            "暗号移行指示",
+            "州テクノロジー局",
+            "弱い暗号プロトコル・アルゴリズムの廃止と、AI・量子攻撃に耐性のある手法への置換を州機関に指示",
+            "72時間以内に指示"
+          ],
+          [
+            "人材・情報保護",
+            "GovOps、人事部ほか",
+            "採用分類・給与表の更新開始、営業秘密を含む受領情報の保護",
+            "明記なし"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "今週提出された対応法案（提出者・スポンサーの公式発表に基づく。いずれも未成立）",
+        "headers": [
+          "法案",
+          "提出者",
+          "骨子"
+        ],
+        "rows": [
+          [
+            "AB 1（ASSURE Act）",
+            "バウアー＝カーン議員",
+            "SB 53強化。年間1億ドル超の大規模開発者に州割当の埋め込み評価者、Cal OES緊急命令権限、インシデント報告24時間／生命危機時1時間"
+          ],
+          [
+            "SB 27（Keeping Human Control of AI Act）",
+            "ベッカー議員",
+            "計算資源配分の報告義務、Cal OESによる研究開発計算量の上限・内部展開の遅延・制限"
+          ],
+          [
+            "SB 11",
+            "マクナーニー議員",
+            "安全策が整うまでRSI開発を一時停止する一時モラトリアム"
+          ],
+          [
+            "SB 13（AI Safety Act）",
+            "マクナーニー議員",
+            "独立検証機関による継続監督、AI安全標準、緊急停止手順の策定義務"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "California Governor's Office",
+        "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+      },
+      {
+        "site": "California Governor's Office",
+        "title": "Executive Order N-16-26 (signed December 11, 2026)",
+        "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+      },
+      {
+        "site": "Assemblymember Bauer-Kahan",
+        "title": "ASSURE Act: AI Safety Standards, Uniform Review, and Enforcement Act",
+        "url": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act"
+      },
+      {
+        "site": "Senator Becker",
+        "title": "Senator Becker introduces first-in-its-kind legislation to ensure human control of AI",
+        "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure"
+      },
+      {
+        "site": "Senator McNerney",
+        "title": "McNerney to introduce bills to pause self-improving AI, strengthen human oversight of AI development",
+        "url": "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development"
+      },
+      {
+        "site": "California Attorney General",
+        "title": "Attorney General Bonta sponsors AI bills urgently needed to respond to evolving risks",
+        "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks"
+      }
+    ]
+  },
+  "spacex-colossus-3-arizona-approval-2026": {
+    "body": [
+      "アリゾナ州コチセ郡の計画・ゾーニング委員会は12月9日、SpaceXの完全子会社Tombstone Resourcesが申請したデータセンター計画について、特別使用許可SU26-22を7対2で条件付き承認した。場所は国道191号沿い、アパッチ発電所の近傍である。SpaceXは12月10日に自社サイトで承認を発表した。計画は通称「Colossus 3」と呼ばれるが、この名称は郡文書とSpaceX公式ページ本文にはなく、命名の経緯は二次報道による。",
+      "規模は大きい。最大9棟を4フェーズで建設し、フル稼働時の電力容量は最大6GW、蓄電池は24GWhとされる。投資額は約500億ドル、建設雇用約5,500人、恒常雇用約1,000人、税収は一時最大2億5,000万ドルと年最大1億300万ドル、送電改良36億ドル分を電力側へ移転するという見込みをSpaceXが公表している。これらはいずれもSpaceX公式の見込みであり、郡が保証した数値ではない。",
+      "敷地の扱いには注意が要る。承認された境界は747エーカー（31区画）であり、報道で見かける1,351エーカー（51区画）は提案された拡張構成にすぎない。拡張部分は自動的には許可されておらず、条件10により別途審査が必要と郡文書に明記されている。",
+      "SpaceXは12月10日の発表で、コチセ郡と既存のメンフィス／サウスヘイブン拠点、提案中のスターベースを合わせた4拠点の「地域投資見通し」を1,640億ドルとした。同発表に内訳表はない。別々に公表された概数（コチセ郡約500億ドル、スターベース240億ドル超、メンフィス／サウスヘイブン900億ドル超）を並べると整合するが、厳密な合算表ではない。",
+      "承認は建設開始を意味しない。郡は、特別使用許可は土地利用の判断であり建設・操業の許可ではないと明記している。郡監督委員会への不服申立ての期限は12月24日17時で、最初の建築許可の前提として開発協定の承認・締結・記録が必要になる。技術調査や州・連邦の承認、建築許可も残る。電力については各フェーズで地元電力組合などの確認レターと州公益事業委員会の承認が前提とされ、供給と料金は未保証である。供給経路は地元電力組合経由の系統電力でオンサイト発電所はないとSpaceXは説明しているが、発電ミックスは公表されていない。",
+      "承認条件は郡公式文書で13項目ある。水については、運用水の上限が年15エーカーフィート（州内の水）、プロジェクト用地内とWillcox AMA内でプロジェクト専用に開発される新規井戸の禁止、地下水の工業冷却使用の禁止、水使用の相殺（net-zero offsets）、スプレー／ミスト冷却の禁止が定められた。ただし条件文書には、断続的な高温時蒸発スプレー冷却を日量上限の例外として想定する記述もあり、条件内部に緊張が残る。初期充填の300万〜600万ガロンは別枠である。郡には1,000件超のコメントが寄せられ、論点として地下水、電気料金、野生生物、騒音、光などが挙がっている。",
+      "この計画は、AI計算基盤の立地競争が土地利用手続きの段階で具体化した事例である。6GWは州の発電容量の約2割に相当すると二次報道は伝えるが、電源が未公表のまま土地利用だけが先に決まった構図は、電力確保が次の争点になることを示している。不服申立てと開発協定、各フェーズの電力確認が、今後の進捗を測る節目になる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Colossus 3計画の規模（郡文書とSpaceX公式発表に基づく）",
+        "headers": [
+          "項目",
+          "内容",
+          "出典"
+        ],
+        "rows": [
+          [
+            "承認",
+            "特別使用許可SU26-22を7対2で条件付き承認（12月9日）",
+            "コチセ郡"
+          ],
+          [
+            "構成",
+            "最大9棟、4フェーズ",
+            "コチセ郡／SpaceX"
+          ],
+          [
+            "電力容量",
+            "フル稼働時 最大6GW",
+            "コチセ郡／SpaceX"
+          ],
+          [
+            "蓄電池",
+            "24GWh",
+            "SpaceX（見込み）"
+          ],
+          [
+            "投資額",
+            "約500億ドル",
+            "SpaceX（見込み）"
+          ],
+          [
+            "雇用",
+            "建設約5,500人、恒常約1,000人",
+            "SpaceX（見込み）"
+          ],
+          [
+            "承認敷地",
+            "747エーカー（31区画）。1,351エーカーは提案拡張で別途審査",
+            "コチセ郡"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "残る手続きと水の条件",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "不服申立て",
+            "郡監督委員会宛、期限12月24日17時"
+          ],
+          [
+            "開発協定",
+            "承認・締結・記録が最初の建築許可の前提"
+          ],
+          [
+            "電力",
+            "各フェーズで電力組合等の確認レターと州公益事業委員会の承認が前提。供給・料金は未保証"
+          ],
+          [
+            "運用水",
+            "上限 年15エーカーフィート（州内の水）。新規井戸・地下水の工業冷却使用は禁止"
+          ],
+          [
+            "冷却方式",
+            "スプレー／ミスト冷却は禁止。水使用の相殺（net-zero offsets）が必要"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Cochise County",
+        "title": "Data Centers (SU26-22)",
+        "url": "https://www.cochise.az.gov/1014/Data-Centers"
+      },
+      {
+        "site": "Cochise County",
+        "title": "Exhibit A: Conditions of Approval for SU26-22",
+        "url": "https://www.cochise.az.gov/DocumentCenter/View/29535"
+      },
+      {
+        "site": "SpaceX",
+        "title": "Updates (December 10, 2026)",
+        "url": "https://www.spacex.com/updates"
+      },
+      {
+        "site": "SpaceX",
+        "title": "Cochise County site",
+        "url": "https://www.spacex.com/sites/cochise-county"
+      },
+      {
+        "site": "SpaceX",
+        "title": "Memphis / Southaven (Mid-South)",
+        "url": "https://www.spacex.com/Mid-South"
+      }
+    ]
+  },
+  "unreal-engine-5-9-agents-eula-2026": {
+    "body": [
+      "Epic Gamesは12月10日、Unreal Engine 5.9を公開した。入手はEpic Games LauncherとGitHub、Linuxページからで、5.9以降を収録する新しいGitHubリポジトリには同日付の新EULAが適用される。旧リポジトリは従来条件のままである。今回の目玉は、AIエージェントをエディタの中に持ち込む機能群と、ソースコード配布条件の緩和である。",
+      "Unreal Assistant（旧Epic Developer Assistant）では、Claude Code、Codex、Cursor、OpenCodeをUnreal Editor内で直接使える。エージェントはUnreal MCPに接続され、エディタツールとシーンの文脈にアクセスする。エージェントがMaterialやBlueprintを編集すると、deep linkで編集したノードへ直接飛べる。11月9日の公式ロードマップ投稿では、接続はAgent Client Protocol（ACP）経由で、既定オフ、Editor Preferencesで選択し、統合テスト合格が対応条件とされていた。正式版でも同じ条件かは、公式ドキュメントに到達できなかったため未確認である。外部エージェントの利用料や各社アカウントの要否も公式ブログとフォーラムに記載がない。",
+      "Unreal MCPはExperimental表記で、エディタと同時に自動起動し、再起動をまたいでエージェントセッションの接続を維持する。エージェントはビューポートのスクリーンショットを見られ、シーンのレンダリング、性能プロファイリング、ゲームプレイのデバッグとテスト、レベル構築のツールセットを使える。Fabカタログ検索とライブラリ閲覧、無料・購入済みアセットのプロジェクトへの直接追加を行うFabToolsetも新設された。Epicは、BetaやExperimentalの機能は本番利用可能とはみなすべきでないと明記している。",
+      "Unreal Canvas（Experimental）は生成AI用のキャンバスで、公式ブログによればコンセプトアート、画像、3Dメッシュ、動画を生成できる。入力はテキストプロンプト、参照画像、自分のシーンで、反復中も構図とカメラ視点を保持できる。生成した画像とメッシュはプロジェクトへ直接取り込める。条件は「自分のAPIキーで好みのAIモデルを接続する」形であり、Epicがモデルを提供する形ではない。対応プロバイダの一覧やGPU要件は公式ドキュメントに到達できず未確認である。そのほか、MetaHuman Animatorのエージェント・Python自動化、NVIDIA Kimodoを最初のポーズジェネレータとするGuided Animationプラグイン、audioからanimationまでを覆う拡張Python APIが入った。",
+      "Web export（Experimental）では、WebAssemblyとWebGPUで、インストール不要にブラウザでプロジェクトを実行・出荷できる。条件は原文で「現時点ではソースビルドとC++プロジェクトが必要で、Chromeが最も良い体験」とされている。対応ブラウザの詳細や既知問題は未確認である。",
+      "ライセンス面の変更も大きい。12月10日付の新EULAでは、改変版を含むUnreal Engineのソースコードを誰にでも公開配布できるようになった。従来はライセンシー間でのみ可能だった。条件は、EULAのコピー同梱とEULA下でライセンスされる旨の明示、組織外共有時の追加制限の禁止、改変フォークが独立に維持されるものである旨の表示である。公開配布した改変コードについては、Epicへ広範な無償ライセンスを与える条項がある。MITやGPLへの再ライセンスはできない。ホスト型で提供し他者がその環境で製品を作る場合は、運営者がロイヤリティ責任を負う例外も定められた。",
+      "料金条件は、ロイヤリティ標準5%（製品の生涯総収益の最初の100万ドルを除く、EpicのLaunch Everywhere対象リリースは3.5%）で不変である。一方でシート免除が広がり、企業グループの直近12か月の総収益が1,000万ドル未満（前払金や調達資金を含む）ならシートは不要になった。レンダリング済み動画・画像を作るだけの利用は会社規模によらずシート不要で、シートを持つ利用者のために働くAIエージェントにも別シートは要らない。ただしエージェントの行為の責任は利用者が負う。",
+      "5.9は、ゲームエンジンが「エージェントを中に入れる側」に回った版として読める。外部のコーディングエージェントをACPで受け入れ、MCPでエディタツールとシーン文脈を渡し、生成モデルは利用者のAPIキーで接続させる。Epicが自前モデルで囲い込むのではなく、接続面とライセンス条件を整える方向である。Experimental表記の多さが示すとおり、実務投入にはまだ距離があるが、エディタとエージェントの境界が公式に開かれた意味は小さくない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "Unreal Engine 5.9のAI関連機能（Epic公式ブログ・フォーラムに基づく）",
+        "headers": [
+          "機能",
+          "内容",
+          "状態・条件"
+        ],
+        "rows": [
+          [
+            "Unreal Assistant",
+            "Claude Code／Codex／Cursor／OpenCodeをエディタ内で使用。MCP接続でツールとシーン文脈を渡し、編集ノードへdeep link",
+            "接続はACP経由（11月ロードマップ）。正式版の条件は未確認"
+          ],
+          [
+            "Unreal MCP",
+            "エディタと同時自動起動、再起動をまたいでセッション維持。スクリーンショット閲覧、レンダリング、プロファイリング、デバッグ、レベル構築、FabToolset",
+            "Experimental。本番利用可能とはみなすべきでないと明記"
+          ],
+          [
+            "Unreal Canvas",
+            "コンセプトアート、画像、3Dメッシュ、動画の生成。構図・カメラ保持、プロジェクトへ直接取り込み",
+            "Experimental。自分のAPIキーでモデル接続"
+          ],
+          [
+            "Web export",
+            "WebAssembly＋WebGPUでブラウザ実行、インストール不要",
+            "Experimental。ソースビルドとC++プロジェクトが必要"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 7,
+        "caption": "新EULA（2026年12月10日付）の主な条件",
+        "headers": [
+          "項目",
+          "条件"
+        ],
+        "rows": [
+          [
+            "ソース公開配布",
+            "改変版含め誰にでも可。EULA同梱と明示、追加制限禁止、改変フォークの独立維持表示が必要"
+          ],
+          [
+            "再ライセンス",
+            "MIT／GPL等への再ライセンス不可。エンジン由来でない自作コードは自由"
+          ],
+          [
+            "ロイヤリティ",
+            "標準5%、生涯最初の100万ドルを除く（Launch Everywhere対象3.5%）。不変"
+          ],
+          [
+            "シート免除",
+            "企業グループ直近12か月総収益1,000万ドル未満（調達資金含む）、レンダリング専用利用、AIエージェントは別シート不要"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Epic Games",
+        "title": "Unreal Engine 5.9 is now available",
+        "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available"
+      },
+      {
+        "site": "Epic Games",
+        "title": "Unreal Engine 5.9 Released (official forum)",
+        "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274"
+      },
+      {
+        "site": "Epic Games",
+        "title": "What's changing in the Unreal Engine EULA with 5.9",
+        "url": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
+      },
+      {
+        "site": "Epic Games",
+        "title": "Unreal Engine EULA (Last updated: December 10, 2026)",
+        "url": "https://www.unrealengine.com/eula/unrealengine"
+      },
+      {
+        "site": "Epic Games",
+        "title": "External Agents in Unreal Assistant - Experimental (roadmap, November 9, 2026)",
+        "url": "https://forums.unrealengine.com/t/external-agents-in-unreal-assistant-experimental/2852868"
+      }
+    ]
+  },
+  "midjourney-v9-default-2026": {
+    "body": [
+      "Midjourneyは12月9日、画像モデルV9を既定バージョンとして公開した。公式ドキュメントは「V9 released as the default version on December 9, 2026」と明記し、公式アップデートはコミュニティ全体を次世代のV9画像モデルへ移行させ、ウェブサイトも大きく刷新したと説明している。前任のV8.2は2026年7月24日に公開され、12月8日まで既定だった。V8.2へはいつでも戻せ、旧UIはlegacy.midjourney.comで使える。バージョン指定の--vはWebとDiscordの両方で使え、既定バージョン設定も両方にあって同期する。全プランが対象かどうか、後述のThinkingにプラン制限があるかどうかは、一次資料に明記がない。",
+      "モデルの性格について公式は、より繊細で思慮深くなり、細部が潰れにくくなったと説明する。プロンプトはV8.2比で最大4倍長く受け付け、追随も改善したという。絶対的なトークン数、アーキテクチャ、パラメータ数の公表はない。最大アスペクト比は14:1（HDは4:1）、HDは2048pxである。",
+      "目立つ新機能は3つある。1つ目はテキスト描画で、公式は美しいタイポグラフィと段落の長さのテキスト、簡単な図表まで描けるとし、ドキュメントも長い文章をより確実に描画すると述べる。数値による裏付けはない。2つ目はライブプレビューで、V9が初の対応モデルとなり、ウェブサイトのプロンプトバーに入力中のレンダリングが表示される。Discord提供の記述は一次資料にない。3つ目はThinkingで、特に難しい作業向けに--thinkingまたはImageメニューで有効化する。V8.2のThinking Rerunに似るが結果は少し違うとドキュメントは述べる。V9 ThinkingのGPU単価は一次の表にない。",
+      "アップスケーラーは4Kに置き換わった。従来の2KとSubtle／Creativeを置換し、SDは4倍、HDは2倍で、どちらも4096pxになり、消費は2.5 GPU分である。ただしドキュメントは、4K化はV8系にも既に適用済みでV9専用ではないと明記している。そのほか、--tile xと--tile yが新設され、Draft ModeがV9で復活した（0.5 GPU分）。非対応なのはOmni Reference、Multi-Prompting、Quality、Turbo、Nijiである。personalization、sref、moodboardsは互換で、年明けに刷新予定とされている。",
+      "編集機能には留保が付く。公式は新しく賢い高品質な編集モデルを発表したが、ドキュメントではV9画像の編集、Pan、Zoom Outは更新済みの「V8.2 Edit Model」経由とされている。Edit Modelのドキュメント記事自体は「8.1と8.2に対応」という旧記述のままである。",
+      "料金と消費の条件も確認しておく。現行プラン表はBasic月10ドル、Standard月30ドル、Pro月60ドル、Mega月120ドルで、年払いは20%割引、追加GPUは1時間4ドルである。公式が「据え置き」と述べたわけではない。GPU消費はV9のSD生成1分、HD生成2分、Variation 1分、Draft 0.5分、4Kアップスケール2.5分である。HDはV8.1／V8.2の1.3分から2分へ増えており、単純計算で約54%増になる。SDの旧単価は一次資料で確認できず、増減は言えない。",
+      "公式ベンチマーク、モデルカード、技術報告は、開いた一次ページの範囲では公表されていない。V9の評価は、段落級テキストやライブプレビューといった体験面の主張を、利用者が自分のプロンプトで確かめる形になる。既定化と同時にV8.2へ戻せる導線を残したのは、作風の変化に対する移行措置として読める。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 4,
+        "caption": "Midjourney V9の主な変更（公式アップデートとドキュメントに基づく）",
+        "headers": [
+          "項目",
+          "内容",
+          "留保"
+        ],
+        "rows": [
+          [
+            "既定化",
+            "2026年12月9日に既定バージョン化。V8.2へ戻せる",
+            "全プラン対象かは明記なし"
+          ],
+          [
+            "プロンプト",
+            "V8.2比で最大4倍長く、追随改善",
+            "絶対トークン数は未公表"
+          ],
+          [
+            "テキスト描画",
+            "段落の長さのテキスト、簡単な図表",
+            "数値による裏付けなし"
+          ],
+          [
+            "ライブプレビュー",
+            "Webのプロンプトバーで入力中レンダリング。V9が初対応",
+            "Discord提供の記述なし"
+          ],
+          [
+            "Thinking",
+            "--thinkingまたはImageメニューで有効化",
+            "GPU単価は一次表にない"
+          ],
+          [
+            "4Kアップスケーラー",
+            "SD 4倍／HD 2倍で4096px、2.5 GPU分",
+            "V8系にも適用済みでV9専用ではない"
+          ],
+          [
+            "非対応",
+            "Omni Reference、Multi-Prompting、Quality、Turbo、Niji",
+            ""
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "GPU消費（公式ドキュメントに基づく）",
+        "headers": [
+          "操作",
+          "消費"
+        ],
+        "rows": [
+          [
+            "SD生成",
+            "1 GPU分"
+          ],
+          [
+            "HD生成",
+            "2 GPU分（V8.1／V8.2は1.3分）"
+          ],
+          [
+            "Variation",
+            "1 GPU分"
+          ],
+          [
+            "Draft Mode",
+            "0.5 GPU分"
+          ],
+          [
+            "4Kアップスケール",
+            "2.5 GPU分"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Midjourney",
+        "title": "Version 9",
+        "url": "https://www.midjourney.com/updates/version-9"
+      },
+      {
+        "site": "Midjourney Docs",
+        "title": "Version",
+        "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+      },
+      {
+        "site": "Midjourney Docs",
+        "title": "GPU Speed (Fast, Relax, Turbo)",
+        "url": "https://docs.midjourney.com/hc/en-us/articles/32016412137741-GPU-Speed-Fast-Relax-Turbo"
+      },
+      {
+        "site": "Midjourney Docs",
+        "title": "Comparing Midjourney Plans",
+        "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+      },
+      {
+        "site": "Midjourney Docs",
+        "title": "Edit Model",
+        "url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model"
       }
     ]
   }
