@@ -8,6 +8,14 @@
   <updated>2026-12-12T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
   <entry>
+    <title>カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず</title>
+    <link rel="alternate" type="text/html" href="?a=california-executive-order-n-16-26-2026"/>
+    <id>tag:ai-tool-news.jp,2026:california-executive-order-n-16-26-2026</id>
+    <published>2026-12-12T15:00:00Z</published>
+    <updated>2026-12-12T15:00:00Z</updated>
+    <summary>カリフォルニア州のニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案（独立検証、緊急時のモデル停止、再帰的自己改善への上限）が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容だ。知事令自体は停止権限もRSI上限も開発者の義務も創設せず、執行可能な権利を創設しない旨の条項も明記されている。唯一の期限付き指示は、州機関への暗号移行指示を72時間以内に出すことである。</summary>
+  </entry>
+  <entry>
     <title>OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表 — 音声・動画を直接知覚、数時間から1日超働くpersistent modeを新設</title>
     <link rel="alternate" type="text/html" href="?a=openai-gpt-6-3-astra-2026"/>
     <id>tag:ai-tool-news.jp,2026:openai-gpt-6-3-astra-2026</id>
@@ -54,14 +62,6 @@
     <published>2026-12-12T15:00:00Z</published>
     <updated>2026-12-12T15:00:00Z</updated>
     <summary>12月11日夕方から12日朝にかけて、Claude Code v2.1.346、GitHub Copilot CLI v1.0.125、Antigravity CLI 1.5.29が公開された。観測性（OTel）の拡張、実行中の追撃メッセージ送信、設定ファイルの権限厳格化など、エージェント運用の統制に関わる変更が並ぶ。</summary>
-  </entry>
-  <entry>
-    <title>カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず</title>
-    <link rel="alternate" type="text/html" href="?a=california-executive-order-n-16-26-2026"/>
-    <id>tag:ai-tool-news.jp,2026:california-executive-order-n-16-26-2026</id>
-    <published>2026-12-12T15:00:00Z</published>
-    <updated>2026-12-12T15:00:00Z</updated>
-    <summary>カリフォルニア州のニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案（独立検証、緊急時のモデル停止、再帰的自己改善への上限）が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容だ。知事令自体は停止権限もRSI上限も開発者の義務も創設せず、執行可能な権利を創設しない旨の条項も明記されている。唯一の期限付き指示は、州機関への暗号移行指示を72時間以内に出すことである。</summary>
   </entry>
   <entry>
     <title>SpaceX、アリゾナの最大6GWデータセンター「Colossus 3」の特別使用許可を取得 — 投資約500億ドル、建設許可はこれから</title>

@@ -21982,6 +21982,25 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "california-executive-order-n-16-26-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず",
+    "excerpt": "カリフォルニア州のニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案（独立検証、緊急時のモデル停止、再帰的自己改善への上限）が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容だ。知事令自体は停止権限もRSI上限も開発者の義務も創設せず、執行可能な権利を創設しない旨の条項も明記されている。唯一の期限付き指示は、州機関への暗号移行指示を72時間以内に出すことである。",
+    "date": "2026-12-12",
+    "newsDate": "2026-12-11",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "米国",
+      "セキュリティ"
+    ],
+    "pinned": true
+  },
+  {
     "id": "openai-gpt-6-3-astra-2026",
     "type": "news",
     "category": "model",
@@ -22093,25 +22112,6 @@ export const ARTICLES_META = [
       "Antigravity",
       "開発ツール"
     ]
-  },
-  {
-    "id": "california-executive-order-n-16-26-2026",
-    "type": "news",
-    "category": "regulation",
-    "title": "カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず",
-    "excerpt": "カリフォルニア州のニューサム知事は12月11日、知事令N-16-26に署名した。州議会で審議中のAI安全法案（独立検証、緊急時のモデル停止、再帰的自己改善への上限）が成立した際に速やかに施行できるよう、州機関に事前準備を命じる内容だ。知事令自体は停止権限もRSI上限も開発者の義務も創設せず、執行可能な権利を創設しない旨の条項も明記されている。唯一の期限付き指示は、州機関への暗号移行指示を72時間以内に出すことである。",
-    "date": "2026-12-12",
-    "newsDate": "2026-12-11",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "5分",
-    "tags": [
-      "規制",
-      "AI安全性",
-      "米国",
-      "セキュリティ"
-    ],
-    "pinned": true
   },
   {
     "id": "spacex-colossus-3-arizona-approval-2026",
