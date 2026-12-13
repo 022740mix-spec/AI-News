@@ -22181,7 +22181,7 @@ export const ARTICLES_META = [
       "数学",
       "研究"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "openai-revenue-slowdown-wsj-2026",
@@ -22267,6 +22267,79 @@ export const ARTICLES_META = [
       "エージェント",
       "Claude Code",
       "GitHub"
+    ]
+  },
+  {
+    "id": "github-copilot-decision-models-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Copilotにdecision models — 分類・ルーティングを確率付きで1パス回答、全プランで公開プレビュー",
+    "excerpt": "GitHubは12月12日（日本時間13日未明）、CopilotのSDKと全クライアントでdecision modelsの公開プレビューを開始した。yes/no・多肢選択・スコアリングの構造化質問に各回答の確率付きで1パスで答えるモデル群で、全Copilotプランが対象。ただしプログラム／ヘッドレス用途のみで、対話型のモデルピッカーには出ない。価格やレイテンシは未公表だ。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-13",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "GitHub Copilot",
+      "GitHub",
+      "エージェント",
+      "開発ツール"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "google-designing-better-loops-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Google、マルチエージェント開発の統制実験を公開 — 自作テスト合格の約4分の3が秘密の正解キーで不合格",
+    "excerpt": "Google Cloudは12月12日、自律コーディングエージェント1,300回超の採点ランとセキュリティ模擬90回の結果を公開した。自作テストに合格したランのほぼ4分の3が、エージェントに見せていない正解キーでは不合格だったという。数値はGoogleの自社実験による自己申告で、独立した再現は確認できていない。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-12",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "エージェント",
+      "マルチエージェント",
+      "開発ツール"
+    ]
+  },
+  {
+    "id": "gabriel1-master-prompt-vibecoded-2026",
+    "type": "news",
+    "category": "research",
+    "title": "「master prompt」が拡散 — vibecodingで膨らんだプロジェクトを、意図の再構成と容赦ない単純化で立て直す手順",
+    "excerpt": "AIエージェント系クリエイターのgabriel（@gabriel1）が12月9日に投稿した長文プロンプト「the master prompt (fix any vibecoded project)」が拡散し、いいねは12月13日時点で6,700を超えた。過去の全プロンプト原文から本当の意図を抽出し、選択肢を並べ、分岐と行数を2〜4分の1に削り、証明を求める順序が骨格だ。効果の実証データはなく、批判的な返信もある。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-09",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "プロンプト",
+      "バイブコーディング",
+      "エージェント",
+      "開発ツール"
+    ]
+  },
+  {
+    "id": "nvidia-nemotron-solospec-2026",
+    "type": "news",
+    "category": "model",
+    "title": "NVIDIA、Nemotron 3.5 Lightning向け投機的デコーディング用LoRA「SoloSpec」を公開 — 公開版と論文版でチェックポイントが違う",
+    "excerpt": "NVIDIAは12月12日、Nemotron 3.5 Lightning 30B-A3B向けの投機的デコーディング用LoRAアダプタ「SoloSpec」をHugging Faceで公開した。下書きパスではLoRAを有効化して並行にトークンを提案し、検証パスでは無効化して凍結モデルが検証する。ただし公開チェックポイントはstep-5,000で、論文の速度数値はstep-70,000版のものだとモデルカードが明記している。",
+    "date": "2026-12-13",
+    "newsDate": "2026-12-12",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "オープンソース",
+      "推論",
+      "モデル"
     ]
   }
 ];

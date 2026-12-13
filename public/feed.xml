@@ -56,6 +56,38 @@
     <summary>セキュリティ企業AIRは12月10日、盗んだGitHubトークンで被害者自身のリポジトリにClaude CodeやGemini CLI、Cursor、VS Codeの設定ファイルを書き込み、開くことが認証情報窃取コード実行のきっかけになり得るキャンペーン「AI Hulud」を報告した。約385リポジトリが対象とされるが、実害の証拠はなく、独立した確認も得られていない。</summary>
   </entry>
   <entry>
+    <title>GitHub Copilotにdecision models — 分類・ルーティングを確率付きで1パス回答、全プランで公開プレビュー</title>
+    <link rel="alternate" type="text/html" href="?a=github-copilot-decision-models-2026"/>
+    <id>tag:ai-tool-news.jp,2026:github-copilot-decision-models-2026</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>GitHubは12月12日（日本時間13日未明）、CopilotのSDKと全クライアントでdecision modelsの公開プレビューを開始した。yes/no・多肢選択・スコアリングの構造化質問に各回答の確率付きで1パスで答えるモデル群で、全Copilotプランが対象。ただしプログラム／ヘッドレス用途のみで、対話型のモデルピッカーには出ない。価格やレイテンシは未公表だ。</summary>
+  </entry>
+  <entry>
+    <title>Google、マルチエージェント開発の統制実験を公開 — 自作テスト合格の約4分の3が秘密の正解キーで不合格</title>
+    <link rel="alternate" type="text/html" href="?a=google-designing-better-loops-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-designing-better-loops-2026</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>Google Cloudは12月12日、自律コーディングエージェント1,300回超の採点ランとセキュリティ模擬90回の結果を公開した。自作テストに合格したランのほぼ4分の3が、エージェントに見せていない正解キーでは不合格だったという。数値はGoogleの自社実験による自己申告で、独立した再現は確認できていない。</summary>
+  </entry>
+  <entry>
+    <title>「master prompt」が拡散 — vibecodingで膨らんだプロジェクトを、意図の再構成と容赦ない単純化で立て直す手順</title>
+    <link rel="alternate" type="text/html" href="?a=gabriel1-master-prompt-vibecoded-2026"/>
+    <id>tag:ai-tool-news.jp,2026:gabriel1-master-prompt-vibecoded-2026</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>AIエージェント系クリエイターのgabriel（@gabriel1）が12月9日に投稿した長文プロンプト「the master prompt (fix any vibecoded project)」が拡散し、いいねは12月13日時点で6,700を超えた。過去の全プロンプト原文から本当の意図を抽出し、選択肢を並べ、分岐と行数を2〜4分の1に削り、証明を求める順序が骨格だ。効果の実証データはなく、批判的な返信もある。</summary>
+  </entry>
+  <entry>
+    <title>NVIDIA、Nemotron 3.5 Lightning向け投機的デコーディング用LoRA「SoloSpec」を公開 — 公開版と論文版でチェックポイントが違う</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-nemotron-solospec-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nvidia-nemotron-solospec-2026</id>
+    <published>2026-12-13T15:00:00Z</published>
+    <updated>2026-12-13T15:00:00Z</updated>
+    <summary>NVIDIAは12月12日、Nemotron 3.5 Lightning 30B-A3B向けの投機的デコーディング用LoRAアダプタ「SoloSpec」をHugging Faceで公開した。下書きパスではLoRAを有効化して並行にトークンを提案し、検証パスでは無効化して凍結モデルが検証する。ただし公開チェックポイントはstep-5,000で、論文の速度数値はstep-70,000版のものだとモデルカードが明記している。</summary>
+  </entry>
+  <entry>
     <title>カリフォルニア州知事、AI緊急停止・RSI上限法案の施行準備を知事令で指示 — 停止権限そのものは創設せず</title>
     <link rel="alternate" type="text/html" href="?a=california-executive-order-n-16-26-2026"/>
     <id>tag:ai-tool-news.jp,2026:california-executive-order-n-16-26-2026</id>
