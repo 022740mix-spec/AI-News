@@ -22286,7 +22286,7 @@ export const ARTICLES_META = [
       "エージェント",
       "開発ツール"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "google-designing-better-loops-2026",
@@ -22340,6 +22340,109 @@ export const ARTICLES_META = [
       "オープンソース",
       "推論",
       "モデル"
+    ]
+  },
+  {
+    "id": "israel-meta-whatsapp-injunction-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "イスラエル競争当局、MetaのWhatsApp AIエージェント遮断に仮差止め申請 — 12月14日の制限開始前日に提出",
+    "excerpt": "イスラエル競争当局は12月13日、Metaが12月14日から始めるWhatsApp上の外部AIエージェント制限について、競争審判所に緊急の仮差止めを申請した。調査完了まで現状を凍結する趣旨で、判断はまだ出ていない。認められればEU・ブラジル・トルコに続く4例目になる。英国CMAも12月9日に調査を開始している。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-13",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Meta",
+      "WhatsApp",
+      "規制"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "baidu-ernie-b300-gpus-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Baidu、ERNIE訓練に規制対象のNvidia B300級GPU 6,144基か — 削除されたGitHub投稿が示唆、設置場所は不明",
+    "excerpt": "BaiduのPaddlePaddle関係者がGitHubのバグ報告に書いて削除した「768ノード B30Z」という行から、ERNIE-5.5-Omni-Flashの訓練にNvidia B300級GPUを6,144基使った可能性が指摘されている。SM 10.3という表記とメモリ275GBが根拠だが、チップの設置場所は不明で、国外レンタルなら合法であり得る。違反の証明ではない。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-13",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Baidu",
+      "NVIDIA",
+      "輸出規制"
+    ]
+  },
+  {
+    "id": "nhn-cloud-techorus-breach-chain-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "NHN Cloud侵害が日韓に連鎖 — PAYCO約606万人、Kia Shop約90万人、日本ではCygames 5タイトル停止",
+    "excerpt": "NHN Cloudの光州データセンターへの侵害を発端に、韓国ではNHN PAYCO約606万人、Kia Shop約90万人などの個人情報流出が相次いで公表された。日本でもNHNテコラスの管理サーバー侵害でCygamesの5タイトルが停止し、メール配信MMDSが全停止した。韓国と日本の関連は未確認だ。朝鮮日報が12月14日に全体像を報じた。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-12",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "セキュリティ",
+      "日本",
+      "規制"
+    ]
+  },
+  {
+    "id": "jaan-tallinn-training-pause-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic初期投資家Jaan Tallinn、より強いモデルの学習停止を主張 — 「減速では足りない」とFTに",
+    "excerpt": "Skype共同創業者で2021年にAnthropicのSeries Aを主導したJaan Tallinnが、Financial Timesのインタビューで、より高性能なモデルの学習自体を止めるべきだと主張した。AnthropicとOpenAIの開発ペース緩和策では安全研究の時間が足りないという。AnthropicはFTへのコメントを辞退した。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-12",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "規制"
+    ]
+  },
+  {
+    "id": "nspm-19-ai-cybersecurity-scan-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "米NSPM-19、連邦文民機関にAIでの自組織脆弱性スキャンを命令 — 露出システム棚卸し30日、リスク評価90日",
+    "excerpt": "トランプ政権は12月11日、国家安全保障大統領覚書NSPM-19を公表し、各連邦文民機関にインターネット露出システムの棚卸しを30日以内、リスク評価を90日以内に行うよう命じた。実施にはAIモデルとAI対応ツールを認可・適切・効果的な範囲で使うこととされている。州の失業保険システム攻撃への言及は本文にない。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-11",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "米国",
+      "セキュリティ",
+      "規制"
+    ]
+  },
+  {
+    "id": "microsoft-busan-datacenter-japan-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Microsoft、釜山AIデータセンター拡張を保留し日本へ振り替え検討か — 電力評価で停滞と韓国経済新聞",
+    "excerpt": "Microsoftが釜山で進める125MW級の第3AIデータセンター計画が電力系統影響評価を越えられず停滞し、拡張分を日本などへ回す案が内部で検討されていると韓国経済新聞が12月13日に報じた。根は匿名関係者への取材による単一報道で、Microsoftのコメントはない。決定ではない。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-13",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "データセンター",
+      "日本"
     ]
   }
 ];
