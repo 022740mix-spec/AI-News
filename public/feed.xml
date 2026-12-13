@@ -5,8 +5,56 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-13T15:00:00Z</updated>
+  <updated>2026-12-14T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>イスラエル競争当局、MetaのWhatsApp AIエージェント遮断に仮差止め申請 — 12月14日の制限開始前日に提出</title>
+    <link rel="alternate" type="text/html" href="?a=israel-meta-whatsapp-injunction-2026"/>
+    <id>tag:ai-tool-news.jp,2026:israel-meta-whatsapp-injunction-2026</id>
+    <published>2026-12-14T15:00:00Z</published>
+    <updated>2026-12-14T15:00:00Z</updated>
+    <summary>イスラエル競争当局は12月13日、Metaが12月14日から始めるWhatsApp上の外部AIエージェント制限について、競争審判所に緊急の仮差止めを申請した。調査完了まで現状を凍結する趣旨で、判断はまだ出ていない。認められればEU・ブラジル・トルコに続く4例目になる。英国CMAも12月9日に調査を開始している。</summary>
+  </entry>
+  <entry>
+    <title>Baidu、ERNIE訓練に規制対象のNvidia B300級GPU 6,144基か — 削除されたGitHub投稿が示唆、設置場所は不明</title>
+    <link rel="alternate" type="text/html" href="?a=baidu-ernie-b300-gpus-2026"/>
+    <id>tag:ai-tool-news.jp,2026:baidu-ernie-b300-gpus-2026</id>
+    <published>2026-12-14T15:00:00Z</published>
+    <updated>2026-12-14T15:00:00Z</updated>
+    <summary>BaiduのPaddlePaddle関係者がGitHubのバグ報告に書いて削除した「768ノード B30Z」という行から、ERNIE-5.5-Omni-Flashの訓練にNvidia B300級GPUを6,144基使った可能性が指摘されている。SM 10.3という表記とメモリ275GBが根拠だが、チップの設置場所は不明で、国外レンタルなら合法であり得る。違反の証明ではない。</summary>
+  </entry>
+  <entry>
+    <title>NHN Cloud侵害が日韓に連鎖 — PAYCO約606万人、Kia Shop約90万人、日本ではCygames 5タイトル停止</title>
+    <link rel="alternate" type="text/html" href="?a=nhn-cloud-techorus-breach-chain-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nhn-cloud-techorus-breach-chain-2026</id>
+    <published>2026-12-14T15:00:00Z</published>
+    <updated>2026-12-14T15:00:00Z</updated>
+    <summary>NHN Cloudの光州データセンターへの侵害を発端に、韓国ではNHN PAYCO約606万人、Kia Shop約90万人などの個人情報流出が相次いで公表された。日本でもNHNテコラスの管理サーバー侵害でCygamesの5タイトルが停止し、メール配信MMDSが全停止した。韓国と日本の関連は未確認だ。朝鮮日報が12月14日に全体像を報じた。</summary>
+  </entry>
+  <entry>
+    <title>Anthropic初期投資家Jaan Tallinn、より強いモデルの学習停止を主張 — 「減速では足りない」とFTに</title>
+    <link rel="alternate" type="text/html" href="?a=jaan-tallinn-training-pause-2026"/>
+    <id>tag:ai-tool-news.jp,2026:jaan-tallinn-training-pause-2026</id>
+    <published>2026-12-14T15:00:00Z</published>
+    <updated>2026-12-14T15:00:00Z</updated>
+    <summary>Skype共同創業者で2021年にAnthropicのSeries Aを主導したJaan Tallinnが、Financial Timesのインタビューで、より高性能なモデルの学習自体を止めるべきだと主張した。AnthropicとOpenAIの開発ペース緩和策では安全研究の時間が足りないという。AnthropicはFTへのコメントを辞退した。</summary>
+  </entry>
+  <entry>
+    <title>米NSPM-19、連邦文民機関にAIでの自組織脆弱性スキャンを命令 — 露出システム棚卸し30日、リスク評価90日</title>
+    <link rel="alternate" type="text/html" href="?a=nspm-19-ai-cybersecurity-scan-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nspm-19-ai-cybersecurity-scan-2026</id>
+    <published>2026-12-14T15:00:00Z</published>
+    <updated>2026-12-14T15:00:00Z</updated>
+    <summary>トランプ政権は12月11日、国家安全保障大統領覚書NSPM-19を公表し、各連邦文民機関にインターネット露出システムの棚卸しを30日以内、リスク評価を90日以内に行うよう命じた。実施にはAIモデルとAI対応ツールを認可・適切・効果的な範囲で使うこととされている。州の失業保険システム攻撃への言及は本文にない。</summary>
+  </entry>
+  <entry>
+    <title>Microsoft、釜山AIデータセンター拡張を保留し日本へ振り替え検討か — 電力評価で停滞と韓国経済新聞</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-busan-datacenter-japan-2026"/>
+    <id>tag:ai-tool-news.jp,2026:microsoft-busan-datacenter-japan-2026</id>
+    <published>2026-12-14T15:00:00Z</published>
+    <updated>2026-12-14T15:00:00Z</updated>
+    <summary>Microsoftが釜山で進める125MW級の第3AIデータセンター計画が電力系統影響評価を越えられず停滞し、拡張分を日本などへ回す案が内部で検討されていると韓国経済新聞が12月13日に報じた。根は匿名関係者への取材による単一報道で、Microsoftのコメントはない。決定ではない。</summary>
+  </entry>
   <entry>
     <title>OpenAI、数学原稿12本を追加 — 拡張リーマン予想・abc予想・Schanuel予想の証明を主張、Leanは未実行と明記</title>
     <link rel="alternate" type="text/html" href="?a=openai-math-riemann-abc-schanuel-2026"/>
