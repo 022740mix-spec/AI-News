@@ -22461,7 +22461,7 @@ export const ARTICLES_META = [
       "AI安全性",
       "規制"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "checkpoint-forensics-2-blackwell-six-labs-2026",
@@ -22515,6 +22515,110 @@ export const ARTICLES_META = [
       "Anthropic",
       "OpenAI",
       "Google"
+    ]
+  },
+  {
+    "id": "google-gemini-personal-agent-live-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Google、個人向けGemini agentを開始 — 継続会話と先回り通知、Gemini Liveもエージェント化",
+    "excerpt": "Googleは12月14日、個人向けの新しいGemini agentを米国・カナダ・豪州・韓国で開始した。無料で、Gmailやカレンダーと連携し、朝の要約や未払い請求の通知、電話代行までを1つの継続会話で扱う。日本は初期対象外。あわせてGemini LiveにGemini 4 Live基盤のエージェント機能を70言語超で展開する。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "エージェント"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214-2026",
+    "type": "news",
+    "category": "model",
+    "title": "DeepSeek-V4.1-Flash-1214公開 — API価格据え置き、重みはMIT、Terminal-Bench 4.1で61.1",
+    "excerpt": "DeepSeekは12月14日、DeepSeek-V4.1-Flash-1214をWeb・アプリ・APIに投入し、重みをMITライセンスで公開した。APIモデル名はdeepseek-flashのままで呼び出し方法は不変。公式ベンチマークではTerminal-Bench 4.1が前版39.2から61.1へ上がったが、数値はすべてDeepSeekの自己申告で、条件にも留保がある。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "DeepSeek",
+      "オープンソース",
+      "モデル"
+    ]
+  },
+  {
+    "id": "openai-skydive-mac-control-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI「Skydive」— Macを音声とテキストで操作、応答は従来computer useの17倍と主張",
+    "excerpt": "OpenAIは12月14日、ChatGPTデスクトップ（macOS）から音声とテキストでコンピュータを操作するSkydiveを開始した。画面を見てクリックと入力を行い、応答時間は従来のcomputer use比で17倍、Pro 500限定の最速設定では26倍とOpenAIは主張する。対象はEEA・英国・スイス外のProと、全世界のBusiness Premiumシート。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "anthropic-auto-model-router-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Anthropic、Enterprise向けモデルルーター「Auto」ベータ — 初回メッセージでHaiku・Sonnet・Opus 5.5を自動選択",
+    "excerpt": "Anthropicは12月14日、Claude Enterprise向けにモデルルーター「Auto」のベータを開始した。新規チャットの最初のメッセージからHaiku 5.5、Sonnet 5.5、Opus 5.5とeffortを自動選択し、会話中は原則固定する。ルーター自体の追加料金はなく、選ばれたモデルの標準料金で課金される。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "エンタープライズ"
+    ]
+  },
+  {
+    "id": "vite-cve-2026-140097-agent-credentials-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Vite開発サーバーの脆弱性CVE-2026-140097を悪用するキット観測 — Claude CodeとCodexの認証情報を優先して窃取",
+    "excerpt": "ネットワークに公開したVite開発サーバーで任意コードを実行できるCVE-2026-140097について、Lupovisは12月13日、Claude CodeやCodexの認証情報を優先して盗む攻撃キットの観測を報告した。CISAは12月11日にKEVへ追加し、連邦機関の是正期限は12月14日だった。実被害の件数は不明で、観測はLupovisのセンサーに基づく。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-13",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "7分",
+    "tags": [
+      "セキュリティ",
+      "Claude Code",
+      "CLI"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-15",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ — Claude Code 2.1.347の破壊的変更、Copilot CLI 1.0.126、OpenClaw 2026.12.11",
+    "excerpt": "Claude Code 2.1.347は、CLAUDE_CONFIG_DIR設定時に~/.claudeの指示を読まなくなるなど破壊的変更を5件含む。背景auto-compactも既定で有効になった。Copilot CLI 1.0.126はGPT-6.3 Astraをモデルピッカーに追加し、OpenClaw 2026.12.11はペアリング承認の既定をDMアクセスのみに狭めた。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "CLI",
+      "Claude Code",
+      "GitHub Copilot",
+      "OpenClaw"
     ]
   }
 ];
