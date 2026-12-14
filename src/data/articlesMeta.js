@@ -22358,7 +22358,7 @@ export const ARTICLES_META = [
       "WhatsApp",
       "規制"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "baidu-ernie-b300-gpus-2026",
@@ -22443,6 +22443,78 @@ export const ARTICLES_META = [
       "Microsoft",
       "データセンター",
       "日本"
+    ]
+  },
+  {
+    "id": "amodei-60-minutes-circuit-breaker-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Amodei氏「60 Minutes」で絶滅リスクは「10%よりはるかに低い」——再帰的自己改善には政府の「サーキットブレーカー」で人間の速度へ",
+    "excerpt": "AnthropicのDario Amodei CEOが12月13日放送（日本時間14日09:00）のCBS「60 Minutes」で、社内アライメント責任者Evan Hubinger氏の「10年以内にAIが人類を滅ぼす確率10%超」という見方に同意せず、確率は「はるかに低い」と述べた。具体的な数値は示さず、確率で考える枠組み自体を退けた。再帰的自己改善については、政府機関が速度上限を定める「サーキットブレーカー」で開発を人間の追跡できる速度まで減速させることを主張し、全面禁止は否定した。「危険すぎて出せないモデルはあるか」には「No」と答えたが、収録の24時間後に公表された未公開モデルModel 7のリスク報告が番組内で対置された。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-14",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "AI安全性",
+      "規制"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "checkpoint-forensics-2-blackwell-six-labs-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Checkpoint Forensics 2——中国6ラボの初期重みにBlackwellの指紋、Alibaba公開ログに「L20D」と名乗るB300級カード38枚",
+    "excerpt": "Unemployment LabsのWill DePue氏が12月12日に公表した報告書「Checkpoint Forensics 2」は、TencentのHy4-flashとAlibabaのQwen4-35B-A3Bの初期重みに、NVIDIA Blackwell GB200／GB300級（152 SM配置）の指紋が残っていると主張した。既報のDeepSeek、Moonshot、MiniMax、Ant Groupと合わせて6ラボになる。Hy4-flashでは埋め込み119行がビット単位で完全一致し、Qwen4では選定に使っていない3群すべてで152 SM配置が22配置中最高相関だった。Alibabaの公開ログでは、Blackwell GPU識別子90件のうち48件がウランチャブ（40件）と上海（8件）を指すworker名と並び、「NVIDIA L20D」と名乗るカード38枚が見つかった。ただし報告書自身が、物理的設置場所、入手経路、輸出規制違反は証明していないと明記している。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-12",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "中国AI",
+      "輸出規制",
+      "NVIDIA",
+      "GPU"
+    ]
+  },
+  {
+    "id": "github-copilot-six-models-deprecation-day-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Copilot、6モデルの退役日が到来——Kimi K3の代替は未定のまま、Haiku 4.5は年額個人プランだけ例外",
+    "excerpt": "GitHubが11月13日に告知したGitHub Copilotの6モデル退役は、12月14日が退役日だ。対象はClaude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6、Kimi K3で、Copilot Chat、インライン編集、askモード、agentモード、コード補完の全体験に及ぶ。代替はFable 5.2、Haiku 5.5、Gemini 4 Hydrogen、Gemini 4 Carbon、Grok 4.7と示されているが、Kimi K3だけ「To be announced」で未定だ。Haiku 4.5は個人向け年額プラン加入者には残る。12月14日17時台（日本時間）時点で、退役完了を告げる新規changelog投稿は確認できていない。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-14",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "GitHub Copilot",
+      "GitHub",
+      "料金"
+    ]
+  },
+  {
+    "id": "australia-albanese-frontier-model-access-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "豪首相、Altman・Amodei・Pichai氏と個別会談——相次ぐサイバー攻撃を受けフロンティアモデルへのアクセスと諜報機関との協力を要請",
+    "excerpt": "オーストラリアのAnthony Albanese首相は12月13日、米フロリダ州マイアミで開かれたG20サミットの傍ら、OpenAIのSam Altman CEO、AnthropicのDario Amodei CEO、GoogleのSundar Pichai CEOと個別に会談した。豪州で小売・銀行・政府部門へのサイバー攻撃が相次ぐなか、人間の主体性・統制・透明性の維持を強調し、AI企業と豪信号局（ASD）など諜報・サイバー機関との協力、防御のためのフロンティアモデルへのアクセスを求めた。新たな合意文書や制度の発表は確認できず、提案・要請の段階だ。OpenAIは、自社モデルと豪州の最近の攻撃を結びつける証拠は見つかっていないと表明した。",
+    "date": "2026-12-14",
+    "newsDate": "2026-12-13",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "セキュリティ",
+      "Anthropic",
+      "OpenAI",
+      "Google"
     ]
   }
 ];
