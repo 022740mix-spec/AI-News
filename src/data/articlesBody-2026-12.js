@@ -16293,6 +16293,556 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://www.reuters.com/world/asia-pacific/australian-prime-minister-urges-human-control-ai-amid-wave-cyberattacks-2026-12-13/"
       }
     ]
+  },
+  "google-gemini-personal-agent-live-2026": {
+    "body": [
+      "Googleは12月14日17時（UTC、日本時間15日2時）、個人向けの新しいGemini agentを発表した。開始対象は米国・カナダ・オーストラリア・韓国で、Android、iOS、Web、macOS、Windowsの左メニューにある「Agent」タブから使う。無料だが、18歳以上の個人Googleアカウントが必要で、仕事・学校・監督対象のアカウントは現時点で対象外だ。日本は初期対象に含まれず、他国への拡大は来年初めとだけ示されている。言語は英語（米・加・豪）、カナダはフランス語も、韓国は韓国語で、展開は段階的だ。12月9日に発表された業務向けGemini agentとは別系統で、専門同僚エージェント「minis」や管理コンソール、外部モデル選択は今回の発表に含まれない。",
+      "中心は、質問、進行中の計画、バックグラウンド作業を1つの継続スレッドに集約することだ。朝には優先事項、予定の衝突、受信トレイとカレンダーの重要な更新を要約し、日中は未払い請求、ダブルブッキング、緊急メール、未完了のTo-doを先回りして知らせる。通知する対象は自然言語で調整できる。Gmail、Calendar、Drive、Photosなどと連携し、期限や家庭内のメールをカレンダーへ入れたり、Gmailの返信下書きを作ったり、Webで商品と価格を調べたりする。定期タスクと単発タスクも自然言語で作れる。",
+      "行動範囲は広い。許可すればGoogle Password Manager経由でログインし、パスワードはチャットやモデルに露出しない設計だとGoogleは説明する。割引を監視してGoogle Payで決済する機能や、事業者へ電話して見積もり比較、在庫確認、予約を行い、要約をチャットへ返す機能も含まれる。ただし、電話と決済の対象国は公式ページ間で食い違う。製品ページは電話を米・加・豪、Google Pay決済を米国とし、リリースノートは米国で電話と決済が可能と書く。カナダと豪州で電話が使えるかは、公式情報だけでは断定できない。",
+      "モデルは選べず、自動でGemini 4 Hydrogenを使い、推論の深さを調整する。利用上限はTasks in Geminiと共通のコンピュート制で、同時実行は最大15タスク、上限は5時間ごとに回復し、週間上限もある。無料でも使えるが無制限ではない。先回り監視する「確定済みコミットメント」は最大5件までだ。前提としてHistoryとTasks in Geminiを有効にし、Personal Intelligence経由でGoogle Workspaceを接続する必要がある。",
+      "安全策として、Activityで進捗の確認、停止、再開、承認ができ、画面を自分で引き継ぐこともできる。メール送信、カレンダー更新、Web操作、予約、支払いの前には許可を求める。許可は「許可しない」「1回だけ許可」「常に許可」から選べ、常に許可は通常タスクにも適用されるため、設定で変更と取消ができる。バックグラウンドのWeb作業は、Google CloudのAgent Compute Engine上のハードウェア分離VMで実行される。",
+      "あわせて、Gemini LiveにGemini 4 Liveを基盤とするエージェント機能が入る。Gemini Liveが利用可能な地域で70を超える言語と方言で無料提供され、除外地域はEEA、英国、スイス、ナイジェリアとリリースノートに明記されている。18歳以上が対象で、互換性や設定、サブスクリプションの条件が付く場合がある。日本は除外地域に含まれないが、新機能について日本と日本語を名指しした公式記載は確認できていない。Liveでは会話しながら複数の依頼を並行処理し、カメラや画面共有からSheetsへの在庫リスト化、Docsへの比較整理などへつなげる。通話終了後や画面ロック後も作業は続き、完了時に通知する。音声応答は30%超高速化し、過去6か月で日次利用者数が2倍になったとGoogleは公表している。算出方法の詳細は示されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "個人向けGemini agentの提供条件（2026年12月14日発表）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象国",
+            "米国・カナダ・オーストラリア・韓国。日本は初期対象外"
+          ],
+          [
+            "料金",
+            "無料。18歳以上の個人Googleアカウントが必要"
+          ],
+          [
+            "プラットフォーム",
+            "Android、iOS、Web、macOS、Windows"
+          ],
+          [
+            "モデル",
+            "Gemini 4 Hydrogenを自動選択。モデル選択は不可"
+          ],
+          [
+            "利用上限",
+            "同時実行は最大15タスク。5時間ごとに回復し、週間上限あり"
+          ],
+          [
+            "前提",
+            "HistoryとTasks in Geminiを有効化し、Workspaceを接続"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "Gemini Liveのエージェント機能",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "基盤モデル",
+            "Gemini 4 Live"
+          ],
+          [
+            "言語",
+            "70を超える言語と方言で無料提供"
+          ],
+          [
+            "除外地域",
+            "EEA、英国、スイス、ナイジェリア"
+          ],
+          [
+            "音声応答",
+            "30%超高速化（Google公表値、算出方法は未公表）"
+          ],
+          [
+            "継続実行",
+            "通話終了後・画面ロック後も作業を継続し、完了時に通知"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "Meet the new Gemini agent",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+        "site": "Google",
+        "title": "The new Gemini Live agent",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      },
+      {
+        "site": "Google",
+        "title": "Gemini release notes",
+        "url": "https://gemini.google/release-notes/"
+      },
+      {
+        "site": "Google",
+        "title": "Gemini agent overview",
+        "url": "https://gemini.google/overview/agent/"
+      },
+      {
+        "site": "Google",
+        "title": "Gemini agent help",
+        "url": "https://support.google.com/gemini?p=ongoing_chat"
+      }
+    ]
+  },
+  "deepseek-v4-1-flash-1214-2026": {
+    "body": [
+      "DeepSeekは12月14日、DeepSeek-V4.1-Flash-1214を発表した。Web、アプリ、APIで提供中で、APIの呼び出し方法は変わらない。APIモデル名は従来どおりdeepseek-flashで、現在は1214が応答する。旧名のdeepseek-v4-flashとdeepseek-v4-flash-vision-expも受理されるが、対応モデルは退役済みで、リクエストは1214が処理しFlash価格で課金される。重みはHugging FaceとModelScopeで公開され、リポジトリと重みの両方がMITライセンスだ。パラメータ数は公式ニュースとモデルカードのどちらにも明記がなく、確認できていない。",
+      "コンテキスト長は100万トークン、APIの最大出力は384Kトークンだ。thinkingとnon-thinkingの両方に対応し、既定はthinking。JSON出力、Tool Calls、Responses API、Anthropic API、Visionに対応し、同時実行上限はアカウントあたり2,500とされる。価格は据え置きで、100万トークンあたり入力のキャッシュミスがオフピーク0.15ドル、ピーク0.30ドル、出力がオフピーク0.60ドル、ピーク1.20ドルだ。ピークは月曜から金曜の01時から04時、06時から10時（UTC、中国の祝日を除く）で、それ以外は半額になる。",
+      "公式ベンチマーク表では、Terminal-Bench 4.1が前版1017の39.2から61.1へ、Terminal-Bench Science 0.1が11.3から46.5へ、SWE-sweepが4.9から13.1へ上がった。OSWorld V2.1は83.3、THU-ResearchMathは65.7だ。ただし数値はすべてDeepSeekの自己申告で、独立した再現評価は確認できていない。コーディング系はClaude Codeハーネスで評価されており、エージェントのスコアはハーネスに依存する。OSWorld V2.1はオンラインでの答え検索を防ぐため、ネット接続なしの公式オフライン部分集合82タスクで測られている。比較対象の一部は各社公式レポートからの引用で、条件が揃っていない。THU-ResearchMathは清華大学の非公開ベンチマークで、研究レベルの数学65問だ。",
+      "表の中でも差は残る。Terminal-Bench Science 0.1ではGPT 6.2 Solの67.1とClaude Opus 5.5の63.3に大きく劣り、THU-ResearchMathでもSolの86.2とOpus 5.5の81.3に届かない。表内で首位なのはSWE-sweepだけだ。DeepSeek自身も、総合性能は数倍の規模のオープンソースモデルに匹敵するが、主要なプロプライエタリモデルとの差は残ると書いている。",
+      "改善の主眼は速度と長時間操作だ。並列ツール呼び出しにより、総出力長は1017と同程度のままツール往復と待ち時間を減らし、タスク完了までの実時間を大きく短縮したと公式は主張する。短縮率の数値は本文になく、性能と実時間の図だけが示されている。Computer Useは1214以降のみ対応で、1017とV4-Proはコンピュータ操作用に訓練されておらず非推奨とされる。DeepSeek Harnessに組み込まれ、既定では無効で、操作できるのはユーザーが承認したアプリのみだ。対応OSはmacOS 14以降とWindows 11 x64で、WSLには対応しない。",
+      "自己学習能力を測る内部ベンチマークも2件示された。分散並列やRLインフラなどを扱うInternal-RSI-Infra-BenchのPass@1は48.1%で、1017の41.5%から上がった。Ascend 950DT向けカーネル作成のInternal-Ascend-Kernel-Benchは65.3%で、1017の50.0%から上がり、生成カーネルの効率は幾何平均で3.57倍高速だとされる。どちらも非公開で、タスク数と手法は未公表のため、外部では検証できない。NVIDIA GPUとAscend 950DTの共同学習という二次報道もあるが、開いた英語版公式ニュース本文に記載はなく、一次での裏取りはできていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "公式ベンチマーク（DeepSeek自己申告、条件は本文の留保を参照）",
+        "headers": [
+          "ベンチマーク",
+          "1214",
+          "1017",
+          "比較対象の例"
+        ],
+        "rows": [
+          [
+            "Terminal-Bench 4.1",
+            "61.1",
+            "39.2",
+            "Kimi K3.1 Pro 68.2、Opus 5.5 66.4"
+          ],
+          [
+            "Terminal-Bench Science 0.1",
+            "46.5",
+            "11.3",
+            "GPT 6.2 Sol 67.1、Opus 5.5 63.3"
+          ],
+          [
+            "SWE-sweep",
+            "13.1",
+            "4.9",
+            "GPT 6.2 Sol 11.6、Opus 5.5 10.1"
+          ],
+          [
+            "OSWorld V2.1",
+            "83.3",
+            "74.9",
+            "Opus 5.5 87.2（オフライン82タスク）"
+          ],
+          [
+            "THU-ResearchMath",
+            "65.7",
+            "42.7",
+            "GPT 6.2 Sol 86.2、Opus 5.5 81.3"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 1,
+        "caption": "API価格（100万トークンあたり、据え置き）",
+        "headers": [
+          "区分",
+          "オフピーク",
+          "ピーク"
+        ],
+        "rows": [
+          [
+            "入力（キャッシュヒット）",
+            "$0.003",
+            "$0.006"
+          ],
+          [
+            "入力（キャッシュミス）",
+            "$0.15",
+            "$0.30"
+          ],
+          [
+            "出力",
+            "$0.60",
+            "$1.20"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "DeepSeek",
+        "title": "DeepSeek-V4.1-Flash-1214 release",
+        "url": "https://api-docs.deepseek.com/news/news261214/"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      {
+        "site": "DeepSeek",
+        "title": "Models & Pricing",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+      },
+      {
+        "site": "DeepSeek",
+        "title": "Computer Use guide",
+        "url": "https://api-docs.deepseek.com/guides/computer_use/"
+      }
+    ]
+  },
+  "openai-skydive-mac-control-2026": {
+    "body": [
+      "OpenAIは12月14日、ChatGPTデスクトップアプリ（macOS）から音声またはテキストでコンピュータを操作する新インターフェース「Skydive」を発表した。画面を見て、クリック、入力、アプリ間の移動をリアルタイムに行う。作業中に割り込んでフィードバックや方向転換ができ、音声とテキストは同じセッション内で切り替えられる。依頼を最後まで話し終わる前に最初の手順を開始することが多いとOpenAIは説明する。実行だけでなく、画面上にテキスト、図形、注釈を重ねて表示することもできる。",
+      "対象は、EEA、英国、スイスを除くChatGPT Pro 100、200、500と、ChatGPTが利用可能なすべての地域のBusiness Premiumシートだ。Business PremiumはEEA、英国、スイスも含む。展開は段階的で、対象プランでもまだ表示されない場合がある。対応は現時点でmacOS版のみで、Windows版と除外地域のPro向け提供は今後とされるが、具体的な日付はない。セットアップには画面収録とアクセシビリティの権限が必要で、マイクは音声操作する場合のみ必要だ。",
+      "速度の主張は、見出しでは既存のChatGPT computer useより10倍超高速とされる。測定条件が示された数値は応答時間で、モデルが画面上の新しい情報を見てクリックするまでの速さが、同じGPT-6.1 TerraのFast tierを使った従来computer useと比べて既定設定で17倍、最速設定で26倍だ。OSWorld 2.1では精度は同程度で、1タスクあたり約2分、従来は約11分だったとされる。人間の所要時間の中央値は1.6時間と紹介されている。ただしOSWorld 2.1の成功率の具体値は公式発表にないため、精度の比較は「同程度」までしか書けない。数値はすべてOpenAIの自己申告だ。",
+      "速さの仕組みとして、従来のスクリーンショット取得、モデルへ送信、行動、再撮影というループをやめ、デスクトップ全体のライブ映像を継続して送る。音声は音声トークンのストリームとして直接モデルに入る。SkydiveはGPT-6.1 Terraで動作するとシステムカード付録に明記されている。",
+      "利用枠は既存のChatGPTとCodexの枠を消費し、行動中だけでなく聞き取り中も対象になる。全枠をSkydiveに使った場合の目安は、Pro 100で週5時間、Pro 200で週10時間、Pro 500の既定設定で週25時間、最速設定で週2.7時間、Business Premiumで週5時間だ。全員が既定設定から開始し、最速設定を選べるのはPro 500のみで、枠をより速く消費する。5時間枠または週間枠の50%以上を初めて使ったことが検知されると、タスクを一時停止して聞き取りを止め、継続するか確認する。",
+      "停止は画面上のStopボタン、Escキーの2回押し、開始時と同じショートカットで行う。マウスを動かすか入力すると一時停止できるが、一部の動作は続く場合があり、マウスを止めると再びポインターを操作する場合がある。完全停止の手段ではない。メッセージ送信やファイルの完全削除など一部の操作では、レビューを求めて数秒間一時停止する。画面画像、映像、マイク音声は保存されず、学習にも使われないとされる。ただし安全確認で懸念が検知された場合、指示と発話の文字起こし、画面内容のテキスト要約、操作記録が保持される場合がある。SkydiveがChatGPTやCodexにチャットを開いた場合、その会話は通常の学習設定に従う。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "速度の主張（OpenAI自己申告）",
+        "headers": [
+          "指標",
+          "Skydive",
+          "従来computer use"
+        ],
+        "rows": [
+          [
+            "応答時間（既定設定）",
+            "17倍高速",
+            "GPT-6.1 Terra Fast tier比"
+          ],
+          [
+            "応答時間（最速設定、Pro 500のみ）",
+            "26倍高速",
+            "同上"
+          ],
+          [
+            "OSWorld 2.1の所要時間",
+            "約2分／タスク",
+            "約11分／タスク"
+          ],
+          [
+            "OSWorld 2.1の精度",
+            "同程度（具体値は未公表）",
+            "—"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "利用枠の目安（全枠をSkydiveに使った場合）",
+        "headers": [
+          "プラン",
+          "目安"
+        ],
+        "rows": [
+          [
+            "Pro 100",
+            "週5時間"
+          ],
+          [
+            "Pro 200",
+            "週10時間"
+          ],
+          [
+            "Pro 500（既定）",
+            "週25時間"
+          ],
+          [
+            "Pro 500（最速）",
+            "週2.7時間"
+          ],
+          [
+            "Business Premium",
+            "週5時間"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI",
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+        "site": "OpenAI Help Center",
+        "title": "Using Skydive on your Mac",
+        "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+      },
+      {
+        "site": "OpenAI",
+        "title": "GPT-6.1 Terra system card appendix: Skydive",
+        "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive"
+      }
+    ]
+  },
+  "anthropic-auto-model-router-2026": {
+    "body": [
+      "Anthropicは12月14日、Claude Enterprise向けにモデルルーター「Auto」のベータを開始した。対象はchatとCoworkを統合したunified Claude experienceで、Claude Codeへの言及はない。管理者が有効化すると、アクセス権のあるメンバーについてモデル選択の既定になる。メンバーは自分に利用可能な他モデルへ手動で切り替えることもできる。",
+      "Autoは新規チャットの最初のメッセージを読んで、モデルとeffort levelを選択する。候補はClaude Haiku 5.5、Sonnet 5.5、Opus 5.5の3種のみだ。Haiku 5.5はメールスレッドの要約やデータ抽出のような短い単純なタスク、Sonnet 5.5は文書作成や連携アプリ横断のレコード更新のような日常業務、Opus 5.5はデータ分析や戦略・計画のような複数ステップで重要な業務に割り当てられる。具体的なeffort値の対応表は記事に記載がない。挨拶や一般的な質問で始まる場合は、通常まずSonnet 5.5で開始し、具体的なタスクが出てから合わせる。",
+      "一度選んだモデルは、プロンプトキャッシュを保持するため残りの会話では原則固定される。根拠として、プロンプトキャッシュにより過去会話の再利用は通常、標準入力コストの約5%から10%で済む一方、キャッシュはモデルごとに別で、途中の切替は全会話の再処理になってコストが増えると説明されている。マッチング方式は新モデルの登場時を含め今後変わりうると明記されている。",
+      "ルーター自体の追加料金はなく、各チャットはAutoが選んだモデルの標準料金で課金される。コストへの影響は組織の業務構成と現在の利用モデル次第で、複雑な業務が多い組織はOpusの利用が増え、単純な業務が多い組織はSonnetとHaikuが増える。Anthropicのテストでは全体としてほぼコスト中立だったが、組織によりばらつきがあり、従来の既定を小さいモデルにしていた組織は有効化後にやや支払いが増える傾向だとされる。全員を小さいモデルに固定する統制より安くする設計ではなく、フロンティアモデルの支出を効果の大きい業務へ振り向けるためのものだと位置づけられている。",
+      "有効化はopt-inのみで、管理者が組織全体またはカスタムロール単位で設定する。有効化すると、unified Claude experienceにおけるHaiku 5.5、Sonnet 5.5、Opus 5.5に対する既存のモデルとeffortの制限を上書きし、対象メンバーは3モデルすべてを利用できるようになる。Fableを含む他モデルの制限は変わらない。Efficient modeのメンバーはAutoを利用できず、zero data retention、HIPAA-ready構成、顧客管理暗号鍵を使う組織など、一部の組織では未提供だ。Analyticsには新規ページが入り、Autoを使うメンバー数とチャット数、どのモデルが処理したか、有効化以降の利用量と支出の変化を確認できる。",
+      "同日のchangelogには他に4件が並ぶ。Organization settingsにHomeが入り、Plugins APIが一般提供になった。自分のチャットをprivate projectsへ移動する機能と、iPhone、iPad、AndroidでHome ScreenウィジェットをClaudeに作らせる機能は、Pro、Max、Ultraでベータだ。なお、@ClaudeDevsは同日、ローカルClaude Codeのauto-compactが背景で開始されるようになったと告知した。x.comへ直接到達できないため、この告知は二次ミラーで確認したもので、原文URLは取得できていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Autoのモデル割り当て",
+        "headers": [
+          "モデル",
+          "割り当てられる業務"
+        ],
+        "rows": [
+          [
+            "Haiku 5.5",
+            "短い・単純なタスク（要約、データ抽出、文法修正）"
+          ],
+          [
+            "Sonnet 5.5",
+            "日常業務（文書作成、レコード更新、財務・会計）"
+          ],
+          [
+            "Opus 5.5",
+            "複数ステップ／重要な業務（データ分析、戦略・計画）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "有効化の条件と除外",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象",
+            "Claude Enterprise、unified Claude experience"
+          ],
+          [
+            "有効化",
+            "opt-inのみ。組織全体またはカスタムロール単位"
+          ],
+          [
+            "制限の扱い",
+            "3モデルに対する既存のモデル・effort制限を上書き"
+          ],
+          [
+            "除外",
+            "Efficient modeのメンバー、ZDR・HIPAA-ready・CMEK組織など"
+          ],
+          [
+            "料金",
+            "ルーター追加料金なし。選ばれたモデルの標準料金"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Anthropic",
+        "title": "Auto model router",
+        "url": "https://claude.com/resources/articles/auto-model-router"
+      },
+      {
+        "site": "Anthropic",
+        "title": "Claude changelog",
+        "url": "https://claude.com/changelog"
+      }
+    ]
+  },
+  "vite-cve-2026-140097-agent-credentials-2026": {
+    "body": [
+      "Viteの開発サーバーをネットワークに公開している場合に、認証なしで任意コードを実行できる脆弱性CVE-2026-140097について、セキュリティ企業のLupovisは12月13日、AIコーディングツールの認証情報を優先して盗む攻撃キットを自社センサーで観測したと報告した。CISAは12月11日に既知の悪用脆弱性カタログ（KEV）へ追加し、連邦機関の是正期限は12月14日だった。KEVの原文は実行環境から到達できず、追加日と期限は複数の二次報道とLupovisの言及で確認した。実被害の件数と被害組織は不明だ。",
+      "原因は、Viteのリゾルバプラグインにある仮想モジュールが、URL由来のモジュールIDをエスケープせずに生成JavaScriptへ埋め込むことだ。注入したimportによりプロジェクト外のファイルを取得できるうえ、Viteが引数値を抽出するためにevalを使うため、注入コードをサーバー側のNodeプロセスで実行させられる。影響を受けるのは、--hostまたはserver.host設定で開発サーバーを明示的にネットワークへ公開したアプリのみで、本番ビルドが対象という記述は一次資料にない。影響バージョンはVite 4.0.0から6.4.5、7.0.0から7.3.7、8.0.0から8.1.6、8.2.0から8.2.4、8.3.0から8.3.6と、vite-plus 1.5.0以下だ。深刻度はGitHub advisoryの評価でCVSS 4.0の9.1とされる。",
+      "修正版はVite 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7と、vite-plus 1.5.1だ。Vite 4.xと5.xには当該ラインの修正がなく、6.4.6以降への移行が必要になる。advisoryの公開は11月10日で、Lupovisは11月15日から12月9日にかけて第一の系統を観測し、KEV掲載から1日未満の12月12日15時41分（UTC）に、第二の系統である_sw_rpcキットの初回リクエストを受けた。送信元は48アドレス、39ネットワーク、20か国にわたったが、これは送信元リレーの数で被害者数ではない。Lupovisは、侵害された開発者や中小事業者のサーバーをリレーにしている可能性が高いとする一方、そのサーバーがこの脆弱性で侵害されたこと自体は証明できないと明記している。",
+      "インプラントはNodeのhttpとhttpsサーバーの処理を書き換え、末尾が/_sw_rpcのPOST本文をJavaScriptとして開発サーバー内で実行し、結果を同じHTTP応答で返す。外部の指令サーバーへの接続はなく、ディスクにも書かれないが、終了シグナルを無視するためCtrl+Cや通常のkillでは止まらず、kill -9が必要になる。Viteのミドルウェアを通らないため、Vite側のログにも残らない。パスワードなしsudoがあれば使い、無ければDockerソケット経由で特権コンテナを起動してsudoersファイルを作成する。攻撃者の公開鍵をauthorized_keysに追加し、被害者自身のSSH秘密鍵も送り返させるため、攻撃者の鍵を消しても盗んだ秘密鍵で再ログインできる形になる。",
+      "窃取の優先順位はAIコーディングツールが最上位だ。Claude Codeの認証情報ファイルと、macOSではKeychainの項目、Codexのauth.json、AntigravityとGemini CLIのOAuthトークンが狙われる。次いで、.envファイル、Docker Compose、クラウドの認証情報、全プロセスの環境変数、プロジェクト内の鍵置き場ファイルが対象になる。スキャンサービスの鍵も含まれ、Lupovisは次の標的探しに使うためと解釈している。悪用の観測はLupovisのセンサーが唯一の根で、報道は同社報告に依存する。独立した裏取りではない。",
+      "対応の順序は、まず露出の確認から始める。package scripts、Vite設定、dev container、preview設定で--host、server.host、0.0.0.0を探し、公開ポートとViteの版を確認する。露出していた場合は、authorized_keysの攻撃者鍵、自分が作っていないsudoersファイル、アクセスログ内の不審なPOSTを確認する。次に開発サーバーをkill -9で強制終了し、再起動前に修正版へ更新する。パッチ適用だけでは侵害済みのホストは回復しない。永続化を取り除いたうえで、SSH秘密鍵を全て交換し、Claude Code、Codex、Googleの認証情報を失効させ、.envや環境変数にあった鍵をすべて回転させる。以後、開発サーバーをインターネットに露出せず、localhostへのバインドかVPN、認証プロキシの配下に置く。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "脆弱性と修正版",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "CVE",
+            "CVE-2026-140097（GHSA-p4f5-76q4-ffq7）"
+          ],
+          [
+            "深刻度",
+            "CVSS 4.0で9.1（GitHub advisoryの評価）"
+          ],
+          [
+            "対象条件",
+            "--hostまたはserver.hostで開発サーバーをネットワーク公開した場合のみ"
+          ],
+          [
+            "修正版",
+            "Vite 6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7（各ライン別）、vite-plus 1.5.1"
+          ],
+          [
+            "4.x・5.x",
+            "修正ラインなし。6.4.6以降への移行が必要"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "対応の順序",
+        "headers": [
+          "順序",
+          "作業"
+        ],
+        "rows": [
+          [
+            "1",
+            "露出と版の確認（--host、server.host、公開ポート）"
+          ],
+          [
+            "2",
+            "侵害痕跡の確認（authorized_keys、sudoers、不審なPOST）"
+          ],
+          [
+            "3",
+            "kill -9で停止し、再起動前に修正版へ更新"
+          ],
+          [
+            "4",
+            "永続化の除去（攻撃者鍵、sudoersファイル）"
+          ],
+          [
+            "5",
+            "SSH秘密鍵の全交換とAIツール認証情報の失効"
+          ],
+          [
+            "6",
+            ".env・環境変数にあった全鍵の回転"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Vite security advisory GHSA-p4f5-76q4-ffq7",
+        "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+      },
+      {
+        "site": "Lupovis",
+        "title": "Vite _sw_rpc backdoor targeting Claude Code, Codex and Antigravity",
+        "url": "https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"
+      }
+    ]
+  },
+  "cli-updates-2026-12-15": {
+    "body": [
+      "Claude Code v2.1.347が12月14日に公開された。公式リリースノートは破壊的変更を5件明記している。CLAUDE_CONFIG_DIRを設定している場合、~/.claudeの指示が読み込まれなくなる。維持するには、そのCLAUDE.mdに@~/.claude/CLAUDE.mdを追加し、rulesをリンクする必要がある。TLSでは、CAとしてマークされていない、または別の用途に限定された信頼済み証明書を拒否するようになった。再発行して旧コピーを削除する必要がある。Bash許可ルールはxargs経由の実行をカバーしなくなり、その場合は確認を求めるか、claude -pでは拒否される。Agent SDKアプリとGitHub Actionsでは、シェル構文を含む読み取り専用Bashコマンドに許可が必要になる。self-hosted runnerでは、--nested-model-accessとserver-managed settingsを併用するセッション内で起動した旧版Claude Codeが拒否される。",
+      "新機能では、過去のPRで/code-reviewをテストし、REVIEW.mdの変更効果を確認する/eval-builderが有料プラン向けベータで入った。auto modeがブロックした操作を許可するプロンプトも追加され、ターミナルではctrl+x yで常時許可、ctrl+x oで1回だけ許可できる。macOS、Linux、WSLでは、ホームフォルダやディスク全体、最上位システムフォルダをrmする操作をスクリプト内でも拒否する。self-hosted runnerと一時configフォルダ使用時は対象外だ。APIキーとConsoleアカウント向けに/desktopとclaude --desktopが入り、managed settingsにinferenceIdpOidcとANTHROPIC_BASE_URLの両方を設定すれば、会社のIdP経由でサインインしてapiKeyHelperスクリプトが不要になる。",
+      "あわせて、@ClaudeDevsは12月14日16時29分（UTC）に、ローカルセッションのauto-compactが背景で開始されるようになったと告知した。コンテキストが埋まる前に要約を書くため、必要時には通常準備できており、待ち時間が大幅に減るという。プラン使用量をわずかに多く使う場合があり、/configでオフにできる。Pro、Max、Ultra、Teamのターミナルとデスクトップアプリで既定で有効で、クラウドセッションはまだ対象外だ。x.comへ直接到達できないため、この告知は二次ミラーで確認したもので、原文URLは取得できていない。1つの非常に大きなターンでコンテキストが一気に埋まる場合は、通常の待ちが発生しうる。",
+      "GitHub Copilot CLI 1.0.126は12月14日に公開された。アクセス権のあるアカウント向けに、モデルピッカーへGPT-6.3 Astraを追加した。reasoningSummary設定で推論要約の詳しさを選べる。headless server modeでは、同じCOPILOT_HOMEを共有するプロセス間でMCP OAuthサインインを再利用できる。停止したMCPツール呼び出しと、応答しないMCPサーバーのサインインやトークン更新は、無期限に待たずタイムアウトするようになった。注意点として、サンドボックス化シェルは全プラットフォームで常にGH_CONFIG_DIRを分離する。sandbox.auth.ghをオフにして読み取り可能なGH_CONFIG_DIRに依存していた利用者は、GitHub CLI認証のためsandbox.auth.ghを有効にする必要がある。",
+      "OpenClaw 2026.12.11は12月14日にnpmのlatestとして公開された。公式GitHubページへ直接到達できなかったため、内容はリリースノートの二次要約に基づく。グループのツールとメディア権限が、そのターンのリクエスト者に従うようになった。Gateway再起動や配信中断時に、作業中チャットを保持し、フォローアップを復旧する。最も影響が大きいのは、openclaw pairing approveの既定がDMアクセスのみの付与に変わったことだ。送信者を最初のコマンドオーナーにするには、承認時に--ownerが必要になる。OpenShellポリシーとアーカイブは、エージェントワークスペースの外でオペレーター管理下に置くことが必須になった。",
+      "Codexの安定版は0.177.4のままで、Gemini CLIの安定版も0.73.0のままだ。期間内に新規の安定版は確認できていない。Grok Buildについても新規リリースを確認できなかった。公式changelogの最新表示は12月5日分までしか検索で確認できておらず、完全な裏取りはできていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "Claude Code 2.1.347の破壊的変更",
+        "headers": [
+          "変更",
+          "影響"
+        ],
+        "rows": [
+          [
+            "CLAUDE_CONFIG_DIR設定時",
+            "~/.claudeの指示を読み込まない。@参照とrulesリンクで維持"
+          ],
+          [
+            "TLS",
+            "CAでない信頼済み証明書を拒否。再発行が必要"
+          ],
+          [
+            "Bash許可ルール",
+            "xargs経由をカバーしない。確認または拒否になる"
+          ],
+          [
+            "Agent SDK・GitHub Actions",
+            "シェル構文を含む読み取り専用Bashに許可が必要"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "各CLIの版と要点",
+        "headers": [
+          "ツール",
+          "版",
+          "要点"
+        ],
+        "rows": [
+          [
+            "Claude Code",
+            "2.1.347",
+            "/eval-builder、rm拒否、背景auto-compact既定有効"
+          ],
+          [
+            "GitHub Copilot CLI",
+            "1.0.126",
+            "GPT-6.3 Astra追加、GH_CONFIG_DIR常時分離"
+          ],
+          [
+            "OpenClaw",
+            "2026.12.11",
+            "ペアリング承認の既定をDMアクセスのみに変更"
+          ],
+          [
+            "Codex",
+            "0.177.4",
+            "期間内に新規安定版なし"
+          ],
+          [
+            "Gemini CLI",
+            "0.73.0",
+            "期間内に新規安定版なし"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub",
+        "title": "Claude Code v2.1.347 release",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+      },
+      {
+        "site": "GitHub",
+        "title": "GitHub Copilot CLI v1.0.126 release",
+        "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126"
+      },
+      {
+        "site": "GitHub",
+        "title": "OpenClaw v2026.12.11 release",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11"
+      }
+    ]
   }
 };
 
