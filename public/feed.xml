@@ -56,6 +56,38 @@
     <summary>Claude Code 2.1.347は、CLAUDE_CONFIG_DIR設定時に~/.claudeの指示を読まなくなるなど破壊的変更を5件含む。背景auto-compactも既定で有効になった。Copilot CLI 1.0.126はGPT-6.3 Astraをモデルピッカーに追加し、OpenClaw 2026.12.11はペアリング承認の既定をDMアクセスのみに狭めた。</summary>
   </entry>
   <entry>
+    <title>韓国、全国民無料のAI「모두의 AI」を開始 — SKT・カカオ・KTが電話・カカオトーク・TVでも業務を代行</title>
+    <link rel="alternate" type="text/html" href="?a=korea-modu-ai-launch-2026"/>
+    <id>tag:ai-tool-news.jp,2026:korea-modu-ai-launch-2026</id>
+    <published>2026-12-15T15:00:00Z</published>
+    <updated>2026-12-15T15:00:00Z</updated>
+    <summary>韓国で2026年12月15日午前10時（韓国時間）、民間主導・政府支援で全国民が無料で使える生活密着型AIサービス「모두의 AI（みんなのAI）」が始まった。SKT、カカオ、KTの3事業者が、アプリだけでなく電話・文字メッセージ・カカオトーク・TVといった日常の接点から、証明書発行やKTX予約などの代行まで担う。初日はアクセス集中で回答エラーや検索制限が一時発生したと聯合ニュースが報じた。実利用者数は公式発表では確認できていない。</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare、米AI企業と7年86億ドル超の契約――GPUではなくCPU計算基盤79億ドル、エージェント実行需要を取り込む</title>
+    <link rel="alternate" type="text/html" href="?a=cloudflare-86b-cpu-ai-agreement-2026"/>
+    <id>tag:ai-tool-news.jp,2026:cloudflare-86b-cpu-ai-agreement-2026</id>
+    <published>2026-12-15T15:00:00Z</published>
+    <updated>2026-12-15T15:00:00Z</updated>
+    <summary>Cloudflareが12月14日（米時間）、匿名の米主要AI企業と7年で86億ドル超の契約を結んだと発表した。内訳の大半はCPU計算基盤79億ドルで、残りはクラウドサービスのpool-of-funds契約7.5億ドル超。年平均契約額は12億ドル超にのぼる。顧客名、CPUの台数、用途となるモデルは公表されていない。</summary>
+  </entry>
+  <entry>
+    <title>Anthropic、日本・韓国でClaudeリセラープログラム開始　初期パートナー9社</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-japan-korea-resellers-2026"/>
+    <id>tag:ai-tool-news.jp,2026:anthropic-japan-korea-resellers-2026</id>
+    <published>2026-12-15T15:00:00Z</published>
+    <updated>2026-12-15T15:00:00Z</updated>
+    <summary>Anthropicは2026年12月14日、Claude Partner Networkのリセラープログラムを日本と韓国で開始した。初期パートナーは日本の5社と韓国の4社の計9社で、企業は現地語・現地通貨、既存契約、1契約・1請求書でClaudeを購入できるようになる。</summary>
+  </entry>
+  <entry>
+    <title>米超党派議員、フロンティアモデルの可視化法案「Frontier Model Visibility Act」を提出へ — 未公開モデルも商務省へ四半期報告、オープンウェイトは対象外</title>
+    <link rel="alternate" type="text/html" href="?a=frontier-model-visibility-act-2026"/>
+    <id>tag:ai-tool-news.jp,2026:frontier-model-visibility-act-2026</id>
+    <published>2026-12-15T15:00:00Z</published>
+    <updated>2026-12-15T15:00:00Z</updated>
+    <summary>共和党のJim Banks上院議員と民主党のAndy Kim上院議員が、最も強力なフロンティアモデルの国家安全保障上の能力を連邦政府が把握できるようにする超党派法案を提出すると発表した。年商5億ドル以上などの閾値を満たす少数の閉鎖モデル開発者が対象で、未公開モデルも含む。商務省への四半期報告と72時間以内の緊急通報、最大30日の暫定停止命令権限を盛り込む一方、オープンウェイトの規制権限は明示的に否定する。</summary>
+  </entry>
+  <entry>
     <title>イスラエル競争当局、MetaのWhatsApp AIエージェント遮断に仮差止め申請 — 12月14日の制限開始前日に提出</title>
     <link rel="alternate" type="text/html" href="?a=israel-meta-whatsapp-injunction-2026"/>
     <id>tag:ai-tool-news.jp,2026:israel-meta-whatsapp-injunction-2026</id>
