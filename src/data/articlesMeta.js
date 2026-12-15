@@ -22533,7 +22533,7 @@ export const ARTICLES_META = [
       "Gemini",
       "エージェント"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "deepseek-v4-1-flash-1214-2026",
@@ -22619,6 +22619,76 @@ export const ARTICLES_META = [
       "Claude Code",
       "GitHub Copilot",
       "OpenClaw"
+    ]
+  },
+  {
+    "id": "korea-modu-ai-launch-2026",
+    "type": "news",
+    "category": "product",
+    "title": "韓国、全国民無料のAI「모두의 AI」を開始 — SKT・カカオ・KTが電話・カカオトーク・TVでも業務を代行",
+    "excerpt": "韓国で2026年12月15日午前10時（韓国時間）、民間主導・政府支援で全国民が無料で使える生活密着型AIサービス「모두의 AI（みんなのAI）」が始まった。SKT、カカオ、KTの3事業者が、アプリだけでなく電話・文字メッセージ・カカオトーク・TVといった日常の接点から、証明書発行やKTX予約などの代行まで担う。初日はアクセス集中で回答エラーや検索制限が一時発生したと聯合ニュースが報じた。実利用者数は公式発表では確認できていない。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "韓国",
+      "エージェント",
+      "政府"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "cloudflare-86b-cpu-ai-agreement-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Cloudflare、米AI企業と7年86億ドル超の契約――GPUではなくCPU計算基盤79億ドル、エージェント実行需要を取り込む",
+    "excerpt": "Cloudflareが12月14日（米時間）、匿名の米主要AI企業と7年で86億ドル超の契約を結んだと発表した。内訳の大半はCPU計算基盤79億ドルで、残りはクラウドサービスのpool-of-funds契約7.5億ドル超。年平均契約額は12億ドル超にのぼる。顧客名、CPUの台数、用途となるモデルは公表されていない。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Cloudflare",
+      "エージェント",
+      "データセンター"
+    ]
+  },
+  {
+    "id": "anthropic-japan-korea-resellers-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Anthropic、日本・韓国でClaudeリセラープログラム開始　初期パートナー9社",
+    "excerpt": "Anthropicは2026年12月14日、Claude Partner Networkのリセラープログラムを日本と韓国で開始した。初期パートナーは日本の5社と韓国の4社の計9社で、企業は現地語・現地通貨、既存契約、1契約・1請求書でClaudeを購入できるようになる。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "エンタープライズ"
+    ]
+  },
+  {
+    "id": "frontier-model-visibility-act-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "米超党派議員、フロンティアモデルの可視化法案「Frontier Model Visibility Act」を提出へ — 未公開モデルも商務省へ四半期報告、オープンウェイトは対象外",
+    "excerpt": "共和党のJim Banks上院議員と民主党のAndy Kim上院議員が、最も強力なフロンティアモデルの国家安全保障上の能力を連邦政府が把握できるようにする超党派法案を提出すると発表した。年商5億ドル以上などの閾値を満たす少数の閉鎖モデル開発者が対象で、未公開モデルも含む。商務省への四半期報告と72時間以内の緊急通報、最大30日の暫定停止命令権限を盛り込む一方、オープンウェイトの規制権限は明示的に否定する。",
+    "date": "2026-12-15",
+    "newsDate": "2026-12-14",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "規制",
+      "米国",
+      "AI安全性",
+      "オープンウェイト"
     ]
   }
 ];
