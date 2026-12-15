@@ -22637,7 +22637,7 @@ export const ARTICLES_META = [
       "エージェント",
       "政府"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "cloudflare-86b-cpu-ai-agreement-2026",
@@ -22689,6 +22689,116 @@ export const ARTICLES_META = [
       "米国",
       "AI安全性",
       "オープンウェイト"
+    ]
+  },
+  {
+    "id": "openai-anthropic-oversight-proposals-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "OpenAIは連邦監督機関、Anthropicは独立評価者の常駐を提言　最先端AI統治で同日に競演",
+    "excerpt": "2026年12月15日、OpenAIは最強クラスのAIに能力上限と安全チェックを課す新たな連邦機関を提案し、Anthropicは独立評価機関（IVO）の常駐を2027年に法制化するよう求めた。いずれも企業自身の提言で、制度は未成立である。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "規制",
+      "AI安全性"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "ai-companies-russian-recruitment-disclosure-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Anthropic・OpenAI・Meta、AIを使ったロシアの外国人勧誘工作を共同開示——60超プラットフォーム、少なくとも15人が渡航",
+    "excerpt": "3社は12月15日、モスクワのSkala TechnologiesがClaudeやCodex等を使い、約20か国の求職者を非戦闘職と偽って勧誘していたと共同開示した。いずれも各社の調査に基づく主張で、Skala側は勧誘活動を否定している。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "Meta",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "google-lyria-4-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、音楽モデル「Lyria 4」発表――曲の設計図から作り、区間・ステム単位で直せる共同制作型へ",
+    "excerpt": "Googleは12月15日（米時間）、音楽生成モデル「Lyria 4」を発表した。生成前にセクション構成やBPM、楽器編成、歌詞をタイムスタンプ付きで設計し、自分の録音を起点に編曲したり、特定の区間や楽器だけを差し替えたりできる。最長5分、48kHzで出力し、Flow Music、Gemini API、AI Studio、Geminiアプリ（Google AI Ultra向け早期プレビュー）などへ展開する。API価格と日本での提供条件は、公式発表では確認できなかった。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "DeepMind",
+      "モデル",
+      "音楽",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "github-copilot-cloud-computer-use-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Copilot、クラウドセッションでcomputer useとサンドボックス直接操作が可能に　コードレビューAdaptive／MaxもGA",
+    "excerpt": "GitHubは2026年12月15日、Copilotのクラウドセッションにcomputer useを追加し、サンドボックスのファイル・ターミナル・ポート転送・Tailscale接続を一般提供した。コードレビューではAdaptiveとMax、セキュリティスキャン3種もGAとなり、2027年1月14日には既定のレビュー強度がAdaptiveへ変わる。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "GitHub Copilot",
+      "エージェント",
+      "開発ツール",
+      "サンドボックス"
+    ]
+  },
+  {
+    "id": "nvidia-china-chip-shipments-halt-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NVIDIA、輸出規制に適合するAIチップの中国向け出荷も停止か——Reutersが匿名関係者2名の話として報道",
+    "excerpt": "Reutersは12月15日、NVIDIAが米輸出規制の下で販売が認められているAIチップについても中国顧客への出荷停止を伝えたと、匿名の関係者2名の話として報じた。NVIDIAはコメントしておらず、停止の理由も期間も明らかになっていない。独立した裏付けのない単独報道である点に留意が必要だ。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "NVIDIA",
+      "半導体",
+      "中国AI",
+      "規制"
+    ]
+  },
+  {
+    "id": "anthropic-scaling-agents-evidence-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、社内で約4万3,000体のエージェントが同時稼働　大規模チームの加速効果を「team scaling factor」で測定",
+    "excerpt": "Anthropicは12月15日、社内エージェント運用の実測を公表した。10月時点で約4万3,000体が同時稼働し、従業員約5,300人を大きく上回った。ただし数値はすべて自社測定で、独立した検証は行われていない。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Anthropic",
+      "エージェント",
+      "マルチエージェント",
+      "研究"
     ]
   }
 ];
