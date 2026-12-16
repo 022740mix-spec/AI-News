@@ -8,6 +8,14 @@
   <updated>2026-12-16T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
   <entry>
+    <title>NYT、GoogleとAIコンテンツライセンス契約　金額・年数は非公表、細部は匿名関係者の報道のみ</title>
+    <link rel="alternate" type="text/html" href="?a=nyt-google-ai-license-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nyt-google-ai-license-2026</id>
+    <published>2026-12-16T15:00:00Z</published>
+    <updated>2026-12-16T15:00:00Z</updated>
+    <summary>The New York Times Companyは12月15日、Googleとの既存の商業提携を拡大し、GoogleのAI製品・サービス向けにTimesのコンテンツをライセンス供与すると発表した。金額・年数・対象製品・対象ブランドは非公表で、「複数年」「リアルタイム要約と短い抜粋の表示」「基盤モデルの訓練利用」という細部は、TheWrapが匿名関係者1名の話として伝えた未確認情報にとどまる。NYTの生成AI向けライセンス契約は、2025年5月のAmazonに次ぐ2件目。</summary>
+  </entry>
+  <entry>
     <title>OpenAIは連邦監督機関、Anthropicは独立評価者の常駐を提言　最先端AI統治で同日に競演</title>
     <link rel="alternate" type="text/html" href="?a=openai-anthropic-oversight-proposals-2026"/>
     <id>tag:ai-tool-news.jp,2026:openai-anthropic-oversight-proposals-2026</id>
@@ -54,14 +62,6 @@
     <published>2026-12-16T15:00:00Z</published>
     <updated>2026-12-16T15:00:00Z</updated>
     <summary>Anthropicは12月15日、社内エージェント運用の実測を公表した。10月時点で約4万3,000体が同時稼働し、従業員約5,300人を大きく上回った。ただし数値はすべて自社測定で、独立した検証は行われていない。</summary>
-  </entry>
-  <entry>
-    <title>NYT、GoogleとAIコンテンツライセンス契約　金額・年数は非公表、細部は匿名関係者の報道のみ</title>
-    <link rel="alternate" type="text/html" href="?a=nyt-google-ai-license-2026"/>
-    <id>tag:ai-tool-news.jp,2026:nyt-google-ai-license-2026</id>
-    <published>2026-12-16T15:00:00Z</published>
-    <updated>2026-12-16T15:00:00Z</updated>
-    <summary>The New York Times Companyは12月15日、Googleとの既存の商業提携を拡大し、GoogleのAI製品・サービス向けにTimesのコンテンツをライセンス供与すると発表した。金額・年数・対象製品・対象ブランドは非公表で、「複数年」「リアルタイム要約と短い抜粋の表示」「基盤モデルの訓練利用」という細部は、TheWrapが匿名関係者1名の話として伝えた未確認情報にとどまる。NYTの生成AI向けライセンス契約は、2025年5月のAmazonに次ぐ2件目。</summary>
   </entry>
   <entry>
     <title>EU、解雇・重大懲戒をアルゴリズムに委ねることを禁じる指令案　脳データ処理や行動予測も禁止</title>

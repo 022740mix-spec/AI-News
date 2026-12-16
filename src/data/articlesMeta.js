@@ -22692,6 +22692,24 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "nyt-google-ai-license-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NYT、GoogleとAIコンテンツライセンス契約　金額・年数は非公表、細部は匿名関係者の報道のみ",
+    "excerpt": "The New York Times Companyは12月15日、Googleとの既存の商業提携を拡大し、GoogleのAI製品・サービス向けにTimesのコンテンツをライセンス供与すると発表した。金額・年数・対象製品・対象ブランドは非公表で、「複数年」「リアルタイム要約と短い抜粋の表示」「基盤モデルの訓練利用」という細部は、TheWrapが匿名関係者1名の話として伝えた未確認情報にとどまる。NYTの生成AI向けライセンス契約は、2025年5月のAmazonに次ぐ2件目。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "著作権",
+      "訴訟"
+    ],
+    "pinned": true
+  },
+  {
     "id": "openai-anthropic-oversight-proposals-2026",
     "type": "news",
     "category": "regulation",
@@ -22800,24 +22818,6 @@ export const ARTICLES_META = [
       "マルチエージェント",
       "研究"
     ]
-  },
-  {
-    "id": "nyt-google-ai-license-2026",
-    "type": "news",
-    "category": "business",
-    "title": "NYT、GoogleとAIコンテンツライセンス契約　金額・年数は非公表、細部は匿名関係者の報道のみ",
-    "excerpt": "The New York Times Companyは12月15日、Googleとの既存の商業提携を拡大し、GoogleのAI製品・サービス向けにTimesのコンテンツをライセンス供与すると発表した。金額・年数・対象製品・対象ブランドは非公表で、「複数年」「リアルタイム要約と短い抜粋の表示」「基盤モデルの訓練利用」という細部は、TheWrapが匿名関係者1名の話として伝えた未確認情報にとどまる。NYTの生成AI向けライセンス契約は、2025年5月のAmazonに次ぐ2件目。",
-    "date": "2026-12-16",
-    "newsDate": "2026-12-15",
-    "edition": "afternoon",
-    "author": "AI News 編集部",
-    "readTime": "4分",
-    "tags": [
-      "Google",
-      "著作権",
-      "訴訟"
-    ],
-    "pinned": true
   },
   {
     "id": "eu-quality-jobs-act-2026",
