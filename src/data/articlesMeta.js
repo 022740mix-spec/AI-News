@@ -22708,7 +22708,7 @@ export const ARTICLES_META = [
       "規制",
       "AI安全性"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "ai-companies-russian-recruitment-disclosure-2026",
@@ -22799,6 +22799,80 @@ export const ARTICLES_META = [
       "エージェント",
       "マルチエージェント",
       "研究"
+    ]
+  },
+  {
+    "id": "nyt-google-ai-license-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NYT、GoogleとAIコンテンツライセンス契約　金額・年数は非公表、細部は匿名関係者の報道のみ",
+    "excerpt": "The New York Times Companyは12月15日、Googleとの既存の商業提携を拡大し、GoogleのAI製品・サービス向けにTimesのコンテンツをライセンス供与すると発表した。金額・年数・対象製品・対象ブランドは非公表で、「複数年」「リアルタイム要約と短い抜粋の表示」「基盤モデルの訓練利用」という細部は、TheWrapが匿名関係者1名の話として伝えた未確認情報にとどまる。NYTの生成AI向けライセンス契約は、2025年5月のAmazonに次ぐ2件目。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "著作権",
+      "訴訟"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "eu-quality-jobs-act-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "EU、解雇・重大懲戒をアルゴリズムに委ねることを禁じる指令案　脳データ処理や行動予測も禁止",
+    "excerpt": "欧州委員会は12月15日、指令案「Quality Jobs Act」を提案した。解雇と重大な懲戒の決定をアルゴリズムに委ねることを禁じて人間が行うと定め、労働者には説明と人手による見直しを求める権利を与える。脳データの処理、機微な特性の推定、個人の行動予測も禁止し、労働時間外の「つながらない権利」も盛り込んだ。集中的なアルゴリズム管理下の労働者はEUで約4,800万人（約22%）と委員会は推計する。提案段階で未成立であり、欧州議会と理事会の審議を経て採択されれば、加盟国は2年以内に国内法化する。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "エンタープライズ",
+      "プライバシー",
+      "透明性"
+    ]
+  },
+  {
+    "id": "decision-models-gemini-nemotron-2026",
+    "type": "news",
+    "category": "model",
+    "title": "決定モデル競争が本格化　Google Gemini Decision 2とNVIDIA Nemotron 3.5 Decisionが同日公開",
+    "excerpt": "GoogleとNVIDIAが12月15日、同日に決定モデルを公開した。GoogleのGemini Decision 2はArtificial Analysis Decision Indexで79点の首位タイ（版は発表で未明記。現行版はv2.1）、入力100万トークン0.10ドル・出力0ドル。NVIDIA初の決定モデルNemotron 3.5 Decision 8Bは8.49Bのオープンウェイトで同指数v2.1で66点（NVFP4・スループットモード測定）。API型と自前運用型という提供形態の分岐が鮮明になった。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "NVIDIA",
+      "モデル",
+      "ベンチマーク",
+      "オープンウェイト"
+    ]
+  },
+  {
+    "id": "sakana-code-fugu-max-v2-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Sakana AI、コーディングエージェント「Sakana Code」をApache 2.0で公開　Fugu Max v2も同時発表",
+    "excerpt": "Sakana AIは12月15日、コーディングエージェント「Sakana Code」とオーケストレーションモデル「Fugu Max v2」を公開した。Sakana CodeのコアエンジンとCLIはGitHubでApache 2.0公開され、macOSアプリとmacOS・Linux向けCLIで提供される。Fugu Max v2はAPIでも利用でき、価格は100万トークンあたり入力1.0ドル、出力4.5ドル、キャッシュ入力0.1ドル。同社は8つのベンチマークでコストと性能のフロンティアを更新したと主張するが、自社計測と出典ごとに設定の異なる他社数値の引用に基づく自己申告であり、独立した再現は確認できていない。",
+    "date": "2026-12-16",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "オープンソース",
+      "開発ツール",
+      "モデル",
+      "日本",
+      "ベンチマーク"
     ]
   }
 ];
