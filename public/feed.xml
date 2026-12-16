@@ -5,8 +5,56 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-16T15:00:00Z</updated>
+  <updated>2026-12-17T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>米4州司法長官、高リスクAIの学習・公開停止を求めて提訴　独立検証が条件、金銭制裁はなし</title>
+    <link rel="alternate" type="text/html" href="?a=us-state-ags-sue-frontier-ai-2026"/>
+    <id>tag:ai-tool-news.jp,2026:us-state-ags-sue-frontier-ai-2026</id>
+    <published>2026-12-17T15:00:00Z</published>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <summary>米ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州司法長官は12月16日、Alphabet、Anthropic、Google、OpenAI、Meta、SpaceXと中国のAlibaba、DeepSeek、Moonshot AI、Z.aiを連邦地裁ロードアイランド地区に提訴した。金銭制裁は求めず、独立検証で合理的に安全と示すまで新規高リスクAIの学習・公開停止、裁判所承認・企業負担の監視者、事故・ニアミスの開示、計算資源の10％以上の安全研究への投入などを求める。米企業5社には迅速な仮差止めも申し立てた。提訴段階であり、裁判所の判断ではない。</summary>
+  </entry>
+  <entry>
+    <title>Google、FTCと10億ドルで和解　13歳未満へのGemini既定オンがCOPPA違反と申立て、判事承認待ち</title>
+    <link rel="alternate" type="text/html" href="?a=google-ftc-1b-coppa-gemini-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-ftc-1b-coppa-gemini-2026</id>
+    <published>2026-12-17T15:00:00Z</published>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <summary>米連邦取引委員会（FTC）は12月16日、Googleが13歳未満の子どもにGeminiと検索内AI機能を保護者・学校の同意なく既定でオンにしたとする申立てをめぐり、同社がCOPPA違反として史上最大の10億ドルを支払う和解を発表した。提案命令は、チャットボット機能のない検索、保護者・学校向けのWebモード切替、Geminiのオン／オフ制御、同意なき児童個人情報の削除などを求める。訴状と命令案はカリフォルニア北部地区連邦地裁に申し立てられた段階で、判事の承認と署名までは法的効力を持たない。Googleの公式ブログは金額に触れず、合意に基づく制御の追加としてのみ説明している。</summary>
+  </entry>
+  <entry>
+    <title>Google、サイバー特化モデルGemini Titanium発表　提供は審査制Fairwind Beacon中心、数値はGoogle発表値</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-titanium-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-gemini-titanium-2026</id>
+    <published>2026-12-17T15:00:00Z</published>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <summary>Googleは12月16日、サイバー防衛特化のフロンティアモデルGemini Titaniumを発表した。一般公開はなく、Fairwind Programの新階層Fairwind Beaconで承認された重要インフラ事業者、同盟国政府、認可レッドチームなどに限定提供される。価格は入力100万トークン6ドル、出力30ドル。SEC-bench Proで92.2パーセントなどの数値はすべてGoogleの自社測定で、独立検証はまだない。</summary>
+  </entry>
+  <entry>
+    <title>「JEPAを完全に解いた」主張の実体はINTACT　探索なし制御95.61%は4タスク・タスク別モデルの著者報告</title>
+    <link rel="alternate" type="text/html" href="?a=intact-jepa-claim-check-2026"/>
+    <id>tag:ai-tool-news.jp,2026:intact-jepa-claim-check-2026</id>
+    <published>2026-12-17T15:00:00Z</published>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <summary>「JEPAを完全に解いた」というX上の主張の実体は、浙江大学などの研究チームによる論文INTACTである。JEPA系世界モデルLeWMを拡張し、目標条件制御で必要だった候補行動の探索を訓練時の学習で置き換える。公式LeWMの4タスクで、タスク別モデル・1エポック訓練の探索なし制御が成功率95.61%と報告された。ただし評価は4つの視覚制御タスクに限られ、著者報告で独立再現も未確認であり、汎用知能の証明ではない。</summary>
+  </entry>
+  <entry>
+    <title>GitHub Noodles、招待制テクニカルプレビュー開始　決定記録を一級に置く人間とエージェント共用のワークスペース</title>
+    <link rel="alternate" type="text/html" href="?a=github-noodles-technical-preview-2026"/>
+    <id>tag:ai-tool-news.jp,2026:github-noodles-technical-preview-2026</id>
+    <published>2026-12-17T15:00:00Z</published>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <summary>GitHubは12月15日、人間とコーディングエージェントが共用するワークスペースGitHub Noodlesのテクニカルプレビューを招待制で開始した。所有者、期限、理由付きの決定記録を一級の要素に置き、HTMLプロトタイプ、共有Markdownページ、チェックリスト、ホワイトボードをリポジトリの隣に集める。ローカルエージェントはMCPサーバーを含むプラグインで接続する。価格と一般提供の時期は未公表。</summary>
+  </entry>
+  <entry>
+    <title>ByteDance、Seedance 2.6と世界モデルSeed-World 1.0 Previewを発表　価格と公式仕様は未確定</title>
+    <link rel="alternate" type="text/html" href="?a=bytedance-seedance-2-6-seed-world-2026"/>
+    <id>tag:ai-tool-news.jp,2026:bytedance-seedance-2-6-seed-world-2026</id>
+    <published>2026-12-17T15:00:00Z</published>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <summary>ByteDance傘下の火山引擎は2026年12月16日、上海のFORCE大会で動画生成モデルSeedance 2.6（旗艦版とFlash版）と、豆包系初の世界モデルSeed-World 1.0 Previewを発表した。今週中の提供開始と2027年初頭のSeedance 3.0も予告されたが、公式ページで仕様は確認できず、性能向上は提供側の主張にとどまる。価格も公式発表では未公表で、第三者が確認した価格表の単価の位置づけをめぐって報道が割れている。</summary>
+  </entry>
   <entry>
     <title>NYT、GoogleとAIコンテンツライセンス契約　金額・年数は非公表、細部は匿名関係者の報道のみ</title>
     <link rel="alternate" type="text/html" href="?a=nyt-google-ai-license-2026"/>
