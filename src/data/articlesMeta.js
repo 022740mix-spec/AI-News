@@ -22707,7 +22707,7 @@ export const ARTICLES_META = [
       "著作権",
       "訴訟"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "openai-anthropic-oversight-proposals-2026",
@@ -22873,6 +22873,115 @@ export const ARTICLES_META = [
       "モデル",
       "日本",
       "ベンチマーク"
+    ]
+  },
+  {
+    "id": "us-state-ags-sue-frontier-ai-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "米4州司法長官、高リスクAIの学習・公開停止を求めて提訴　独立検証が条件、金銭制裁はなし",
+    "excerpt": "米ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州司法長官は12月16日、Alphabet、Anthropic、Google、OpenAI、Meta、SpaceXと中国のAlibaba、DeepSeek、Moonshot AI、Z.aiを連邦地裁ロードアイランド地区に提訴した。金銭制裁は求めず、独立検証で合理的に安全と示すまで新規高リスクAIの学習・公開停止、裁判所承認・企業負担の監視者、事故・ニアミスの開示、計算資源の10％以上の安全研究への投入などを求める。米企業5社には迅速な仮差止めも申し立てた。提訴段階であり、裁判所の判断ではない。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "規制",
+      "訴訟",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "google-ftc-1b-coppa-gemini-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Google、FTCと10億ドルで和解　13歳未満へのGemini既定オンがCOPPA違反と申立て、判事承認待ち",
+    "excerpt": "米連邦取引委員会（FTC）は12月16日、Googleが13歳未満の子どもにGeminiと検索内AI機能を保護者・学校の同意なく既定でオンにしたとする申立てをめぐり、同社がCOPPA違反として史上最大の10億ドルを支払う和解を発表した。提案命令は、チャットボット機能のない検索、保護者・学校向けのWebモード切替、Geminiのオン／オフ制御、同意なき児童個人情報の削除などを求める。訴状と命令案はカリフォルニア北部地区連邦地裁に申し立てられた段階で、判事の承認と署名までは法的効力を持たない。Googleの公式ブログは金額に触れず、合意に基づく制御の追加としてのみ説明している。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "規制",
+      "プライバシー"
+    ]
+  },
+  {
+    "id": "google-gemini-titanium-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、サイバー特化モデルGemini Titanium発表　提供は審査制Fairwind Beacon中心、数値はGoogle発表値",
+    "excerpt": "Googleは12月16日、サイバー防衛特化のフロンティアモデルGemini Titaniumを発表した。一般公開はなく、Fairwind Programの新階層Fairwind Beaconで承認された重要インフラ事業者、同盟国政府、認可レッドチームなどに限定提供される。価格は入力100万トークン6ドル、出力30ドル。SEC-bench Proで92.2パーセントなどの数値はすべてGoogleの自社測定で、独立検証はまだない。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "セキュリティ",
+      "モデル"
+    ]
+  },
+  {
+    "id": "intact-jepa-claim-check-2026",
+    "type": "news",
+    "category": "research",
+    "title": "「JEPAを完全に解いた」主張の実体はINTACT　探索なし制御95.61%は4タスク・タスク別モデルの著者報告",
+    "excerpt": "「JEPAを完全に解いた」というX上の主張の実体は、浙江大学などの研究チームによる論文INTACTである。JEPA系世界モデルLeWMを拡張し、目標条件制御で必要だった候補行動の探索を訓練時の学習で置き換える。公式LeWMの4タスクで、タスク別モデル・1エポック訓練の探索なし制御が成功率95.61%と報告された。ただし評価は4つの視覚制御タスクに限られ、著者報告で独立再現も未確認であり、汎用知能の証明ではない。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-14",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "研究",
+      "ロボティクス",
+      "オープンソース",
+      "中国AI"
+    ]
+  },
+  {
+    "id": "github-noodles-technical-preview-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Noodles、招待制テクニカルプレビュー開始　決定記録を一級に置く人間とエージェント共用のワークスペース",
+    "excerpt": "GitHubは12月15日、人間とコーディングエージェントが共用するワークスペースGitHub Noodlesのテクニカルプレビューを招待制で開始した。所有者、期限、理由付きの決定記録を一級の要素に置き、HTMLプロトタイプ、共有Markdownページ、チェックリスト、ホワイトボードをリポジトリの隣に集める。ローカルエージェントはMCPサーバーを含むプラグインで接続する。価格と一般提供の時期は未公表。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-15",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "GitHub",
+      "エージェント",
+      "MCP",
+      "Copilot"
+    ]
+  },
+  {
+    "id": "bytedance-seedance-2-6-seed-world-2026",
+    "type": "news",
+    "category": "media",
+    "title": "ByteDance、Seedance 2.6と世界モデルSeed-World 1.0 Previewを発表　価格と公式仕様は未確定",
+    "excerpt": "ByteDance傘下の火山引擎は2026年12月16日、上海のFORCE大会で動画生成モデルSeedance 2.6（旗艦版とFlash版）と、豆包系初の世界モデルSeed-World 1.0 Previewを発表した。今週中の提供開始と2027年初頭のSeedance 3.0も予告されたが、公式ページで仕様は確認できず、性能向上は提供側の主張にとどまる。価格も公式発表では未公表で、第三者が確認した価格表の単価の位置づけをめぐって報道が割れている。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "動画生成",
+      "中国AI",
+      "モデル",
+      "料金"
     ]
   }
 ];
