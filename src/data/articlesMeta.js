@@ -22892,7 +22892,7 @@ export const ARTICLES_META = [
       "モデル",
       "音声"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "us-state-ags-sue-frontier-ai-2026",
@@ -23057,6 +23057,118 @@ export const ARTICLES_META = [
       "エンタープライズ",
       "Mistral",
       "Grok"
+    ]
+  },
+  {
+    "id": "mistral-5-nano-flash-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Mistral、オープンウェイトの Mistral 5 Nano／Flash をプレビュー公開。NVIDIA と共同で事前学習",
+    "excerpt": "Mistral は12月17日、Mistral 5 Nano（95.2B／アクティブ6.7B）と Flash（422.1B／アクティブ24.1B）のプレビューを公開した。NVIDIA との共同事前学習、1M トークンのコンテキスト、Nano は単一の H100／H200 で動作する。重みは条件付きの修正 MIT ライセンスで配布される。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Mistral",
+      "モデル",
+      "オープンウェイト",
+      "ベンチマーク",
+      "料金"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "anthropic-claude-conjectures-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、生物学の「推測」数百件を公開し検証に最大1億ドル — Claude Conjectures、「一部は必ず誤り」と明記",
+    "excerpt": "Anthropicは12月17日、Claudeエージェント群が公開ゲノムデータから見出した数百件の生物学的主張を「Claude Conjectures」として公開し、実験による検証への助成に最大1億ドルを投じると発表した。主張は強い根拠を持つが実験未確認で、同社は「一部は必ず誤り、一部は既知の可能性がある」と自ら留保している。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "研究",
+      "AI安全性"
+    ]
+  },
+  {
+    "id": "digital-agency-ai-driven-development-guidebook-ds930-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "デジタル庁が「AI駆動開発実践ガイドブック（DS-930）」を公表 — 基準先行確定・別AI検証・権限の技術的強制まで踏み込む96ページ",
+    "excerpt": "デジタル庁は2026年12月17日、政府情報システム開発でAIコーディングエージェントを使うための指針「AI駆動開発実践ガイドブック（DS-930）」1.0版を公表した。核は「AIに作業の多くを担わせ、判断と責任は人間が負う」。実装前に検証基準を確定し実装AIに変更させない、実装とは別のセッション・別のAIで検証する、禁止操作は指示文でなくAI自身が解除できない技術的措置で制限する、といった具体策まで書き込んでいる。一方、証拠生成や監査主体の組織的独立性の明示は本体で確認できず、批判として指摘されている論点との切り分けが読みどころになる。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "開発ツール",
+      "エンタープライズ",
+      "日本",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "databricks-4b-funding-236b-valuation-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Databricks、40億ドルの戦略的資金調達を発表——評価額2,360億ドル、Unity Ontologyをオープンソース化",
+    "excerpt": "Databricksが12月16日、評価額2,360億ドルで40億ドルの戦略的資金調達を進めると発表した。売上ランレートは80億ドルを超え、Q3の前年比成長率は70%超。使途は常時稼働の自律エージェントGenieと、企業文脈を担うUnity Ontologyで、後者はUnity Catalog OSSの一部としてオープンソース化される。評価額も売上も非上場企業である同社の自己申告であり、調達完了（クローズ）の明記はない。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "資金調達",
+      "エンタープライズ",
+      "オープンソース",
+      "データ"
+    ]
+  },
+  {
+    "id": "perplexity-hydra-1-flash-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Perplexity、オープンウェイト「Hydra 1 Flash」を公開——321B MoEを純RLでマルチエージェント調査向けに事後学習",
+    "excerpt": "Perplexityがオープンウェイト研究モデルHydra 1 FlashをMITライセンスで公開した。Z.aiのGLM-5.3-Flash（321B MoE）を基盤に、教師あり学習を使わない純粋な強化学習のみで事後学習し、同一重みの複数エージェントが共有メッセージボードで協調してWeb調査を行う。Vals AIの外部評価ではLegal Research Bench v2で55.77%を記録し、オープンウェイト首位とされる（いずれも公式モデルカード記載）。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Perplexity",
+      "モデル",
+      "オープンウェイト",
+      "ベンチマーク"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-18",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ — Codexの既定モデルがAstraへ、Claude Codeはサブエージェント上限64とXAA削除、Agent Plugins 1.1が横断",
+    "excerpt": "Codex 0.178.0はモデル未設定の対象アカウントで新規チャットの既定をGPT-6.3 Astraにした。Claude Code 2.1.349〜2.1.352はMCPイベント購読と同時サブエージェント上限20→64を入れ、実験的XAAサインインを削除した。Copilot CLI 1.0.128とQwen Codeが対応したAgent Plugins 1.1は、フックをクライアント間で持ち運ぶ共通形式として広がっている。Antigravity CLI 1.6.0のAgent View、Grok BuildのWindows Cloud Agentsベータも含め、既定と権限の変更が軸の回になった。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "7分",
+    "tags": [
+      "CLI",
+      "Claude Code",
+      "Codex",
+      "開発ツール",
+      "エージェント"
     ]
   }
 ];

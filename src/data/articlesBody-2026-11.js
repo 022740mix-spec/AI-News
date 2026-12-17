@@ -6141,12 +6141,19 @@ const ARTICLES_BODY_2026_11 = {
     "body": [
       "Google は2026年11月19日、Mac 版 Gemini アプリに computer use を追加した。ローカルファイル、デスクトップアプリ、ウェブを横断する複数手順の作業を、Gemini が代わりに実行する。写真の一括色調補正、PDF からの住所抜き出しによる配送見積もりの入力、ライブダッシュボードからのスライド作成、出品リストの下書きといった、数十回のクリックが必要な定型作業が対象だ。",
       "実行は隔離されたバックグラウンドウィンドウの中で行われ、チャット内にライブプレビューが表示される。自分の画面とカーソルは自由なままで、作業中も入力や通話を続けられる。Gemini がアクセスできるアプリはユーザーが選び、実行の様子をライブで確認し、いつでも一時停止できる。重要な操作の前には承認を求める設計になっている。",
-      "提供は米国・英語のみで、Mac 版 Gemini アプリから利用できる。アプリは gemini.google/mac から入手する。デスクトップ操作の自動化は各社が競う領域になっており、Google にとっては Tasks の無料化と並ぶ、Gemini を「作業を任せる相手」にする動きの一環だ。"
+      "提供は米国・英語のみで、Mac 版 Gemini アプリから利用できる。アプリは gemini.google/mac から入手する。デスクトップ操作の自動化は各社が競う領域になっており、Google にとっては Tasks の無料化と並ぶ、Gemini を「作業を任せる相手」にする動きの一環だ。",
+      "【追記 2026-12-18】Google は12月15日、Mac 版 Gemini アプリの computer use を有料プラン限定から無料開放したと公式リリースノートで発表した。対象は英語で利用する個人 Google アカウント（18歳以上）で、対象国は米国・インド・日本・韓国。本記事執筆時点の「米国・英語のみ」という提供範囲から、日本でも無料で使えるようになった。ただし利用言語は英語とされており、日本語対応は明記されていない。",
+      "実行形態は従来どおりで、作業は仮想ディスプレイの中で行われ、自分の画面とカーソルは自由なままになる。Gemini がアクセスできるアプリはユーザーが選び、進行はチャット内でライブ確認でき、ワンクリックで停止できる。機微な操作の前には確認を求める設計も維持されている。アプリは gemini.google/desktop から入手する。"
     ],
     "primarySources": [
       {
         "title": "Automate Mac tasks with Gemini computer use（Google 公式ブログ）",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+      },
+      {
+        "title": "Gemini Apps' release updates & improvements（2026.12.15 Try computer use in the Gemini app for Mac at no charge）",
+        "site": "Google",
+        "url": "https://gemini.google/gp/release-notes/?hl=en"
       }
     ]
   },

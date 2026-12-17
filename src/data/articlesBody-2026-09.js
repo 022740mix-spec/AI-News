@@ -1565,7 +1565,11 @@ const ARTICLES_BODY_2026_09 = {
       "この発表の背景には、企業顧客からのデータ保持ポリシーに対する反発があったと報じられている。エージェントが長時間・広範囲にわたってツールを実行する形態が広がるほど、「何のために」「どこに」利用データを残すかという論点は、料金や性能とは別軸の採用判断材料になりつつある。",
       "本記事の情報は、CNBC・MarkTechPost・Unite.AI・AI Weekly 等の複数の技術メディア報道を検索経由で突き合わせて確認したものである。Anthropic 公式発表（anthropic.com/news/enterprise-frontier-safeguards）自体は本稿執筆時点のネットワーク環境から直接到達できておらず、直接閲覧はできていない。",
       "【追記 2026-11-23】Anthropic は11月23日、Enterprise Frontier Safeguards（EFS）をパブリックベータとして提供開始したと発表した。9月の発表以来、100社超の顧客（Fortune 100 の約4分の1を含む）とともに開発を進めてきた。仕組みは9月の発表時と同じで、監視に使う利用データは顧客自身が管理するクラウドストレージ（Amazon S3、Google Cloud Storage）に保存され、暗号鍵は顧客が管理する。アクセスできるのは自動化された安全性監視のみで、オペレーターによる人間レビューはなく、データが学習に使われることもないという。対象プラットフォームは Claude Platform、AWS 上の Claude Platform、Amazon Bedrock、Google Cloud 上の Claude で、Microsoft Foundry への対応も近く予定されている。なお、EFS を使わない場合、Fable 5.2 / Mythos 5.2 では原則30日間のデータ保持が求められる。",
-      "9月の記事で触れた「Anthropic は保存データへの閲覧権自体は保持する」という点について、今回の公式発表は、アクセスできるのは自動化された安全性監視のみで、人間によるレビューはないとしている。保存場所の主権が顧客にあることと、Anthropic が自動監視のためにデータにアクセスできることは、引き続き別の話として理解する必要がある。"
+      "9月の記事で触れた「Anthropic は保存データへの閲覧権自体は保持する」という点について、今回の公式発表は、アクセスできるのは自動化された安全性監視のみで、人間によるレビューはないとしている。保存場所の主権が顧客にあることと、Anthropic が自動監視のためにデータにアクセスできることは、引き続き別の話として理解する必要がある。",
+      "【追記 2026-12-18】Anthropic は12月17日、Claude 上に製品を作る企業が、自社の対象顧客にも Enterprise Frontier Safeguards（EFS）によるゼロデータ保持（ZDR）を提供できるようにしたと発表した。パブリックベータでの提供である。これまで EFS の ZDR は自社の内部利用のみを対象としており、Blitzy、Grok Build、Harvey などが私的ベータで自社顧客向けの提供準備を進めていたという。対象モデルとして Claude Fable 5.2 が例示されている。",
+      "仕組みは従来型 ZDR との違いが核になる。従来型は単一リクエストを分類器で審査する方式だが、複数リクエストにまたがる攻撃は1件ずつでは無害に見える。EFS は自動安全監視で複数リクエストにまたがる誤用パターンを検知する。監視データは顧客または提供企業が管理するインフラ（自社アカウントの Amazon S3 / Google Cloud Storage、保存費用は保存側負担）に置かれ、Anthropic もクラウド事業者もコピーを保持しない。人間によるレビューはなく、モデルや分類器の学習にも使われないという。",
+      "運用は2形態ある。顧客管理では、顧客が自社クラウドに保存して Safety Case を審査し、提供企業は入出力を含まない Safety Case のみ閲覧できる。提供企業管理では、提供企業が保存と審査を担い、フラグの付いた入出力にアクセスできる。顧客ごとに User Profile と呼ぶ ID（氏名は不要）をリクエストに添付し、誤用が起きた場合は組織全体ではなく当該顧客のみを制限できる。提供面はネイティブ Claude Platform、Claude Platform on AWS、Amazon Bedrock、Claude on Google Cloud でパブリックベータ、Microsoft Foundry は近日対応とされる。提供企業とその顧客の双方に適格性が必要で、対象企業には通知される。導入支援として Accenture、KPMG、PwC の名前が挙がっている。",
+      "本記事で論点とした閲覧権について、今回の公式説明は「Anthropic もクラウド事業者も入出力を見ず、保持もしない」と明示した。一方で、自動安全監視そのものは Anthropic の仕組みであり、安全性に関する連絡と監視メタデータは Anthropic に渡る。保存場所の主権は顧客側にあり、監視の主体は Anthropic にあるという構図自体は変わっていない。"
     ],
     "primarySources": [
       {
@@ -1580,6 +1584,11 @@ const ARTICLES_BODY_2026_09 = {
         "title": "Zero data retention with Enterprise Frontier Safeguards",
         "site": "Anthropic",
         "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+      },
+      {
+        "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+        "site": "Anthropic",
+        "url": "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
       }
     ]
   },
