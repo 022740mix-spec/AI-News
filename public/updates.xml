@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-14T15:00:00Z</updated>
+  <updated>2026-12-17T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】42人の司法長官が Character.AI のチャット競売に反対 — 2,100万人分の会話が競売対象に</title>
+    <link rel="alternate" type="text/html" href="?a=state-ags-oppose-character-ai-chat-auction-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:state-ags-oppose-character-ai-chat-auction-2026:2026-12-17</id>
+    <updated>2026-12-17T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>売却審問の判断が出た</summary>
+  </entry>
   <entry>
     <title>【追記】メリーランド州、「AI駆動」のサイバー攻撃で非常事態宣言 — 失業保険ポータル停止、AI関与の証拠は未公表</title>
     <link rel="alternate" type="text/html" href="?a=maryland-ai-cyber-emergency-2026#article-history"/>
@@ -1198,13 +1206,5 @@
     <updated>2026-11-22T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>OpenAI は開発者向けガイド「Using GPT-6.2」で、GPT-6.2 Astra と Sol を使う際のプロンプト例と API 移行の注意点を公開した</summary>
-  </entry>
-  <entry>
-    <title>【追記】SEC が NVIDIA の会計を調査と報道、株価は14%急落、1日で約5,000億ドルの時価総額が消失</title>
-    <link rel="alternate" type="text/html" href="?a=nvidia-sec-accounting-probe-stock-drop-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:nvidia-sec-accounting-probe-stock-drop-2026:2026-11-21</id>
-    <updated>2026-11-21T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>NVIDIA の株価は11月20日の取引を125.53ドルで終え、前日比14.01%の下落となった</summary>
   </entry>
 </feed>

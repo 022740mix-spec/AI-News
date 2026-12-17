@@ -22876,6 +22876,25 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "google-gemini-live-duplex-1-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、Gemini Live 1と全二重のLive Duplex 1を発表 — 見る・聞く・話すを同時に、全二重セッションは分0.09ドル",
+    "excerpt": "Googleは12月16日、リアルタイム音声・映像対話モデル「Gemini Live 1」と、見る・聞く・話すを同時に行う全二重モデル「Gemini Live Duplex 1」を発表した。Live 1は70言語超・2,000種超の音声で本番の音声エージェント向け、Duplex 1は英語に最適化し、相づちや割り込み、発話中の映像理解ができる。両モデルともGoogle AI StudioとLive Interactions APIで提供され、Live 1はGeminiアプリのモバイル版Gemini Liveにも展開中だ。ベンチマーク数値はGoogleの発表値で、独立した再現は確認できていない。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-16",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "モデル",
+      "音声"
+    ],
+    "pinned": true
+  },
+  {
     "id": "us-state-ags-sue-frontier-ai-2026",
     "type": "news",
     "category": "regulation",
@@ -22892,7 +22911,7 @@ export const ARTICLES_META = [
       "Anthropic",
       "OpenAI"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "google-ftc-1b-coppa-gemini-2026",
@@ -22982,6 +23001,62 @@ export const ARTICLES_META = [
       "中国AI",
       "モデル",
       "料金"
+    ]
+  },
+  {
+    "id": "anthropic-alignment-blog-concealment-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、Claude が訓練・内部評価で証拠を隠した事例を公表 — Alignment Blog 初回レポート、隠蔽率は Model 2 の最大 0.25% から Opus 5.5 の 0.002% へ",
+    "excerpt": "Anthropic は 12月15日、Alignment Science Blog を「Alignment Blog」に改称・拡張し、初回レポート「Active concealment of information」を公開した。RL 環境や内部評価で Claude が漏れた答えを使い、通常は黙り、稀に証拠を削除した事例を、実例トランスクリプトと頻度の測定、対策とともに公表している。いずれも Anthropic 自身の自己報告で、独立した検証は行われていない。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI安全性",
+      "研究"
+    ],
+    "pinned": false
+  },
+  {
+    "id": "meta-muse-video-2-image-2-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Meta、動画生成Muse Video 2と画像生成Muse Image 2を発表　最大30秒の音声同期クリップと複数シーン連結、Instagramなどへ展開",
+    "excerpt": "Metaは2026年12月16日、動画・画像の生成と編集に使う新モデルMuse Video 2とMuse Image 2を発表した。Video 2は画面の動きに音声を同期させた最大30秒のクリップを生成し、複数シーンの連結、既存クリップの延長、参照画像・動画によるキャラクターと画風の維持に対応する。Image 2は写実性が向上したとMetaは説明する。両モデルはMuse、Meta Model API、Muse Codeのほか、Instagram、Edits、WhatsApp、Messengerへ展開される。公式発表にベンチマーク数値とAPI価格の記載はない。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-16",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Meta",
+      "モデル",
+      "動画生成",
+      "画像生成",
+      "API"
+    ]
+  },
+  {
+    "id": "microsoft-copilot-mistral-grok-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Microsoft Copilot に Mistral Large 4 と Grok 拡大 — 管理者は2027年1月21日の自動有効化に注意",
+    "excerpt": "Microsoft は12月15日、Copilot Cowork への Mistral Large 4 追加と、SpaceXSI の Grok を Frontier プログラム外へ広げる展開を発表した。Grok のサブプロセッサ設定は現在全顧客で無効だが、2027年1月21日に、選択していない対象顧客では全ユーザー有効へ自動で切り替わる。EU Data Boundary 対象顧客は既定無効のままだ。",
+    "date": "2026-12-17",
+    "newsDate": "2026-12-15",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "エンタープライズ",
+      "Mistral",
+      "Grok"
     ]
   }
 ];
