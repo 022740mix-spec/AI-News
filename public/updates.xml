@@ -5,8 +5,24 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-17T15:00:00Z</updated>
+  <updated>2026-12-18T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Anthropic が「Enterprise Frontier Safeguards」を発表 — 監視用データを顧客自身のクラウドに保存、ただし閲覧権はAnthropic側に残る</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-enterprise-frontier-safeguards-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-enterprise-frontier-safeguards-2026:2026-12-18</id>
+    <updated>2026-12-18T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropic は12月17日、Claude 上に製品を作る企業が、自社の対象顧客にも Enterprise Frontier Safeguards（EFS）によるゼロデータ保持（ZDR）…</summary>
+  </entry>
+  <entry>
+    <title>【追記】Gemini の Mac アプリに computer use — 隔離ウィンドウでデスクトップ操作を代行、米国・英語で提供開始</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-mac-computer-use-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:google-gemini-mac-computer-use-2026:2026-12-18</id>
+    <updated>2026-12-18T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Google は12月15日、Mac 版 Gemini アプリの computer use を有料プラン限定から無料開放したと公式リリースノートで発表した</summary>
+  </entry>
   <entry>
     <title>【追記】42人の司法長官が Character.AI のチャット競売に反対 — 2,100万人分の会話が競売対象に</title>
     <link rel="alternate" type="text/html" href="?a=state-ags-oppose-character-ai-chat-auction-2026#article-history"/>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-22T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>11月18日12時（北京時間）から、モデル呼び出しの中で起きるサーバー側の検索・ページ取得のツール呼び出しは、別料金ではなくなった</summary>
-  </entry>
-  <entry>
-    <title>【追記】ChatGPT Space、Pages とファイルを一か所に集約し、共同編集と @ChatGPT / @dot での生成に対応</title>
-    <link rel="alternate" type="text/html" href="?a=openai-chatgpt-space-pages-collaboration-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-chatgpt-space-pages-collaboration-2026:2026-11-22</id>
-    <updated>2026-11-22T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>2026年11月20日、OpenAI は ChatGPT Space の提供対象を Plus ユーザーに広げ、18歳以上の Plus ユーザーに世界で順次展開し始めた</summary>
-  </entry>
-  <entry>
-    <title>【追記】OpenAI が GPT-6.2 Astra と Sol を公開 — Astra は初の「自己改善 High」評価、API 価格は 20% 引き下げ</title>
-    <link rel="alternate" type="text/html" href="?a=openai-gpt-6-2-astra-sol-launch-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-gpt-6-2-astra-sol-launch-2026:2026-11-22</id>
-    <updated>2026-11-22T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>OpenAI は開発者向けガイド「Using GPT-6.2」で、GPT-6.2 Astra と Sol を使う際のプロンプト例と API 移行の注意点を公開した</summary>
   </entry>
 </feed>
