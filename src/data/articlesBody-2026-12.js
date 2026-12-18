@@ -20182,6 +20182,639 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://docs.cline.bot/joining-replit"
       }
     ]
+  },
+  "google-gemini-helium-2026": {
+    "body": [
+      "Googleは2026年12月18日、新モデル「Gemini Helium」を発表した。位置づけは、大型モデルでは遅すぎる、あるいは高くつく高頻度のワークロード、並列サブエージェント、日常の複雑なタスク向けの高速モデルである。モデルカードによると、HeliumはGemini Hydrogen（Gemini 4 Hydrogen）から適応（adapted）されたモデルで、入力はテキスト・画像・音声・動画、入出力合計で最大100万トークンのコンテキストウィンドウを持つ。同期出力は既定で最大128Kトークン、バックグラウンドのlong decodeでは最大100万トークンまで伸びる。知識カットオフは2026年3月とされる。",
+      "価格は100万トークンあたり入力1.50ドル、出力7.50ドルである。効率面の主張が今回の核で、既定のthinking設定ではHydrogenの最高知能スコアに一致しながら出力トークンを40%超削減するという。Googleの社内live codingテストでは、medium thinkingで推定コストが20〜30%下がり、xhighではコーディングターンの完了が最大2倍速くなった。同じ社内テストで、開発者が編集をキャンセルまたはリバートする割合は40%減り、ファイルの再読み込みは54%減ったとされる。いずれもGoogleの発表・社内測定に基づく数値で、独立した再現確認はできていない。",
+      "コーディングでは、範囲を絞った編集、バグ修正、バックエンドのプルリクエスト、UIの反復、コードベース調査を一貫して担う用途が想定されている。ArenaのCode Arena: WebDevではHydrogen比56ポイント増の1,755でトップ10入りし、その中で最速のモデルになったという。並列サブエージェントとして、Gemini Neonのような大型モデルが計画と調整を担う横で、調査・ファイル検索・実装を並行実行する構成も提示されている。既存コードベースでは、依頼されていない操作を半分超、捏造した主張をほぼ半分に減らし、編集前に未検証の詳細や危うい前提を指摘するとGoogleは説明する。",
+      "知識労働とワークフロー自動化でも数値が並ぶ。ZapierのAutomationBench v1.5では52.0%で同クラス首位とされ、一部の大型フロンティアモデルも上回るという。Agents' Last Exam v1.1は74.3%（Hydrogen 67.3%）、HLE-Diamondはxhighで64.7%（同58.8%）、GraphWalks（256K〜100万トークン）は86.8%（同58.5%）と、長文脈の正確さで約30ポイントの跳躍が報告されている。Artificial Analysis Intelligence Index v5.1はxhighで55（Hydrogen 50）で、同クラス首位、大型フロンティアモデルに次ぐ位置とされる。SWE-sweepはmini-SWEハーネスで9.1%（同5.3%）、Antigravity CLIハーネスと並列サブエージェントで18.9%（同13.5%）、Terminal-Bench 4.1（cheating adjusted）は60.0%（同59.7%）である。",
+      "thinkingレベルの設計にも変更がある。開発者向けにAPIでminimal thinkingレベルが再導入され、レイテンシ重視のルーティングや高頻度ワークロードを旧FlashモデルからHeliumへ移しやすくする狙いだ。ArenaのAgent Arena IndexではxhighでHydrogenを上回り（1,284対1,265）、タスク完了の中央値時間は43%短く、タスク単価の中央値は17%低いという。大型の競合モデルと同等の性能を、タスク単価ではおよそ半分（1.25ドル対2.42ドル）で出すとGoogleは主張する。",
+      "展開は同日から全世界で進むとされる。開発者はGemini API、Google AI Studio、Google Antigravityで使える。企業向けはGemini for business（APIとエージェント経由）、Antigravity、一部のGoogle Workspace機能で、対象のビジネスサブスクリプションへ順次展開される。一般向けはGeminiアプリの全ユーザー、検索のAI ModeではGoogle AI Pro/Ultra加入者、一部のWorkspace機能もPro/Ultra加入者向けに展開される。今週初めに始まった新しいGemini agentの既定モデルにもHeliumが採用された。なお、公式発表は「全世界へ展開」とするが、日本での提供時期や対象プランを個別に明記した記述は確認できていない。",
+      "同日、GitHub CopilotでもGemini Heliumの一般提供（GA）が始まった。用途はツール呼び出しを連ねるエージェント型コーディングで、Copilotアプリ、CLI、Visual Studio Codeなどで使える。課金は使用量ベース課金のもとでプロバイダの定価に基づき、対象はCopilot Pro、Pro+、Max、Business、Enterpriseの各プラン。プレミアムリクエスト方式の年間サブスクリプションには含まれない。選択できる面はVS Code、Visual Studio、Copilot CLI、Copilot cloud agent、GitHub Copilotアプリ、github.com、GitHub Mobile、JetBrains IDE、Xcode、Eclipse、Copilot SDKと広く、展開は段階的に進む。Business/Enterpriseの管理者はポリシー設定でアクセスを管理できる。",
+      "安全性では、サイバーと生物の誤用対策の強化、間接プロンプトインジェクションへの耐性が挙げられている。Gray SwanのIndirect Prompt Injection Benchmark 2.0では攻撃成功率1.3%（Hydrogen 3.7%）で同クラス最良とされ、社内評価では不可能なタスクで制限を回避しようとする試みがHydrogenの半分、コーディングの近道は1.2%（同3.2%）、複数ステップのエージェント実行で誤整合な行動は1,000回に1回未満だったという。モデルカードは、生物・サイバーのCCL（Critical Capability Level）に達していないとは言い切れない（cannot be ruled out）とし、詳細は安全性・セキュリティレポートに委ねている。Heliumの評価は、速度と単価を落とさずにエージェント実行の規律を上げたという主張が、第三者の実運用でどこまで再現するかにかかる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Gemini Heliumの仕様・価格・展開（出典：Google公式ブログ、Google DeepMindモデルカード、GitHub Changelog。いずれも2026-12-18）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "位置づけ",
+            "高頻度ワークロード、並列サブエージェント、日常の複雑なタスク向け高速モデル。Gemini Hydrogenから適応"
+          ],
+          [
+            "価格",
+            "入力$1.50／出力$7.50（100万トークンあたり）"
+          ],
+          [
+            "コンテキスト／出力",
+            "入出力合計最大1Mトークン。同期出力は既定最大128K、long decodeで最大1M"
+          ],
+          [
+            "入力モダリティ",
+            "テキスト、画像、音声、動画"
+          ],
+          [
+            "知識カットオフ",
+            "2026年3月（モデルカード）"
+          ],
+          [
+            "thinking",
+            "既定設定でHydrogenの最高知能スコアに一致し出力トークン40%超削減（Google発表）。APIでminimal thinkingレベルを再導入"
+          ],
+          [
+            "展開（Google）",
+            "Gemini API、AI Studio、Antigravity、Gemini for business、Geminiアプリ（全ユーザー）、検索AI Mode（Pro/Ultra）、一部Workspace機能。新Gemini agentの既定モデル"
+          ],
+          [
+            "展開（GitHub Copilot）",
+            "同日GA。Pro/Pro+/Max/Business/Enterprise、使用量ベース課金（プロバイダ定価）。プレミアムリクエスト方式の年間契約は対象外。展開は段階的"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "公表ベンチマーク（出典：Google公式ブログおよびGoogle DeepMindモデルカード。Google発表値で、独立した再現確認はできていない）",
+        "headers": [
+          "評価",
+          "Gemini Helium",
+          "Gemini Hydrogen",
+          "備考"
+        ],
+        "rows": [
+          [
+            "Artificial Analysis Intelligence Index v5.1",
+            "55",
+            "50",
+            "xhigh。同クラス首位とされる"
+          ],
+          [
+            "AutomationBench v1.5（Zapier）",
+            "52.0%",
+            "44.0%",
+            "Pass^5。同クラス首位とされる"
+          ],
+          [
+            "Agents' Last Exam v1.1",
+            "74.3%",
+            "67.3%",
+            "ALE Claw"
+          ],
+          [
+            "HLE-Diamond",
+            "64.7%",
+            "58.8%",
+            "xhigh"
+          ],
+          [
+            "GraphWalks（256K〜1M、BFS F1）",
+            "86.8%",
+            "58.5%",
+            "長文脈の正確さ"
+          ],
+          [
+            "SWE-sweep（mini-SWE）",
+            "9.1%",
+            "5.3%",
+            "リポジトリ全体のバグ発見・修正"
+          ],
+          [
+            "SWE-sweep（Antigravity CLI＋並列サブエージェント）",
+            "18.9%",
+            "13.5%",
+            "同上"
+          ],
+          [
+            "Terminal-Bench 4.1（cheating adjusted）",
+            "60.0%",
+            "59.7%",
+            "Claude Sonnet 5.5は63.9%（モデルカード表）"
+          ],
+          [
+            "社内live coding（medium）",
+            "推定コスト20〜30%減",
+            "—",
+            "Google社内テスト"
+          ],
+          [
+            "社内live coding（xhigh）",
+            "ターン完了最大2倍速、cancel/revert 40%減",
+            "—",
+            "Google社内テスト。ファイル再読み込み54%減"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google",
+        "title": "Gemini Helium: fast AI for high-volume workloads（2026-12-18）",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      {
+        "site": "Google DeepMind",
+        "title": "Gemini（モデルページ、Helium比較表）",
+        "url": "https://deepmind.google/models/gemini/"
+      },
+      {
+        "site": "Google DeepMind",
+        "title": "Gemini Helium - Model Card（2026-12-18）",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/"
+      },
+      {
+        "site": "GitHub",
+        "title": "Gemini Helium in GitHub Copilot（Changelog、2026-12-18）",
+        "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+      }
+    ]
+  },
+  "meta-muse-glimmer-1-5-2026": {
+    "body": [
+      "Metaは12月18日、ローカル実行向けのオープンウェイトモデル「Muse Glimmer 1.5」を公開した。パラメータ数300億（30B）のdense（密）なマルチモーダル言語モデルで、単一コンシューマGPU搭載PCやMacでエージェント型・コーディング用途に使うことを想定している。ライセンスはApache 2.0で、重みはdev.meta.aiとHugging Faceでフル精度版に加え、INT4とNVFP4の量子化チェックポイント、投機的デコーディング用のDFlash-2ドラフターが配布されている。",
+      "アーキテクチャは前世代Muse Glimmer 1.0と同一で、入力はテキストに加えて画像と動画に対応する。推論の強さはlowからxhighまで調整でき、1.0向けのコーディング用スキャフォールドやハーネスとの互換性も引き継ぐ。Metaは、複雑なコーディング作業や多段階のエージェント型ワークフロー、知識労働を安定してこなすと説明し、短い推論トレースと少ないツール呼び出しで解く効率も強調している。",
+      "公式のベンチマーク表（Glimmer 1.5はxhigh、Glimmer 1.0はhighで計測）では、コーディングのDeepSWE v1.1が74.1で、1.0の4.4から大きく伸び、Qwen4-35B-A3Bの63.0、Inkling 2 Miniの48.2を上回った。Terminal-Bench 4.1-AAは34.9、FrontierCode-AA 2.0は26.2、マルチモーダルのOSWorld v2.1は32.1、VideoMME v2は66.0とされている。いずれもMetaが自社で提示した数値であり、独立した再現は確認できていない。",
+      "第三者指標のArtificial Analysis Intelligence Indexについては版の違いに注意が要る。Metaの公式記事の図はv5.0.2でのスコアとして提示しており、二次報道ではこの版で34と伝えられている。一方、Artificial Analysis自身の12月18日の記事は新しいv5.1で31とし、400億パラメータ未満のオープンウェイトモデルで最高、次点のQwen4-35B-A3B（24）を7ポイント上回るとしている。版が違う数値は直接比べられないため、本記事では両方を版付きで併記する。",
+      "ローカル実行の要は量子化だ。4bitのKVキャッシュ量子化を併用すると、32GBのRAMで100万トークンのコンテキストが扱えるという。INT4版は対応Mac（M4/M5世代・32GB）、Blackwell以前のNVIDIA、AMD・Intel GPU、CPUが対象で、重みと100万トークン分のKVキャッシュで約22.1GiB、精度劣化は16ベンチマーク平均で2.0%とされる。NVFP4版はRTX 50シリーズなどNVIDIA Blackwell以降向けで約21.8GiB、劣化は1.3%。いずれも実行時の計算・アクティベーションバッファ（約2.5〜3.5GiB）は含まない。24GiBのGPUでは512Kコンテキスト、視覚エンコーダをCPUへ逃がせば100万トークンも可能とMetaは説明している。",
+      "推論基盤も同時に公開された。muse-inferenceはPyTorch、ExecuTorch、Helionを基盤とするオープンソースの推論エンジンで、Apple Silicon、NVIDIA、AMD GPUでのローカル実行を最適化する。llama.cppとExecuTorchでも動作し、大規模提供にはvLLMとSGLang、ファインチューニングにはTorchTitanが使える。DFlash-2ドラフターは全チェックポイントに同梱され、量子化アクティベーションと合わせて速度を稼ぐ設計だ。",
+      "位置づけとしては、クラウドのフロンティアモデルに迫る数値ではなく、「手元の1台で、長い文脈とツール実行を回せるオープンウェイト」の更新である。Apache 2.0のため商用利用や改変、再配布の自由度は高く、量子化版とドラフター、推論エンジンまで一式そろう点が導入のしやすさを決める。ただし性能の主張は現時点ではMetaの自社提示が中心で、Artificial Analysisの計測（v5.1で31、Terminal-Bench 4.1で34.8%）を除き、独立した検証は限られる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "Muse Glimmer 1.5の公式ベンチマーク（Glimmer 1.5はxhigh、Glimmer 1.0はhigh、他はxhigh）。出典: Meta公式ブログ「Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models」。自社提示値で独立再現は未確認",
+        "headers": [
+          "ベンチマーク",
+          "Muse Glimmer 1.5",
+          "Muse Glimmer 1.0",
+          "Inkling 2 Mini",
+          "Qwen4-35B-A3B"
+        ],
+        "rows": [
+          [
+            "DeepSWE v1.1",
+            "74.1",
+            "4.4",
+            "48.2",
+            "63.0"
+          ],
+          [
+            "Terminal-Bench 4.1-AA",
+            "34.9",
+            "0.5",
+            "5.6",
+            "21.2"
+          ],
+          [
+            "FrontierCode-AA 2.0",
+            "26.2",
+            "1.3",
+            "15.1",
+            "16.1"
+          ],
+          [
+            "AutomationBench-AA",
+            "65.0",
+            "6.8",
+            "41.8",
+            "57.9"
+          ],
+          [
+            "Agents' Last Exam v1.1",
+            "39.7",
+            "13.2",
+            "20.7",
+            "28.9"
+          ],
+          [
+            "OSWorld v2.1",
+            "32.1",
+            "1.9",
+            "10.0",
+            "17.2"
+          ],
+          [
+            "VideoMME v2",
+            "66.0",
+            "52.3",
+            "56.6",
+            "62.8"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "量子化チェックポイントの仕様（4bit KVキャッシュ併用時）。メモリは重み＋100万トークンKVキャッシュで、実行時バッファ約2.5〜3.5GiBを含まない。精度劣化は16ベンチマーク平均。出典: Meta公式ブログ",
+        "headers": [
+          "項目",
+          "INT4",
+          "NVFP4"
+        ],
+        "rows": [
+          [
+            "対象ハードウェア",
+            "Apple Silicon、Blackwell以前のNVIDIA、AMD・Intel GPU、CPU",
+            "NVIDIA Blackwell以降（RTX 50シリーズ等）"
+          ],
+          [
+            "メモリ（重み＋1M KVキャッシュ）",
+            "約22.1GiB",
+            "約21.8GiB"
+          ],
+          [
+            "精度劣化（16ベンチ平均）",
+            "2.0%",
+            "1.3%"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Meta Superintelligence Labs",
+        "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+      },
+      {
+        "site": "Meta",
+        "title": "Muse Glimmer 1.5",
+        "url": "https://dev.meta.ai/models/muse-glimmer"
+      },
+      {
+        "site": "Artificial Analysis",
+        "title": "Meta's Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters",
+        "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
+      }
+    ]
+  },
+  "openai-gpt-live-1-2-2026": {
+    "body": [
+      "OpenAIは12月18日、音声モデル「GPT-Live-1.2」を発表した。従来のGPT-Liveが聞くことと話すことを同時に行う全二重の音声対話を担っていたのに対し、1.2ではカメラのライブ映像やスマートフォンの画面共有も同じ流れの中で処理する。OpenAIはこれまでで最も賢く、最も自然に聞こえる音声モデルだと説明している。家具の組み立てを映しながら手順の確認を受けたり、旅行先の標識を映して翻訳してもらったりする使い方が想定されている。",
+      "提供の中心はChatGPTで、Plus、Pro、Business、EnterpriseではGPT-Live-1.2が既定の音声モデルになった。ライブ映像と画面共有はiOSとAndroidで使える。FreeとGoでは「GPT-Live-1.2 Quip」が既定となり、GPT-Live-1.1より知能、音声の知覚、指示追従が改善したという。GPT-Live-1.2はCodexの音声と、dotとの通話にも使われる。カメラは利用者がライブ映像を有効にしたときだけ働くとOpenAIは明記している。",
+      "技術面では、音声会話の最中に発話と映像フレームを継続して処理しながら、モデル自身がいつ話すか、複雑な推論をフロンティアモデルへ委ねるかを判断する。指示の追従も強まり、回答の詳しさや、会話へ割り込むタイミングと方法の指定に応じやすくなったという。騒がしい環境では話者を聞き分け、誰が何を言ったかを追い、自分へ向けられた発話を認識できるとされる。映像を見ながら能動的に反応できるため、フォーム入力や新しいアプリの操作を画面共有で案内する用途にも使える。",
+      "音声の選択肢も増えた。ChatGPTでは新規に15種が追加され、合計41種、11言語になった。追加されたのは英語（英国、インド、オーストラリア、アイルランド）、エジプト方言のアラビア語、中国語（北京語）、スペイン語（スペイン）、トルコ語である。日本語の新規音声は今回の発表に含まれていない。日本での提供条件も公式発表には明記がなく、プラン別の既定化がそのまま日本のアカウントへ適用されるかは発表文だけでは確認できない。",
+      "開発者向けにはOpenAI APIでもGPT-Live-1.2が使えるようになり、全二重のライブ映像を含む。APIの音声は新規10種が加わって合計40種になった。追加言語はトルコ語、北京語、スペイン語、韓国語、エジプト方言のアラビア語、インド英語である。会話の進み方を調整する新しいパラメータ「speech_eagerness」も用意され、値を上げると応答が速くなり、下げると利用者が考えて間を置く余地が増える。API料金はOpenAIの価格表に示されており、音声のみで1分あたり0.05ドル、音声と映像で同0.07ドル（映像分0.02ドルは共有中のみ）、スタンバイで同0.02ドル、秒単位の課金である。バックエンドモデルやツールの料金は別途かかる。",
+      "性能評価では、OpenAIが実施した比較で、動画ベンチマーク5本のうち4本で他の評価対象モデルを上回るか同率だった。音声ベンチマークでは5本のうち4本で他のモデルを上回ったという。いずれもOpenAI自身の評価で、スコアはバックエンドにフロンティアモデルAstra 6.3を併用した構成の公表値である。個別スコアでは、τ-Voice 2.0英語が91.3、ProactiveVideoQAが52.3、OmniInteractは61.5でGemini 4 Liveの62.0に唯一敗北した。単体モデルの素点ではない点に注意が要る。安全性では、音声の安全評価の多くでGPT-Live-1.1を上回り、映像の安全評価ではAdvanced Voice Modeを上回ったとされる。",
+      "置き換えも進んでいる。ライブ映像と画面共有は、2026年12月に退役したAdvanced Voiceではもう駆動されず、GPT-Live-1.2がその役割を引き継いだ。視覚障害や低視力の利用者向けには、Be My EyesがGPT-Live-1.2を試験しており、周囲の状況の案内や日常の作業の支援に使われている。音声だけの対話から、見ながら話す対話へ既定が移ることで、ChatGPTの音声機能は質問への回答だけでなく、手順の伴走や画面操作の案内へ役割を広げる形になった。",
+      "限界も公式に示されている。ライブ映像の使用中、速い動きを見落としたり、小さい文字を読み違えたり、実際には飛ばした手順を完了したと誤認したりする場合があるという。手順案内のような用途では、この誤認がそのまま作業の失敗につながりうる。Googleが12月16日に見る・聞く・話すを同時に行うGemini Live Duplex 1を発表したばかりで、全二重の音声・映像対話は両社が相次いで投入する領域になった。どちらが実利用で安定するかは、言語対応や料金を含め、今後の確認事項になる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "GPT-Live-1.2の提供形態（OpenAI公式発表に基づく）",
+        "headers": [
+          "対象",
+          "既定モデル",
+          "備考"
+        ],
+        "rows": [
+          [
+            "ChatGPT Plus／Pro／Business／Enterprise",
+            "GPT-Live-1.2",
+            "ライブ映像と画面共有はiOS／Android"
+          ],
+          [
+            "ChatGPT Free／Go",
+            "GPT-Live-1.2 Quip",
+            "GPT-Live-1.1より知能・音声知覚・指示追従が改善"
+          ],
+          [
+            "Codex／Dotsとの通話",
+            "GPT-Live-1.2",
+            "音声機能を駆動"
+          ],
+          [
+            "OpenAI API",
+            "GPT-Live-1.2",
+            "全二重のライブ映像を含む"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "音声の追加とOpenAI評価の結果（出典: OpenAI公式発表。スコアはAstra 6.3併用構成のOpenAI公表値）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "ChatGPTの音声",
+            "新規15種、合計41種・11言語"
+          ],
+          [
+            "APIの音声",
+            "新規10種、合計40種"
+          ],
+          [
+            "動画ベンチマーク",
+            "5本中4本で上回るか同率。OmniInteract 61.5（Gemini 4 Live 62.0に唯一敗北）"
+          ],
+          [
+            "音声ベンチマーク",
+            "5本中4本で上回る。τ-Voice 2.0英語 91.3"
+          ],
+          [
+            "API料金",
+            "音声のみ0.05ドル/分、音声＋映像0.07ドル/分、スタンバイ0.02ドル/分（秒単位、バックエンド別途）"
+          ],
+          [
+            "新規パラメータ",
+            "speech_eagerness（応答の速さを調整）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "OpenAI",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      {
+        "site": "OpenAI開発者ドキュメント",
+        "title": "Pricing",
+        "url": "https://developers.openai.com/api/docs/pricing"
+      }
+    ]
+  },
+  "perplexity-for-engineering-2026": {
+    "body": [
+      "Perplexityは2026年12月17日、コーディングエージェント「Perplexity for Engineering」を公開した。提供形態はMacアプリとPerplexity CLI（macOS／Linux）で、対象はProプランとMaxプランの全利用者である。単一モデルの性能を競う製品ではなく、他社のフロンティアモデルを一つの作業環境で使い分け、実行する機械もタスクごとに選べる点が中核にある。続報記事では、日常的な開発工程を引き受ける常駐エージェントTeammatesの工程別テンプレート12種も示された。",
+      "モデル切替の土台は、全タスク共通のハーネス「Code Mode」である。ハーネスとは、モデルにツール、ファイル、指示を与える実行基盤を指す。Perplexityによると、エージェントとのやり取り、コードベースの知識、主要な製品判断といった文脈はモデルではなくハーネス側に残る。そのためタスクごとにモデルを選べるだけでなく、同じタスクのメッセージの合間に別プロバイダのモデルへ切り替えても履歴を引き継げる。1つのモデルがコードを書き、別のモデルがレビューする組み合わせや、新しいフロンティアモデルが出た時点で進行中のタスクを移す使い方も想定されている。Claude CodeやCodexからは、チャット、スキル、リモートMCPサーバーを移行できるとしている。",
+      "実行先はConnected Devicesで束ねる。ノートパソコン、ワークステーション、リモートのLinuxサーバーやGPUサーバーをMacアプリとCLIに接続でき、既存のSSH設定も取り込める。チェックアウトだけで済む単体テストは手元の機械、公開アドレスのないステージング用データベースへ届く機械でしか動かない統合テストはその機械、GPU負荷試験はNVIDIA DGXといった割り当てが例示されている。開始したタスクはウェブ、Slack、iOS、Androidから追跡でき、差分の確認もできる。ローカル、リモート、クラウドのどれか一つに寄せるのではなく、必要な計算資源と到達可能なネットワークに応じて置き場所を選ぶ設計である。",
+      "Teammatesは、セッションが終わっても残る常駐エージェントである。サイドバーのプロジェクトや履歴のそばに置かれ、継続的な担当業務を与えると自らフォローアップし、ノートパソコンを閉じた後も作業を続ける。依頼はPerplexity内かSlackから行い、進捗を報告し、重大な操作は承認なしに行わない。共有Projectsでは、チームと複数のTeammatesがライブなリポジトリ状態を持つ一つの作業空間に入る。続報によると、TeammatesはGitHub、GitLab、Linear、Jira、Datadog、Sentry、Grafanaなど組織の既存ツール横断でリポジトリ、ログ、メトリクス、チケットを扱い、各工程に適したフロンティアモデルへ振り分ける。成果は調査結果とドラフトのプルリクエストとして返り、マージやデプロイなどの重大な変更はエンジニアの承認待ちになる。",
+      "工程別Teammatesは12種で、4つの領域に分かれる。出荷と検証は、Leanで重要ルールを証明するFormal Verifier、プルリクエストを多段階でレビューするDeep Code Reviewer、CI失敗を診断して修正コミットを用意するShadow Engineerである。最適化と調査は、性能指標を反復改善するPerformance Hill Climber、遅延や遅いSQLを追うPerformance and DB Engineer、KubernetesやTerraformと利用率を監査するCloud Infrastructure Optimizerである。セキュリティとテストは、依存関係やCIを点検するSupply Chain Reviewer、ステージングAPIや認証境界を試すAppSec Exploit and Auth Tester、実ブラウザで主要導線を歩くBrowser QA Engineerである。運用と調整は、本番ログとオンコール通知を見るProduction and On-Call Monitor、リリースと移行を調整するRelease and Migration Captain、プルリクエストやチケットを要約するEngineering Chief of Staffである。",
+      "性能面でPerplexityが前面に出すのは、Artificial AnalysisのCoding Agent Index v2.1（2026年12月17日時点）でPerplexity CLIが60.2を記録し、首位に立ったという主張である。同指数は322タスクを扱う3つのベンチマークの平均で、エージェントをモデルとハーネスの組み合わせとして評価する。内訳はFrontierCode-AA 2.0が46.3、Terminal-Bench 4.1が67.7、SWE-Atlas-QnA-AAが66.7である。ただし、この60.2は単一モデルの素点ではない。Gemini 4 Carbon（high）がコードを書き、Claude Opus 5.5（critic、max）がレビューする複数モデル構成の結果であり、Perplexityは両モデルが各社の自社ツールで記録したスコアをそれぞれ55と58としている。読み取るべきなのは特定モデルの優位というより、作成と批評を別モデルに分ける構成と共通ハーネスの組み合わせが、この指数では効いたという点である。",
+      "費用についてもPerplexityは自社測定を示している。66件のコマンドラインタスクからなるTerminal-Bench 4.1を、Anthropic、OpenAI、Googleのフロンティアモデルで、Perplexity Computerと各社の自社ハーネス（Claude Code、Codex、Antigravity）の双方で低、中、高の努力量で実行したという。結果は、Computerの合格率が全モデルで自社ハーネスの2パーセントポイント以内に入り、API費用はAntigravityと同等、Codexより21パーセント低く、Claude Codeより28パーセント低かったとしている。社内利用の例としては、検索時のウェブページ取得を担うストレージ基盤CobbleDBの中核基盤を、2人のエンジニアが数百のコーディングエージェントとともに2か月で構築し、移行後にページ群（バッチ）読み取り時間の中央値が31.4ミリ秒から5.6ミリ秒へ下がったことが挙げられている。いずれもPerplexity公表の測定と事例であり、独立した再現結果ではない。",
+      "提供範囲には読み分けが必要である。Perplexity for Engineering本体の即日提供として明記されているのはPro／MaxプランのMacアプリとCLIであり、Enterpriseについては、アイデンティティ管理、ガバナンス、共有、資源管理の統制や、モデルに依存しない一つの予算の下で組織レベルのスキルを共有できることが述べられ、導入はエンタープライズチームへの連絡に委ねられている。つまり、Enterpriseで本体が同じ形で即日使えるかどうかは公式記事だけでは確定できない。一方、工程別TeammatesはMax／Enterpriseプランで利用でき、ウェブ、iOS、Android、Macアプリに対応し、Enterpriseでは管理者がアクセス権を決めると明記されている。価格、プランごとの利用枠、従量課金の上限、Windows版やブラウザ版の提供時期は、今回確認した公式記事2本では確認できなかった。モデル提供元への依存を下げる代わりに、文脈、実行先、常駐エージェントの管理はPerplexityのハーネスへ集まる。競争の軸がモデル単体から、複数モデルと計算資源と継続業務を束ねる運用基盤へ移りつつあることを示す公開である。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "提供形態と対象プラン（出典: Perplexity公式ブログ「Introducing Perplexity for Engineering」「Engineering Teammates take on everyday work」）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "Perplexity for Engineering本体",
+            "MacアプリとPerplexity CLI（macOS／Linux）。Pro／Maxプランで即日提供"
+          ],
+          [
+            "モデル切替",
+            "共通ハーネスCode Mode上で、タスク途中でも別プロバイダのモデルへ切替可能。作成とレビューの分担も可能"
+          ],
+          [
+            "実行先",
+            "Connected Devices経由でローカル、ワークステーション、リモートLinux／GPUサーバー、クラウドから選択。既存SSH設定を取り込み可能"
+          ],
+          [
+            "工程別Teammates 12種",
+            "Max／Enterpriseプラン。ウェブ、iOS、Android、Macアプリ。Enterpriseでは管理者がアクセス権を決定"
+          ],
+          [
+            "Enterpriseでの本体提供",
+            "統制機能と導入相談は明記されるが、Pro／Maxと同形の即日提供かは公式記事では未確認"
+          ],
+          [
+            "未確認事項",
+            "価格、利用枠、従量課金の上限、Windows版・ブラウザ版の提供時期"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "ベンチマークと費用の公表値（出典: Perplexity公式ブログ。Coding Agent IndexはArtificial Analysis v2.1、2026年12月17日時点。費用比較はPerplexityの自社測定）",
+        "headers": [
+          "指標",
+          "公表値",
+          "条件・備考"
+        ],
+        "rows": [
+          [
+            "Artificial Analysis Coding Agent Index v2.1",
+            "Perplexity CLI 60.2で首位と主張",
+            "322タスク、3ベンチマークの平均。モデルとハーネスの組み合わせを評価"
+          ],
+          [
+            "内訳",
+            "FrontierCode-AA 2.0: 46.3／Terminal-Bench 4.1: 67.7／SWE-Atlas-QnA-AA: 66.7",
+            "Gemini 4 Carbon（high）が作成、Claude Opus 5.5（critic、max）がレビュー"
+          ],
+          [
+            "各社の自社ツールでのスコア",
+            "Gemini 4 Carbon: 55／Claude Opus 5.5: 58",
+            "Perplexity公表の比較値。単一モデル構成との比較である点に注意"
+          ],
+          [
+            "Terminal-Bench 4.1の合格率",
+            "Computerは自社ハーネスの2パーセントポイント以内",
+            "66タスク、Anthropic／OpenAI／Googleのモデル、低・中・高の努力量。Perplexity自社測定"
+          ],
+          [
+            "API費用の比較",
+            "Antigravityと同等／Codexより21パーセント低／Claude Codeより28パーセント低",
+            "Perplexity自社測定。独立再現は未確認"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Perplexity",
+        "title": "Introducing Perplexity for Engineering",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+      },
+      {
+        "site": "Perplexity",
+        "title": "Engineering Teammates take on everyday work",
+        "url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work"
+      }
+    ]
+  },
+  "ftc-doj-reverse-acquihire-policy-2026": {
+    "body": [
+      "米連邦取引委員会（FTC）と司法省は2026年12月17日、企業そのものを買収せず、技術のライセンスと鍵となる人材の移転を組み合わせて事業の中核を得る「リバース・アクハイヤ」について、ハート・スコット・ロディノ法（HSR法）上の届出義務に関する共同方針を公表した。AI大手が新興企業の創業者や研究チームと技術をまとめて取り込む取引の扱いを左右する発表であり、12月17日の公表分として本日扱う。両当局は、条件を満たす取引は資産の取得に当たり、法定の閾値を超えれば事前届出が必要になり得るとの解釈を示した。",
+      "リバース・アクハイヤは「ライセンス・アンド・ハイヤー」や「ライセンス・アンド・リリース」とも呼ばれる。取得側は対象企業の技術を使うライセンスを得て、鍵人材を雇い入れ、移籍者が営業秘密やノウハウを新しい職場で使えるよう対象企業から免除や権利放棄を受ける。会社を丸ごと買わないため、通常の買収とは形が異なる。両当局はここ数年、テクノロジー分野で事前届出のないこうした取引を複数確認してきたとしている。",
+      "共同方針は通常、次の二つの要素があれば資産取得とみなす。一つ目は技術移転で、特許、商標、著作権、営業秘密、その他のノウハウに関する権利が、ライセンス、譲渡、その他の方法で取得側へ移る場合を指す。ライセンスが独占か非独占かという当事者の表示は決め手にならない。営業秘密に関する責任の免除や不起訴の約束によって技術を使えるようになる場合も含まれる。二つ目は人材移転で、移転する技術に詳しい鍵人材が取得側へ移る場合である。鍵人材には創業者、役員、対象企業の5パーセント以上を保有する従業員、対象技術に携わる技術者の過半数が含まれる。",
+      "両当局の理屈は、単なる非独占ライセンスとの違いにある。非独占ライセンスだけなら、ライセンサーは自ら技術を使い続け、ライセンシーと競争したり、他社へ同等以上の条件でライセンスしたりできる。ところが技術と、それを使い発展させる人材が同時に移ると、元の企業の競争力が下がり、取得側がライセンサーや他のライセンシーより技術を十分に活用できる立場になる。関連する契約全体の累積的な効果を見て判断すべきだというのが共同方針の立場である。",
+      "届出が必要かどうかは取引の規模でも決まる。取得資産の価値は公正市場価値と取得価格の高い方で評価し、ライセンスや免除への支払い、株主への直接・間接の支払いなど、取引に伴うすべての対価を数える。移籍する鍵人材が対象企業の株式を持つ場合、持分を手放すことへの誘因、条件のない前払い、同等の技能と経験を持つ従業員への通常の支払いを超える株式報酬やインセンティブも、通常は対価に含まれる。取得側による資産評価や、取引前後の対象企業の評価額も判断材料になる。",
+      "HSR法の対象になる取引では、原則として完了の30日前までにFTCと司法省へ通知し、待機期間を置かなければならない。事前審査は、価格の上昇、品質の低下、イノベーションの減少といった競争への悪影響を、企業同士が不可逆的に絡み合う前に調べるための仕組みである。一方、届出済みで競争上の懸念が小さいと見られる取引は、当事者が希望すれば30日を待たずに審査を早期終了できる場合がある。両当局は2025年1月以降、1,100件を超える合併で早期終了を認めたとしている。",
+      "共同方針の公表に合わせ、FTCは最近の具体例も明かした。大手テクノロジー企業が、超知能に取り組む企業の技術ライセンスと、その企業の鍵人材の多くを得るリバース・アクハイヤを実行しながら、事前届出をしていなかったという。FTC職員は、HSR法上必要な通知がなされるまで取引を差し止める執行措置の申立てを勧告し、当事者は最終的にHSR届出を提出することを選んだ。両当局は当事者の社名を公表しておらず、どの企業の取引かは発表からは分からない。",
+      "この共同方針は新しい法律ではなく、既存のHSR法の条文に対する両当局の解釈を示す非拘束的な指針である。方針自体は誰にも権利を与えず、FTC、司法省、一般公衆を拘束しないと明記されている。執行の場面では、既存の法令要件への違反の立証が必要になる。それでも、両要素を満たす取引については従来の職員ガイダンスと食い違う部分を置き換えるとされており、未届出の場合は裁判所による取引完了の差止め、届出命令、金銭的制裁を求め得ると両当局は警告している。",
+      "適用範囲はテクノロジー分野に限らず、すべての産業に及ぶ。逆に、技術移転を伴わない人材移転や、人材移転を伴わない非独占ライセンスについては、今回の方針は届出義務を扱わず、変更もしないとされている。AI分野では、買収の形を取らずに研究チームと技術を取り込む取引が珍しくない。共同方針は、そうした取引でも実質が事業の取得に近ければ、完了前に当局の審査を受ける前提で設計する必要があることを示している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "リバース・アクハイヤが資産取得とみなされる二つの条件（出典: FTC・司法省共同方針、2026年12月17日）",
+        "headers": [
+          "条件",
+          "内容",
+          "含まれるもの"
+        ],
+        "rows": [
+          [
+            "技術移転",
+            "知的財産権が取得側へ移る",
+            "特許、商標、著作権、営業秘密、ノウハウ。ライセンス、譲渡、免除、権利放棄、不起訴の約束による場合を含む。独占・非独占の表示は決め手にならない"
+          ],
+          [
+            "人材移転",
+            "移転する技術に詳しい鍵人材が取得側へ移る",
+            "創業者、役員、対象企業の5パーセント以上を保有する従業員、対象技術に携わる技術者の過半数"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "届出と審査の要点（出典: FTCプレスリリースおよびFTC・司法省共同方針、2026年12月17日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "事前通知",
+            "HSR法の対象取引は原則として完了の30日前までにFTCと司法省へ通知し、待機する"
+          ],
+          [
+            "資産価値の評価",
+            "公正市場価値と取得価格の高い方。ライセンスや免除への支払い、株主への支払い、持分放棄への誘因、通常水準を超える株式報酬などすべての対価を数える"
+          ],
+          [
+            "早期終了",
+            "届出済みで競争上の懸念が小さい取引は、当事者の希望により30日を待たずに審査を終えられる。2025年1月以降の早期終了は1,100件超"
+          ],
+          [
+            "未届出の場合",
+            "裁判所による取引完了の差止め、届出命令、金銭的制裁を求め得る"
+          ],
+          [
+            "方針の性質",
+            "新法ではなく既存のHSR法に対する非拘束的な解釈指針。FTC、司法省、一般公衆を拘束しない"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Federal Trade Commission",
+        "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+      },
+      {
+        "site": "U.S. Department of Justice",
+        "title": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions",
+        "url": "https://www.justice.gov/atr/media/1478286/dl?inline"
+      }
+    ]
+  },
+  "anthropic-rattle-alphaproof-code-2026": {
+    "body": [
+      "Anthropicは12月17日、GitHubの公式アカウントで新しいプログラミング言語「Rattle」のリポジトリを公開した。初回コミット1件で全容が公開され、ライセンスはApache 2.0である。Anthropicの公式ブログなどでの告知は12月18日時点で確認できておらず、発表はリポジトリの公開そのものが起点になっている。READMEは冒頭で、研究プレビューであり、保守も貢献の受付も行わないと明記している。",
+      "RattleはRustに似た構文と型システムを持ちながら、依存型を備えた言語である。関数はrequires（事前条件）とensures（事後条件）の契約で注釈され、契約はAnTTという依存型理論の証明支援系で記述される。AnTTはCartesian cubical type theoryを実装する。READMEが挙げる動機は、LLMが大半のコードを書く時代に、プログラムの正しさを形式的に検証する技術が重要になるというものだ。モデルが賢くなるほど、より複雑な実装の証明を機械化する手助けができるとの設計思想も記されている。",
+      "検証の範囲は、ソースコードから実行ファイルのバイト列までを対象とする設計である。形式的意味論が定義されているのはコンパイラの中間表現（MIR）であり、関数の契約はMIRに対する証明義務に引き上げられる。MIRからx86 Linux実行ファイルへの変換は検証済みバックエンドが行い、各バックエンドは元のプログラムの意味を保存することを証明しなければならない。一方、表面言語そのものには現時点で形式的意味論がなく、ソースからMIRへの変換を行うフロントエンドは信頼する側に置かれている。",
+      "同梱される例には、検証済みのzlib実装とレイトレーサがある。zlibは500行の仕様に対して3つの実装が用意され、インラインのAVX-512アセンブリまで証明の対象になっている。予備的なベンチマークでは、ファイル全体の展開が未検証の高速ライブラリlibdeflateの約1.5倍の速度だったとREADMEは述べている。レイトレーサは実数上の物理から浮動小数点、SIMD、スレッドまで証明され、仕様がレンダリング方程式に収束することも証明されているという。AIモデルと作業するためのAgent Skills形式のスキル2件も同梱されている。",
+      "留保もREADMEと脅威モデル文書に具体的に書かれている。Rattleはセキュリティ監査を受けておらず、本番用途や、信頼できないコード・悪意あるコードの検証には使うなと警告されている。AnTTのカーネルとエラボレータは新しく、カーネルを行単位で読んだ者はいないと脅威モデルは述べる。既知の穴も列挙されており、古いキャッシュが誤った主張を受け入れた事例や、誤解を招く契約の書き方などが挙がっている。スタックオーバーフローについては、バックエンドの定理が任意の呼び出しでのオーバーフローを許すため、即座にオーバーフローするプログラムはあらゆる契約を満たす扱いになる。資源不足による異常終了を排除する仕組みは、未解決の課題として残されている。",
+      "一方、Google DeepMindの研究者は12月16日、論文「Formally Verifying Signal's Security at the Machine-Code Level」をarXivに投稿した。査読前のプレプリントである。対象は、メッセージングプロトコルSignalの参照実装libsignal（未改変）を小さなCLIハーネスで包んでコンパイルしたAArch64実行ファイルで、標準ライブラリ等を含む全体で約24.6万命令である。証明された性質には、前方秘匿性、侵害後安全性、メッセージの機密性と真正性が含まれる。著者らは、広く配備された暗号実装の未改変のコンパイル済みコードに対するセキュリティ証明としては初めてだと主張している。",
+      "手法はAlphaProof Codeと呼ばれる枠組みである。人間とAIエージェントが協働してLeanの証明支援系で仕様を書き、人間が精査した仕様に対して、自律エージェントが機械検査可能な証明を書く。証明は約400万行のLeanコードに及び、その土台は人間が精査したSignal固有の仕様約1.5万行と、再利用可能なArm機械コード意味論約1.5万行である。プロジェクト全体の人間の作業量は約20人週で、エージェントの指揮と仕様の執筆・レビューに使われ、著者は誰も証明コードを書いていないと論文は述べている。",
+      "論文は限界も明記している。対象は1対1のセッションであり、グループメッセージやマルチデバイス利用は含まれない。耐量子の侵害後安全性はまだ証明されておらず、タイミング漏洩も排除されていない。著者らが挙げる教訓の1つは、形式検証のボトルネックが証明を書くことから仕様を書くことへ移ったというもので、仕様が人間の意図を捉えているかをどう確かめるかが課題になる。証明の正しさは、仕様の忠実性に依存する構造である。",
+      "2件を並べると、入口の違いが見える。Rattleは、コードを生成する側の言語に契約と証明を組み込み、中間表現（MIR）以降のコンパイル過程で意味の保存を証明する設計である。AlphaProof Codeは、既に存在する実装を改変せず、コンパイル済みの機械コードに対して仕様との一致を証明する。どちらも、信頼しなければならない部分を明示している。信頼基盤には、RattleではAnTTのカーネルやフロントエンド、x86とLinuxのモデルなどが、AlphaProof Codeでは人間が精査した仕様とArm意味論、Leanカーネル、暗号プリミティブの安全性仮定などが含まれる。生成と検証のどちらから入っても、最後に人間が読んで判断する対象が残る点は共通している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "Rattleの概要と留保。出典：Anthropic、GitHub anthropics/rattle のREADMEと脅威モデル文書（2026年12月17日公開）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "公開",
+            "2026年12月17日、GitHubに初回コミット。Apache 2.0"
+          ],
+          [
+            "位置づけ",
+            "研究プレビュー。保守なし、貢献受付なし"
+          ],
+          [
+            "言語",
+            "Rust風の依存型システム言語。requires／ensures契約をAnTTで記述"
+          ],
+          [
+            "検証範囲",
+            "MIRの形式的意味論から、検証済みバックエンド経由でx86 Linux実行ファイルのバイト列まで"
+          ],
+          [
+            "例",
+            "検証済みzlib、検証済みレイトレーサ、Agent Skills同梱"
+          ],
+          [
+            "主な留保",
+            "セキュリティ監査なし。AnTTカーネルは行単位の精読なし。表面言語に形式的意味論なし。本番・非信頼コードへの使用を警告"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "AlphaProof Codeによるlibsignal検証の数値。出典：Chaudhuriほか、arXiv:2612.26424（2026年12月16日投稿、査読前）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "対象",
+            "未改変のlibsignalをCLIハーネスで包んだAArch64実行ファイル全体、約24.6万命令"
+          ],
+          [
+            "証明した性質",
+            "前方秘匿性、侵害後安全性、機密性、真正性"
+          ],
+          [
+            "証明の規模",
+            "約400万行のLean"
+          ],
+          [
+            "信頼基盤",
+            "人間精査のSignal固有仕様約1.5万行＋Arm意味論約1.5万行"
+          ],
+          [
+            "人間の作業量",
+            "約20人週。著者は証明コードを書いていないと主張"
+          ],
+          [
+            "対象外",
+            "グループメッセージ、マルチデバイス、耐量子の侵害後安全性、タイミング漏洩"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub（Anthropic）",
+        "title": "anthropics/rattle — README",
+        "url": "https://github.com/anthropics/rattle"
+      },
+      {
+        "site": "GitHub（Anthropic）",
+        "title": "Rattle Threat model",
+        "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md"
+      },
+      {
+        "site": "arXiv",
+        "title": "Formally Verifying Signal's Security at the Machine-Code Level（arXiv:2612.26424）",
+        "url": "https://arxiv.org/abs/2612.26424"
+      }
+    ]
   }
 };
 
