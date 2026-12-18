@@ -56,6 +56,38 @@
     <summary>Codex 0.178.0はモデル未設定の対象アカウントで新規チャットの既定をGPT-6.3 Astraにした。Claude Code 2.1.349〜2.1.352はMCPイベント購読と同時サブエージェント上限20→64を入れ、実験的XAAサインインを削除した。Copilot CLI 1.0.128とQwen Codeが対応したAgent Plugins 1.1は、フックをクライアント間で持ち運ぶ共通形式として広がっている。Antigravity CLI 1.6.0のAgent View、Grok BuildのWindows Cloud Agentsベータも含め、既定と権限の変更が軸の回になった。</summary>
   </entry>
   <entry>
+    <title>Noetra、国産LLM「Noetra-110B」と「Noetra-226B-A20B」を公開。FRONTiaプロジェクトの初成果</title>
+    <link rel="alternate" type="text/html" href="?a=noetra-110b-226b-frontia-2026"/>
+    <id>tag:ai-tool-news.jp,2026:noetra-110b-226b-frontia-2026</id>
+    <published>2026-12-18T15:00:00Z</published>
+    <updated>2026-12-18T15:00:00Z</updated>
+    <summary>経済産業省とNEDOが推進するFRONTiaプロジェクトの初成果として、Noetraが大規模言語モデル2種を開発し、12月18日から利用申請の受付を開始した。Noetra公表の自社測定では、226Bモデルは8ベンチマークの総合スコアで同サイズ帯のgpt-oss-120bとQwen3-235B-A22B-Thinking-2507を上回ったという。重みの提供は日本国内の法人・団体の非商用目的に限られ、申請と審査を経る形で、一般向けのオープンウェイト公開ではない。</summary>
+  </entry>
+  <entry>
+    <title>Node.js 26のJSON.parse()にCritical脆弱性CVE-2026-143945、26.15.1への更新と全プロセス再起動を</title>
+    <link rel="alternate" type="text/html" href="?a=nodejs-json-parse-cve-2026-143945-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nodejs-json-parse-cve-2026-143945-2026</id>
+    <published>2026-12-18T15:00:00Z</published>
+    <updated>2026-12-18T15:00:00Z</updated>
+    <summary>Node.jsプロジェクトは12月17日、Node.js 26系のJSON.parse()にメモリ破壊のCritical脆弱性CVE-2026-143945があると告知し、26.15.1への更新を求めた。深くネストした不正なJSONをSyntaxErrorで拒否したあともメモリ破壊が残るため、try/catchやフレームワークのボディパーサでは防げない。24.xと22.xは影響を受けない。</summary>
+  </entry>
+  <entry>
+    <title>Thinking Machines Lab、常時オンの対話モデル「Inkling Interaction」を限定プレビュー公開</title>
+    <link rel="alternate" type="text/html" href="?a=thinking-machines-inkling-interaction-2026"/>
+    <id>tag:ai-tool-news.jp,2026:thinking-machines-inkling-interaction-2026</id>
+    <published>2026-12-18T15:00:00Z</published>
+    <updated>2026-12-18T15:00:00Z</updated>
+    <summary>Thinking Machines Labは、映像・音声・画面を常時追いながら会話とエージェント作業を並行するInkling Interactionを限定プレビューとして公開した。Playgroundは米国の18歳以上に限られ、Interaction APIはデザインパートナー向けプレビューとウェイトリストの段階で、一般提供ではない。</summary>
+  </entry>
+  <entry>
+    <title>Replit、Clineを買収。ホスト型クレジットは2027年1月15日終了、OSS本体は自分のプロバイダで継続</title>
+    <link rel="alternate" type="text/html" href="?a=replit-acquires-cline-2026"/>
+    <id>tag:ai-tool-news.jp,2026:replit-acquires-cline-2026</id>
+    <published>2026-12-18T15:00:00Z</published>
+    <updated>2026-12-18T15:00:00Z</updated>
+    <summary>Replitは2026年12月16日、オープンソースのAIコーディングエージェントClineの買収を発表した。Clineのホスト型クレジットとClinePassは2027年1月15日に終了するが、VS Code・JetBrains・CLI・デスクトップアプリはApache 2.0のまま、自分のモデルプロバイダを接続して使い続けられる。</summary>
+  </entry>
+  <entry>
     <title>Google、Gemini Live 1と全二重のLive Duplex 1を発表 — 見る・聞く・話すを同時に、全二重セッションは分0.09ドル</title>
     <link rel="alternate" type="text/html" href="?a=google-gemini-live-duplex-1-2026"/>
     <id>tag:ai-tool-news.jp,2026:google-gemini-live-duplex-1-2026</id>

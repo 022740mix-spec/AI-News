@@ -23077,7 +23077,7 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "料金"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "anthropic-claude-conjectures-2026",
@@ -23169,6 +23169,84 @@ export const ARTICLES_META = [
       "Codex",
       "開発ツール",
       "エージェント"
+    ]
+  },
+  {
+    "id": "noetra-110b-226b-frontia-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Noetra、国産LLM「Noetra-110B」と「Noetra-226B-A20B」を公開。FRONTiaプロジェクトの初成果",
+    "excerpt": "経済産業省とNEDOが推進するFRONTiaプロジェクトの初成果として、Noetraが大規模言語モデル2種を開発し、12月18日から利用申請の受付を開始した。Noetra公表の自社測定では、226Bモデルは8ベンチマークの総合スコアで同サイズ帯のgpt-oss-120bとQwen3-235B-A22B-Thinking-2507を上回ったという。重みの提供は日本国内の法人・団体の非商用目的に限られ、申請と審査を経る形で、一般向けのオープンウェイト公開ではない。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "日本",
+      "モデル",
+      "LLM",
+      "ベンチマーク",
+      "エージェント"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "nodejs-json-parse-cve-2026-143945-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Node.js 26のJSON.parse()にCritical脆弱性CVE-2026-143945、26.15.1への更新と全プロセス再起動を",
+    "excerpt": "Node.jsプロジェクトは12月17日、Node.js 26系のJSON.parse()にメモリ破壊のCritical脆弱性CVE-2026-143945があると告知し、26.15.1への更新を求めた。深くネストした不正なJSONをSyntaxErrorで拒否したあともメモリ破壊が残るため、try/catchやフレームワークのボディパーサでは防げない。24.xと22.xは影響を受けない。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-17",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Node.js",
+      "セキュリティ",
+      "脆弱性",
+      "CVE",
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "thinking-machines-inkling-interaction-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Thinking Machines Lab、常時オンの対話モデル「Inkling Interaction」を限定プレビュー公開",
+    "excerpt": "Thinking Machines Labは、映像・音声・画面を常時追いながら会話とエージェント作業を並行するInkling Interactionを限定プレビューとして公開した。Playgroundは米国の18歳以上に限られ、Interaction APIはデザインパートナー向けプレビューとウェイトリストの段階で、一般提供ではない。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-17",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Thinking Machines",
+      "モデル",
+      "音声",
+      "エージェント",
+      "ベンチマーク",
+      "マルチモーダル"
+    ]
+  },
+  {
+    "id": "replit-acquires-cline-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Replit、Clineを買収。ホスト型クレジットは2027年1月15日終了、OSS本体は自分のプロバイダで継続",
+    "excerpt": "Replitは2026年12月16日、オープンソースのAIコーディングエージェントClineの買収を発表した。Clineのホスト型クレジットとClinePassは2027年1月15日に終了するが、VS Code・JetBrains・CLI・デスクトップアプリはApache 2.0のまま、自分のモデルプロバイダを接続して使い続けられる。",
+    "date": "2026-12-18",
+    "newsDate": "2026-12-16",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "買収",
+      "コーディング",
+      "エージェント",
+      "オープンソース",
+      "開発ツール"
     ]
   }
 ];
