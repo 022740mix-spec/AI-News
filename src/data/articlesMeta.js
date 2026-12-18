@@ -23189,7 +23189,7 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "エージェント"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "nodejs-json-parse-cve-2026-143945-2026",
@@ -23247,6 +23247,123 @@ export const ARTICLES_META = [
       "エージェント",
       "オープンソース",
       "開発ツール"
+    ]
+  },
+  {
+    "id": "google-gemini-helium-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、「Gemini Helium」を公開——既定thinkingでHydrogen最高知能に並び出力トークン40%超削減、$1.50/$7.50・1Mコンテキスト",
+    "excerpt": "Googleは12月18日、高頻度ワークロードと並列サブエージェント向けの高速モデル「Gemini Helium」を発表した。既定のthinking設定でGemini Hydrogenの最高知能スコアに並びながら出力トークンを40%超削減し、価格は100万トークンあたり入力1.50ドル・出力7.50ドル、コンテキストは100万トークン。Gemini API、AI Studio、Antigravity、Geminiアプリ、検索AI Mode（Pro/Ultra）へ同日展開し、GitHub Copilotでも同日に一般提供が始まった。数値はいずれもGoogleの発表に基づき、独立した再現確認はできていない。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Google",
+      "Gemini",
+      "モデル",
+      "API",
+      "エージェント",
+      "ベンチマーク",
+      "料金",
+      "GitHub Copilot"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "meta-muse-glimmer-1-5-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Meta、30Bオープンウェイト「Muse Glimmer 1.5」公開 — 32GBで100万トークン、DeepSWE v1.1で74.1",
+    "excerpt": "Metaは12月18日、30B denseマルチモーダルモデルMuse Glimmer 1.5をApache 2.0で公開した。量子化版と4bit KVキャッシュにより32GB RAMで100万トークンのコンテキストが扱え、公式表ではDeepSWE v1.1が74.1と、前世代の4.4から大きく伸びた。数値はMetaの自社提示で、独立した再現は確認できていない。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Meta",
+      "モデル",
+      "オープンウェイト",
+      "マルチモーダル",
+      "ローカルLLM"
+    ]
+  },
+  {
+    "id": "openai-gpt-live-1-2-2026",
+    "type": "news",
+    "category": "model",
+    "title": "OpenAI、GPT-Live-1.2を公開 — ライブ映像を聞く・話すと同時処理する全二重モデル",
+    "excerpt": "OpenAIが音声モデルGPT-Live-1.2を公開した。カメラ映像やスマートフォンの画面共有を、聞く・話すと同時に処理する全二重のライブ映像に対応し、ChatGPTのPlus、Pro、Business、Enterpriseでは既定の音声モデルになった。FreeとGoでは軽量版のGPT-Live-1.2 Quipが既定になる。APIでも提供され、応答の速さを調整するspeech_eagernessが加わった。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "モデル",
+      "音声",
+      "マルチモーダル",
+      "API"
+    ]
+  },
+  {
+    "id": "perplexity-for-engineering-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Perplexity、他社フロンティアモデルを束ねるコーディングエージェント「Perplexity for Engineering」を公開。常駐Teammates 12種も追加",
+    "excerpt": "Perplexityは12月17日、MacアプリとCLI（macOS／Linux）で使えるコーディングエージェント「Perplexity for Engineering」をPro／Maxプラン向けに公開した。共通ハーネスCode Mode上でタスクの途中に他社モデルへ切り替えられ、実行先もローカル、リモート、クラウドから選べる。続報では工程別の常駐エージェントTeammates 12種がMax／Enterprise向けに示された。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Perplexity",
+      "エージェント",
+      "コーディング",
+      "開発ツール"
+    ]
+  },
+  {
+    "id": "ftc-doj-reverse-acquihire-policy-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "米FTC・司法省、リバース・アクハイヤはHSR届出対象になり得ると共同方針",
+    "excerpt": "米連邦取引委員会（FTC）と司法省は2026年12月17日、企業を買収せず技術ライセンスと鍵人材だけを得る「リバース・アクハイヤ」が、条件を満たせばHSR法上の資産取得として事前届出の対象になり得るとする共同方針を公表した。非独占ライセンスと表示されていても結論は変わらず、未届出の超知能関連案件では差止め勧告の後に当事者が届出を選んだという。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "規制",
+      "買収",
+      "米国",
+      "エンタープライズ"
+    ]
+  },
+  {
+    "id": "anthropic-rattle-alphaproof-code-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、検証可能な言語「Rattle」を公開。DeepMindはSignalの機械コードを形式検証",
+    "excerpt": "Anthropicが12月17日、契約と証明を言語に組み込んだRust風言語RattleをGitHubで公開した。前日の16日にはGoogle DeepMindの研究者が、Signalの実装libsignalのコンパイル済み機械コードについて安全性を証明したとarXivで発表した。生成する側の言語設計と、既存コードの検証という異なる入口から、形式検証に取り組む2件が並んだ。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Anthropic",
+      "DeepMind",
+      "形式検証",
+      "研究",
+      "AI安全性",
+      "オープンソース"
     ]
   }
 ];

@@ -5,8 +5,56 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-18T15:00:00Z</updated>
+  <updated>2026-12-19T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>Google、「Gemini Helium」を公開——既定thinkingでHydrogen最高知能に並び出力トークン40%超削減、$1.50/$7.50・1Mコンテキスト</title>
+    <link rel="alternate" type="text/html" href="?a=google-gemini-helium-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-gemini-helium-2026</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>Googleは12月18日、高頻度ワークロードと並列サブエージェント向けの高速モデル「Gemini Helium」を発表した。既定のthinking設定でGemini Hydrogenの最高知能スコアに並びながら出力トークンを40%超削減し、価格は100万トークンあたり入力1.50ドル・出力7.50ドル、コンテキストは100万トークン。Gemini API、AI Studio、Antigravity、Geminiアプリ、検索AI Mode（Pro/Ultra）へ同日展開し、GitHub Copilotでも同日に一般提供が始まった。数値はいずれもGoogleの発表に基づき、独立した再現確認はできていない。</summary>
+  </entry>
+  <entry>
+    <title>Meta、30Bオープンウェイト「Muse Glimmer 1.5」公開 — 32GBで100万トークン、DeepSWE v1.1で74.1</title>
+    <link rel="alternate" type="text/html" href="?a=meta-muse-glimmer-1-5-2026"/>
+    <id>tag:ai-tool-news.jp,2026:meta-muse-glimmer-1-5-2026</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>Metaは12月18日、30B denseマルチモーダルモデルMuse Glimmer 1.5をApache 2.0で公開した。量子化版と4bit KVキャッシュにより32GB RAMで100万トークンのコンテキストが扱え、公式表ではDeepSWE v1.1が74.1と、前世代の4.4から大きく伸びた。数値はMetaの自社提示で、独立した再現は確認できていない。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、GPT-Live-1.2を公開 — ライブ映像を聞く・話すと同時処理する全二重モデル</title>
+    <link rel="alternate" type="text/html" href="?a=openai-gpt-live-1-2-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-gpt-live-1-2-2026</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>OpenAIが音声モデルGPT-Live-1.2を公開した。カメラ映像やスマートフォンの画面共有を、聞く・話すと同時に処理する全二重のライブ映像に対応し、ChatGPTのPlus、Pro、Business、Enterpriseでは既定の音声モデルになった。FreeとGoでは軽量版のGPT-Live-1.2 Quipが既定になる。APIでも提供され、応答の速さを調整するspeech_eagernessが加わった。</summary>
+  </entry>
+  <entry>
+    <title>Perplexity、他社フロンティアモデルを束ねるコーディングエージェント「Perplexity for Engineering」を公開。常駐Teammates 12種も追加</title>
+    <link rel="alternate" type="text/html" href="?a=perplexity-for-engineering-2026"/>
+    <id>tag:ai-tool-news.jp,2026:perplexity-for-engineering-2026</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>Perplexityは12月17日、MacアプリとCLI（macOS／Linux）で使えるコーディングエージェント「Perplexity for Engineering」をPro／Maxプラン向けに公開した。共通ハーネスCode Mode上でタスクの途中に他社モデルへ切り替えられ、実行先もローカル、リモート、クラウドから選べる。続報では工程別の常駐エージェントTeammates 12種がMax／Enterprise向けに示された。</summary>
+  </entry>
+  <entry>
+    <title>米FTC・司法省、リバース・アクハイヤはHSR届出対象になり得ると共同方針</title>
+    <link rel="alternate" type="text/html" href="?a=ftc-doj-reverse-acquihire-policy-2026"/>
+    <id>tag:ai-tool-news.jp,2026:ftc-doj-reverse-acquihire-policy-2026</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>米連邦取引委員会（FTC）と司法省は2026年12月17日、企業を買収せず技術ライセンスと鍵人材だけを得る「リバース・アクハイヤ」が、条件を満たせばHSR法上の資産取得として事前届出の対象になり得るとする共同方針を公表した。非独占ライセンスと表示されていても結論は変わらず、未届出の超知能関連案件では差止め勧告の後に当事者が届出を選んだという。</summary>
+  </entry>
+  <entry>
+    <title>Anthropic、検証可能な言語「Rattle」を公開。DeepMindはSignalの機械コードを形式検証</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-rattle-alphaproof-code-2026"/>
+    <id>tag:ai-tool-news.jp,2026:anthropic-rattle-alphaproof-code-2026</id>
+    <published>2026-12-19T15:00:00Z</published>
+    <updated>2026-12-19T15:00:00Z</updated>
+    <summary>Anthropicが12月17日、契約と証明を言語に組み込んだRust風言語RattleをGitHubで公開した。前日の16日にはGoogle DeepMindの研究者が、Signalの実装libsignalのコンパイル済み機械コードについて安全性を証明したとarXivで発表した。生成する側の言語設計と、既存コードの検証という異なる入口から、形式検証に取り組む2件が並んだ。</summary>
+  </entry>
   <entry>
     <title>Mistral、オープンウェイトの Mistral 5 Nano／Flash をプレビュー公開。NVIDIA と共同で事前学習</title>
     <link rel="alternate" type="text/html" href="?a=mistral-5-nano-flash-2026"/>
