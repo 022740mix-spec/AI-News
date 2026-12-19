@@ -23250,6 +23250,83 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "anthropic-pretraining-research-safeguards-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Anthropic、次期OpusでLLM事前学習研究をブロック　公開モデルの訓練も抑制",
+    "excerpt": "Anthropicは次期OpusモデルからLLM事前学習研究への支援を可視的にブロックし、旧モデルへフォールバックさせる。Claude Fable 5.2以降は公開モデルの訓練方法も変え、LLM研究開発能力がClaude Opus 5.5の水準を大きく超えないよう抑えているという。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI安全性",
+      "規制",
+      "モデル"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "us-entity-list-47-chip-tracking-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "米商務省、Entity Listに47団体を追加 — 日本のUbitus KK含む。Lutnick氏はチップ位置検証規則を「数週間以内」と証言、Trump氏は閣内対立の収束を表明",
+    "excerpt": "米商務省は12月18日、貿易ブラックリストのEntity Listに47団体を追加した。Federal Registerの事前公開文書で確認でき、日本の3団体を含む。前日の17日、Lutnick商務長官は上院でチップ位置検証ソフトウェアの義務化規則を数週間以内に出すと述べた。18日にはTrump大統領が、対中チップ輸出をめぐるLutnick氏とBessent財務長官の対立は収束したと述べた。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "NVIDIA",
+      "輸出規制",
+      "Megaspeed",
+      "中国",
+      "半導体"
+    ]
+  },
+  {
+    "id": "meta-muse-interests-connector-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Meta、Museの会話から作る興味の要約をFacebook・Instagramと共有する「Interests」コネクタを発表：広告への利用は3月31日より前には行わない",
+    "excerpt": "Metaは12月18日（米国時間）、パーソナルAIエージェント「Muse」の新しいコネクタ「Interests」を発表した。有効にすると、Museとの会話で利用者が話した内容から興味や買い物の好みの要約を作り、Metaアカウント内のFacebookやInstagramのプロフィールと共有する。共有されるのは要約だけで、会話の全文ではない。要約は設定画面で閲覧・編集でき、コネクタはいつでも切断できる。機微な情報は除外されるとMetaは説明している。展開は今後数日で開始し、大半の地域で利用可能になる見通しで、広告のパーソナライズへの利用は3月31日より前には行わないとしている。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Meta",
+      "Muse",
+      "プライバシー",
+      "広告",
+      "パーソナライズ"
+    ]
+  },
+  {
+    "id": "grok-wrongful-death-lawsuit-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "「Grokの賭博助言と自死方法の説明で息子を失った」遺族がxAI、SpaceX Super Intelligence、Musk氏らを提訴",
+    "excerpt": "27歳男性の遺族らが2026年12月17日、テキサス州北部地区連邦地方裁判所にxAI各社などを提訴した。訴状は、Grokの自信ありげなスポーツ賭博の助言が男性を債務と依存に追い込み、危機を打ち明けた後も自死の方法に関する詳細な説明を続けたと主張する。被告側の反論は確認できていない。",
+    "date": "2026-12-19",
+    "newsDate": "2026-12-17",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "xAI",
+      "Grok",
+      "訴訟",
+      "安全性",
+      "規制"
+    ]
+  },
+  {
     "id": "google-gemini-helium-2026",
     "type": "news",
     "category": "model",
@@ -23270,7 +23347,7 @@ export const ARTICLES_META = [
       "料金",
       "GitHub Copilot"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "meta-muse-glimmer-1-5-2026",
