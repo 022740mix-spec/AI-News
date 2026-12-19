@@ -23267,7 +23267,7 @@ export const ARTICLES_META = [
       "規制",
       "モデル"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "us-entity-list-47-chip-tracking-2026",
@@ -23441,6 +23441,123 @@ export const ARTICLES_META = [
       "研究",
       "AI安全性",
       "オープンソース"
+    ]
+  },
+  {
+    "id": "openai-human-oversight-staying-in-loop-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、研究エージェントへの人間の監督を測定：最重要と評価した判断でも、回答を試みた問題の正答率は51%、開示は6割",
+    "excerpt": "OpenAIが12月18日、社内Codexが研究設計の判断をどれだけ担い、研究者がそれを把握できているかを測った結果を公表した。一括処理のワークフローを除くと、設計判断は4月から11月で16倍に増え、研究者が最重要と評価した判断でも、回答を試みた問題の正答率は51%だった。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "エージェント",
+      "AI安全性",
+      "研究",
+      "評価"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "nanda-metr-openai-chen-safety-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "DeepMind解釈可能性責任者Nandaが辞任しMETRへ、OpenAIは安全部門をChen直下に戻したとWSJ報道",
+    "excerpt": "2026年12月18日、Google DeepMindで解釈可能性チームを3年率いたNeel Nandaが辞任とMETR移籍を発表し、開発ペースの減速を訴えた。同日、WSJはOpenAIが安全部門責任者Saachi Jainの報告先を最高研究責任者Mark Chenに戻したと報じた。後者はWSJを唯一の根源とする報道で、OpenAIの公式声明は確認できていない。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Google DeepMind",
+      "OpenAI",
+      "AI安全性",
+      "解釈可能性",
+      "METR"
+    ]
+  },
+  {
+    "id": "servicenow-cve-2026-138442-sandbox-escape-2026",
+    "type": "news",
+    "category": "product",
+    "title": "ServiceNow AI Platform に未認証で任意コードを実行できる脆弱性 CVE-2026-138442、CVSS 9.3。修正前に限定的な悪用を検知、セルフホストは更新の適用を",
+    "excerpt": "ServiceNow は12月17日、ServiceNow AI Platform の脆弱性3件を CVE として公表した。最も深刻な CVE-2026-138442 は CVSS 4.0 で9.3（Critical）のサンドボックス脱出で、認証なしにスクリプトサンドボックスの制限を回避し、対象インスタンス上で任意のコードを実行できる。同社は修正前に限定的な悪用を検知し、影響を受けたと特定した顧客に直接通知したとしている。ホスト型インスタンスには更新が展開済みで、セルフホストの顧客には修正済みリリースへの更新が推奨されている。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "ServiceNow",
+      "セキュリティ",
+      "脆弱性",
+      "CVE",
+      "エンタープライズ",
+      "セルフホスト"
+    ]
+  },
+  {
+    "id": "meta-muse-realtime-voice-api-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Meta、リアルタイム音声API「Muse Realtime Voice」を開発者向けに公開 — 接続1分0.02ドル、日本語含む11言語を検証済み",
+    "excerpt": "Metaは12月17日、リアルタイム音声モデルMuse Realtime Voiceを開発者向けに公開した。モデルIDはmuse-realtime-voice-1.0で、料金は接続セッション1分あたり0.02ドルを秒単位で課金し、無音時間も含む。音声は200種類以上、検証済み言語は日本語を含む11言語。サーバー側委任でMetaのMuseモデルを使う場合、そのトークンは接続料金とは別に課金され、委任は既定でオフになっている。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-17",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Meta",
+      "モデル",
+      "音声",
+      "API",
+      "リアルタイム"
+    ]
+  },
+  {
+    "id": "korea-ai-basic-act-improvement-plan-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "韓国AI基本法、義務を役割ごとに再配分へ　運用者新設など制度改善案を公聴会で提示",
+    "excerpt": "韓国の科学技術情報通信部は12月18日、AI基本法の制度改善案の公聴会を開いた。専門家49人の研究班が49回の議論と現場照会1,207件の分析を経て、4分野9課題を提示した。高影響AIを使う病院・銀行・採用企業などを「運用者」と位置づけて告知と人の管理・監督を課す一方、製品・サービス提供者の義務は6つから1つへ減らす。ただし政府の確定改正案ではなく、研究班の提案段階である。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "韓国",
+      "規制",
+      "AI基本法",
+      "ディープフェイク"
+    ]
+  },
+  {
+    "id": "cli-updates-2026-12-20",
+    "type": "news",
+    "category": "cli",
+    "title": "CLI更新まとめ：Claude CodeのMCP Skills一般提供、CopilotとCodexのサンドボックス強化、Antigravityの移植可能なhooks",
+    "excerpt": "12月18日前後の各CLI更新は、機能追加と並んで権限とサンドボックスの境界を締める変更が目立つ。Claude Code 2.1.353、Copilot CLI 1.0.129、OpenClaw 2026.12.15、Codex 0.179.0、Antigravity CLI 1.6.1の実質的な変更と、auto modeの2027年2月16日期限をまとめる。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Claude Code",
+      "GitHub Copilot",
+      "Codex",
+      "OpenClaw",
+      "Antigravity",
+      "CLI"
     ]
   }
 ];
