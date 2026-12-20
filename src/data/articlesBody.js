@@ -13,8 +13,8 @@ import BODY_2026_07 from "./articlesBody-2026-07.js?v=6c1cf8dcf42e";
 import BODY_2026_08 from "./articlesBody-2026-08.js?v=c78b7bda5b0c";
 import BODY_2026_09 from "./articlesBody-2026-09.js?v=87f0a5b20109";
 import BODY_2026_10 from "./articlesBody-2026-10.js?v=677e3ebe8166";
-import BODY_2026_11 from "./articlesBody-2026-11.js?v=802a435ab3a4";
-import BODY_2026_12 from "./articlesBody-2026-12.js?v=1f360a6943f8";
+import BODY_2026_11 from "./articlesBody-2026-11.js?v=0d8baaf821dc";
+import BODY_2026_12 from "./articlesBody-2026-12.js?v=0e6b0959ed49";
 
 const ARTICLES_BODY = {
   ...BODY_2026_03,

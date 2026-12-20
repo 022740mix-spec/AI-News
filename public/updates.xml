@@ -5,8 +5,32 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-20T15:00:00Z</updated>
+  <updated>2026-12-21T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Anthropic が「FlashProve」を Apache 2.0 で公開 — 応答が特定のモデルの出力であることを、重みを明かさずに暗号で証明する試作。400B の MoE モデルで毎秒約110トークン、費用は通常の推論の約70〜95倍</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-flashprove-provable-inference-zksnark-llama-4-maverick-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-flashprove-provable-inference-zksnark-llama-4-maverick-2026:2026-12-21</id>
+    <updated>2026-12-21T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月17日のAnthropic続報に基づき、証明スループットの向上（最大約30倍）、文脈の拡大、アーキテクチャー秘匿とセーフガード実行証明、bf16版とRust検証器の形式検証…</summary>
+  </entry>
+  <entry>
+    <title>【追記】Anthropic、次期OpusでLLM事前学習研究をブロック　公開モデルの訓練も抑制</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-pretraining-research-safeguards-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-pretraining-research-safeguards-2026:2026-12-21</id>
+    <updated>2026-12-21T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>NVIDIA AI公式X投稿とMusk氏の反応、#DeClaudeの拡散、MITNCリポジトリのスター数の増加、Anthropicの公式反論がないことを追記した</summary>
+  </entry>
+  <entry>
+    <title>【追記】Google の Cogentic、1日で数学論文6本を公開 — Gemini 4 ベースのマルチエージェントが因数分解などに挑む、Lean 形式化は後日</title>
+    <link rel="alternate" type="text/html" href="?a=google-cogentic-six-math-papers-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:google-cogentic-six-math-papers-2026:2026-12-21</id>
+    <updated>2026-12-21T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>12月18日のGoogle Researchブログに基づき、成果8件の総括であること、Cohen–LenstraやErdős–Hajnalなど総括に含まれる結果…</summary>
+  </entry>
   <entry>
     <title>【追記】Anthropic、次期OpusでLLM事前学習研究をブロック　公開モデルの訓練も抑制</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-pretraining-research-safeguards-2026#article-history"/>
@@ -1182,29 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="monthly" label="月次見直し"/>
     <summary>月次見直し</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】GPT-6 Astra / GPT-6.1 Sol / Sol / Luna レビュー — API は $10/$50 から $0.10/$0.50 まで、Astra は安全監視でタスクが止まりうる、性能値は OpenAI 自身の説明のみ</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-6-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-6-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>月次見直し。(1) 2026年11月20日に GPT-6.2 Astra と GPT-6.2 Sol が公開された</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】OpenAI Codex レビュー — クラウド版 + Codex CLI、GPT-5.6 Sol / Terra / Luna 対応、Free / Go プランでも利用可に</title>
-    <link rel="alternate" type="text/html" href="?a=openai-codex-agent#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-codex-agent:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>月次見直し。(1) Codex CLI は 0.171.0（2026年11月20日）で GPT-6.2 Sol と GPT-6.2 Astra がカタログに加わった</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic が Nasdaq に上場 — 初日は $97.17 で引け、公開価格 $83 を 17% 上回る。調達額 $81.3B は米国史上最大</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-ipo-first-day-trading-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-ipo-first-day-trading-2026:2026-11-22</id>
-    <updated>2026-11-22T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>上場2日目の2026年11月20日、ANT は前日終値 97.17ドルから 8.5% 下げて 88.91ドルで引けた（同日に 追記 もあり）</summary>
   </entry>
 </feed>
