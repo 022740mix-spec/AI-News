@@ -17888,7 +17888,8 @@ export const ARTICLES_META = [
       "日本",
       "規制",
       "政府"
-    ]
+    ],
+    "lastReviewed": "2026-12-20"
   },
   {
     "id": "cli-updates-2026-11-30",
@@ -23267,7 +23268,8 @@ export const ARTICLES_META = [
       "規制",
       "モデル"
     ],
-    "pinned": false
+    "pinned": false,
+    "lastReviewed": "2026-12-20"
   },
   {
     "id": "us-entity-list-47-chip-tracking-2026",
@@ -23462,7 +23464,7 @@ export const ARTICLES_META = [
       "研究",
       "評価"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "nanda-metr-openai-chen-safety-2026",
@@ -23559,5 +23561,80 @@ export const ARTICLES_META = [
       "Antigravity",
       "CLI"
     ]
+  },
+  {
+    "id": "litellm-five-vulnerabilities-master-key-2026",
+    "type": "news",
+    "category": "product",
+    "title": "LiteLLMプロキシにセキュリティ勧告5件、仮想キー1つでマスターキー窃取（CVSS 9.9）、無認証の管理者乗っ取り経路も",
+    "excerpt": "LiteLLMは12月18日、プロキシに関するGitHubセキュリティ勧告（GHSA）5件を公表した。最重大のGHSA-6g5v-v6mm-qqfv（CVSS 9.9）では、単一モデルに制限された仮想キーでも、プロバイダAPIキーやマスターキーを含む環境変数を読み取れる。無認証で管理者権限を奪う経路（CVSS 9.8）も含まれ、修正版は1.108.33、1.112.9、1.113.7、1.114.1。更新に加え、キー類のローテーションと管理者アカウントの監査が必要になる。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "セキュリティ",
+      "脆弱性",
+      "API",
+      "MCP",
+      "セルフホスト",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "prime-intellect-intellect-4-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Prime Intellect、実行環境と共設計したオープンウェイト「INTELLECT-4」を公開",
+    "excerpt": "総数284B・アクティブ13BのMoEで、文脈は100万トークン、テキストのみ。DeepSeek-V4-Flash-Baseを基盤に事後学習し、Prime Agent向けの再帰的言語モデルとして訓練した。重みはMITライセンスで公開された。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "オープンウェイト",
+      "エージェント",
+      "モデル",
+      "ベンチマーク",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "microsoft-pqc-migration-2027-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Microsoft、耐量子暗号への移行を2027年末へ2年前倒し — 理由は量子計算機に加え、AIが現行暗号への新しい攻撃を見つけうること",
+    "excerpt": "Microsoftは12月18日、重要な製品とサービスを古典暗号と耐量子暗号（PQC）を組み合わせるハイブリッド暗号へ移す目標を、2029年から2027年末へ2年前倒しすると発表した。フロンティアAIラボの最近の発見により、AIが現行暗号の数学的基盤への新しい攻撃を見つけうることが分かり、重大な弱点が見つかるリスクが高まったためだという。計画とロードマップの詳細は2027年1月下旬に示す。対象製品の一覧は今回公表されていない。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-18",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Microsoft",
+      "セキュリティ",
+      "暗号",
+      "量子コンピュータ"
+    ]
+  },
+  {
+    "id": "openai-bsd-conjecture-rank-equality-claim-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、BSD予想の階数等式を証明したとする原稿群を公開 — 主係数は未確定、Leanは未実行で独立検証なし",
+    "excerpt": "OpenAIは12月20日10時19分（日本時間）、公式GitHubリポジトリopenai/mathに、Birch and Swinnerton-Dyer（BSD）予想の階数等式を証明したとする原稿4本（計2,569頁）とLean形式化を追加した。階数等式はミレニアム懸賞問題の公式命題そのもので、主係数まで含む精密化された公式は今回の主張に入っていない。ただし提出者はLeanもComparatorもローカルで実行していないと述べており、独立した数学者の確認も確認できていない。検証と承認を欠く現段階では「解いた」とは書けない。",
+    "date": "2026-12-20",
+    "newsDate": "2026-12-20",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "OpenAI",
+      "数学",
+      "研究"
+    ],
+    "pinned": true
   }
 ];

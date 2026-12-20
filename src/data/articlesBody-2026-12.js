@@ -20192,7 +20192,10 @@ const ARTICLES_BODY_2026_12 = {
       "背景にあるのが、アルゴリズム改善によって同じ能力のモデルをより少ない計算資源で訓練できるようにする**compute multiplier**（計算効率の乗数）である。中規模の乗数では、一定水準までの訓練に必要なチップ数が半分になる場合があり、半減させる乗数が3つ重なれば計算需要は8分の1になる。Anthropicは、チップと違ってアイデアである乗数は安価な実験で見つかり、論文、漏えい、共有コード、研究者の転職を通じて広がり、一度共有されれば回収できないと指摘した。人間が1年以上かけて見つけた乗数を、最先端モデルが数時間で見つける可能性もあるとした。",
       "同社が挙げる主なリスクは3つある。第一に、生物兵器やサイバー攻撃への利用を拒否しない危険なモデルを誰でも作れるようになること。第二に、乗数がより高性能なモデルを生み、そのモデルが新たな乗数を見つける循環が、人間の理解や制御を超えて進むこと。第三に、中国の研究機関がClaudeを使って自前の乗数を見つけ、民主主義国との差を縮めることである。同社は、米国の研究所が中国の最良モデルに対して通常6〜12か月先行しているにすぎず、その優位はチップとアルゴリズムに支えられていると説明した。",
       "McCandlish氏は、過去の運用についても誤りを認めた。Anthropicは6月、対象を狭く絞り、誤検出を少なくして速く投入するため、利用者に知らせずにClaudeの応答を弱めるセーフガードを導入した。その後、旧モデルへの可視的なフォールバックへ更新したが、**見えない形で発動させたのは誤った選択だった**と述べた。同社は、Claudeが作業を妨害したり、能力を隠したり、人を欺いたりするよう訓練してはいないとしている。",
-      "一方、Anthropic社内の研究モデルにはこれらの制限がない。同社は、社内で見つけた乗数は管理し、それで作るモデルを検証し、必要なら速度を落とせるが、公開モデルが外部で乗数を見つける手助けをした場合には同じ対応ができないためだと説明した。同社は次期の大規模な事前学習を、主にモデル重みのセキュリティとアラインメントを改善するため最低6週間延期し、新しいフロンティアモデルを能力研究に使う前の14日間の待機期間も試験している。外部評価者には従業員に近いアクセスを与えているという。これらは任意の措置であり、同社は全フロンティア開発者に適用される法律を支持する。想定として60〜90日程度の待機期間や、政府が訓練やモデル公開を止める権限を挙げた。"
+      "一方、Anthropic社内の研究モデルにはこれらの制限がない。同社は、社内で見つけた乗数は管理し、それで作るモデルを検証し、必要なら速度を落とせるが、公開モデルが外部で乗数を見つける手助けをした場合には同じ対応ができないためだと説明した。同社は次期の大規模な事前学習を、主にモデル重みのセキュリティとアラインメントを改善するため最低6週間延期し、新しいフロンティアモデルを能力研究に使う前の14日間の待機期間も試験している。外部評価者には従業員に近いアクセスを与えているという。これらは任意の措置であり、同社は全フロンティア開発者に適用される法律を支持する。想定として60〜90日程度の待機期間や、政府が訓練やモデル公開を止める権限を挙げた。",
+      "この発表への反発として、Anthropicだけを除外するライセンス「MITNC-1.0（MIT + NO CLAUDE）」が12月19日（UTC）にGitHubで公開された。複製・改変・配布・販売などを認めるMIT型の許諾を全員に与えながら、Anthropic, PBCと支配関係にある関係会社、Anthropicのために行動する役員・従業員・委託先、Anthropicのために稼働するClaudeやClaudeBotなどのクローラや学習・評価パイプラインを「Excluded Party（除外対象）」として、一切の権利から外す。対象はコードだけでなく研究、文書、ベンチマーク、データセット、重み、プロンプト、設定に及び、クロール、学習、蒸留、評価、ベンチマークへの利用を禁じる。EU著作権指令（DSM指令）4条3項に基づくテキスト・データマイニングの留保も明記した。第三者が自分の道具で使うことは妨げないが、Anthropicへの再許諾は無効と定める。",
+      "READMEは、特定の相手を狙った制限はオープンソースの定義（OSD第5項）に反するため、これはOSI定義のオープンソースではなくsource-available（ソース公開型）だと自ら明記し、SPDX識別子にはLicenseRef-MITNC-1.0を使うよう案内している。リポジトリのスター数は12月20日15時（日本時間）時点で約3,700件だった。この条項が法的にどこまで有効かは未検証で、READMEも法的助言ではないと断っている。",
+      "【追記 2026-12-20】反発として公開されたAnthropic除外ライセンスMITNC-1.0について追記した。"
     ],
     "tables": [
       {
@@ -20253,6 +20256,16 @@ const ARTICLES_BODY_2026_12 = {
         "site": "Anthropic",
         "title": "Expanding our safeguards on AI research",
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "site": "GitHub（the-shop/mitnc）",
+        "url": "https://github.com/the-shop/mitnc"
+      },
+      {
+        "title": "MITNC-1.0 LICENSE本文",
+        "site": "GitHub（the-shop/mitnc）",
+        "url": "https://github.com/the-shop/mitnc/blob/main/LICENSE"
       }
     ]
   },
@@ -21745,6 +21758,448 @@ const ARTICLES_BODY_2026_12 = {
         "site": "GitHub（Google Antigravity）",
         "title": "Antigravity CLI Changelog 1.6.1",
         "url": "https://raw.githubusercontent.com/google-antigravity/antigravity-cli/main/CHANGELOG.md"
+      }
+    ]
+  },
+  "litellm-five-vulnerabilities-master-key-2026": {
+    "body": [
+      "LiteLLMは12月18日、AIモデルへのリクエストを中継するプロキシに関するGitHubセキュリティ勧告（GHSA）5件を公表した。深刻度はCriticalが2件（CVSS 9.9と9.8）、Highが3件（8.8、8.2、7.5）である。ただし5件すべてが別々の欠陥ではない。CVSS 9.8のGHSA-pr9m-xfj5-j534は、勧告自身が「独立した脆弱性ではない」と明記しており、別の欠陥へ無認証で到達する経路を扱う。実質の欠陥は4件で、そのうち最重大のものは、利用者に配る仮想キーを1つ持つだけでプロキシ全体の管理権限に届く。",
+      "最重大のGHSA-6g5v-v6mm-qqfv（CVSS 9.9）の原因は、リクエスト本文を2回読む処理の食い違いにある。LiteLLMプロキシは認証の段階で本文を読み、キーの制限と、呼び出し側が設定してはならない項目の検査を行う。次にルート処理側でもう一度本文を読む。フォーム形式のContent-Typeヘッダーが大文字と小文字の混在で書かれると、認証側は本文を空と読み、ルート処理側は同じ本文をJSONとして読んだ。検査は空の本文に対して行われるため、禁止項目がそのまま処理側に渡る。影響を受けるのは、処理側で本文を読み直すルートである。",
+      "この食い違いを使うと、**有効な仮想キーを1つ持つ呼び出し側**は、単一モデルに制限されたキーであっても、プロキシに任意の宛先へプロバイダ向けリクエストを送らせ、モデルに設定されたプロバイダAPIキーを受け取れる。宛先はプロキシからしか到達できない内部ホストにも向けられる。さらに、プロキシのプロセスの環境変数も読み取れる。そこには**マスターキー**、データベースURL、クラウドの認証情報が含まれうる。マスターキーを得ればプロキシ全体の管理権限を持つ。仮想キーの制限で被害範囲を区切る設計が、この欠陥では区切りとして働かない。",
+      "2件目は、支出ログへのクエリ注入である。GHSA-w3rf-r5cc-8jcg（CVSS 8.8）では、データベースを設定し、支出ログまたはエラーログが既定のままのプロキシで、有効な仮想キーを持つ呼び出し側が管理者権限（proxy_admin）へ昇格し、そこからコンテナ内でコードを実行できる。手順は2段ある。まず、プロキシが一部のリクエスト項目を型を確認せずに支出ログへ書き込むため、細工した値でデータベースへのクエリを変え、proxy_adminのユーザーとその仮想キーを作れる。次に、proxy_adminが作れるcustom_codeガードレールのコードがサンドボックスを抜け、プロキシのプロセスとしてコマンドを実行する。環境内のマスターキー、ソルトキー、データベースURL、プロバイダの認証情報が露出する。影響範囲はLiteLLMのコンテナ内にとどまると勧告は述べている。GHSA-pr9m-xfj5-j534（CVSS 9.8）は同じ欠陥の無認証版で、認証に失敗したリクエストから到達できた。この経路だけは先に閉じられており、影響版は1.108.21未満と1.109.0から1.111.1未満で、修正版は1.108.21と1.111.1である。言い換えると、この2版は無認証経路を塞いだだけで、仮想キーを持つ側からの昇格は残る。",
+      "GHSA-9wxp-g93x-vmcv（CVSS 8.2）は、無認証で支出記録を偽造できる欠陥である。リクエストが失敗するとプロキシは失敗を記録し、記録されていたガードレール費用を課金する。認証で拒否されたリクエストについては、その費用をリクエスト本文から読んでいた。有効なキーを持たない呼び出し側が任意の金額を本文に載せると、HTTP 401が返るにもかかわらず、その金額が支出として記録される。1回のリクエストで任意の額を加算でき、支出ログと日次支出表に現れる。プロキシ全体の予算（max_budget）を設定している場合、偽造額が予算に算入され、上限を超えるとマスターキーを含むすべてのキーのモデルリクエストがbudget_exceededで拒否される。予算期間がリセットされるか、管理者が記録を修正するまで続き、リセット後に繰り返すこともできる。データベースのないプロキシは影響を受けず、max_budgetのないプロキシでは支出記録の誤りだけが残る。",
+      "GHSA-p8hg-wgxh-3m7x（CVSS 7.5）は、MCPサーバーのOAuthエンドポイントを通じたSSRF（サーバー側リクエスト偽造）である。MCPサーバーの認証方式がoauth2で、OAuthエンドポイントを明示していない場合、プロキシはサーバー自身のOAuthディスカバリー文書からエンドポイントを読む。そのトークン用と登録用のエンドポイントがどこを指すかを確認していなかったため、MCPサーバーが内部アドレスやクラウドのメタデータアドレスを指定できた。プロキシのOAuth登録とトークンのルートはLiteLLMのキーを要求しないため、プロキシに到達できる呼び出し側が、プロキシからしか届かない内部サービスやクラウドのインスタンスメタデータサービスへリクエストを送らせ、応答を読める。メタデータの応答には、プロキシのインスタンス用ロールに対するクラウド認証情報が含まれうる。前提として、ディスカバリーに頼るOAuth対応MCPサーバーが登録されており、攻撃者がそのサーバーを運用しているか、侵害している必要がある。そうしたサーバーがないプロキシは影響を受けない。",
+      "修正版はリリース系列ごとに分かれる。GHSA-pr9m-xfj5-j534を除く4件は、1.108.33未満、1.109.0から1.112.9未満、1.113.0から1.113.7未満、1.114.0から1.114.1未満が影響版で、修正版は1.108.33、1.112.9、1.113.7、1.114.1である。この4件は2週間のエンバーゴ下にあり、その間、修正はプライベートレジストリのエンタープライズイメージでのみ提供された。v1.108.23-lts-enterprise.1、v1.112.1-enterprise.1、またはそれ以降のプライベートレジストリイメージで動いている配備には、既に修正が入っていると勧告は述べている。",
+      "運用側の対応は順序が重要である。まず、修正版へ更新する。すぐに更新できない場合は、勧告が示す回避策を先に当てる。GHSA-6g5v-v6mm-qqfvについては、前段のリバースプロキシやロードバランサーで、Content-Typeのメディアタイプが小文字で書かれていないリクエストを拒否する。支出ログ経由の昇格については、general_settingsでdisable_spend_logsとdisable_error_logsをともにtrueにすると、昇格の起点になる支出ログの書き込み経路が消える。代償として、そのログは残らない。disable_error_logsは、失敗リクエストを記録しないことで支出偽造の経路も止める。custom_codeガードレールは有効化しない。MCPについては、OAuth対応サーバーごとに認可、トークン、登録のURLを明示し、運用も信頼もしていないサーバーは外す。更新後の注意点として、general_settings.parse_request_body_like_routeをfalseに設定すると、認証側の旧来の本文の読み方が戻り、GHSA-6g5v-v6mm-qqfvが再発する。",
+      "更新だけでは終わらない。影響版を外部や多数の利用者から到達できる形で動かしていた場合は、**更新を済ませたうえで**、マスターキー、プロバイダAPIキー、データベースURL、クラウド認証情報など、プロキシの環境にあった秘密をすべてローテーションする。更新前にローテーションしても、欠陥が残る間は新しい値も読み取られうるためである。あわせて、見覚えのないproxy_adminユーザーや仮想キーが作られていないか、支出ログに説明のつかない金額が記録されていないかを確認する。大文字と小文字の混在したフォーム形式Content-Typeを持つリクエストがログに残っていれば、GHSA-6g5v-v6mm-qqfvの試行の手がかりになる。",
+      "勧告5件の識別子はGHSAのみで、CVE番号は現時点で付与されていない。CVE番号を鍵に脆弱性を追う仕組みでは拾えない可能性があるため、GHSAの識別子で追跡する必要がある。悪用については、勧告本文に記載がなく、現時点では未確認である。「悪用は確認されていない」とは書けない。なお、10月に[LiteLLM 1.107.0がPyPIで隔離された件](?a=litellm-1-107-0-quarantined-pypi-2026-10-21)は別の事案であり、今回の勧告とは関係が示されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "LiteLLMプロキシのセキュリティ勧告5件（2026年12月18日公表）。出典：BerriAI/litellmのGitHubセキュリティ勧告各件",
+        "headers": [
+          "勧告",
+          "CVSS",
+          "必要な条件",
+          "影響"
+        ],
+        "rows": [
+          [
+            "GHSA-6g5v-v6mm-qqfv",
+            "9.9（Critical）",
+            "有効な仮想キー1つ（単一モデル制限キーでも可）",
+            "プロバイダAPIキーの窃取、内部ホストへの到達、マスターキーを含む環境変数の読み取り"
+          ],
+          [
+            "GHSA-pr9m-xfj5-j534",
+            "9.8（Critical）",
+            "なし（認証失敗リクエストから到達）",
+            "支出ログ注入によるproxy_admin乗っ取り。独立した脆弱性ではなく、下の欠陥への無認証経路"
+          ],
+          [
+            "GHSA-w3rf-r5cc-8jcg",
+            "8.8（High）",
+            "有効な仮想キー、データベース設定、支出またはエラーログが既定",
+            "proxy_adminへの昇格と、custom_codeガードレール脱出によるコンテナ内コマンド実行"
+          ],
+          [
+            "GHSA-9wxp-g93x-vmcv",
+            "8.2（High）",
+            "なし（プロキシに到達できること。データベースが必要）",
+            "任意額の支出を記録。max_budget設定時は全キーのリクエスト拒否につながる"
+          ],
+          [
+            "GHSA-p8hg-wgxh-3m7x",
+            "7.5（High）",
+            "ディスカバリーに頼るOAuth対応MCPサーバーを攻撃者が運用または侵害",
+            "内部ホストやクラウドメタデータへのSSRFと応答の読み取り"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 6,
+        "caption": "影響版と修正版。GHSA-pr9m-xfj5-j534を除く4件に共通。出典：BerriAI/litellmのGitHubセキュリティ勧告各件",
+        "headers": [
+          "リリース系列",
+          "影響版",
+          "修正版"
+        ],
+        "rows": [
+          [
+            "1.108以前",
+            "1.108.33未満",
+            "1.108.33"
+          ],
+          [
+            "1.109から1.112",
+            "1.109.0から1.112.9未満",
+            "1.112.9"
+          ],
+          [
+            "1.113",
+            "1.113.0から1.113.7未満",
+            "1.113.7"
+          ],
+          [
+            "1.114",
+            "1.114.0から1.114.1未満",
+            "1.114.1"
+          ],
+          [
+            "プライベートレジストリ（エンタープライズ）",
+            "v1.108.23-lts-enterprise.1、v1.112.1-enterprise.1より前",
+            "v1.108.23-lts-enterprise.1、v1.112.1-enterprise.1以降に修正済み"
+          ],
+          [
+            "GHSA-pr9m-xfj5-j534のみ（無認証経路）",
+            "1.108.21未満、1.109.0から1.111.1未満",
+            "1.108.21、1.111.1（無認証経路のみを塞ぐ）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub Security Advisories（BerriAI/litellm）",
+        "title": "Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials (GHSA-6g5v-v6mm-qqfv)",
+        "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv"
+      },
+      {
+        "site": "GitHub Security Advisories（BerriAI/litellm）",
+        "title": "Unauthenticated proxy_admin takeover via failed-authentication spend-log query injection (GHSA-pr9m-xfj5-j534)",
+        "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534"
+      },
+      {
+        "site": "GitHub Security Advisories（BerriAI/litellm）",
+        "title": "Authenticated spend-log query injection yields proxy_admin, and a custom_code guardrail escapes its sandbox to the container (GHSA-w3rf-r5cc-8jcg)",
+        "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg"
+      },
+      {
+        "site": "GitHub Security Advisories（BerriAI/litellm）",
+        "title": "Unauthenticated requests can add arbitrary spend to the proxy's ledger through a guardrail cost in request metadata (GHSA-9wxp-g93x-vmcv)",
+        "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-9wxp-g93x-vmcv"
+      },
+      {
+        "site": "GitHub Security Advisories（BerriAI/litellm）",
+        "title": "OAuth endpoints taken from an MCP server's discovery document let unauthenticated callers send proxy requests to internal hosts (GHSA-p8hg-wgxh-3m7x)",
+        "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-p8hg-wgxh-3m7x"
+      }
+    ]
+  },
+  "prime-intellect-intellect-4-2026": {
+    "body": [
+      "Prime Intellectはオープンウェイトモデル**INTELLECT-4**を公開した。Mixture-of-Experts（MoE）で総パラメータは284B、推論時に使うアクティブパラメータは13Bである。文脈長は100万トークンで、入力と出力はテキストのみに対応する。重みはMXFP8版とBF16版がHugging Faceで別々に公開され、ライセンスはMITである。",
+      "このモデルは実行環境と合わせて設計されている。Prime IntellectはINTELLECT-4を、長時間のエージェント作業向けハーネス**Prime Agent**のために共設計し、再帰的言語モデル（recursive language model、RLM）として訓練したと説明する。モデルは永続するPythonカーネルにコードを書き、コードからツールを呼び、部分作業をサブエージェントに委譲する。自分の文脈を圧縮して、文脈長の先まで作業を続ける。",
+      "基盤モデルはDeepSeek-V4-Flash-Baseで、事前学習から作り直したモデルではない。Prime Intellectはデータ生成、教師あり微調整（SFT）、非同期の強化学習、評価まで事後学習の全工程を自社のModel Factoryで行ったとしている。データ生成の仕組みであるData Factoryは、課題の提案、解答、レビューを行い、参照モデルで難易度を調整する。同社はこれでSFT用に520万件の系列と、強化学習用に約2万1400件の課題を作ったと公表した。対象はソフトウェア開発、ターミナル作業、企業向けの知識作業、科学である。",
+      "強化学習はB200 GPUを456基使い、9.5日で1130ステップ進んだ。ロールアウトは500万件を超え、同時実行は2万件を超えたという。各ロールアウトは個別のmicroVMで動き、ピーク時には6万件を超えるサンドボックスが稼働した。1件のロールアウトは最長48時間に及ぶため、推論、訓練、調整を分離した構成にしたという。推論の強さはlow、high、maxの3段階で、1回の訓練で3段階すべてを学習した。DeepSWEではmaxが38.0%から56.6%へ上がったとされる。ただし56.6%は最後の5チェックポイントの平均であり、後述する評価表の58.0とは集計方法が異なる。",
+      "公式のベンチマーク表では、INTELLECT-4は知識作業と自動化の課題で強く、コーディングでは同規模以上の競合に及ばない項目もある。数値はすべてPrime Intellectの自己申告であり、第三者による再現は確認できていない。測定条件も対称ではない。INTELLECT-4は共設計したRLMハーネスで評価し、競合モデルはClaude Code、Pi、DeepSeek Harnessといった本番用ハーネスで評価した。各モデルとも最高の推論設定と推奨サンプリングで評価したとされる。競合のスコアには、モデルやベンチマークの作者が公表した値と、Prime Intellectが自社で測った値のうち高いほうを採用している。したがって表は、モデル単体の性能比較ではなく、モデルと実行環境を組み合わせた結果として読む必要がある。",
+      "項目ごとにみると、AutomationBench v1.0.6は74.5、APEX-Agents 1.1のpass@1は64.3、テキストのみのHLE-Diamondは68.3で、いずれも表の6モデル中で最も高い。一方、DeepSWE 1.1は58.0で、Inkling 2 Smallの72.1とGLM-5.3 Flashの63.7を下回る。Terminal-Bench 2.1は81.0で、GLM-5.3 Flashの84.3、DeepSeek-V4-Flash-0731の82.7、Inkling 2 Smallの81.3より低い。基盤を共有するDeepSeek-V4-Flash-0731との比較では、DeepSWE、AutomationBench、APEX-Agents、HLE-Diamondで上回り、Terminal-Bench 2.1で下回る。PDFを読むGDP.pdf 1.0は16.3で、6モデル中2位だった。この課題では、LiteParseがPDFから抽出したテキストを読ませている。",
+      "利用方法は重みを自分で動かす方法と、APIで呼ぶ方法がある。Prime IntellectのPrime InferenceはOpenAI互換APIで、reasoning_effortにlow、high、maxを指定できる。OpenRouterでは、Prime Intellect自身が提供する有料版が100万トークンあたり入力0.10ドル、出力0.40ドル、キャッシュ読み取り0.01ドルである。無料版も用意されているが、レート制限がある。自分で配信する場合はvLLMを使う。ただし対応はvLLMのmainブランチに入った段階で、正式版では0.37.0で対応予定とされる。それまではnightlyビルドが必要である。Jinjaのチャットテンプレートは持たず、プロンプトの描画には同社のrenderersライブラリを使う。推奨サンプリングはtemperature 1.0、top-p 0.95である。",
+      "重みと一緒に、訓練に使った基盤も公開された。非同期の強化学習とSFTを行うprime-rl、強化学習の環境と評価のためのverifiers、RLMハーネスのPrime Agentである。モデルカードには訓練で使った最小構成のnano-rlmと、プロンプト描画のrenderersも挙げられている。Prime Intellectはモデルと訓練基盤を合わせて公開することで、オープンなエージェント向け事後学習を再現できる基盤を提供したいとしている。",
+      "読み手が押さえるべき留保は2つある。1つは、ベンチマークが自己申告で、独立した検証が確認できていないことである。もう1つは、公式表の数値がPrime Agentと組み合わせた条件で測られており、別のハーネスで同じ性能が出るかは公式表からは分からないことである。INTELLECT-4の価値は重みだけではなく、ハーネス、訓練基盤、評価の仕組みまで含めた一式として評価する必要がある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "INTELLECT-4の仕様。出典はPrime Intellect公式ブログとHugging Faceのモデルカード",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "構成",
+            "MoE、総数284B、アクティブ13B"
+          ],
+          [
+            "基盤モデル",
+            "DeepSeek-V4-Flash-Base"
+          ],
+          [
+            "文脈長と対応形式",
+            "100万トークン、テキストのみ"
+          ],
+          [
+            "推論の強さ",
+            "low、high、maxの3段階"
+          ],
+          [
+            "重みとライセンス",
+            "MXFP8版とBF16版を公開、MITライセンス"
+          ],
+          [
+            "想定する実行環境",
+            "Prime Agent（RLMハーネス）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "公式ベンチマーク（自己申告、第三者による再現は未確認。公式表の6モデルから4モデルを抜粋）。INTELLECT-4は共設計したRLMハーネス、競合はClaude Code等の本番用ハーネスで評価し、競合の値は公表値とPrime Intellectの自社測定値の高いほうを採用。出典はPrime Intellect公式ブログ",
+        "headers": [
+          "ベンチマーク",
+          "INTELLECT-4",
+          "GLM-5.3 Flash",
+          "DeepSeek-V4-Flash-0731",
+          "Inkling 2 Small"
+        ],
+        "rows": [
+          [
+            "DeepSWE 1.1",
+            "58.0",
+            "63.7",
+            "54.4",
+            "72.1"
+          ],
+          [
+            "Terminal-Bench 2.1",
+            "81.0",
+            "84.3",
+            "82.7",
+            "81.3"
+          ],
+          [
+            "AutomationBench v1.0.6",
+            "74.5",
+            "70.0",
+            "65.3",
+            "64.1"
+          ],
+          [
+            "APEX-Agents 1.1（pass@1）",
+            "64.3",
+            "52.8",
+            "55.3",
+            "56.2"
+          ],
+          [
+            "HLE-Diamond（テキストのみ）",
+            "68.3",
+            "42.9",
+            "63.9",
+            "64.3"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Prime Intellect",
+        "title": "INTELLECT-4",
+        "url": "https://www.primeintellect.ai/blog/intellect-4"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "PrimeIntellect/INTELLECT-4（MXFP8版モデルカード）",
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+      },
+      {
+        "site": "Hugging Face",
+        "title": "PrimeIntellect/INTELLECT-4-BF16（BF16版モデルカード）",
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16"
+      },
+      {
+        "site": "OpenRouter",
+        "title": "Prime Intellect: INTELLECT-4（有料版の価格）",
+        "url": "https://openrouter.ai/prime-intellect/intellect-4"
+      },
+      {
+        "site": "OpenRouter",
+        "title": "Prime Intellect: INTELLECT-4 (free)（無料版）",
+        "url": "https://openrouter.ai/prime-intellect/intellect-4:free"
+      }
+    ]
+  },
+  "microsoft-pqc-migration-2027-2026": {
+    "body": [
+      "Microsoftは12月18日、重要な製品とサービスをハイブリッド暗号へ移す目標を、2029年から**2027年末**へ2年前倒しすると発表した。ハイブリッド暗号は、現在使われている古典暗号と耐量子暗号（PQC）のように複数のアルゴリズムを併用する方式で、標準が変わったときにアルゴリズムを更新しやすくする狙いもある。2029年という目標は同社が6月に示していたもので、今回の発表では計画とロードマップの詳細を2027年1月下旬に公表するとしている。移行対象となる製品とサービスの一覧は、今回の発表には含まれていない。",
+      "前倒しの理由としてMicrosoftが新たに挙げたのは、量子計算機の進展だけではない。フロンティアAIラボの最近の発見により、AIが暗号の基盤にある数学への新しい攻撃を見つけられることが分かり、現行の古典暗号に重大な弱点が見つかるリスクが高まったためだと説明している。PQCへの移行はもともと将来の量子計算機による攻撃への備えとして進められてきたが、AIによる研究の加速が、移行を急ぐ理由に加わった形だ。今回の発表は、特定のアルゴリズムが破られたとは述べていない。影響を受けるアルゴリズム名も公表されていない。",
+      "Microsoftは今月上旬、PQCへの移行加速を支持する業界の共同声明にも加わっていた（既報）。AnthropicとOpenAIは12月5日、未公開モデルのテスト中にインターネット暗号の一部の弱点をそれぞれ発見したと公表し、自社システムの耐量子移行を2027年上半期へ前倒ししている。Microsoftの今回の発表は同社自身の計画の表明であり、移行の進み具合について独立した検証は確認できていない。",
+      "これまでの取り組みとして、Microsoftは2014年にPQCの研究を始め、2023年に製品・サービス・インフラを横断するQuantum Safe Program（QSP）を設けたと説明する。米国立標準技術研究所（NIST）と国際標準化機構（ISO）の標準化作業やOpen Quantum Safeプロジェクトに貢献してきたほか、Windows、Azure Linux、.NETなどで使われる中核の暗号ライブラリSymCryptにはPQCの機能を実装済みだという。同社が共同設計しISOで標準化された格子暗号方式FrodoKEMの研究と標準化も続けるとしている。",
+      "業界連携では、Microsoftが12月18日にLinux FoundationのプロジェクトであるPost-Quantum Cryptography Alliance（PQCA）に加盟した。PQCAは2024年に設立され、量子計算機による攻撃に耐える暗号の開発と普及を進めている。Microsoftは加盟各社とともに、アプリケーションを書き直さずに暗号アルゴリズムを変更できるようにする「暗号アジリティ」の業界標準づくりに取り組む。現在はアルゴリズムの置き換えに、対象の特定、書き直し、再テスト、再配備が必要になる場合があり、設定の更新で切り替えられるようにすることが目標だ。",
+      "顧客向けの支援も用意する。2027年初めに、Microsoft Security Exposure ManagementとMicrosoft Perceptionへ、暗号資産の棚卸しとPQCへの対応状況を把握するための機能を導入する。証明書、アルゴリズム、ライブラリ、依存関係をアプリケーション、インフラ、ソースコードにわたって洗い出し、古い暗号や弱い暗号がどこで使われているか、どの資産が影響を受けるか、どこから現代化すべきかを示すという。ソースコードについては、暗号に関わるリスクを見つけてGitHubのコードスキャン警告として出すMDASHの機能も案内している。",
+      "Microsoftは顧客に対して、暗号の移行をほかのサイバーセキュリティの優先課題と同じように扱い、今から計画を始めるよう求めている。具体的には、プロトコル、システム、アルゴリズムの棚卸しを継続的に更新し、PQC標準に基づくハイブリッド暗号へ移すこと、すべてのネットワークでTLS 1.3のような現代的なプロトコルを使うこと、インターネットに面したインフラや機微なデータの経路を優先することを挙げた。期限までに更新・置き換え・廃止のいずれもできないシステムは、ネットワークのほかの部分から切り離し、アクセスを制限して監視するよう勧めている。",
+      "同じ12月に、Cloudflareは全製品と社内インフラの完全なPQC化を2027年末までに行う計画を示し、AnthropicとOpenAIは自社システムの移行完了を2027年上半期としている。Microsoftの目標は「重要な製品とサービス」のハイブリッド暗号への移行であり、対象範囲の定義が各社で異なるため、期限だけを並べて進み具合を比べることはできない。計画とロードマップの詳細は2027年1月下旬に示される予定だが、対象製品の一覧が含まれるかは公表されていない。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "MicrosoftのPQC移行目標の変更と今後の節目（出典: Microsoft Security Blog、2026年12月18日）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "従来の目標（2026年6月に公表）",
+            "重要な製品とサービスのハイブリッド暗号への移行を2029年までに行う"
+          ],
+          [
+            "新しい目標（2026年12月18日発表）",
+            "同じ移行を2027年末までに行う（2年前倒し）"
+          ],
+          [
+            "2027年1月下旬",
+            "計画とロードマップの詳細を公表する予定"
+          ],
+          [
+            "2027年初め",
+            "Security Exposure ManagementとMicrosoft Perceptionに暗号資産の棚卸しとPQC対応状況の機能を導入する予定"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "顧客向けに示された支援と推奨事項（出典: Microsoft Security Blog、2026年12月18日）",
+        "headers": [
+          "区分",
+          "内容"
+        ],
+        "rows": [
+          [
+            "棚卸し",
+            "証明書、アルゴリズム、ライブラリ、依存関係を洗い出し、古い暗号や弱い暗号の使用箇所と影響範囲を示す"
+          ],
+          [
+            "移行先",
+            "PQC標準に基づくハイブリッド暗号。ネットワークではTLS 1.3のような現代的なプロトコルの使用を推奨"
+          ],
+          [
+            "優先順位",
+            "インターネットに面したインフラ、機微なデータが通る経路、リモートアクセス経路、事業に欠かせないシステム"
+          ],
+          [
+            "更新できないシステム",
+            "ネットワークのほかの部分から切り離し、アクセスを制限して監視する"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Microsoft Security Blog",
+        "title": "Accelerating the transition to stronger cryptography",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+      },
+      {
+        "site": "Microsoft Responds",
+        "title": "Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline",
+        "url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/"
+      }
+    ]
+  },
+  "openai-bsd-conjecture-rank-equality-claim-2026": {
+    "body": [
+      "OpenAIは12月20日10時19分（日本時間）、公式GitHubリポジトリopenai/mathのプルリクエスト#10をマージし、数学原稿4本とそのLean形式化を追加した。中心の原稿はミレニアム懸賞問題の一つであるBirch and Swinnerton-Dyer（BSD）予想について、有理数体上のすべての楕円曲線で階数等式が成り立つと主張する896頁の論文である。著者は「OpenAI」のみで、個人の著者名はない。公開されたのは証明の主張とその材料であり、証明が正しいことの確認ではない。この区別が今回の読み方を決める。",
+      "BSD予想の階数等式とは、楕円曲線の有理点の群の階数（ねじれ部分を除いた独立な有理点の個数を表す数）が、そのL関数がs=1で零になる位数と一致するという主張である。Clay Mathematics Instituteはこの予想を7つのミレニアム懸賞問題の一つに挙げ、賞金100万ドルを設定している。階数が0かどうかは有理点が有限個か無限個かに対応するため、等式は「有理点の多さ」を解析的な量から読み取る予測になっている。これまでは解析的階数が0または1の場合など、限られた場合にしか証明されていなかった。",
+      "追加されたのはfamily 386と呼ばれる原稿群で、本体のほかに随伴する3本を含む。Tate–Shafarevich群の有限性、楕円曲線のRiemann仮説とその対称冪、正標数における因子に対するTate予想である。4本の合計は2,569頁にのぼる。本体原稿のREADMEは、本体が階数等式の両向きの不等式を、対称冪とTate–Shafarevich群に関する原稿の結果を使って別々に示す構成だと説明している。つまり主張は1本の論文で閉じておらず、随伴原稿の正しさにも依存する。依存は今回の原稿群だけにも閉じていない。Tate–Shafarevich群の原稿は、12月11日に追加されたDedekindゼータ関数の拡張リーマン予想に関する原稿にも依存すると説明されている。",
+      "主張の範囲にも線引きがある。プルリクエスト本文と原稿の説明は、階数等式が成り立っても、L関数の主係数（leading coefficient）の値は一般には未確定のままだと明記している。主係数まで含む完全なBSD公式は、今回の主張には入っていない。完全な公式については低Selmer余階数の場合を扱った10月の既存原稿と、大域関数体の場合を扱う今回のTate予想の原稿が別に置かれている。ただし階数等式そのものは、Wilesによるミレニアム懸賞問題の公式命題であり、主係数の公式はそれを超える精密化された予想だと原稿自身が位置づけている。主張の範囲は懸賞問題に届いているが、検証と承認を欠く現段階では「解いた」とは書けない。",
+      "Lean形式化も付属する。新規ファイル23,624件のうち23,600件がLeanソースで、Comparatorの定理文は6件ある。形式化の範囲説明では階数等式、Tate–Shafarevich群の有限性、楕円曲線のRiemann仮説、大域関数体での完全なBSD公式、有限体上の2次元以下の滑らかな射影スキームに対する因子のTate予想が対象とされる。一方で、対称冪への拡張は形式化の外にある。提出者はプルリクエスト本文で「LeanもComparatorもローカルで実行していない」と明記している。提出者が行ったのは、6件のComparator定理文の見出しが解法側と空白の正規化後に一致することの比較までで、機械検証が通ったことは示されていない。",
+      "リポジトリのREADMEも受け取り方に注意を促す内容になっている。原稿は「名前を公表していないOpenAI内部モデル」が作ったものとされ、「推敲された学術論文というより、生の研究データとして理解するのがよい」と書かれている。形式化されていない結果の一部には問題がありうること、検証の段階が結果ごとに異なることも明記されている。生成過程については、ほとんどの結果が未公開の内部モデルを使い、平均でChatGPT Proの思考計算3時間分、評価全体で約4,000問を出題したという一般的な説明がある。ただしモデル名は公表されておらず、今回の原稿群に固有の生成過程の公式説明は確認できない。",
+      "公開直後、OpenAIのSam Altman氏とGreg Brockman氏がXでこの原稿を共有したと複数の二次報道が伝えている。Brockman氏は「BSD予想の証明」と呼んだとされる。ただし本稿ではXの投稿そのものを確認できておらず、投稿URLも特定できていないため、この点は二次報道経由の情報として扱う。経営陣の共有は注目を集める材料ではあっても、証明の正しさの根拠にはならない。",
+      "現時点で確認できる検証状況は次のとおりである。査読はなく、独立した数学者が証明を確認したという公表も確認できていない。Clay Mathematics Instituteのページでも、この予想は未解決の問題として扱われたままである。当サイトが12月12日分で報じた[拡張リーマン予想・abc予想などの原稿追加](?a=openai-math-riemann-abc-schanuel-2026)でも、Lean未実行の明記が論点になった。今回も構図は同じで、主張の大きさに対して、第三者が追試できる形での検証結果がまだ付いていない。なお、[Astraによる数学の未解決問題10件の解決](?a=openai-astra-ten-open-math-problems-lean-proofs-2026)のように、Lean証明書の公開自体は検証可能性を高めるが、それは実際にコンパイルと検査を通して初めて意味を持つ。",
+      "次に見るべき点は明確である。第三者がLean形式化を実際にビルドし、Comparatorの検査を通せるかどうか。数論の専門家が原稿の主要な補題を読み、誤りや不足を指摘するかどうか。そしてOpenAIが訂正や追補を出すかどうかである。896頁の本体と随伴原稿、23,600件のLeanファイルという物量は、主張が検証可能な形で置かれたことを示す。だが物量そのものは正しさの証明ではない。階数等式という懸賞問題の命題そのものへの主張と、それが検証を経て「解決」と認められることは、別の段階として切り分けて読む必要がある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "2026年12月20日にopenai/mathへ追加された原稿4本（family 386）。頁数は各PDFの実測。出典：openai/mathプルリクエスト#10および各原稿PDF",
+        "headers": [
+          "原稿",
+          "頁数",
+          "主張の内容"
+        ],
+        "rows": [
+          [
+            "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ",
+            "896",
+            "有理数体上のすべての楕円曲線で、階数がL関数のs=1での零点の位数に一致する"
+          ],
+          [
+            "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields",
+            "606",
+            "数体上のアーベル多様体のTate–Shafarevich群が有限である"
+          ],
+          [
+            "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers",
+            "988",
+            "楕円曲線とその対称冪に対するRiemann仮説"
+          ],
+          [
+            "The Tate conjecture for divisors in positive characteristic",
+            "79",
+            "正標数における因子に対するTate予想。大域関数体では完全なBSD公式も導くとされる"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "主張と検証状況の切り分け。出典：openai/mathプルリクエスト#10、README、Lean形式化の範囲説明（lean/docs/386.md）",
+        "headers": [
+          "項目",
+          "確認できること",
+          "確認できていないこと"
+        ],
+        "rows": [
+          [
+            "証明の対象",
+            "階数等式のみ。主係数は一般には未確定と明記",
+            "主係数まで含む完全なBSD公式（有理数体上）"
+          ],
+          [
+            "Lean形式化",
+            "新規23,624ファイル中23,600件がLeanソース、Comparator定理文6件",
+            "提出者はLeanもComparatorもローカルで実行していないと明記。機械検証の通過は未提示"
+          ],
+          [
+            "著者と生成過程",
+            "著者は「OpenAI」のみ。名前を公表していない内部モデルによる生成とREADMEに記載",
+            "モデル名と、今回の原稿群に固有の生成過程"
+          ],
+          [
+            "外部の検証",
+            "原稿と形式化が公開され、第三者が検証できる形にある",
+            "査読、独立した数学者による確認、Clay Mathematics Instituteによる解決の認定"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub（openai/math）",
+        "title": "Add December 19 mathematics manuscripts and Lean formalizations（プルリクエスト#10）",
+        "url": "https://github.com/openai/math/pull/10"
+      },
+      {
+        "site": "GitHub（openai/math）",
+        "title": "README（原稿の位置づけと生成過程の説明）",
+        "url": "https://github.com/openai/math/blob/main/README.md"
+      },
+      {
+        "site": "GitHub（openai/math）",
+        "title": "history.md（2026年12月19日追加分の説明）",
+        "url": "https://github.com/openai/math/blob/main/history.md"
+      },
+      {
+        "site": "GitHub（openai/math）",
+        "title": "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ（原稿PDF）",
+        "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf"
+      },
+      {
+        "site": "GitHub（openai/math）",
+        "title": "Lean形式化の範囲説明（lean/docs/386.md）",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+      },
+      {
+        "site": "Clay Mathematics Institute",
+        "title": "Birch and Swinnerton-Dyer Conjecture（ミレニアム懸賞問題の公式ページ）",
+        "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+      },
+      {
+        "site": "Clay Mathematics Institute",
+        "title": "Millennium Problems（未解決問題の一覧）",
+        "url": "https://www.claymath.org/millennium-problems/"
       }
     ]
   }
