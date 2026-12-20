@@ -5,8 +5,24 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-18T15:00:00Z</updated>
+  <updated>2026-12-20T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Anthropic、次期OpusでLLM事前学習研究をブロック　公開モデルの訓練も抑制</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-pretraining-research-safeguards-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-pretraining-research-safeguards-2026:2026-12-20</id>
+    <updated>2026-12-20T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>反発として公開されたAnthropic除外ライセンスMITNC-1.0について追記した</summary>
+  </entry>
+  <entry>
+    <title>【追記】日本政府、AI法改正のとりまとめ案を公表 — 高性能AIに安全確保・報告義務、命令違反に罰則へ</title>
+    <link rel="alternate" type="text/html" href="?a=japan-ai-law-revision-draft-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:japan-ai-law-revision-draft-2026:2026-12-20</id>
+    <updated>2026-12-20T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>パブリックコメントの開始と締切について追記した</summary>
+  </entry>
   <entry>
     <title>【追記】Anthropic が「Enterprise Frontier Safeguards」を発表 — 監視用データを顧客自身のクラウドに保存、ただし閲覧権はAnthropic側に残る</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-enterprise-frontier-safeguards-2026#article-history"/>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-22T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>上場2日目の2026年11月20日、ANT は前日終値 97.17ドルから 8.5% 下げて 88.91ドルで引けた（同日に 追記 もあり）</summary>
-  </entry>
-  <entry>
-    <title>【追記】「Claude と解いた」と Anthropic の数学者がリーマン予想の証明を主張、同日に「人間だけ」の証明も登場、どちらも未検証</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-riemann-hypothesis-claude-proof-claim-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-riemann-hypothesis-claude-proof-claim-2026:2026-11-22</id>
-    <updated>2026-11-22T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月21日、Lean と Mathlib のコミュニティが共同声明を出し、Alpöge 氏の証明が正しいと認証した</summary>
-  </entry>
-  <entry>
-    <title>【追記】DeepSeek がアプリの機能一式を API で開放した。何が変わり、費用はいくらで、データはどこへ行くのか</title>
-    <link rel="alternate" type="text/html" href="?a=deepseek-app-suite-api-meaning-cost-data-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:deepseek-app-suite-api-meaning-cost-data-2026:2026-11-22</id>
-    <updated>2026-11-22T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月18日12時（北京時間）から、モデル呼び出しの中で起きるサーバー側の検索・ページ取得のツール呼び出しは、別料金ではなくなった</summary>
   </entry>
 </feed>

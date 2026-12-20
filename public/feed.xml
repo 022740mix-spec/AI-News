@@ -56,6 +56,38 @@
     <summary>12月18日前後の各CLI更新は、機能追加と並んで権限とサンドボックスの境界を締める変更が目立つ。Claude Code 2.1.353、Copilot CLI 1.0.129、OpenClaw 2026.12.15、Codex 0.179.0、Antigravity CLI 1.6.1の実質的な変更と、auto modeの2027年2月16日期限をまとめる。</summary>
   </entry>
   <entry>
+    <title>LiteLLMプロキシにセキュリティ勧告5件、仮想キー1つでマスターキー窃取（CVSS 9.9）、無認証の管理者乗っ取り経路も</title>
+    <link rel="alternate" type="text/html" href="?a=litellm-five-vulnerabilities-master-key-2026"/>
+    <id>tag:ai-tool-news.jp,2026:litellm-five-vulnerabilities-master-key-2026</id>
+    <published>2026-12-20T15:00:00Z</published>
+    <updated>2026-12-20T15:00:00Z</updated>
+    <summary>LiteLLMは12月18日、プロキシに関するGitHubセキュリティ勧告（GHSA）5件を公表した。最重大のGHSA-6g5v-v6mm-qqfv（CVSS 9.9）では、単一モデルに制限された仮想キーでも、プロバイダAPIキーやマスターキーを含む環境変数を読み取れる。無認証で管理者権限を奪う経路（CVSS 9.8）も含まれ、修正版は1.108.33、1.112.9、1.113.7、1.114.1。更新に加え、キー類のローテーションと管理者アカウントの監査が必要になる。</summary>
+  </entry>
+  <entry>
+    <title>Prime Intellect、実行環境と共設計したオープンウェイト「INTELLECT-4」を公開</title>
+    <link rel="alternate" type="text/html" href="?a=prime-intellect-intellect-4-2026"/>
+    <id>tag:ai-tool-news.jp,2026:prime-intellect-intellect-4-2026</id>
+    <published>2026-12-20T15:00:00Z</published>
+    <updated>2026-12-20T15:00:00Z</updated>
+    <summary>総数284B・アクティブ13BのMoEで、文脈は100万トークン、テキストのみ。DeepSeek-V4-Flash-Baseを基盤に事後学習し、Prime Agent向けの再帰的言語モデルとして訓練した。重みはMITライセンスで公開された。</summary>
+  </entry>
+  <entry>
+    <title>Microsoft、耐量子暗号への移行を2027年末へ2年前倒し — 理由は量子計算機に加え、AIが現行暗号への新しい攻撃を見つけうること</title>
+    <link rel="alternate" type="text/html" href="?a=microsoft-pqc-migration-2027-2026"/>
+    <id>tag:ai-tool-news.jp,2026:microsoft-pqc-migration-2027-2026</id>
+    <published>2026-12-20T15:00:00Z</published>
+    <updated>2026-12-20T15:00:00Z</updated>
+    <summary>Microsoftは12月18日、重要な製品とサービスを古典暗号と耐量子暗号（PQC）を組み合わせるハイブリッド暗号へ移す目標を、2029年から2027年末へ2年前倒しすると発表した。フロンティアAIラボの最近の発見により、AIが現行暗号の数学的基盤への新しい攻撃を見つけうることが分かり、重大な弱点が見つかるリスクが高まったためだという。計画とロードマップの詳細は2027年1月下旬に示す。対象製品の一覧は今回公表されていない。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、BSD予想の階数等式を証明したとする原稿群を公開 — 主係数は未確定、Leanは未実行で独立検証なし</title>
+    <link rel="alternate" type="text/html" href="?a=openai-bsd-conjecture-rank-equality-claim-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-bsd-conjecture-rank-equality-claim-2026</id>
+    <published>2026-12-20T15:00:00Z</published>
+    <updated>2026-12-20T15:00:00Z</updated>
+    <summary>OpenAIは12月20日10時19分（日本時間）、公式GitHubリポジトリopenai/mathに、Birch and Swinnerton-Dyer（BSD）予想の階数等式を証明したとする原稿4本（計2,569頁）とLean形式化を追加した。階数等式はミレニアム懸賞問題の公式命題そのもので、主係数まで含む精密化された公式は今回の主張に入っていない。ただし提出者はLeanもComparatorもローカルで実行していないと述べており、独立した数学者の確認も確認できていない。検証と承認を欠く現段階では「解いた」とは書けない。</summary>
+  </entry>
+  <entry>
     <title>Anthropic、次期OpusでLLM事前学習研究をブロック　公開モデルの訓練も抑制</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-pretraining-research-safeguards-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-pretraining-research-safeguards-2026</id>
