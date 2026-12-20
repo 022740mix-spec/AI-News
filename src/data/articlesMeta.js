@@ -23635,6 +23635,119 @@ export const ARTICLES_META = [
       "数学",
       "研究"
     ],
+    "pinned": false
+  },
+  {
+    "id": "anthropic-market-cap-2-trillion-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Anthropic、時価総額が終値ベースで初めて2兆ドルを突破、米国企業史上8社目　Nasdaq-100組み入れ発効の朝に",
+    "excerpt": "Anthropic（Nasdaq: ANT）は、きょう12月21日の市場開始前からのNasdaq-100構成銘柄入りを控えた12月18日の米国市場で前日比約13%高の155.07ドルで引け、上場来高値を更新した。Dow Jones Market Dataによると時価総額は終値・発行済み株式ベースで初めて2兆ドルを超え、米国企業としては史上8社目。11月19日の上場から約1か月、IPO価格83ドルから86.8%高い水準だ。",
+    "date": "2026-12-21",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Anthropic",
+      "Nasdaq-100",
+      "株式市場",
+      "上場"
+    ],
     "pinned": true
+  },
+  {
+    "id": "waico-first-council-plenary-shanghai-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "中国主導のWAICO、上海で第1回理事会全体会議を開き実質運営を開始 — 運営規則を採択し陳杰（Chen Jie）が初代事務総長に",
+    "excerpt": "中国が主導する世界人工知能協力機構（WAICO）は12月19日、上海で第1回理事会全体会議を開いた。新華社の報道によると、創始加盟国と関係国際機関の代表ら300人以上が出席し、理事会の議事規則、事務局の業務条例、財務条例を採択して初代事務総長を任命した。ケニア情報通信デジタル経済省は、理事会議長に馬朝旭（Ma Zhaoxu）、初代事務総長に陳杰（Chen Jie）が就いたと発表した。王毅外相はAIを「シリコンカーテン」を編む道具にすることに反対すると述べ、加盟国へのモデル構築や資金・人材面の支援策を示した。予算や事務局の人員、2027年の事業の詳細は公表されていない。",
+    "date": "2026-12-21",
+    "newsDate": "2026-12-19",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "中国AI",
+      "ガバナンス",
+      "国際"
+    ]
+  },
+  {
+    "id": "nvidia-nemotron-cascade-3-2026",
+    "type": "news",
+    "category": "model",
+    "title": "NVIDIA、エージェント型コーディング向けオープンウェイト「Nemotron-Labs Cascade-3-30B-A3B」を公開 — 総数約30B・活性約3B、文脈104万トークン",
+    "excerpt": "NVIDIAは12月18日、オープンウェイトモデルNemotron-Labs Cascade-3-30B-A3BをHugging Faceで公開した。総パラメータは約31.58B、トークンごとに活性化するのは約3Bで、文脈の上限は1,048,576トークンである。ライセンスはOpenMDW License Agreement 1.1で、Apache 2.0やMITではない。NVIDIAの自己申告ではTerminal Bench 2.1が85.3、SWE Verifiedが75.7だが、独立した再現は確認できていない。",
+    "date": "2026-12-21",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "NVIDIA",
+      "Nemotron",
+      "オープンウェイト",
+      "モデル",
+      "エージェント",
+      "ベンチマーク"
+    ]
+  },
+  {
+    "id": "hsbc-third-party-ai-agents-not-permitted-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "HSBC、第三者AIエージェントの顧客口座アクセスと取引を不許可に — 「identityなき権限なし、accountabilityなき行為なし」",
+    "excerpt": "HSBCは12月16日、第三者のAIエージェントが顧客口座にアクセスしデジタルバンキング上で取引することを許可しないと公表した。対象は支払い・預金・契約締結・無制限送金・セキュリティ設定変更・個人情報・委任権限そのもの。Chief AI OfficerのDavid Rice氏は同日の論考で、identityとaccountabilityの標準が整うまでの措置だと説明した。",
+    "date": "2026-12-21",
+    "newsDate": "2026-12-16",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "HSBC",
+      "エージェント",
+      "セキュリティ",
+      "金融",
+      "規制"
+    ]
+  },
+  {
+    "id": "openai-etched-kernel-optimization-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、Etched向け推論カーネルを自動開発 — 学習データにないアーキテクチャで28時間にrooflineの97%へ",
+    "excerpt": "OpenAIは12月18日、AIチップ企業のEtchedと協業し、自社モデルがEtchedのプログラミングモデルとアーキテクチャのドキュメントからKimi-K3のGated MLAカーネルを新規作成し、28時間でroofline（推定性能上限）の97%まで最適化したと発表した。数値はいずれもOpenAIの自己申告で、独立した検証は確認できていない。",
+    "date": "2026-12-21",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "OpenAI",
+      "Etched",
+      "推論",
+      "半導体",
+      "DeepSeek",
+      "Kimi"
+    ]
+  },
+  {
+    "id": "us-senate-chip-export-package-s6088-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる",
+    "excerpt": "米上院は12月20日未明（米東部時間、日本時間同日午後）、AIチップ輸出規制パッケージExport Controls Modernization Act（S.6088）を全会一致（unanimous consent）で可決し、下院へ送った。AI Overwatch Act、Chip Security Act、MATCH Actの3法案の条項を束ねたもので、先端AIチップの中国などへの輸出制限、輸出チップの位置検証、同盟国への半導体製造装置規制の同調を盛り込む。ただし成立したわけではなく、下院の可決と大統領の署名が残る。下院は12月21日（米時間）に審議する予定だとReutersなどが報じている。",
+    "date": "2026-12-21",
+    "newsDate": "2026-12-20",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "輸出規制",
+      "半導体",
+      "中国",
+      "NVIDIA"
+    ]
   }
 ];
