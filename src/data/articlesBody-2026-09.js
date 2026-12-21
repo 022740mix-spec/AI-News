@@ -429,7 +429,10 @@ const ARTICLES_BODY_2026_09 = {
       "Huang 氏は、Hugging Face が**オープンソース・オープンウェイトモデルを支持し続け、AI エコシステム全体に開かれたプラットフォームであり続ける**とコメントしている。具体的には、**Hugging Face の利用に NVIDIA 製コンピュートを必須としない**こと、**マルチクラウド・マルチアクセラレータ対応を継続する**ことを明言した。GPU最大手が、ベンダー中立を前提としてきたハブを買収するにあたり、こうしたコミットメントを明示的に打ち出した点は、それ自体が今回の買収に伴う懸念（特定チップベンダーへの依存が生じるのではないか、という業界の見方）を反映していると読める。",
       "## クロージングまでの論点",
       "買収は**規制当局の承認が条件**となっており、正式なクロージングは2027年前半が見込まれている。承認プロセスにおいて、AI インフラの中核的な配布拠点が GPU 最大手の傘下に入ることの競争上の影響が論点になる可能性がある。",
-      "**注記**: 本記事作成時点で、NVIDIA公式ブログ（blogs.nvidia.com）および米SEC提出書類（sec.gov）へは本稿の調査環境のネットワークポリシー上到達できなかった。ただし、上記の金額・日付・条件は、Bloomberg・CNBC・CNN Business・The Information・Forbes・Variety など独立した複数の主要メディアが一致して報じており、内容に矛盾は見られない。"
+      "**注記**: 本記事作成時点で、NVIDIA公式ブログ（blogs.nvidia.com）および米SEC提出書類（sec.gov）へは本稿の調査環境のネットワークポリシー上到達できなかった。ただし、上記の金額・日付・条件は、Bloomberg・CNBC・CNN Business・The Information・Forbes・Variety など独立した複数の主要メディアが一致して報じており、内容に矛盾は見られない。",
+      "規制審査の進み方に動きがあった。欧州委員会は12月21日のDaily News公報（MEX/26/2893）で、NVIDIAによるHugging Face買収をEU企業結合規則のもとで審査すると発表したと報じられている。この買収はEUの届出基準（売上高の閾値）に達しないため、もともと欧州委員会に自動的な管轄はなかった。NVIDIA自身が11月26日に同規則4条5項に基づく移管を申請し、ドイツ、アイルランド、イタリアの3か国で各国の競争法による審査の対象になりえた案件を、EU全体で一つの審査にまとめるよう求めた。欧州委員会が11月27日に全加盟国へ申請を送り、審査権限を持つ加盟国が15営業日の期限内に異議を出さなかったため、買収はEU規模の案件とみなされることになった。NVIDIAは今後、欧州委員会へ正式に届け出る必要があり、承認を得る前に買収を実行することはできない。今回の発表は管轄を確定させる手続き上の判断であり、買収を承認したものでも、競争上の懸念を具体的に示したものでもない。以上の経緯は欧州委員会の公報（MEX/26/2893）による。",
+      "米国でも政治側からの働きかけが出た。Elizabeth Warren、Chuck Schumer、Maria Cantwell、Adam Schiffの民主党上院議員4名は12月20日付で司法省反トラスト局へ書簡を送り、買収を厳密に審査し、独占禁止法に違反すると認められる場合は阻止するよう求めた。Warren議員事務所が12月21日に公表した内容によると、議員らはNVIDIAが高性能データセンターGPU市場の約9割を握るとしたうえで、競合が依存するプラットフォームを所有すれば、自社チップでよく動くモデルを検索結果や推奨で上位に置いたり、自社GPUを既定の選択肢にしたりして競合を不利にできると主張している。代替手段が形式上残るかではなく、乗り換え費用や技術的、経済的な障壁が上がるかを調べるよう求めた点も書簡の要点である。これらは議員らの主張と要請であり、司法省や裁判所が独占禁止法違反を認定したものではない。司法省の対応は確認できていない。",
+      "【追記 2026-12-22】欧州委員会がNVIDIAの移管申請を受けて買収審査を引き受けること（MEX/26/2893）と、民主党上院議員4名が司法省へ厳密な審査と違反時の阻止を求める書簡を送ったことを追記した。議員らの主張は認定ではなく、司法省の対応は未確認である。"
     ],
     "primarySources": [
       {
@@ -451,6 +454,21 @@ const ARTICLES_BODY_2026_09 = {
         "title": "Nvidia inks $13 billion deal to buy Hugging Face",
         "site": "CNN Business",
         "url": "https://www.cnn.com/2026/09/03/tech/nvidia-hugging-face-ai-acquisition"
+      },
+      {
+        "title": "Commission to assess the proposed acquisition of Hugging Face by NVIDIA、Daily News 21/12/2026 (MEX/26/2893)",
+        "site": "欧州委員会",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+      },
+      {
+        "title": "European Commission says it will review Nvidia's $12.93 billion Hugging Face deal（2026年12月21日、欧州委員会公報の引用）",
+        "site": "AI Tech Daily",
+        "url": "https://www.aitechdaily.com/eu-commission-review-nvidia-hugging-face-acquisition/"
+      },
+      {
+        "title": "Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA's Acquisition of Hugging Face and Block Transaction if it Finds Violations of Antitrust Law（2026年12月21日公表）",
+        "site": "Warren上院議員事務所",
+        "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/"
       }
     ]
   },
