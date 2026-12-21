@@ -5,8 +5,32 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-21T15:00:00Z</updated>
+  <updated>2026-12-22T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Anthropic、時価総額が終値ベースで初めて2兆ドルを突破、米国企業史上8社目　Nasdaq-100組み入れ発効の朝に</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-market-cap-2-trillion-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-market-cap-2-trillion-2026:2026-12-22</id>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Nasdaq-100組み入れ発効初日の12月21日終値が148.50ドル（前日比4.24%安、日中安値136.66ドル）だったことと…</summary>
+  </entry>
+  <entry>
+    <title>【追記】NVIDIA が Hugging Face を $12.93B で買収 — オープンモデルの中核ハブが、GPU最大手の傘下に</title>
+    <link rel="alternate" type="text/html" href="?a=nvidia-acquires-hugging-face-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:nvidia-acquires-hugging-face-2026:2026-12-22</id>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>欧州委員会がNVIDIAの移管申請を受けて買収審査を引き受けること（MEX/26/2893）と、民主党上院議員4名が司法省へ厳密な審査と違反時の阻止を求める書簡を送ったことを追記した</summary>
+  </entry>
+  <entry>
+    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-22</id>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>下院が12月21日にS.6088自体をsuspension手続きで可決して大統領へ送ったこと、署名が未確認で未成立であること…</summary>
+  </entry>
   <entry>
     <title>【追記】Anthropic が「FlashProve」を Apache 2.0 で公開 — 応答が特定のモデルの出力であることを、重みを明かさずに暗号で証明する試作。400B の MoE モデルで毎秒約110トークン、費用は通常の推論の約70〜95倍</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-flashprove-provable-inference-zksnark-llama-4-maverick-2026#article-history"/>
@@ -1182,29 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="monthly" label="月次見直し"/>
     <summary>月次見直し。本文のラインナップ（2026年9月30日時点の公式ドキュメントに基づく記述）は当時の記録として残し、その後の変化を記す</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】Gemini 3.8 Flash レビュー — 9/2 GA の Flash 世代最新モデル、長時間のソフトウェア開発とエージェント向け。Google 公表値では DeepSWE 73.7%、一方で Terminal-Bench 4.0 は 19.1%</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-3-8-flash-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-3-8-flash-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>世代の前進と月次見直し対象の付け替え</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】Gemini CLI レビュー — Google の OSS CLI、Gemini 3.5 Flash 対応。Pro 世代は GA 遅延が続く</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-cli#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-cli:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>月次見直し。(1) Gemini CLI の安定版は npm で v0.70.0（2026年11月21日時点）まで進んだ</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】GitHub Copilot CLI レビュー — `/fleet` 並列エージェント、Autopilot、`/model` 切替（Opus 5 / GPT-5.6 / MAI-Code-1-Flash）、AI Credits 従量課金対応</title>
-    <link rel="alternate" type="text/html" href="?a=github-copilot-cli#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:github-copilot-cli:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>月次見直し</summary>
   </entry>
 </feed>

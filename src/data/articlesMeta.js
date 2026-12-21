@@ -23749,7 +23749,7 @@ export const ARTICLES_META = [
       "エージェント",
       "マルチエージェント"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "us-senate-chip-export-package-s6088-2026",
@@ -23826,5 +23826,116 @@ export const ARTICLES_META = [
       "DeepSeek"
     ],
     "heroScope": "none"
+  },
+  {
+    "id": "anthropic-claude-opus-sonnet-5-6-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表 — 価格据え置きでSonnetは無料既定に、生物の閾値CB-2到達で公開を遅らせ分類器リダイレクトを拡大",
+    "excerpt": "Anthropicは12月21日、Claude Opus 5.6とSonnet 5.6を発表した。価格は据え置きでOpusが**$4/$20**、Sonnetが**$2/$10**（入力/出力、100万トークンあたり）、Sonnet 5.6は無料プランの既定モデルになった。FrontierCode 2.0 Mainは**57.6%**と52.1%、AA Intelligence Index v5.1は**65**と59と公表された。Opus 5.6は生物分野の閾値CB-2に到達したと判定され、防御策を強めるため公開が遅らされた。生物、暗号、事前学習の依頼は分類器が旧モデルへリダイレクトする。ホリデー期間は対象有料プランの利用枠が実質**2倍**になり、Claude Code 2.1.354でも両モデルが既定に切り替わった。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Opus 5.6",
+      "Sonnet 5.6",
+      "Claude Code",
+      "AI安全性"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "openai-voyager-gpt-ada-2026",
+    "type": "news",
+    "category": "model",
+    "title": "OpenAI、選定パートナー向け「Voyager」とGPT-Adaを発表 — RV64GCコア設計で参照比5.0倍、Copilotではプライベートプレビュー開始",
+    "excerpt": "OpenAIは12月21日、選定パートナー向けプログラム「OpenAI Voyager」と最初のモデル「GPT-Ada」を発表した。GitHub Copilotでは限られたBusiness／Enterprise顧客向けのプライベートプレビューが始まった。RV64GCコア設計では設計の**90%**が基準を満たし、推定スループットは参照コアの**5.0倍**、SemiAnalysisのGDPxでは**37.1**を記録したとOpenAIは述べている。カーネル最適化ではGPT-6.3 Astraのスループットが**30%以上**向上したという。一般提供の時期、価格、コンテキスト長は示されていない。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "OpenAI",
+      "マルチエージェント",
+      "GitHub Copilot",
+      "半導体"
+    ]
+  },
+  {
+    "id": "openai-gpt-6-2-cyber-daybreak-2026",
+    "type": "news",
+    "category": "model",
+    "title": "OpenAI、サイバー特化のGPT-6.2 Cyberを発表しDaybreakのアクセスを拡大 — ExploitBench Plusで82.7%、暗号研究向け試行も開始",
+    "excerpt": "OpenAIは12月21日、サイバーセキュリティ特化モデル「GPT-6.2 Cyber」を発表した。ExploitBench Plusでは任意コード実行に至った割合は **82.7%** で、Gemini Titanium の **63.5%** と Mythos 5.2 の **36.5%** を上回ったとする（OpenAI公表値、推論effortは未記載）。Daybreak Redの一部顧客にAmazon Bedrock経由を含めて提供し、Red全顧客には拒否を緩めたGPT-6.3 Astra、Blueではより多くの個人・企業にGPT-6 AstraとGPT-6.1 Solの試行を開く。暗号研究向けの試行「Daybreak for Cryptography」も始める。価格と一般提供の時期は未公表である。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "OpenAI",
+      "GPT-6",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "anthropic-claude-constitution-v2-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、Claude憲法v2を公開 — 役割と性格の2領域へ再構成しマルチエージェント協働の規範を新設、訓練・評価の技術報告も同時公開",
+    "excerpt": "Anthropicは12月21日、Claude憲法の更新版v2と、アラインメント訓練・評価の技術報告2本を公開した。v2は2026年1月のv1と方針が概ね同様で大幅に短縮され、**CC0 1.0**で公開された。構成は順位付けされた4つの価値から、役割「AI collaborator」と性格の2領域へ組み替えられ、安全の最優先は維持された。多数のAIエージェントとの自律協働の規範が新設され、不正への加担拒否と人間への報告が求められる一方、人間の重大な不正への無許可の内部告発は当面基本的に選択肢から外すとされた。訓練では接種プロンプトを**2026年10月19日**に本番訓練から除去していたことも明かされた。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI安全性",
+      "マルチエージェント"
+    ]
+  },
+  {
+    "id": "meta-muse-network-shared-spaces-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Meta、Muse同士を接続する「Muse Network」と共有Spacesを発表 — 共有範囲は利用者が選び、許可を超える共有は事前確認が初期設定",
+    "excerpt": "Metaは12月21日（米国時間、日本時間12月22日未明）、信頼する相手のMuseと自分のMuseを接続する「Muse Network」と、Spacesを共有して共同作業できる機能を発表した。Muse同士がカレンダーの照合や情報の伝達、計画の調整を担い、共有Spacesでは買い物リストや旅行計画、ムードボードなどを複数人で進められる。MetaはMuse提供地域すべてで利用可能にすると述べているが、日本での提供可否や開始時期は発表文に明記がない。暗号化チャネルや共有前の確認といったプライバシー説明はMetaの自己申告で、独立した検証は確認できていない。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Meta",
+      "Muse",
+      "エージェント",
+      "プライバシー",
+      "WhatsApp"
+    ]
+  },
+  {
+    "id": "jfrog-leaderboardcoup-fake-skills-2026",
+    "type": "news",
+    "category": "product",
+    "title": "JFrog、skills.shのランキングを乗っ取った悪性スキル約9,100件を公表 — 人気スキルの偽物がWindows情報窃取マルウェアを配布、監査はSafe判定も",
+    "excerpt": "JFrogは12月21日、skills.shのランキングを乗っ取った悪性スキル群「LeaderboardCoup」を公表した。確認できたのは**約9,100件**（surge.shの33サイトに3,778件、GitHubの448リポジトリに5,327件）で、人気スキルの名前と水増しとみられる**約1億140万件**のインストール数で「Hot」と「Trending」の上位を占めていた。入れるとWindows向け情報窃取マルウェアが実行され、ブラウザのパスワードやウォレット拡張機能のデータを狙う。skills.shの監査はsurge.sh側3,778件に結果自体がなく、ドロッパー搭載を確認したスキルが3つのスキャナーすべてでSafeと判定された例もあった。公表時点でもGitHub経由の新しい波が続いていたという。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "セキュリティ",
+      "マルウェア",
+      "サプライチェーン攻撃",
+      "エージェント"
+    ]
   }
 ];
