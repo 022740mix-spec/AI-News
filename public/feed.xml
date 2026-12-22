@@ -56,6 +56,38 @@
     <summary>JFrogは12月21日、skills.shのランキングを乗っ取った悪性スキル群「LeaderboardCoup」を公表した。確認できたのは約9,100件（surge.shの33サイトに3,778件、GitHubの448リポジトリに5,327件）で、人気スキルの名前と水増しとみられる約1億140万件のインストール数で「Hot」と「Trending」の上位を占めていた。入れるとWindows向け情報窃取マルウェアが実行され、ブラウザのパスワードやウォレット拡張機能のデータを狙う。skills.shの監査はsurge.sh側3,778件に結果自体がなく、ドロッパー搭載を確認したスキルが3つのスキャナーすべてでSafeと判定された例もあった。公表時点でもGitHub経由の新しい波が続いていたという。</summary>
   </entry>
   <entry>
+    <title>Moonshot AI、同社初のFlashモデルKimi K3.2 Flashを発表　100万トークンで画像・動画入力に対応、APIと重みは今後数週間</title>
+    <link rel="alternate" type="text/html" href="?a=moonshot-kimi-k3-2-flash-2026"/>
+    <id>tag:ai-tool-news.jp,2026:moonshot-kimi-k3-2-flash-2026</id>
+    <published>2026-12-22T15:00:00Z</published>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <summary>Moonshot AIは12月22日、同社初のFlashモデルKimi K3.2 Flashを発表した。コンテキスト長は100万トークンで、画像と動画の入力にネイティブに対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開される（全利用者まで最大12時間）。APIと重みの公開は今後数週間以内で、発表時点では未提供である。APIの予定価格は入力 $0.30 、出力 $1.20 （100万トークンあたり）、キャッシュ入力は $0.006 とされた。難しいタスクではK3.1 Proのほうが強いと同社自身が明記している。</summary>
+  </entry>
+  <entry>
+    <title>Mujin、シリーズDエクステンションで268億円を調達し累計864億円に — デンソーや東京センチュリーが新規引受、北米ではリース提携も</title>
+    <link rel="alternate" type="text/html" href="?a=mujin-series-d-extension-2026"/>
+    <id>tag:ai-tool-news.jp,2026:mujin-series-d-extension-2026</id>
+    <published>2026-12-22T15:00:00Z</published>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <summary>Mujinは12月22日、シリーズDエクステンションで総額268億円を調達したと発表した。内訳は第三者割当増資112億円とデットファイナンス156億円で、累計調達額は864億円に達した。累計とデットの総額には既存借入金のリファイナンスとコミットメントラインの融資枠が含まれる。新規引受先にはデンソー、東京センチュリー、三井住友信託銀行など7社が名を連ね、融資にはあおぞら銀行、商工組合中央金庫、みずほ銀行と三井住友信託銀行をアレンジャーとするシンジケートローンが含まれる。東京センチュリーとは北米での業務提携も結び、リースなどを組み合わせた導入スキームを共同で構築する。企業価値は公表されていない。</summary>
+  </entry>
+  <entry>
+    <title>AI IDEにフォルダを開くだけでコード実行の脆弱性が残存 — Pluto公表、Antigravity・Grok Build・Positronが未修正、VS Codeは11月に修正済み</title>
+    <link rel="alternate" type="text/html" href="?a=pluto-ai-ide-zero-click-rce-cve-2026-70094-2026"/>
+    <id>tag:ai-tool-news.jp,2026:pluto-ai-ide-zero-click-rce-cve-2026-70094-2026</id>
+    <published>2026-12-22T15:00:00Z</published>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <summary>Pluto Securityは12月21日、Microsoftが11月10日にVS Code 1.145.3で修正したCVE-2026-70094が、Antigravity IDE 2.8.0、Grok Build 3.34.14、Positron 2026.11.1-4で未修正だったと公表した。組み込みJavaScript Debugger経由でWorkspace Trustを回避し、信頼できないフォルダを開くだけで攻撃者コードが実行される。Devin Desktopは12月8日に修正済み、Kiroは修正部品を含むが未検証とされる。武器化されたPoCの存在をPlutoは確認したが、被害の確定は示されていない。Microsoft公式のCVSS 3.1は基本値8.8、一時値7.7である。</summary>
+  </entry>
+  <entry>
+    <title>Meta、耐量子暗号への移行を2027年末完了へ前倒し — AI支援の暗号解読で安全余裕が縮小、認証とトラストアンカーも対象に</title>
+    <link rel="alternate" type="text/html" href="?a=meta-pqc-migration-2027-2026"/>
+    <id>tag:ai-tool-news.jp,2026:meta-pqc-migration-2027-2026</id>
+    <published>2026-12-22T15:00:00Z</published>
+    <updated>2026-12-22T15:00:00Z</updated>
+    <summary>Metaは12月21日、耐量子暗号（PQC）への移行を加速し、計画済みの対策を2027年末までに完了すると公表した。AI支援の暗号解読で現行暗号の安全余裕が縮小したためで、暗号化だけでなく証明書や署名、トラストアンカーを含む認証も対象にする。ML-KEMとML-DSAのハイブリッドを中核に、HQCやSLH-DSAを取り入れられる暗号アジリティも重視する。WhatsAppのアプリとサーバ間は導入済みで、エンドツーエンド暗号化の1対1メッセージへの展開も始まり、2027年上半期に拡大する。旧期限と進捗率は公表されていない。</summary>
+  </entry>
+  <entry>
     <title>Anthropic、時価総額が終値ベースで初めて2兆ドルを突破、米国企業史上8社目　Nasdaq-100組み入れ発効の朝に</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-market-cap-2-trillion-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-market-cap-2-trillion-2026</id>
