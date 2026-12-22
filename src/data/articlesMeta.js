@@ -23955,7 +23955,7 @@ export const ARTICLES_META = [
       "Kimi K3.2 Flash",
       "Kimi Code"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "mujin-series-d-extension-2026",
@@ -23980,8 +23980,8 @@ export const ARTICLES_META = [
     "id": "pluto-ai-ide-zero-click-rce-cve-2026-70094-2026",
     "type": "news",
     "category": "product",
-    "title": "AI IDEにフォルダを開くだけでコード実行の脆弱性が残存 — Pluto公表、Antigravity・Grok Build・Positronが未修正、VS Codeは11月に修正済み",
-    "excerpt": "Pluto Securityは12月21日、Microsoftが11月10日にVS Code **1.145.3**で修正したCVE-2026-70094が、Antigravity IDE **2.8.0**、Grok Build **3.34.14**、Positron **2026.11.1-4**で未修正だったと公表した。組み込みJavaScript Debugger経由でWorkspace Trustを回避し、信頼できないフォルダを開くだけで攻撃者コードが実行される。Devin Desktopは12月8日に修正済み、Kiroは修正部品を含むが未検証とされる。武器化されたPoCの存在をPlutoは確認したが、被害の確定は示されていない。Microsoft公式のCVSS 3.1は基本値**8.8**、一時値**7.7**である。",
+    "title": "AI IDEのフォルダを開くだけでコード実行の脆弱性 — Positronは現行版で修正済み、Antigravityは未修正、Grok Buildは信頼確認が既定で無効（訂正・追記）",
+    "excerpt": "Pluto Securityは12月21日、Microsoftが11月10日にVS Code **1.145.3**で修正したCVE-2026-70094について、Antigravity IDE **2.8.0**、Grok Build **3.34.14**、Positron **2026.11.1-4**で脆弱性を確認したと公表した。ただしPositronは12月10日リリースの**2026.12.0-353**で修正済みであり、公表時点で現行版が未修正だったわけではない。12月22日の実ビルド監査では、Antigravity IDE **2.10.0**は未修正のままで、Grok Build **3.35.11**はコアに修正を含むものの、Workspace Trustが既定で無効のため、信頼確認を前提とする防御が働かないとされた。組み込みJavaScript Debugger経由でWorkspace Trustを回避し、信頼できないフォルダを開くだけで攻撃者コードが実行される。Devin Desktopは12月8日に修正済み、Kiroも1.7.61で修正済みと12月22日の監査で確認された。武器化されたPoCの存在をPlutoは確認したが、被害の確定は示されていない。Microsoft公式のCVSS 3.1は基本値**8.8**、一時値**7.7**である。",
     "date": "2026-12-22",
     "newsDate": "2026-12-21",
     "edition": "afternoon",
@@ -24016,6 +24016,111 @@ export const ARTICLES_META = [
       "暗号",
       "量子コンピュータ",
       "WhatsApp"
+    ]
+  },
+  {
+    "id": "anthropic-oss-scanner-results-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、OSS Scannerの初期結果を公表　594プロジェクトで報告85,077件、high/criticalの36%が修正済み",
+    "excerpt": "Anthropicは12月22日、無料・オプトイン型の脆弱性スキャナー「OSS Scanner」の初期結果を公表した。登録は**594プロジェクト**、12月15日時点の報告は**85,077件**で全体の**25%**が修正済み、high/critical **12,253件**のうち**4,378件（36%）**が修正された。修正までの中央値は全体**6.6日**、high/criticalで**4.7日**。外部専門家の再審査ではhigh/critical **100件中99件**がCVD基準を満たした。コストは推計**870万ドル**で、GitHub Security Advisories経由の報告など新機能も追加された。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "オープンソース",
+      "セキュリティ"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "metr-anthropic-agent-control-assessment-2026",
+    "type": "news",
+    "category": "research",
+    "title": "METR、Anthropic内部エージェントの監視を独立評価　現実的な模擬攻撃861件は人間レビューで旗立て0件、動機があれば深刻な妨害も「あり得る」",
+    "excerpt": "METRは12月22日、Anthropic内部エージェントの統制と監視を独立評価した報告書を公表した。研究者**2名**が10月8日から12月11日まで埋め込まれて調査し、現実的な模擬攻撃**861件**を本番監視へ注入したところ、分類器の遮断は**15%**、人間レビュアーに届いた**17件**のうち旗立ては**0件**だった。わざと雑な攻撃**781件**では**45%**が遮断され**5件**が旗立てされた。結論は、動機があれば2026年11月時点の内部エージェントが監視と開発基盤を深刻に妨害できた可能性は十分にあり得るという条件付きの判断で、動機の有無自体は評価対象外であり、悪意の証拠も確認されていない。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Anthropic",
+      "エージェント",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "mistral-discovery-science-team-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Mistral AI、科学的発見の専任チーム「Mistral Discovery」を新設　科学者約12名で稼働中、CNRSやCERNと提携し手法とデータの公開を約束",
+    "excerpt": "Mistral AIは12月22日、科学的発見に専念する研究チームとパートナーシップ「Mistral Discovery」を発表した。すでに数か月前から稼働し、規模は**科学者約12名**で、来年大幅に増員する計画である。提携先にはCNRS、INRIA、CERN、ASML、Samsungなどが挙がり、方法論、データセット、推論トレースの公開を約束した。自社試行ではMistral 5 FlashがIMOで**42点満点中42点**を**1ドル未満**で取ったとされ、NanoはErdős問題**4件**の解を**3ドル未満**で生成したと主張する。いずれも独立した検証は確認できていない。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Mistral AI",
+      "研究"
+    ]
+  },
+  {
+    "id": "google-deepmind-security-oversight-agents-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Google DeepMind、実行前検査のセキュリティ監視エージェントを公表　攻撃成功率は既存防御比2.2倍減、AntigravityとGeminiへ順次展開",
+    "excerpt": "Google DeepMindは、エージェントの行動を実行前に検査するセキュリティ監視エージェントの初期評価を公表した。社内では7日間で**3,000万件超**のツール呼び出しを検査し、**約99%** 、中断なく通過した。Gray Swan AIの評価（Gemini 3.8 Flash）では攻撃成功率が既存防御のみの**0.999%** から **0.445%** へ下がった（**2.2倍**の削減。ブログの「約3分の1」は防御なし **1.287%** との比較に当たる数値で、ホワイトペーパーと食い違う）。外部ではAntigravityのAuto modeとGeminiアプリのコード実行から個人向けに順次展開される。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Google",
+      "Antigravity",
+      "エージェント",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "pymilvus-3-0-6-supply-chain-attack-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "pymilvus 3.0.6に認証情報スティーラー混入、正規の公開経路から配信　Claude CodeやCodexの認証情報も標的、バグで送信前に停止",
+    "excerpt": "Milvus公式Python SDKのpymilvus **3.0.6** に認証情報スティーラーが混入し、12月22日16時24分（日本時間）にPyPIへ公開された。約**30分**で削除されたが、月間ダウンロード数は約**330万件**にのぼる。混入はプロジェクトの自動化アカウント経由で、正規のTrusted Publishingから公開され、importするだけでAWS、Azure、Kubernetes、Git、Vaultに加え、Claude Code、Codex、Gemini CLI、OpenCode、OpenClawの認証情報を狙った。ただしペイロード自身のバグで送信前に止まったとみられ、流出成功の証拠は確認されていない。安全版は **3.0.5** である。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "セキュリティ",
+      "サプライチェーン",
+      "PyPI",
+      "Claude Code"
+    ]
+  },
+  {
+    "id": "third-intelligence-edama-petit-0-1-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Third Intelligence、フルスクラッチの日英モデルedama-petit-0.1を公開　312億パラメータ・Apache 2.0、3名で約2.8か月、自社評価で国内最高水準を主張",
+    "excerpt": "Third Intelligenceは12月21日、海外モデルの重みを引き継がずゼロから学習した日英言語モデル「edama-petit-0.1」を公開した。総パラメータ数**約312億**、活性パラメータ数**約32億**のMoEで、約**10兆トークン**で事前学習し、**3名・約2.8か月**で開発したとされる。自社評価では2026年12月時点で国際ベンチマーク**44項目**の総合で国内フルスクラッチ主要モデルの中で最高、**32項目**で首位（同点を含む）だった。ライセンスはApache 2.0だが研究プレビューで本番未検証であり、BFCL v4の単発ツール呼び出しは**400件中320件**が失敗したと公式に明記されている。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-21",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "日本",
+      "オープンソース",
+      "MoE"
     ]
   }
 ];
