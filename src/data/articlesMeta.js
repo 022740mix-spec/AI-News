@@ -23846,7 +23846,7 @@ export const ARTICLES_META = [
       "Claude Code",
       "AI安全性"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "openai-voyager-gpt-ada-2026",
@@ -23936,6 +23936,86 @@ export const ARTICLES_META = [
       "マルウェア",
       "サプライチェーン攻撃",
       "エージェント"
+    ]
+  },
+  {
+    "id": "moonshot-kimi-k3-2-flash-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Moonshot AI、同社初のFlashモデルKimi K3.2 Flashを発表　100万トークンで画像・動画入力に対応、APIと重みは今後数週間",
+    "excerpt": "Moonshot AIは12月22日、同社初のFlashモデルKimi K3.2 Flashを発表した。コンテキスト長は**100万トークン**で、画像と動画の入力にネイティブに対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開される（全利用者まで最大**12時間**）。APIと重みの公開は今後数週間以内で、発表時点では未提供である。APIの予定価格は入力 **$0.30** 、出力 **$1.20** （100万トークンあたり）、キャッシュ入力は **$0.006** とされた。難しいタスクではK3.1 Proのほうが強いと同社自身が明記している。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-22",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Moonshot AI",
+      "Kimi",
+      "Kimi K3.2 Flash",
+      "Kimi Code"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "mujin-series-d-extension-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Mujin、シリーズDエクステンションで268億円を調達し累計864億円に — デンソーや東京センチュリーが新規引受、北米ではリース提携も",
+    "excerpt": "Mujinは12月22日、シリーズDエクステンションで総額**268億円**を調達したと発表した。内訳は第三者割当増資**112億円**とデットファイナンス**156億円**で、累計調達額は**864億円**に達した。累計とデットの総額には既存借入金のリファイナンスとコミットメントラインの融資枠が含まれる。新規引受先にはデンソー、東京センチュリー、三井住友信託銀行など7社が名を連ね、融資にはあおぞら銀行、商工組合中央金庫、みずほ銀行と三井住友信託銀行をアレンジャーとするシンジケートローンが含まれる。東京センチュリーとは北米での業務提携も結び、リースなどを組み合わせた導入スキームを共同で構築する。企業価値は公表されていない。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-22",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Mujin",
+      "MujinOS",
+      "フィジカルAI",
+      "ロボティクス",
+      "資金調達"
+    ]
+  },
+  {
+    "id": "pluto-ai-ide-zero-click-rce-cve-2026-70094-2026",
+    "type": "news",
+    "category": "product",
+    "title": "AI IDEにフォルダを開くだけでコード実行の脆弱性が残存 — Pluto公表、Antigravity・Grok Build・Positronが未修正、VS Codeは11月に修正済み",
+    "excerpt": "Pluto Securityは12月21日、Microsoftが11月10日にVS Code **1.145.3**で修正したCVE-2026-70094が、Antigravity IDE **2.8.0**、Grok Build **3.34.14**、Positron **2026.11.1-4**で未修正だったと公表した。組み込みJavaScript Debugger経由でWorkspace Trustを回避し、信頼できないフォルダを開くだけで攻撃者コードが実行される。Devin Desktopは12月8日に修正済み、Kiroは修正部品を含むが未検証とされる。武器化されたPoCの存在をPlutoは確認したが、被害の確定は示されていない。Microsoft公式のCVSS 3.1は基本値**8.8**、一時値**7.7**である。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "セキュリティ",
+      "脆弱性",
+      "Antigravity",
+      "Grok Build",
+      "VS Code",
+      "Microsoft",
+      "Google",
+      "Devin",
+      "Kiro"
+    ]
+  },
+  {
+    "id": "meta-pqc-migration-2027-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Meta、耐量子暗号への移行を2027年末完了へ前倒し — AI支援の暗号解読で安全余裕が縮小、認証とトラストアンカーも対象に",
+    "excerpt": "Metaは12月21日、耐量子暗号（PQC）への移行を加速し、計画済みの対策を**2027年末**までに完了すると公表した。AI支援の暗号解読で現行暗号の安全余裕が縮小したためで、暗号化だけでなく証明書や署名、トラストアンカーを含む認証も対象にする。ML-KEMとML-DSAのハイブリッドを中核に、HQCやSLH-DSAを取り入れられる暗号アジリティも重視する。WhatsAppのアプリとサーバ間は導入済みで、エンドツーエンド暗号化の1対1メッセージへの展開も始まり、2027年上半期に拡大する。旧期限と進捗率は公表されていない。",
+    "date": "2026-12-22",
+    "newsDate": "2026-12-21",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Meta",
+      "セキュリティ",
+      "暗号",
+      "量子コンピュータ",
+      "WhatsApp"
     ]
   }
 ];
