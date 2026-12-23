@@ -24141,7 +24141,7 @@ export const ARTICLES_META = [
       "エージェント",
       "Hugging Face"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "anthropic-crypto-notes-2026",
@@ -24198,6 +24198,122 @@ export const ARTICLES_META = [
       "Muse",
       "規制",
       "インド"
+    ]
+  },
+  {
+    "id": "anthropic-crypto-notes-audit-math-refusals-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropicの暗号ノート222件に独立監査が「検証の見せかけ」と指摘　Claude 5.6の数学研究の振替・拒否にも数学者から反発",
+    "excerpt": "Symbolic Softwareは12月23日、Anthropicが公開したClaude著者の暗号・数学ノート**222件**を全件レビューし、問題の大きい**10事例**を挙げて「Verification Facade（検証の見せかけ）」と評した。ML-DSAの量子帰着は最大**2^165回**（ML-DSA-87で**2^167回**）の体乗算を要し、Sylvaniteのパスワード強化に関する量子上限は、2^128回演算の攻撃者では約**80,700ログイン**で無意味になると指摘している。一方、Claude Opus 5.6とSonnet 5.6の暗号セーフガードが数学研究を旧モデルへ振り替え、予備的テストではMathArenaの問題の約**半数**が拒否されたとして、数学者から反発が出ている。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-24",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "暗号",
+      "数学",
+      "AI安全性",
+      "セキュリティ"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "zai-glm-5-4-open-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Z.ai、GLM-5.4の重みを公開　約754B・MXFP8で約780GB、ライセンスの審査閾値は売上10億ドル超へ引き下げ",
+    "excerpt": "Z.aiは12月23日夜、旗艦モデルGLM-5.4の**重みをHugging Faceで公開**した。総パラメータは約**754B**、通常版はMXFP8形式で約**780GB**（282ファイル）、BF16版は約**1.5TB**。78層のうち中段**28層を2回通す**Loop Transformerで、文脈長は**1,048,576**トークン、24層のビジョンエンコーダも含む。ライセンスは独自のGLM-5.4 Licenseで、利用者または関係会社がMaaS事業を行い、関係会社合算売上が12か月で**10億ドル**を超えると、あらゆる商用利用の前にZ.AIのセキュリティ審査が要る。GLM-5.3の**100億ドル**から閾値が下がった。「2T-3T級と同等」はZ.aiの自己申告で、モデルカードにベンチマーク表はない。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-23",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Z.ai",
+      "GLM",
+      "オープンウェイト",
+      "Hugging Face",
+      "ライセンス"
+    ]
+  },
+  {
+    "id": "palo-alto-networks-acquires-terra-security-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Palo Alto Networks、エージェント群で攻撃を再現するTerra Securityの買収を発表　価格は公式非開示、報道推定は約5億から5.5億ドル",
+    "excerpt": "Palo Alto Networksは12月23日、エージェント群が本番環境で攻撃を再現する**Terra Security**の買収意向を発表した。価格は**公式非開示**で、Calcalistは約**5.5億ドル**、Globesは約**5億ドル**と推定した。完了見込みは2027年度第3四半期（2027年2月から4月）で、完了後は**Cortex**に統合し、単体提供と**Unit 42**のマネージド提供も行う。12月17日のClutch Security買収発表に続く、約1週間で2件目のAIセキュリティ買収発表になる。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-23",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Palo Alto Networks",
+      "セキュリティ",
+      "買収",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "grok-build-cloud-agents-multi-repo-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Grok Build（旧Cursor）、Cloud Agentsが作業途中で他リポジトリを取り込み別マシンでサブエージェントを起動可能に　push可能なリポジトリは自動許可、公式がhooks実行の注意を明記",
+    "excerpt": "Grok Build（旧Cursor）は米東部時間12月23日昼（日本時間12月24日未明）、Cloud Agentsが作業の途中で**他のリポジトリを取り込み**、新しい対象マシンで**サブエージェントを起動**できるようになったと公式Xアカウント@buildで発表した。公式ドキュメントによると、利用者がpushできるリポジトリと、ダッシュボードで名前の付いた環境は**自動で許可**され、セルフホストマシンとプールだけが原則としてチャット内承認を要する。取得したアクセスはCloud AgentやProject全体に及び、解除するまで残る。公式は「アクセスは同意である」と明記し、相手リポジトリのhooksがgit認証情報と環境のシークレットを使って実行される点にも注意を促している。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-24",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Grok Build",
+      "Cursor",
+      "エージェント",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "openbmb-minicpm-o-5-5-2026",
+    "type": "news",
+    "category": "model",
+    "title": "ModelBest／OpenBMB、音声・映像入力中に思考とツール呼び出しを並行する「MiniCPM-o 5.5」APIを公開　「世界初」主張も重みは未公開",
+    "excerpt": "ModelBestとOpenBMBは12月23日、**35B-A3B**のMoEモデル「MiniCPM-o 5.5」のAPIを公開し、音声・映像入力の途中で思考とツール呼び出しを並行できる**世界初のネイティブ・フルデュプレックス全モーダル・エージェント**だと主張した。端末メモリは**42.4GiBから7.58GiB**へ82%削減、判定遅延P95は**0.88秒**という自己申告値で、Omni-StreamingEvalは**75.1**とされる。ただし重み・コード・デプロイガイドは「coming soon」で未公開、価格も未確認である。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-23",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "OpenBMB",
+      "MiniCPM",
+      "MiniCPM-o 5.5",
+      "マルチモーダル",
+      "エージェント"
+    ]
+  },
+  {
+    "id": "google-gemini-helium-cyber-fairwind-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Google、「Gemini Helium for cyber」を承認済みFairwindアカウントへ開放　CWE-bench v2で70.5%、Neonの70.7%に迫ると発表",
+    "excerpt": "Googleは、サイバー防衛向け構成「Gemini Helium for cyber」を**承認済みFairwind Programアカウント**へ開放した。利用経路はGemini for businessのAPIで、CodeMenderとWiz Red Agentでの利用は**未提供**。Google公表値ではCWE-bench v2のパッチ生成が**70.5%**（Neon **70.7%**、Hydrogen **68.1%**）で、Neonにほぼ並ぶスコアを**半額**で達成したと主張する。WebExploitBench v1.2の平均脆弱性recallは**47.2%**（Hydrogen **35.6%**）。cyber版の単価は公式ページに明記されていない。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-24",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Google",
+      "Gemini",
+      "モデル",
+      "セキュリティ",
+      "API",
+      "エージェント",
+      "ベンチマーク"
     ]
   }
 ];
