@@ -16,6 +16,22 @@
     <summary>（誤）「12月21日時点でGoogleのAntigravity IDE 2.8.0… →（正）3製品の版はPlutoが11月30日と12月13日にテストした旧版であり…（同日に 追記 もあり）</summary>
   </entry>
   <entry>
+    <title>【追記】ServiceNow AI Platform に未認証で任意コードを実行できる脆弱性 CVE-2026-138442、CVSS 9.3。修正前に限定的な悪用を検知、セルフホストは更新の適用を</title>
+    <link rel="alternate" type="text/html" href="?a=servicenow-cve-2026-138442-sandbox-escape-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:servicenow-cve-2026-138442-sandbox-escape-2026:2026-12-23</id>
+    <updated>2026-12-23T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>CISAが12月22日にCVE-2026-138442をKEVカタログ（バージョン2026.12.22）へ追加し、実際に悪用されている証拠に基づく追加だと告知したこと…</summary>
+  </entry>
+  <entry>
+    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-23</id>
+    <updated>2026-12-23T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>トランプ大統領が12月22日に署名するか問われて「We&apos;ll see」と答え、受け取ったばかりでいま見ていると述べたこと、Wall Street…</summary>
+  </entry>
+  <entry>
     <title>【追記】Anthropic、時価総額が終値ベースで初めて2兆ドルを突破、米国企業史上8社目　Nasdaq-100組み入れ発効の朝に</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-market-cap-2-trillion-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:anthropic-market-cap-2-trillion-2026:2026-12-22</id>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>世代の前進</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】Claude Code レビュー — Anthropic の CLI エージェント、Opus 5 + effort トグル + Dynamic Workflows + agent view 対応版</title>
-    <link rel="alternate" type="text/html" href="?a=claude-code#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-code:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>月次見直し。2026年9月30日以降の変更。(1) Claude Code の最新版は v2.1.330（2026年11月21日時点）</summary>
-  </entry>
-  <entry>
-    <title>【月次見直し】Claude Fable 5.1 / Mythos 5.1 レビュー — 基本料金は据え置きでキャッシュ読み取りのみ値下げ、Fable 5 の包括措置は対象外、Mythos 5.1 は招待制</title>
-    <link rel="alternate" type="text/html" href="?a=claude-fable-5-1-mythos-5-1-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-fable-5-1-mythos-5-1-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="monthly" label="月次見直し"/>
-    <summary>後継モデルの公開と月次見直し対象の付け替え。2026年11月10日に Claude Fable 5.2 / Mythos 5.2 が公開された（$8 / $40、キャッシュ読み取り $0.20）</summary>
   </entry>
 </feed>

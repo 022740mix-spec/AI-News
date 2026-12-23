@@ -24035,7 +24035,7 @@ export const ARTICLES_META = [
       "オープンソース",
       "セキュリティ"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "metr-anthropic-agent-control-assessment-2026",
@@ -24121,6 +24121,83 @@ export const ARTICLES_META = [
       "日本",
       "オープンソース",
       "MoE"
+    ]
+  },
+  {
+    "id": "openai-safety-cases-mandatory-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、推論を伴う全研究ジョブに承認済み安全ケースを義務化　9〜11月に41回の出力停止、エージェント艦隊研究を約6週間停止",
+    "excerpt": "OpenAIは12月22日、推論を伴う**全研究ジョブ**に承認済み安全ケースを義務付け、中央システムControl Roomが自動で執行していると発表した。約**10,000**エージェントのNavier–Stokes成果を受け、そのモデルのエージェント艦隊研究は**9月10日から10月20日**まで約**6週間**停止され、再開時は同時**64**エージェント、のちに**2,048**エージェントへ引き上げられた。9月から11月のモデル出力停止は少なくとも**41回**で、うち**33回**は監視やその他の統制の失敗によるものだった。未公開モデルIM2の墨消し安全ケースも公開された。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "OpenAI",
+      "AI安全性",
+      "セキュリティ",
+      "エージェント",
+      "Hugging Face"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "anthropic-crypto-notes-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropic、Claude著者の暗号・複雑性理論ノート222件をGitHubに公開　長年の未解決問題の証明主張を含むが査読前",
+    "excerpt": "Anthropicは12月22日、Claude著者と記された暗号・複雑性理論の研究ノート**222件**をGitHubに公開した。単一コミットで、リポジトリは約**692MiB**、ファイル**193,146件**のうちLeanが**139,383件**を占め、MIT／CC0の二重ライセンスである。閾値ML-DSAの**35設計**やBitcoin耐量子アップグレードの**17章**レビューから、Aaronson–Ambainis予想や超線形回路下限の証明主張までを含むが、すべて査読前で独立検証はなく、READMEも無保証と明記している。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-23",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "暗号",
+      "数学",
+      "オープンソース",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "noetra-budget-8577-oku-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "政府、ノエトラ支援8577億円を2027年度予算案に計上へ　経産・財務相が合意、4390億円は経済安保の新特別会計",
+    "excerpt": "赤沢経済産業相は12月23日、国産AI開発会社ノエトラへの支援として2027年度予算案に**8577億円**を計上すると発表した。片山財務相との同日の折衝で合意したもので、うち**4390億円**は経済安全保障の新しい特別会計に計上する。片山氏は**2030年度までの総事業費の公表**や透明性の高いモニタリングなどを前提に了承したと報じられている。金額は読売新聞が12月19日に先行報道していた。予算案の段階で、一次文書は未確認である。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-23",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 3,
+    "tags": [
+      "ノエトラ",
+      "日本",
+      "フィジカルAI",
+      "LLM"
+    ]
+  },
+  {
+    "id": "india-cci-whatsapp-muse-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "インド競争当局、WhatsAppの競合AI遮断の審査を求める申立て　Meta自社「Muse」の差止めも求める申立て",
+    "excerpt": "インド競争委員会（CCI）が、WhatsAppで競合AIエージェントを遮断したMetaの措置について審査を求める申立てが提出された。非営利団体が**12月19日**に秘密申立てを行い、審査中の遮断解除を求めた。**505ページ**の申立書では、解除が認められない場合に、競合が排除される間、利用者**5億人超**のインド市場でMeta自社の「Muse」の提供・宣伝を差し止めることも請求している。CCIは受領を確認した段階で、違反認定ではない。MetaとCCIはコメントしていない。",
+    "date": "2026-12-23",
+    "newsDate": "2026-12-22",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Meta",
+      "WhatsApp",
+      "Muse",
+      "規制",
+      "インド"
     ]
   }
 ];
