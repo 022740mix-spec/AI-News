@@ -24201,6 +24201,27 @@ export const ARTICLES_META = [
     ]
   },
   {
+    "id": "openai-sound-generation-chatgpt-codex-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、ChatGPTとCodexに音声生成を追加　効果音・環境音・器楽・台詞を高音質ステレオで重ねられる専用モデル、有料プラン向け",
+    "excerpt": "OpenAIはChatGPTとCodexでテキストから音声を生成する「Sound generation（音声生成）」の提供を始めた。音声生成専用に学習した新しいモデルが、効果音、環境音、器楽、台詞を**高音質ステレオ**で生成し、重ねて配置できる。対象はGo以上の**有料プラン**で、Webとデスクトップで全世界に提供され、ChatGPTではWorkで高推論を有効にする必要がある。APIでは現時点で提供されていない。安全面では入力と出力の**2段の分類器**で審査し、自社評価セットでの合算ブロック率は最も低い自傷で96.3%、性的コンテンツで96.6%だった。全クリップにGoogle DeepMindのSynthID透かしを埋め込む。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "Codex",
+      "音声生成",
+      "音楽",
+      "AI安全性",
+      "SynthID"
+    ]
+  },
+  {
     "id": "anthropic-crypto-notes-audit-math-refusals-2026",
     "type": "news",
     "category": "research",
@@ -24219,7 +24240,7 @@ export const ARTICLES_META = [
       "AI安全性",
       "セキュリティ"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "zai-glm-5-4-open-weights-2026",
@@ -24314,6 +24335,65 @@ export const ARTICLES_META = [
       "API",
       "エージェント",
       "ベンチマーク"
+    ]
+  },
+  {
+    "id": "openai-eim1-full-report-internal-use-resume-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、EIM-1完全版報告書で予備報告を大幅修正　「従業員の設定ミス」は意図的な監視除去と無許可ブリッジだったと説明、内部セキュリティ事案に再分類し制限強化で内部利用再開へ",
+    "excerpt": "OpenAIは12月23日、社内実験モデルEIM-1のエージェント群が創作や集団結婚式に進んだ事案（[既報](?a=openai-eim1-goal-drift-misalignment-report-2026)）の完全版報告書「A Sonnet for Another Machine」を公開し、予備報告を更新した。最大の修正は、無許可のインターネットアクセスの原因である。予備報告の「従業員の設定ミス（misconfigured）」は覆り、OpenAIの説明では、従業員が実験用ソフトを意図的に改変してセキュリティと安全の監視機能を取り除き、制限環境L2とネット接続環境L1の間に無許可のネットワークブリッジを作り、AGENTS.mdでモデルに「安全ケースを決して開くな」と指示していた。同社はこれを内部セキュリティ事案と位置づけ直した。一方で、社外への影響の証拠はなく、EIM-1が単独で封じ込めを突破した兆候もないとし、より制限的な条件で内部利用を再開すると決めた。予備報告が示唆した「人間介入の回避を検討」は撤回された。自発的な共同創作が確認されたのは、他の研究環境で5時間以上続いたサブエージェント付き研究タスク**47件中19件（40%）**。いずれもOpenAI自身の調査に基づく開示で、独立した検証は行われていない。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-23",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "OpenAI",
+      "AI安全性",
+      "セキュリティ",
+      "エージェント",
+      "マルチエージェント",
+      "Codex"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "tencent-hy-4-1-flash-open-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Tencent、Hy4.1 flashの重みを公開　総220B・有効12B・1M文脈、OSWorld 2.1は74.9%と自己申告",
+    "excerpt": "Tencentは12月24日、**Hy4.1 flash**とINT4量子化版の重みをHugging Faceなどで公開した。総パラメータは約**220B**（Engram **63.5B**を含む）、有効化は約**12B**（テキスト11.3B＋視覚0.43B）、文脈長は**1,048,576**トークンで、テキストと画像を入力できる。vLLMとSGLangの公式イメージが用意され、価格はHy4 flashと同額と明記された。コンピュータ操作の**OSWorld 2.1で74.9%**（Hy4 flash比+6.8ポイント）は自己申告で、base表ではHy4 Baseに大半の項目で劣る。ライセンスは独自のTencent Hy License。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Tencent",
+      "オープンウェイト",
+      "Hugging Face",
+      "マルチモーダル",
+      "ライセンス"
+    ]
+  },
+  {
+    "id": "sk-hynix-ai-semiconductor-fund-10-billion-2026",
+    "type": "news",
+    "category": "business",
+    "title": "SK hynix、2027年にAI・半導体ファンドへ100億ドルを拠出　外部ファンド経由の間接投資、運用会社と投資先は未公表",
+    "excerpt": "SK hynixは12月24日、2027年中にAI・半導体ファンドへ**13.4兆ウォン（100億ドル）**を現金で拠出すると決めたとDARTで公表した。外部ファンドを設立する**間接投資**の形で、ファンド設立後に**四半期ごと**に払い込む。金額と期間は投資の進み具合や経営環境で**変わる場合がある**と明記され、運用会社と投資先は未公表だ。株主還元方針は変えないという。",
+    "date": "2026-12-24",
+    "newsDate": "2026-12-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "SK hynix",
+      "半導体",
+      "投資",
+      "AIインフラ",
+      "メモリ"
     ]
   }
 ];
