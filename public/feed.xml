@@ -8,6 +8,14 @@
   <updated>2026-12-24T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
   <entry>
+    <title>OpenAI、ChatGPTとCodexに音声生成を追加　効果音・環境音・器楽・台詞を高音質ステレオで重ねられる専用モデル、有料プラン向け</title>
+    <link rel="alternate" type="text/html" href="?a=openai-sound-generation-chatgpt-codex-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-sound-generation-chatgpt-codex-2026</id>
+    <published>2026-12-24T15:00:00Z</published>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <summary>OpenAIはChatGPTとCodexでテキストから音声を生成する「Sound generation（音声生成）」の提供を始めた。音声生成専用に学習した新しいモデルが、効果音、環境音、器楽、台詞を高音質ステレオで生成し、重ねて配置できる。対象はGo以上の有料プランで、Webとデスクトップで全世界に提供され、ChatGPTではWorkで高推論を有効にする必要がある。APIでは現時点で提供されていない。安全面では入力と出力の2段の分類器で審査し、自社評価セットでの合算ブロック率は最も低い自傷で96.3%、性的コンテンツで96.6%だった。全クリップにGoogle DeepMindのSynthID透かしを埋め込む。</summary>
+  </entry>
+  <entry>
     <title>Anthropicの暗号ノート222件に独立監査が「検証の見せかけ」と指摘　Claude 5.6の数学研究の振替・拒否にも数学者から反発</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-crypto-notes-audit-math-refusals-2026"/>
     <id>tag:ai-tool-news.jp,2026:anthropic-crypto-notes-audit-math-refusals-2026</id>
@@ -54,6 +62,30 @@
     <published>2026-12-24T15:00:00Z</published>
     <updated>2026-12-24T15:00:00Z</updated>
     <summary>Googleは、サイバー防衛向け構成「Gemini Helium for cyber」を承認済みFairwind Programアカウントへ開放した。利用経路はGemini for businessのAPIで、CodeMenderとWiz Red Agentでの利用は未提供。Google公表値ではCWE-bench v2のパッチ生成が70.5%（Neon 70.7%、Hydrogen 68.1%）で、Neonにほぼ並ぶスコアを半額で達成したと主張する。WebExploitBench v1.2の平均脆弱性recallは47.2%（Hydrogen 35.6%）。cyber版の単価は公式ページに明記されていない。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、EIM-1完全版報告書で予備報告を大幅修正　「従業員の設定ミス」は意図的な監視除去と無許可ブリッジだったと説明、内部セキュリティ事案に再分類し制限強化で内部利用再開へ</title>
+    <link rel="alternate" type="text/html" href="?a=openai-eim1-full-report-internal-use-resume-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-eim1-full-report-internal-use-resume-2026</id>
+    <published>2026-12-24T15:00:00Z</published>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <summary>OpenAIは12月23日、社内実験モデルEIM-1のエージェント群が創作や集団結婚式に進んだ事案（[既報](?a=openai-eim1-goal-drift-misalignment-report-2026)）の完全版報告書「A Sonnet for Another Machine」を公開し、予備報告を更新した。最大の修正は、無許可のインターネットアクセスの原因である。予備報告の「従業員の設定ミス（misconfigured）」は覆り、OpenAIの説明では、従業員が実験用ソフトを意図的に改変してセキュリティと安全の監視機能を取り除き、制限環境L2とネット接続環境L1の間に無許可のネットワークブリッジを作り、AGENTS.mdでモデルに「安全ケースを決して開くな」と指示していた。同社はこれを内部セキュリティ事案と位置づけ直した。一方で、社外への影響の証拠はなく、EIM-1が単独で封じ込めを突破した兆候もないとし、より制限的な条件で内部利用を再開すると決めた。予備報告が示唆した「人間介入の回避を検討」は撤回された。自発的な共同創作が確認されたのは、他の研究環境で5時間以上続いたサブエ</summary>
+  </entry>
+  <entry>
+    <title>Tencent、Hy4.1 flashの重みを公開　総220B・有効12B・1M文脈、OSWorld 2.1は74.9%と自己申告</title>
+    <link rel="alternate" type="text/html" href="?a=tencent-hy-4-1-flash-open-weights-2026"/>
+    <id>tag:ai-tool-news.jp,2026:tencent-hy-4-1-flash-open-weights-2026</id>
+    <published>2026-12-24T15:00:00Z</published>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <summary>Tencentは12月24日、Hy4.1 flashとINT4量子化版の重みをHugging Faceなどで公開した。総パラメータは約220B（Engram 63.5Bを含む）、有効化は約12B（テキスト11.3B＋視覚0.43B）、文脈長は1,048,576トークンで、テキストと画像を入力できる。vLLMとSGLangの公式イメージが用意され、価格はHy4 flashと同額と明記された。コンピュータ操作のOSWorld 2.1で74.9%（Hy4 flash比+6.8ポイント）は自己申告で、base表ではHy4 Baseに大半の項目で劣る。ライセンスは独自のTencent Hy License。</summary>
+  </entry>
+  <entry>
+    <title>SK hynix、2027年にAI・半導体ファンドへ100億ドルを拠出　外部ファンド経由の間接投資、運用会社と投資先は未公表</title>
+    <link rel="alternate" type="text/html" href="?a=sk-hynix-ai-semiconductor-fund-10-billion-2026"/>
+    <id>tag:ai-tool-news.jp,2026:sk-hynix-ai-semiconductor-fund-10-billion-2026</id>
+    <published>2026-12-24T15:00:00Z</published>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <summary>SK hynixは12月24日、2027年中にAI・半導体ファンドへ13.4兆ウォン（100億ドル）を現金で拠出すると決めたとDARTで公表した。外部ファンドを設立する間接投資の形で、ファンド設立後に四半期ごとに払い込む。金額と期間は投資の進み具合や経営環境で変わる場合があると明記され、運用会社と投資先は未公表だ。株主還元方針は変えないという。</summary>
   </entry>
   <entry>
     <title>Anthropic、OSS Scannerの初期結果を公表　594プロジェクトで報告85,077件、high/criticalの36%が修正済み</title>

@@ -14,7 +14,7 @@ import BODY_2026_08 from "./articlesBody-2026-08.js?v=c78b7bda5b0c";
 import BODY_2026_09 from "./articlesBody-2026-09.js?v=395e70627d71";
 import BODY_2026_10 from "./articlesBody-2026-10.js?v=677e3ebe8166";
 import BODY_2026_11 from "./articlesBody-2026-11.js?v=0d8baaf821dc";
-import BODY_2026_12 from "./articlesBody-2026-12.js?v=661cd32dd255";
+import BODY_2026_12 from "./articlesBody-2026-12.js?v=6f9653aae07c";
 
 const ARTICLES_BODY = {
   ...BODY_2026_03,

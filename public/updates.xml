@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-23T15:00:00Z</updated>
+  <updated>2026-12-24T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-24</id>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>トランプ大統領が12月23日未明（同紙の表記では水曜日午前2時過ぎ）にWall Street Journalへ「likely cause a large-scale trade war, and…</summary>
+  </entry>
   <entry>
     <title>【訂正】AI IDEのフォルダを開くだけでコード実行の脆弱性 — Positronは現行版で修正済み、Antigravityは未修正、Grok Buildは信頼確認が既定で無効（訂正・追記）</title>
     <link rel="alternate" type="text/html" href="?a=pluto-ai-ide-zero-click-rce-cve-2026-70094-2026#article-history"/>
@@ -1198,13 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>製品の現況。本レビュー対象の Windsurf は、2026年6月2日に Devin Desktop へブランド統合された</summary>
-  </entry>
-  <entry>
-    <title>【追記】Grok 4.5 レビュー — 「Opus クラス」は言い過ぎ。ただしトークン効率4.2倍が実効コストを塗り替える</title>
-    <link rel="alternate" type="text/html" href="?a=xai-grok-4-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:xai-grok-4-5-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進</summary>
   </entry>
 </feed>
