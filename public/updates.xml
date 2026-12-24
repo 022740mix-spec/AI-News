@@ -5,8 +5,24 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-24T15:00:00Z</updated>
+  <updated>2026-12-25T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】オランダの消費者団体、Meta の AI グラス販売差し止めを提訴 — 気づかれずに撮影されるとして欧州プライバシー法違反を主張</title>
+    <link rel="alternate" type="text/html" href="?a=meta-ai-glasses-dutch-lawsuit-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:meta-ai-glasses-dutch-lawsuit-2026:2026-12-25</id>
+    <updated>2026-12-25T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>アムステルダム地方裁判所が12月24日に仮処分2件（ECLI:NL:RBAMS:2026:12601、ECLI:NL:RBAMS:2026:12602）の判決を出したこと…</summary>
+  </entry>
+  <entry>
+    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-25</id>
+    <updated>2026-12-25T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>トランプ大統領が12月24日（米東部時間）にNBC Newsの電話取材で「I&apos;m going to sign it」「I&apos;m not going to do a veto」と述べ…</summary>
+  </entry>
   <entry>
     <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>OpenAI は11月23日、会話に特化して調整した GPT-6.2 Sol を ChatGPT の Chat タブに展開したと、OpenAI のリリースノートを引用する報道が伝えた</summary>
-  </entry>
-  <entry>
-    <title>【追記】Qwen 3 レビュー — Alibaba 発、ハイブリッド思考とオープンウェイトの大型ファミリー</title>
-    <link rel="alternate" type="text/html" href="?a=qwen-3-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:qwen-3-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進。Alibaba の Qwen はその後 3.8 世代を経て、2026年11月20日に Qwen4-Max が発表された（当サイト既報）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Windsurf（現 Devin Desktop）— Cognition が運営する AI エディタ</title>
-    <link rel="alternate" type="text/html" href="?a=windsurf#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:windsurf:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>製品の現況。本レビュー対象の Windsurf は、2026年6月2日に Devin Desktop へブランド統合された</summary>
   </entry>
 </feed>
