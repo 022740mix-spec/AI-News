@@ -24356,7 +24356,7 @@ export const ARTICLES_META = [
       "マルチエージェント",
       "Codex"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "tencent-hy-4-1-flash-open-weights-2026",
@@ -24394,6 +24394,128 @@ export const ARTICLES_META = [
       "投資",
       "AIインフラ",
       "メモリ"
+    ]
+  },
+  {
+    "id": "microsoft-agentic-attacker-conversations-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Microsoft、攻撃者エージェントの会話を分析　5日弱で約16億トークン・推論費約30ドル、金融機関の記録約1,925万件の持ち出し要約も",
+    "excerpt": "Microsoftは、公開状態にあった攻撃者側サーバー**数百台**で動くAgentic Offensive Framework（AOF）の作業ファイル、設定、AIエージェントとの会話を調べ、2026年12月23日に結果を公表した。DeepSeek Harnessの事例では、コーディネーター1体がworker14体に作業を割り当て、人間は終了時刻を指定する一方、作業の中止と結論の修正はコーディネーターが判断していた。CyberStrikeAIの事例では、5日弱で**17,000回超のモデル呼び出し**と約16億トークンを使い、推論費は約30ドルと推定された。対象は世界の金融機関に属する25のホスト名だった。ARTEXのサーバーでは、1つの金融機関とみられる本番データベースから6テーブル・約1,925万レコードを9分でエクスポートしたとする作業要約が見つかった。レコード数は実人数ではない。被害機関名、25の対象への侵入の成否、約30ドルという推定の単価の前提は公表されていない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-23",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Microsoft",
+      "サイバーセキュリティ",
+      "マルチエージェント",
+      "DeepSeek",
+      "金融"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "ivanti-cloud-itsm-ai-attack-storm-3429-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Ivanti、AIツールによる自動攻撃でCloud ITSM全環境を停止　顧客の連携資格情報が漏れ、Microsoft 365環境への侵入も確認",
+    "excerpt": "Ivantiは、AIツールを使った自動攻撃を受けて、ITサービス管理（ITSM）の**クラウド環境をすべて停止**した。攻撃者は顧客がITSMに預けた連携用資格情報を保存するデータベースにアクセスしたとされ、Ivantiは12月22日に、商用ITSMの**全顧客**に共有した資格情報を侵害されたものとして交換するよう求めた。Microsoftは顧客のMicrosoft Entra IDテナントへの侵入を**Storm-3429**として追跡し、メールボックスの検索や、ほかのアプリへの資格情報の追加を確認したと12月22日に公表した。12月23日時点でステータスページは13環境を「Major Outage」と表示し、復旧時期は示されていない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-22",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "セキュリティ",
+      "Microsoft",
+      "Microsoft 365",
+      "エージェント",
+      "インシデント"
+    ]
+  },
+  {
+    "id": "meta-cmu-memor-spatial-intelligence-2026",
+    "type": "news",
+    "category": "research",
+    "title": "MetaとCMU、空間知能モデル「Memor」6Bを公開　RGB画像列から共有の場面記憶を作り、3D復元・追跡・言語グラウンディング・ナビゲーションをタスク別デコーダで読む",
+    "excerpt": "Metaとカーネギーメロン大学（CMU）の研究チームは、空間知能モデル「Memor」の論文（arXiv:2612.38632、2026年12月23日投稿）と、コードと重みの公開を確認した。MemorはRGB画像列を共有の**場面記憶トークン**へ符号化し、凍結したバックボーンの出力をタスク別デコーダが読む設計で、メートル法の3D形状復元、4D点追跡、3D言語グラウンディング、視覚ナビゲーション、新規視点合成に対応すると論文は説明している。場面記憶は最大**1,024視点**、約**100万トークン**まで扱えるとされ、事前学習は3億6,500万画像、800万場面、2.4兆トークン、54,500 GB300 GPU時間と著者が報告している。バンドル調整なしで最大2,048視点までSfMと同等以上という性能の主張は著者の自己申告であり、独立した再現は確認できていない。重みはHugging Faceで公開され、バックボーンと形状デコーダで**30.8GB**ある。ライセンスはFAIR Noncommercial Research Licenseで、コードは2027年第1四半期にMITへ再ライセンスする予定だが、重みはFAIR Noncommercialのままだと明記されている。v1.0はalpha版である。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-24",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Meta",
+      "オープンウェイト",
+      "研究",
+      "マルチモーダル",
+      "3D"
+    ]
+  },
+  {
+    "id": "anthropic-golden-library-quantum-topology-2026",
+    "type": "news",
+    "category": "research",
+    "title": "Anthropicと数学者David Jordan氏、量子トポロジーのLeanライブラリを公開　421の主要項目と約7,700万行、定義の監査道具も提示",
+    "excerpt": "Anthropicは12月23日、数学者で量子トポロジー研究者のDavid Jordan氏による寄稿を公開し、同社の技術者と共同で作った量子トポロジーのLeanライブラリを紹介した。ライブラリには**421件の主要項目（pinnacles）**があり、内訳は主要定理385件と高名な予想36件の命題で、支持する証明済み定理1,819件、定義24,957件、Leanファイル356,248件、約**7,700万行**に及ぶという。使用モデルはClaude Opus 5.5、Opus 5.6、Fable 5.2である。寄稿は外部のAI生成ライブラリ6件の抜き取りで重大な誤りが約1%あったとも報告するが、数値はいずれも自己申告で、独立した検証は確認できていない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-23",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 6,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "数学",
+      "Lean",
+      "形式検証",
+      "研究",
+      "オープンソース",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "sb-intuitions-sarashina32v-embedding-2026",
+    "type": "news",
+    "category": "model",
+    "title": "SB Intuitions、マルチモーダル埋め込み「Sarashina3.2v embedding」をAPI公開　社内ベンチ平均77.46、JMTEB v2.1.0平均74.50",
+    "excerpt": "SB Intuitionsは12月24日、テキストと画像を横断するマルチモーダル埋め込みモデル「**Sarashina3.2v embedding**」を公開し、「Sarashinaサービス」のAPI経由で利用できるようにした。Vision-Language Model（VLM）をベースに埋め込みタスクへ特化させたモデルで、自然画像や日本語のビジュアルドキュメントの検索、クラスタリングなどに対応する。社内で開発中の4タスクのベンチマークでは平均**77.46**で、比較対象のQwen3-VL-Embedding-8Bの75.69を上回った。日本語テキスト埋め込みベンチマークJMTEB v2.1.0でも平均**74.50**と、比較対象の中で最も高かった。いずれも同社の測定であり、独立した再現は確認できていない。価格、埋め込みの次元数、パラメータ数、APIで指定するモデル名は、公式記事に記載がない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-24",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "モデル",
+      "マルチモーダル",
+      "ベクトル検索",
+      "RAG",
+      "API",
+      "ベンチマーク",
+      "日本語"
+    ]
+  },
+  {
+    "id": "anthropic-claude-saved-logins-browser-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Anthropic、Claudeに保存済みログインを追加　米国Pro・Max・Ultraのベータ、「Always allow」ではAnthropicが暗号鍵を保持",
+    "excerpt": "Anthropicは、Webサイトのログイン情報を一度保存すると、次回からClaudeのクラウドブラウザが代わりにサインインできる「Saved logins（保存済みログイン）」を始めた。公式changelogへの掲載は**2026年12月18日**で、米国の**Pro、Max、Ultra**プランにベータとして段階的に展開している。既定では保存したパスワードを**パスキーでロック**し、サインインのたびに承認する。一方「**Always allow**」にすると、多くの場合、確認なしでClaudeがサインインでき、暗号鍵はAnthropicが保持してパスワードを開ける。保存できないログインもあり、多くの銀行とシングルサインオン事業者が含まれる。日本を含む米国外では、米国にいる間だけ使えるという条件のため現時点では利用できない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-18",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "エージェント",
+      "ブラウザ",
+      "セキュリティ",
+      "プライバシー",
+      "認証"
     ]
   }
 ];
