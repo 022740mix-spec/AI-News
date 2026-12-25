@@ -24536,7 +24536,7 @@ export const ARTICLES_META = [
       "日本",
       "政府"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "nii-llm-jp-4-2-8b-2026",
@@ -24594,6 +24594,101 @@ export const ARTICLES_META = [
       "コーディング",
       "ベンチマーク",
       "開発ツール"
+    ]
+  },
+  {
+    "id": "ant-ling-3-3-flash-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Ant Group、560BのマルチモーダルMoE「Ling-3.3-flash」をMITで公開　100万トークン文脈、指数41は自己申告",
+    "excerpt": "Ant GroupのinclusionAIは、マルチモーダルモデル「Ling-3.3-flash」の重みをHugging Faceで公開した。総パラメータ**560B**・活性25BのMoEで、テキスト・画像・動画入力と**100万トークン**の文脈長に対応し、ライセンスはMITである。モデルカードによるとArtificial Analysis Intelligence Index v5.1.1は41で、前版の30から11ポイント上がり、Terminal-Bench-Science 0.1は39.0%、AutomationBench-AAは78.7としている。ただしベンチマークはFrontierCode-AA 2.0を除いて自己申告で、独立した再現は確認できておらず、SkillsBenchとToolathlonでは課題自体への改変が明記されている。100万トークン文脈の標準構成は141GB級GPU 8枚で、Ant Ling公式価格ページ（12月25日更新）には入力2.20元・出力8.80元（100万トークンあたり）と掲載されているが、APIで実際に呼べるかは未確認である。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-25",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "オープンウェイト",
+      "MoE",
+      "マルチモーダル",
+      "Hugging Face",
+      "中国AI",
+      "MIT",
+      "ベンチマーク"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "adalflow-pypi-supply-chain-attack-2026",
+    "type": "news",
+    "category": "product",
+    "title": "AdalFlowのPyPIパッケージに認証情報窃取コード、1.1.5〜1.1.13の9版が公開　インポートで実行、削除後も残る仕掛け",
+    "excerpt": "LLMアプリケーション構築用PythonフレームワークAdalFlowのPyPIパッケージ`adalflow`に、認証情報を盗むコードを含む9つの版（1.1.5から1.1.13）が公開されていた。StepSecurityの解析によると、2026年12月25日06:48（日本時間）に最初の版が公開され、`import adalflow`で第2段階のコードをダウンロードして実行し、AI提供事業者やクラウド、Git、SSHなどの認証情報を集めて送信する作りだった。パッケージを削除しても残るPython起動時の仕掛けも確認されている。StepSecurityは、PyPIが同日09:00ごろに`adalflow`など3つのプロジェクトを削除したと伝えているが、PyPIやメンテナの公式声明は執筆時点で確認できていない。対象版をインポートした環境は侵害されたものとして扱い、Pythonを起動しない方法で確認し、クリーンな端末から認証情報を回して作り直すことが勧められている。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-25",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "AdalFlow",
+      "PyPI",
+      "セキュリティ",
+      "オープンソース",
+      "Python"
+    ]
+  },
+  {
+    "id": "vllm-v0-36-0-release-2026",
+    "type": "news",
+    "category": "product",
+    "title": "vLLM v0.36.0公開　Qwen4 MoEとHopperのFP8-KV、Anthropic形式APIを追加し、旧カーネルを削除",
+    "excerpt": "vLLM v0.36.0が2026年12月25日に公開された。公式リリースノートによると1,055件のコミットと427人の貢献者（新規107人）による版で、Qwen4 MoEがNVIDIA、AMD ROCm、Intel XPUに対応し、Hopper SM90ではFlashAttention 4によるネイティブFP8-KVアテンションが使えるようになった。RustフロントエンドにはAnthropic形式の`/v1/messages`と`/v1/messages/render`が加わった。一方で旧`gptq_gemm`と`ExllamaLinearKernel`はHummingに置き換えられ、gRPC `Render`サービスと`oss-harmony`依存は削除され、EPLBとLoRAの併用は起動時に失敗するようになった。更新前に、現在の構成が削除・検証変更の対象に当たらないか確認する必要がある。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-25",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "vLLM",
+      "オープンソース",
+      "推論",
+      "API",
+      "Messages API"
+    ]
+  },
+  {
+    "id": "alibaba-happyshrimp-2-music-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Alibaba、音楽生成「HappyShrimp 2.0」を公開　参照音声3本の融合と最長10分生成、APIは1曲0.2元から",
+    "excerpt": "Alibabaの音楽生成モデル「HappyShrimp（快乐虾米）」2.0版が2026年12月25日に公開された。千问AI平台の公式ページによれば、テキストから作る文生音楽と参照音声から作る参考生音楽に対応し、最大3本の参照音声から旋律・声線・曲風を融合して、1回で最長10分の音楽を生成できる。指定区間の歌詞と旋律を秒単位で編集する機能も備える。API価格は参照音声なしが**1曲0.2元**、参照ありは**1曲0.4元**で、レート制限は同時実行5、非同期キュー上限500タスク、200 RPM。IT之家は、中国国内でPCウェブ版とAndroidアプリ版が同日開始され、APIも開放されたと報じた。人声模倣や双声合唱の詳細は報道が伝える公式主張であり、ベンチマークの公表はない。日本からの利用可否は公式記載がなく未確認である。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-25",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 3,
+    "tags": [
+      "Alibaba",
+      "HappyShrimp",
+      "音楽生成",
+      "中国"
+    ]
+  },
+  {
+    "id": "deepseek-search-api-image-search-2026",
+    "type": "news",
+    "category": "product",
+    "title": "DeepSeek、Search APIに画像検索を追加　テキストと画像の両方から探せて料金はテキスト検索と同額の成功1,000件あたり0.75ドル",
+    "excerpt": "DeepSeekは2026年12月25日付で公式APIドキュメントの変更ログを更新し、Search APIが画像検索に対応したと発表した。自社開発の検索エンジンを使い、テキストで画像を探す検索（text_to_image）と、クエリ画像で似た画像を探す検索（image_to_image）の2通りが使える。後者では補助テキストと画像内の検索対象領域も指定できる。結果には画像とテキストの両方が含まれ、本文はテキストと画像の断片が並ぶ配列で返る。料金はテキスト検索と同額で、ガイドには成功1,000件あたり**0.75ドル**と明記されている。課金されるのは結果が空でない成功リクエストだけで、レート制限はテキスト検索と共有の100 QPSである。変更ログに時刻の記載はなく、発表時刻は公式記載からは確定できない。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-25",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "DeepSeek",
+      "API",
+      "AI検索"
     ]
   }
 ];
