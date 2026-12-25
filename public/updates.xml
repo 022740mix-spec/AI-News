@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-25T15:00:00Z</updated>
+  <updated>2026-12-26T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-26</id>
+    <updated>2026-12-26T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>中国商務部が12月25日夜（北京時間）に声明を出し、他国の主権への深刻な侵害だと批判したうえで、「必ず断固として反制する」とし（反制の文に条件節はないが、見出しやReuters英訳は条件付きに読む）…</summary>
+  </entry>
   <entry>
     <title>【追記】オランダの消費者団体、Meta の AI グラス販売差し止めを提訴 — 気づかれずに撮影されるとして欧州プライバシー法違反を主張</title>
     <link rel="alternate" type="text/html" href="?a=meta-ai-glasses-dutch-lawsuit-2026#article-history"/>
@@ -1198,13 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>NVIDIA の取締役会は11月23日、Jensen Huang 氏を CEO に全会一致で復職させた</summary>
-  </entry>
-  <entry>
-    <title>【追記】OpenAI が GPT-6.2 Astra と Sol を公開 — Astra は初の「自己改善 High」評価、API 価格は 20% 引き下げ</title>
-    <link rel="alternate" type="text/html" href="?a=openai-gpt-6-2-astra-sol-launch-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-gpt-6-2-astra-sol-launch-2026:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>OpenAI は11月23日、会話に特化して調整した GPT-6.2 Sol を ChatGPT の Chat タブに展開したと、OpenAI のリリースノートを引用する報道が伝えた</summary>
   </entry>
 </feed>
