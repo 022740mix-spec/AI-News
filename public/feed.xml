@@ -56,6 +56,38 @@
     <summary>Anthropicは、Webサイトのログイン情報を一度保存すると、次回からClaudeのクラウドブラウザが代わりにサインインできる「Saved logins（保存済みログイン）」を始めた。公式changelogへの掲載は2026年12月18日で、米国のPro、Max、Ultraプランにベータとして段階的に展開している。既定では保存したパスワードをパスキーでロックし、サインインのたびに承認する。一方「Always allow」にすると、多くの場合、確認なしでClaudeがサインインでき、暗号鍵はAnthropicが保持してパスワードを開ける。保存できないログインもあり、多くの銀行とシングルサインオン事業者が含まれる。日本を含む米国外では、米国にいる間だけ使えるという条件のため現時点では利用できない。</summary>
   </entry>
   <entry>
+    <title>Sakana AI、経産省・NEDOのポスト5G事業に採択　言語モデルと世界モデルを事前学習から開発、支援は最大220億円と報道</title>
+    <link rel="alternate" type="text/html" href="?a=sakana-nedo-post5g-physical-ai-2026"/>
+    <id>tag:ai-tool-news.jp,2026:sakana-nedo-post5g-physical-ai-2026</id>
+    <published>2026-12-25T15:00:00Z</published>
+    <updated>2026-12-25T15:00:00Z</updated>
+    <summary>Sakana AIは2026年12月25日、経済産業省とNEDOの「ポスト5G情報通信システム基盤強化研究開発事業」で、「フィジカルAIに向けたAIモデル開発の加速に関する研究開発」を実施する事業者に選ばれたと発表した。エージェントとしての利用を前提にした言語モデルと、実世界のデータから物理的な振る舞いを学ぶ世界モデルを、いずれも事前学習から自社で開発する。小中規模のモデルで学習と評価の方法を固め、大きなモデルへ段階的に広げる計画で、評価手法やベンチマークは論文などで公開するという。共同通信は、赤沢亮正経済産業相が閣議後記者会見で研究開発費として最大220億円を支援すると明らかにしたと報じ、Reutersは事業規模を最大220億円と報じた。成果をNoetraに提供するという点も両社の報道に基づくもので、Sakana AIの公式発表には金額もNoetraへの提供も書かれていない。事業期間、補助率、モデルの規模、公開時期は未公表である。</summary>
+  </entry>
+  <entry>
+    <title>国立情報学研究所、LLM-jp-4.2 8Bを公開　強化学習を新規導入し公式評価67.14、前世代8Bから約12ポイント向上</title>
+    <link rel="alternate" type="text/html" href="?a=nii-llm-jp-4-2-8b-2026"/>
+    <id>tag:ai-tool-news.jp,2026:nii-llm-jp-4-2-8b-2026</id>
+    <published>2026-12-25T15:00:00Z</published>
+    <updated>2026-12-25T15:00:00Z</updated>
+    <summary>国立情報学研究所は12月25日、「LLM-jp-4.2」シリーズの8Bモデル「llm-jp-4.2-8b-thinking」を公開した。32B-A3Bと33Bは準備が整い次第公開する予定で、量子化版、EAGLE-3ドラフトモデル、SFT・DPO・RLの学習データも公開している。事後学習に強化学習を新たに取り入れ、数学・競技プログラミング・ソフトウェア不具合修正の3分野のExpertを統合した。公式評価の5分野平均は67.14で、前世代8Bの55.45から約12ポイント向上し、Qwen3.5-9Bの67.02とほぼ同水準、前世代33Bを約2.0ポイント上回った。数値は開発元の自己評価で、独立した再現は確認できていない。ライセンスと正確なパラメータ数は公式記事に記載がなく、モデルカードでも確認できていない。</summary>
+  </entry>
+  <entry>
+    <title>Grok 4.8、中身を1.7T unloopedから1.8T loopedへ差し替え　Musk氏が発表、ベータ版はクリスマスの直後で実リリースはまだ</title>
+    <link rel="alternate" type="text/html" href="?a=xai-grok-4-8-1-8t-looped-swap-2026"/>
+    <id>tag:ai-tool-news.jp,2026:xai-grok-4-8-1-8t-looped-swap-2026</id>
+    <published>2026-12-25T15:00:00Z</published>
+    <updated>2026-12-25T15:00:00Z</updated>
+    <summary>xAIのGrok 4.8はまだリリースされていない。Elon Musk氏は日本時間2026年12月25日7時8分のX投稿で、Grok 4.8に使うモデルを1.7T unloopedから1.8T loopedへ差し替えると発表した。理由は、1.8T loopedモデルが1.7T unloopedモデルを大きく上回ったためだという。1.8Tモデルは現在強化学習（RL）の段階で、クリスマスの直後に少なくともベータ版を出すとしている。12月17日から18日にかけての計画では、1.7TモデルがGrok 4.8、1.8T loopedモデルが3週間から4週間後のGrok 4.9だったため、順序が入れ替わった形である。3.6T loopedモデルも学習を始めており、完了まで約20日かかるという。パラメータ数はいずれもMusk氏の発言であり、12月25日時点でxAI公式のモデルカード、APIのモデルID、価格、ベンチマークは確認できていない。</summary>
+  </entry>
+  <entry>
+    <title>Mistral、Vibeのハーネス更新でNanoが31→42　重み不変、Flashは43→47（AA Coding Agent Index）</title>
+    <link rel="alternate" type="text/html" href="?a=mistral-vibe-harness-coding-agent-index-2026"/>
+    <id>tag:ai-tool-news.jp,2026:mistral-vibe-harness-coding-agent-index-2026</id>
+    <published>2026-12-25T15:00:00Z</published>
+    <updated>2026-12-25T15:00:00Z</updated>
+    <summary>Mistral AIは12月24日、コーディングエージェントMistral Vibeのハーネスを改良したと公式Xで告知した。新しい重みの発表ではなく、Artificial AnalysisのCoding Agent IndexでMistral 5 Nanoは31から42へ、Flashは43から47へ上がったという。AAの現行ページでも更新後の42と47、内訳、タスク単価を確認できた。ただし公式一次資料はX告知のみで、変更内容の説明はない。測定ビルド「3.2.7-w5rc1」と公開版v3.2.9の対応も未確認である。</summary>
+  </entry>
+  <entry>
     <title>OpenAI、ChatGPTとCodexに音声生成を追加　効果音・環境音・器楽・台詞を高音質ステレオで重ねられる専用モデル、有料プラン向け</title>
     <link rel="alternate" type="text/html" href="?a=openai-sound-generation-chatgpt-codex-2026"/>
     <id>tag:ai-tool-news.jp,2026:openai-sound-generation-chatgpt-codex-2026</id>
