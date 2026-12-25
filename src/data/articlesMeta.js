@@ -24414,7 +24414,7 @@ export const ARTICLES_META = [
       "DeepSeek",
       "金融"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "ivanti-cloud-itsm-ai-attack-storm-3429-2026",
@@ -24516,6 +24516,84 @@ export const ARTICLES_META = [
       "セキュリティ",
       "プライバシー",
       "認証"
+    ]
+  },
+  {
+    "id": "sakana-nedo-post5g-physical-ai-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Sakana AI、経産省・NEDOのポスト5G事業に採択　言語モデルと世界モデルを事前学習から開発、支援は最大220億円と報道",
+    "excerpt": "Sakana AIは2026年12月25日、経済産業省とNEDOの「ポスト5G情報通信システム基盤強化研究開発事業」で、「フィジカルAIに向けたAIモデル開発の加速に関する研究開発」を実施する事業者に選ばれたと発表した。エージェントとしての利用を前提にした言語モデルと、実世界のデータから物理的な振る舞いを学ぶ世界モデルを、いずれも事前学習から自社で開発する。小中規模のモデルで学習と評価の方法を固め、大きなモデルへ段階的に広げる計画で、評価手法やベンチマークは論文などで公開するという。共同通信は、赤沢亮正経済産業相が閣議後記者会見で研究開発費として**最大220億円**を支援すると明らかにしたと報じ、Reutersは事業規模を最大220億円と報じた。成果をNoetraに提供するという点も両社の報道に基づくもので、Sakana AIの公式発表には金額もNoetraへの提供も書かれていない。事業期間、補助率、モデルの規模、公開時期は未公表である。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-25",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Sakana AI",
+      "フィジカルAI",
+      "世界モデル",
+      "日本",
+      "政府"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "nii-llm-jp-4-2-8b-2026",
+    "type": "news",
+    "category": "model",
+    "title": "国立情報学研究所、LLM-jp-4.2 8Bを公開　強化学習を新規導入し公式評価67.14、前世代8Bから約12ポイント向上",
+    "excerpt": "国立情報学研究所は12月25日、「**LLM-jp-4.2**」シリーズの8Bモデル「llm-jp-4.2-8b-thinking」を公開した。32B-A3Bと33Bは準備が整い次第公開する予定で、量子化版、EAGLE-3ドラフトモデル、SFT・DPO・RLの学習データも公開している。事後学習に強化学習を新たに取り入れ、数学・競技プログラミング・ソフトウェア不具合修正の3分野のExpertを統合した。公式評価の5分野平均は**67.14**で、前世代8Bの55.45から約12ポイント向上し、Qwen3.5-9Bの67.02とほぼ同水準、前世代33Bを約2.0ポイント上回った。数値は開発元の自己評価で、独立した再現は確認できていない。ライセンスと正確なパラメータ数は公式記事に記載がなく、モデルカードでも確認できていない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-25",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 5,
+    "tags": [
+      "モデル",
+      "オープンウェイト",
+      "日本語",
+      "ベンチマーク",
+      "日本",
+      "研究"
+    ]
+  },
+  {
+    "id": "xai-grok-4-8-1-8t-looped-swap-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Grok 4.8、中身を1.7T unloopedから1.8T loopedへ差し替え　Musk氏が発表、ベータ版はクリスマスの直後で実リリースはまだ",
+    "excerpt": "xAIのGrok 4.8はまだリリースされていない。Elon Musk氏は日本時間2026年12月25日7時8分のX投稿で、Grok 4.8に使うモデルを**1.7T unlooped**から**1.8T looped**へ差し替えると発表した。理由は、1.8T loopedモデルが1.7T unloopedモデルを大きく上回ったためだという。1.8Tモデルは現在**強化学習（RL）**の段階で、クリスマスの直後に少なくとも**ベータ版**を出すとしている。12月17日から18日にかけての計画では、1.7TモデルがGrok 4.8、1.8T loopedモデルが3週間から4週間後のGrok 4.9だったため、順序が入れ替わった形である。**3.6T looped**モデルも学習を始めており、完了まで約**20日**かかるという。パラメータ数はいずれもMusk氏の発言であり、12月25日時点でxAI公式のモデルカード、APIのモデルID、価格、ベンチマークは確認できていない。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-25",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "xAI",
+      "Grok",
+      "モデル",
+      "LLM"
+    ]
+  },
+  {
+    "id": "mistral-vibe-harness-coding-agent-index-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Mistral、Vibeのハーネス更新でNanoが31→42　重み不変、Flashは43→47（AA Coding Agent Index）",
+    "excerpt": "Mistral AIは12月24日、コーディングエージェント**Mistral Vibe**のハーネスを改良したと公式Xで告知した。新しい重みの発表ではなく、Artificial Analysisの**Coding Agent Index**で**Mistral 5 Nanoは31から42**へ、**Flashは43から47**へ上がったという。AAの現行ページでも更新後の42と47、内訳、タスク単価を確認できた。ただし公式一次資料はX告知のみで、変更内容の説明はない。測定ビルド「**3.2.7-w5rc1**」と公開版**v3.2.9**の対応も未確認である。",
+    "date": "2026-12-25",
+    "newsDate": "2026-12-24",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Mistral",
+      "エージェント",
+      "CLI",
+      "コーディング",
+      "ベンチマーク",
+      "開発ツール"
     ]
   }
 ];
