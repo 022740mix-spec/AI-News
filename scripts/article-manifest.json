@@ -1,7 +1,7 @@
 {
   "note": "記事IDの一覧。check-article-manifest.mjs が照合する。記事追加後に --update で更新する。",
-  "generatedAt": "2026-12-25",
-  "count": 1246,
+  "generatedAt": "2026-12-26",
+  "count": 1249,
   "ids": [
     "academy-oscars-ai-acting-screenplay-ineligible-2026",
     "adalflow-pypi-supply-chain-attack-2026",
@@ -459,6 +459,7 @@
     "dexter-financial-agent-2026",
     "diagram-design-agent-skill-2026",
     "digital-agency-ai-driven-development-guidebook-ds930-2026",
+    "digital-agency-gennai-agent-chat-usage-2026",
     "discovery-loop-jeff-dean-ai-science-startup-2026",
     "discovery-loop-seed-1-2b-2026",
     "doj-statement-of-interest-openai-nyt-fair-use-2026",
@@ -737,6 +738,7 @@
     "mcp-2026-07-28-release-candidate-stateless-core-2026",
     "mcp-2026-07-28-specification-final-release-2026",
     "mcp-comprehensive-guide-2026",
+    "mcp-servers-v2-10-0-git-credential-redaction-2026",
     "mcp-skills-over-mcp-sep2640-2026",
     "mcp-tasks-extension-typescript-sdk-2026",
     "mcp-v2-spec-launch-2026",
@@ -934,6 +936,7 @@
     "openai-chatgpt-wallet-2026",
     "openai-chatgpt-work-codex-usage-reset-2026",
     "openai-child-safety-blueprint-safety-fellowship-2026",
+    "openai-christmas-usage-reset-twice-2026",
     "openai-cisco-shirudo-2026",
     "openai-cli-1-31-readable-output-subgroups-2026",
     "openai-clientearth-un-complaint-2026",
