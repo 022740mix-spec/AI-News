@@ -24616,7 +24616,7 @@ export const ARTICLES_META = [
       "MIT",
       "ベンチマーク"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "adalflow-pypi-supply-chain-attack-2026",
@@ -24689,6 +24689,60 @@ export const ARTICLES_META = [
       "DeepSeek",
       "API",
       "AI検索"
+    ]
+  },
+  {
+    "id": "mcp-servers-v2-10-0-git-credential-redaction-2026",
+    "type": "news",
+    "category": "product",
+    "title": "MCP参照サーバー v2.10.0、mcp-server-git のエラー文から資格情報が漏れる問題を修正",
+    "excerpt": "**mcp-server-git 2026.12.18 以前では、Git のエラーメッセージがリモートURL中のトークンをそのままモデルへ返し得た。** v2.10.0（mcp-server-git 2026.12.25）で全エラー経路が伏字化された。Python 3.11 未満では旧版が入り続ける点に注意。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-26",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "MCP",
+      "セキュリティ",
+      "脆弱性",
+      "オープンソース"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "openai-christmas-usage-reset-twice-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、クリスマスに利用枠リセットを2回実施・予告 — 対象プランと回復範囲は投稿に明記なし",
+    "excerpt": "OpenAIのThibault Sottiaux氏は12月25日、利用枠のリセットを同日13時（PST、日本時間12月26日6時）までに行い、2回目を12月26日16時（PST、日本時間12月27日9時）までに行うとXで発表した。1回目は「ほぼ行き渡った」とされる。ただし投稿に対象製品、対象プラン、回復量の明記はなく、公式ブログやヘルプセンターの告知も確認できていない。12月初めの共有プール統合に伴うリセットや、Anthropicのbanked resetとは範囲の示し方が異なる。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-26",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "料金"
+    ]
+  },
+  {
+    "id": "digital-agency-gennai-agent-chat-usage-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "デジタル庁「源内」、エージェント実行回数が対話型チャットを初めて上回る — 利用者数はほぼ半分、月間利用者は対象の約2割",
+    "excerpt": "デジタル庁が12月25日に公表した「ガバメントAI 源内」の利用状況によると、エージェントチャットの実行回数は12月7日の週に対話型チャットを初めて上回り、12月14日の週は平日1日当たり約4.7万回に達した。ただし週の利用者数は8,811人で、対話型の17,519人のほぼ半分。源内全体の11月の月間利用回数は124万回、月間アクティブ利用者は35,993人で、対象約18万人の約2割にとどまる。",
+    "date": "2026-12-26",
+    "newsDate": "2026-12-25",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "エージェント",
+      "政府",
+      "行政",
+      "日本"
     ]
   }
 ];

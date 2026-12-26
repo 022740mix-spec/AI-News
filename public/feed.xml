@@ -48,6 +48,30 @@
     <summary>DeepSeekは2026年12月25日付で公式APIドキュメントの変更ログを更新し、Search APIが画像検索に対応したと発表した。自社開発の検索エンジンを使い、テキストで画像を探す検索（text_to_image）と、クエリ画像で似た画像を探す検索（image_to_image）の2通りが使える。後者では補助テキストと画像内の検索対象領域も指定できる。結果には画像とテキストの両方が含まれ、本文はテキストと画像の断片が並ぶ配列で返る。料金はテキスト検索と同額で、ガイドには成功1,000件あたり0.75ドルと明記されている。課金されるのは結果が空でない成功リクエストだけで、レート制限はテキスト検索と共有の100 QPSである。変更ログに時刻の記載はなく、発表時刻は公式記載からは確定できない。</summary>
   </entry>
   <entry>
+    <title>MCP参照サーバー v2.10.0、mcp-server-git のエラー文から資格情報が漏れる問題を修正</title>
+    <link rel="alternate" type="text/html" href="?a=mcp-servers-v2-10-0-git-credential-redaction-2026"/>
+    <id>tag:ai-tool-news.jp,2026:mcp-servers-v2-10-0-git-credential-redaction-2026</id>
+    <published>2026-12-26T15:00:00Z</published>
+    <updated>2026-12-26T15:00:00Z</updated>
+    <summary>mcp-server-git 2026.12.18 以前では、Git のエラーメッセージがリモートURL中のトークンをそのままモデルへ返し得た。 v2.10.0（mcp-server-git 2026.12.25）で全エラー経路が伏字化された。Python 3.11 未満では旧版が入り続ける点に注意。</summary>
+  </entry>
+  <entry>
+    <title>OpenAI、クリスマスに利用枠リセットを2回実施・予告 — 対象プランと回復範囲は投稿に明記なし</title>
+    <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026"/>
+    <id>tag:ai-tool-news.jp,2026:openai-christmas-usage-reset-twice-2026</id>
+    <published>2026-12-26T15:00:00Z</published>
+    <updated>2026-12-26T15:00:00Z</updated>
+    <summary>OpenAIのThibault Sottiaux氏は12月25日、利用枠のリセットを同日13時（PST、日本時間12月26日6時）までに行い、2回目を12月26日16時（PST、日本時間12月27日9時）までに行うとXで発表した。1回目は「ほぼ行き渡った」とされる。ただし投稿に対象製品、対象プラン、回復量の明記はなく、公式ブログやヘルプセンターの告知も確認できていない。12月初めの共有プール統合に伴うリセットや、Anthropicのbanked resetとは範囲の示し方が異なる。</summary>
+  </entry>
+  <entry>
+    <title>デジタル庁「源内」、エージェント実行回数が対話型チャットを初めて上回る — 利用者数はほぼ半分、月間利用者は対象の約2割</title>
+    <link rel="alternate" type="text/html" href="?a=digital-agency-gennai-agent-chat-usage-2026"/>
+    <id>tag:ai-tool-news.jp,2026:digital-agency-gennai-agent-chat-usage-2026</id>
+    <published>2026-12-26T15:00:00Z</published>
+    <updated>2026-12-26T15:00:00Z</updated>
+    <summary>デジタル庁が12月25日に公表した「ガバメントAI 源内」の利用状況によると、エージェントチャットの実行回数は12月7日の週に対話型チャットを初めて上回り、12月14日の週は平日1日当たり約4.7万回に達した。ただし週の利用者数は8,811人で、対話型の17,519人のほぼ半分。源内全体の11月の月間利用回数は124万回、月間アクティブ利用者は35,993人で、対象約18万人の約2割にとどまる。</summary>
+  </entry>
+  <entry>
     <title>Microsoft、攻撃者エージェントの会話を分析　5日弱で約16億トークン・推論費約30ドル、金融機関の記録約1,925万件の持ち出し要約も</title>
     <link rel="alternate" type="text/html" href="?a=microsoft-agentic-attacker-conversations-2026"/>
     <id>tag:ai-tool-news.jp,2026:microsoft-agentic-attacker-conversations-2026</id>
