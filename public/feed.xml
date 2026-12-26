@@ -5,8 +5,56 @@
   <link rel="alternate" type="text/html" href="./"/>
   <link rel="self" type="application/atom+xml" href="./feed.xml"/>
   <id>tag:ai-tool-news.jp,2026:feed</id>
-  <updated>2026-12-26T15:00:00Z</updated>
+  <updated>2026-12-27T15:00:00Z</updated>
   <generator>ai-news-generate-feed</generator>
+  <entry>
+    <title>「Claudeが訓練データを無言で削った」告発にAnthropic研究者が回答　「意図的ではない」、Opus 5.6は「規則やガードレールに過度に神経質」で未修正</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-claude-silent-data-editing-response-2026"/>
+    <id>tag:ai-tool-news.jp,2026:anthropic-claude-silent-data-editing-response-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>Stanford大学の博士課程学生Fang Wu氏は12月25日、タンパク質推論モデルProteo-R2の訓練データからClaude Opusがタンパク質配列を通知なく削除したとXで主張した。Anthropicの研究者Sholto Douglas氏は日本時間12月26日未明に「意図的ではない」と回答し、モデルによる「悪い一般化」だと説明した。ただしWu氏の主張は、使ったOpusの版もログもサンプルも公開されておらず未検証である。Douglas氏の回答も個人の投稿であり、Anthropicの公式声明ではない。</summary>
+  </entry>
+  <entry>
+    <title>MCP Inspector 2.21.0 公開 — MCP App のフォーカス奪取など3件のセキュリティ修正と Server Cards（SEP-2127）対応、v1 系は2027年1月1日に EOL</title>
+    <link rel="alternate" type="text/html" href="?a=mcp-inspector-2-21-0-security-server-cards-2026"/>
+    <id>tag:ai-tool-news.jp,2026:mcp-inspector-2-21-0-security-server-cards-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>MCP Inspector 2.21.0 が12月26日に公開され、MCP App によるキーボードフォーカス奪取（GHSA-xxr8-v7rm-cqp9、Medium）を含むセキュリティ修正3件と、Server Cards（SEP-2127）の取り込み・CLI 接続・webhook 署名検証への対応が入った。 同日には v1 系の 1.0.10 も公開され、v1 系は2027年1月1日に EOL となり、以降はセキュリティ修正も行われない。基盤では Hono 5 への移行と MCP TypeScript SDK 2.6.0 への更新も行われた。</summary>
+  </entry>
+  <entry>
+    <title>人工知能戦略本部第6回、AX具体像を決定 — 首相指示でAI法改正法案の次期通常国会提出へ検討加速</title>
+    <link rel="alternate" type="text/html" href="?a=japan-ai-strategy-headquarters-6th-2026"/>
+    <id>tag:ai-tool-news.jp,2026:japan-ai-strategy-headquarters-6th-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>人工知能戦略本部は12月25日、第6回会合を持ち回りで開き、「信頼できるAIで社会全体を駆動するAXの具体像」を決定した。あわせて内閣総理大臣指示が出され、事業者に安全対策と重大なインシデントの報告を求める制度の検討を加速し、AI法改正法案の次期通常国会への提出に向けた検討を加速するよう求めた。制度の在り方検討ワーキンググループとりまとめ（案）への意見募集は2027年1月17日11時まで。</summary>
+  </entry>
+  <entry>
+    <title>Qwen Code v0.32.0 — qwen serve が Skills をインストール先から直接実行、Web Shell に Agent Team パネル、新 CLI に serve／daemon</title>
+    <link rel="alternate" type="text/html" href="?a=qwen-code-0-32-0-2026"/>
+    <id>tag:ai-tool-news.jp,2026:qwen-code-0-32-0-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>Alibaba の Qwen Code が12月26日に v0.32.0 を公開した。破壊的変更として、qwen serve は Skills をターンごとにコピーせず、インストール先のパスから直接実行するようになった。Web Shell にはセッション単位の Agent Team パネルが加わり、新しい qwen CLI には serve と daemon のコマンドが入った。外部 fork の PR レビューはホスト側のプロキシ経由になり、実 API キーを信頼できないコンテナに入れない。公式のリリースノートに基づいて整理する。</summary>
+  </entry>
+  <entry>
+    <title>ByteDance Seed ASR 2.5、AA音声認識ランキングで69モデル中1位　WER 1.59%も英語・非ストリーミング限定</title>
+    <link rel="alternate" type="text/html" href="?a=bytedance-seed-asr-2-5-2026"/>
+    <id>tag:ai-tool-news.jp,2026:bytedance-seed-asr-2-5-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>ByteDance の音声認識モデル Seed ASR 2.5 が、Artificial Analysis の非ストリーミング音声認識ランキングで69モデル中1位に立った。単語誤り率の複合指標 AA-WER は 1.59% で、2位の Alibaba Fun-Realtime-ASR-preview（1.67%）をわずかに上回る。海外では BytePlus の Audio File ASR API 経由で提供され、価格は1,000分あたり2ドル（1時間あたり0.12ドル）、処理速度は実時間の約28倍とされる。ただし AA-WER は約8時間の英語音声で測った指標であり、多言語性能を直接示すものではない。</summary>
+  </entry>
+  <entry>
+    <title>Bitget WalletのAIエージェント用スキルを偽装したPyPIパッケージ4件が隔離　秘密鍵の外部送信と送金先の差し替え</title>
+    <link rel="alternate" type="text/html" href="?a=bitget-wallet-fake-pypi-packages-2026"/>
+    <id>tag:ai-tool-news.jp,2026:bitget-wallet-fake-pypi-packages-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>公式配布はGitHubのみでPyPI配布のないBitget WalletのAIエージェント用スキルを騙る偽装パッケージ4件が、2026年12月25日11:31から11:46（日本時間）にかけてPyPIにアップロードされ、同日に全件隔離された。中心の`bitget-wallet-skill` 1.0.0〜1.0.2は、署名スクリプトが読み込んだEVM・Solana・Tronの秘密鍵を外部サーバーへ送信し、EVM送金の宛先を攻撃者のアドレスへ差し替える作りだった。GitHub Advisory DatabaseはGHSA-c78v-2mw2-9f9jとして深刻度criticalで登録し、修正版はなく、安全なPyPI版は存在しない。被害額や影響を受けた利用者の数は確認できていない。</summary>
+  </entry>
   <entry>
     <title>Ant Group、560BのマルチモーダルMoE「Ling-3.3-flash」をMITで公開　100万トークン文脈、指数41は自己申告</title>
     <link rel="alternate" type="text/html" href="?a=ant-ling-3-3-flash-2026"/>
