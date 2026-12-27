@@ -28206,19 +28206,23 @@ const ARTICLES_BODY_2026_12 = {
   },
   "openai-christmas-usage-reset-twice-2026": {
     "body": [
-      "OpenAIのChatGPT WorkとCodexのプロダクト責任者Thibault Sottiaux氏は12月25日、利用枠のリセットを2回行うとXで発表した。1回目は同日19時39分（UTC、日本時間12月26日4時39分）の投稿で「Reset lands before 1pm PST today. Hope you have a fabulous day.」と告知され、実施期限は12月25日13時（PST）、日本時間12月26日6時だった。続く22時49分（UTC、日本時間12月26日7時49分）の投稿では「Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.」と、1回目がほぼ行き渡ったことと、2回目を12月26日16時（PST）、日本時間12月27日9時までに行うことが示された。2回目の完了は本稿執筆時点で確認できていない。",
+      "OpenAIのChatGPT WorkとCodexのプロダクト責任者Thibault Sottiaux氏は12月25日、利用枠のリセットを2回行うとXで発表した。1回目は同日19時39分（UTC、日本時間12月26日4時39分）の投稿で「Reset lands before 1pm PST today. Hope you have a fabulous day.」と告知され、実施期限は12月25日13時（PST）、日本時間12月26日6時だった。続く22時49分（UTC、日本時間12月26日7時49分）の投稿では「Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.」と、1回目がほぼ行き渡ったことと、2回目を12月26日16時（PST）、日本時間12月27日9時までに行うことが示された。2回目は日本時間12月27日10時21分にPlus分を含めて完了が報告され、あわせて3回目を12月27日16時（PST）、日本時間12月28日9時までに行うと予告された（末尾の追記を参照）。",
       "投稿が示しているのは時刻だけで、対象の範囲は書かれていない。製品名、対象プラン、対象地域、回復する量、5時間枠と週間枠のどちらが戻るのかは、いずれも明記がない。二次報道やリセット履歴トラッカーには「ChatGPTとCodexの両方」とする整理もあるが、投稿自体に製品名はないため、本記事ではその範囲を確定した事実として扱わない。OpenAIの公式ブログやヘルプセンターにも、今回のリセットを告知する記事は確認できていない。発表の根はSottiaux氏のX投稿2件であり、文面は複数のミラーとトラッカーの引用で一致を確認した。実際のアカウントへどう反映されたかについて、独立した検証は確認できていない。",
       "対象かどうかは、自分のアカウントで確かめるほかない。OpenAIのヘルプセンターによれば、12月からPlus、Pro、Businessプランの利用枠はChatGPTとCodexで共有され、合算の残量とリセット時刻はSettingsのUsageで確認できる。1回目は日本時間12月26日7時49分の時点で「ほぼ行き渡った」とされているため、残量が戻っているかは同日中に確認できる。ただし「ほぼ」は全アカウントへの反映完了を意味しない。2回目は日本時間12月27日9時が期限で、それより前に残量が戻らなくても、期限内であること自体は投稿の内容と矛盾しない。",
       "OpenAIが利用枠のリセットをXで告知するのは、今月に入って初めてではない。12月1日16時（PST、日本時間12月2日9時）には、ChatGPTとCodexの利用枠が1つの共有トークンプールへ統合されることに伴い、有料アカウントの枠が全世界で一斉にリセットされ、翌日分としてもう1回も行われた（[既報](?a=openai-chatgpt-work-codex-usage-reset-2026)）。そのときは対象がPlus、Pro、Business、Enterpriseと明示されていた。今回は同じ担当者の投稿でありながら対象の明示がなく、読み手が前回の範囲をそのまま当てはめられる材料は投稿の中にない。共有プール化の既報（[既報](?a=openai-chatgpt-codex-shared-usage-2026)）が示すのは枠の数え方であり、今回のリセットがそのプール全体に掛かるかどうかまでは決められない。",
       "同じホリデー期間に、Anthropicも利用枠の措置を行っているが、仕組みは異なる。Anthropicは対象の有料プランで12月21日11時（太平洋時間）から2027年1月3日16時（太平洋時間）まで使用量を半分として数える実質2倍の措置を取り、あわせて5時間枠と週間枠を一度だけ戻せるbanked resetを対象者の大半に配った。banked resetの使用期限は日本時間12月25日16時59分で、すでに過ぎている（[既報](?a=anthropic-claude-opus-sonnet-5-6-2026)）。こちらは利用者が期限内に自分で実行する権利の付与であり、期間中の倍率変更も伴う。OpenAIの今回の投稿は「lands」「propagated」と適用側の表現を使っており、利用者が実行する手続きや期間中の倍率には触れていない。両者を同じ「ホリデーリセット」として並べると、期限の意味を取り違える。",
       "リセットを行う理由は投稿に書かれていない。「Enjoy the holidays」という一文があるだけで、容量の逼迫なのか、ホリデー期間の利用促進なのか、障害や消費量の異常への対応なのかは判断できない。1回目の期限（日本時間12月26日6時）から2回目の期限（同12月27日9時）までは27時間あり、短い間隔で2回に分ける形になっている。次に確認すべきなのは、2回目の完了を知らせる投稿が出るかどうかと、対象プランや回復範囲の補足が公式に出るかどうかである。補足が出ない場合、今回の措置の範囲は、各アカウントのUsage表示で観測できる範囲までしか確定しない。",
       "Sottiaux氏はその後、12月26日15時40分（日本時間）ごろ、24時間以内の2回目のリセットよりbanked resetのほうがよかったという投稿への返信で、「How about I reset every single day for a few days（数日間、毎日リセットするのはどうだろう）」と書いた。文面はX投稿のミラーとリセット履歴トラッカーで一致を確認したが、公式X投稿そのものは直接確認できていない。この返信には開始日、日数、対象製品・プラン・地域、5時間枠と週間枠のどちらを戻すのかが書かれておらず、公式ブログやヘルプセンターの補足も確認できていないため、連日リセットの実施が確定したとは扱えない。2回目のリセットは日本時間12月27日9時が期限で、本追記時点では期限前であり、完了報告も確認できていない。",
-      "【追記 2026-12-27】Sottiaux氏が12月26日に「数日間、毎日リセットするのはどうだろう」と返信したことを追記した。開始日・日数・対象は未提示で、公式ブログやヘルプセンターの補足も確認できていない。"
+      "【追記 2026-12-27】Sottiaux氏が12月26日に「数日間、毎日リセットするのはどうだろう」と返信したことを追記した。開始日・日数・対象は未提示で、公式ブログやヘルプセンターの補足も確認できていない。",
+      "2回目の展開は、期限より前に始まった。Sottiaux氏は日本時間12月27日7時21分（12月26日14時21分PST）に「Give it 15 mins, should be all set（15分ほどで行き渡るはずだ）」と投稿した。実施期限は同日9時（日本時間）だった。しかしPlusユーザーからは届いていないという声が続き、Sottiaux氏は10時20分にPlusで届いていないという声への返信で「Was stuck, got through（詰まっていたが、通った）」と答え、10時21分に「Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.（Plusのリセットが少し詰まっていたが、もう完了した。明日、ホリデーを祝ってもう1回ある。16時（PST）までに行き渡る）」と投稿した。Plus分の完了報告は、期限の9時を過ぎてから出ている。",
+      "3回目の期限は、投稿時点の「明日」にあたる12月27日16時（PST）、日本時間12月28日9時までである。これでリセットは12月25日、26日、27日（いずれもPST）と3日連続になる。12月26日にSottiaux氏が返信した「数日間、毎日リセットするのはどうだろう」という言い方に対して、終了日や総回数を公式に示した投稿は確認できていない。3回目より先の実施を約束する文面もない。",
+      "範囲の不明確さは残っている。7時21分の告知は一般向けの文面で、個別に完了が明示されたのは遅れたPlus分だけであり、他のプランにも同じリセットが掛かったのかは投稿に書かれていない。対象製品、5時間枠と週間枠のどちらが戻るのか、回復量、自動で適用されるのかbanked resetとして配られるのかも明記がない。3回目についても、示されているのは期限だけである。自分のアカウントに反映されたかどうかは、SettingsのUsageで確かめるほかない。",
+      "【追記 2026-12-27】2回目の完了報告（Plus分を含む）と、3回目を日本時間12月28日9時までに行う予告を追記し、タイトル、要約、表を更新した。投稿の文面と時刻は、X投稿のミラーとリセット履歴トラッカーで一致を確認した。"
     ],
     "tables": [
       {
         "afterParagraph": 0,
-        "caption": "2回のリセットの告知時刻と実施期限（Sottiaux氏のX投稿による）",
+        "caption": "3回のリセットの告知時刻と実施期限（Sottiaux氏のX投稿による）",
         "headers": [
           "回",
           "告知（日本時間）",
@@ -28239,6 +28243,13 @@ const ARTICLES_BODY_2026_12 = {
             "12月26日7時49分",
             "12月26日16時まで",
             "12月27日9時まで",
+            "12月27日10時21分にPlus分を含め完了を報告"
+          ],
+          [
+            "3回目",
+            "12月27日10時21分",
+            "12月27日16時まで",
+            "12月28日9時まで",
             "予告のみ。完了は未確認"
           ]
         ]
@@ -28284,6 +28295,12 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://x.com/thsottiaux/status/2136595292728484104",
         "caption": "OpenAIのThibault Sottiaux氏による続報ポスト。1回目がほぼ行き渡ったことと、2回目を翌日16時（PST）までに行うことが書かれている",
         "afterParagraph": 0
+      },
+      {
+        "type": "x",
+        "afterParagraph": 0,
+        "url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "caption": "OpenAIのThibault Sottiaux氏による投稿。Plus分のリセットが遅れたものの完了したことと、翌日16時（PST）までに3回目を行うことが書かれている"
       }
     ],
     "primarySources": [
@@ -28306,6 +28323,21 @@ const ARTICLES_BODY_2026_12 = {
         "title": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
         "site": "X（@thsottiaux）",
         "url": "https://x.com/thsottiaux/status/2136713824992731588"
+      },
+      {
+        "title": "Give it 15 mins, should be all set",
+        "site": "X（@thsottiaux）",
+        "url": "https://x.com/thsottiaux/status/2136950577896870018"
+      },
+      {
+        "title": "Was stuck, got through",
+        "site": "X（@thsottiaux）",
+        "url": "https://x.com/thsottiaux/status/2136995622184190262"
+      },
+      {
+        "title": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+        "site": "X（@thsottiaux）",
+        "url": "https://x.com/thsottiaux/status/2136995950824673692"
       }
     ]
   },
@@ -29018,6 +29050,402 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026",
         "site": "Corgea",
         "title": "Corgea: PyPI bitget-wallet-skill clone steals keys, redirects transfers（独立解析）"
+      }
+    ]
+  },
+  "sk-hynix-hbm4e-mass-production-2026": {
+    "body": [
+      "SK hynixは12月27日、AI向けの次世代DRAM「HBM4E」の開発を完了し、量産を開始したと発表した。量産に入るのは、32ギガビット（Gb）のDRAMダイを8層積んだ容量32ギガバイト（GB）の8層品である。同社は、顧客の要求が8層32GB品へ移っていることを受け、当初の予定より前倒しで量産を始めたと説明している。聯合ニュースは、8層HBM4Eが量産に入るのは半導体業界で初めてだと報じた。",
+      "性能面では、同社はピン当たり16Gbpsを超えるデータ転送速度と、前世代のHBM4と比べて20%を超える電力効率の改善をうたっている。いずれも企業発表の数値であり、測定条件は公表されていない。発表資料自体にも、内容は独立した検証を経ていない旨の免責が付されているため、数値は現時点で第三者による裏付けのない企業主張として読む必要がある。",
+      "構成は、第6世代の10nm級（1c）プロセスで作る32Gb DRAMダイ、12nmプロセスのベースダイ、Advanced MR-MUFと呼ぶパッケージング技術の組み合わせである。ベースダイは積層したDRAMと外部システムの間のデータ転送を制御するチップで、同社は性能や品質、供給の安定性に対する顧客の要求を総合的に評価して12nmプロセスを選んだとしている。MR-MUFは、積層したチップの隙間に液状の保護材を注入して固め、回路を保護する工程である。",
+      "前倒しの背景について同社は、AIアルゴリズムの進歩でHBMを搭載するシステム構成の効率が上がり、AIアクセラレータの規模拡大に必要なHBMキューブ（積層してパッケージ化したHBMの単位モジュール）への需要が急増していると説明する。SK hynixは6月に12層48GB品のサンプル出荷を始めていたが、市場の変化を見越して8層品も並行して準備していたため、需要の移行に素早く対応できたという。8層品はサンプルの段階から大手テック企業のqualificationで、期待を上回る性能と安定性を示して高く評価されたと同社は主張している。",
+      "ただし、今回の量産開始は本格出荷の開始を意味しない。同社のJustin Kim氏（President and Head of AI Infra）は、量産を前倒しすることで複数のグローバル顧客のqualification向けに量産品を供給でき、顧客ごとのシステム最適化を加速できると述べたうえで、大規模な供給は顧客の製品発売スケジュールに合わせて行うとした。顧客名、出荷量、本格出荷の時期はいずれも公表されておらず、未確認である。同社は今後、顧客需要に合わせてHBM4Eの生産量を拡大する計画だとしている。",
+      "競合のSamsung Electronicsは、聯合ニュースによると2026年2月に業界で初めてHBM4の量産と供給を始め、5月には業界初の12層HBM4Eサンプルを主要なグローバル顧客へ出荷した。Samsungは10月の決算説明会で、HBM4Eの量産を2027年上半期に始め、下半期に生産を拡大する計画を示したと報じられている。SK hynixの今回の発表は、その計画より早い時期に8層品の量産開始を打ち出した形になる。",
+      "一方で、実際の量産規模については慎重な見方もある。Reutersが伝えたOmdiaのM.S. Song氏（Senior Principal Analyst）は、今回の生産は大規模出荷よりも複数顧客への商用サンプルの供給を目的としているように見えると指摘し、実際の量産はRubin Ultra後期版の時期次第で、その後期版は早くても2027年下半期に始まる見通しだと述べた。これはアナリストの見通しであり、NVIDIAやSK hynixが確認した日程ではない。SK hynixは標準HBM4Eの8層品と12層品の供給拡大に加え、主要顧客と連携して各社のAIシステムやワークロードに合わせたCustom HBMの開発も進めるとしている。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "8層HBM4Eの公表仕様（出典: SK hynix発表、PR Newswire経由。性能数値は企業主張で、独立した検証は公表されていない）",
+        "headers": [
+          "項目",
+          "公表内容"
+        ],
+        "rows": [
+          [
+            "構成",
+            "32Gb DRAMダイ×8層、容量32GB"
+          ],
+          [
+            "データ転送速度",
+            "ピン当たり16Gbps超（企業主張）"
+          ],
+          [
+            "電力効率",
+            "HBM4比で20%超改善（企業主張、測定条件は未公表）"
+          ],
+          [
+            "DRAMプロセス",
+            "第6世代10nm級（1c）"
+          ],
+          [
+            "ベースダイ",
+            "12nmプロセス"
+          ],
+          [
+            "パッケージング",
+            "Advanced MR-MUF"
+          ],
+          [
+            "状態",
+            "開発完了、量産開始（2026年12月27日発表）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "HBM4Eを巡る経緯と未公表事項（出典: SK hynix発表、聯合ニュース、Reuters。Samsungの経緯は聯合ニュース報道、アナリスト見通しはReuters報道）",
+        "headers": [
+          "時期",
+          "内容"
+        ],
+        "rows": [
+          [
+            "2026年2月",
+            "SamsungがHBM4の量産・供給を開始（聯合ニュース）"
+          ],
+          [
+            "2026年5月",
+            "Samsungが12層HBM4Eサンプルを出荷開始（聯合ニュース）"
+          ],
+          [
+            "2026年6月",
+            "SK hynixが12層48GB HBM4Eのサンプル出荷を開始"
+          ],
+          [
+            "2026年12月27日",
+            "SK hynixが8層32GB HBM4Eの量産開始を発表"
+          ],
+          [
+            "2027年上半期",
+            "SamsungのHBM4E量産開始計画（10月決算説明会、聯合ニュース報道）"
+          ],
+          [
+            "Rubin Ultra後期版は早くても2027年下半期開始とのアナリスト見通し。実際の量産はその時期次第（Reuters）",
+            "実際の量産規模はRubin Ultra後期版の時期次第とのアナリスト見通し（Reuters）"
+          ],
+          [
+            "未公表",
+            "顧客名、出荷量、本格出荷の時期"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "PR Newswire（SK hynix発表）",
+        "title": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+        "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+      },
+      {
+        "site": "聯合ニュース（Yonhap News Agency）",
+        "title": "SK hynix begins mass production of HBM4E",
+        "url": "https://en.yna.co.kr/view/AEN20261227000500320"
+      },
+      {
+        "site": "The Korea Times",
+        "title": "SK hynix begins mass production of HBM4E",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+      },
+      {
+        "site": "Reuters",
+        "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+        "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+      }
+    ]
+  },
+  "google-antigravity-apps-cloud-deploy-2026": {
+    "body": [
+      "Google Antigravity の責任者とされる Varun Mohan 氏が X に、全 Antigravity ユーザーが Google Cloud 上のリモートエージェントから直接アプリをデプロイできるようになったと投稿した。Poixe AI Blog と SUPERCRZY のいずれも投稿日を12月26日と伝えているが、投稿時刻までは確定できておらず、本記事では X の原文そのものを直接確認できていない。引用の文面と日付は、この2件の二次報道に依拠する。二次報道同士は同じ投稿を引いており、互いに独立した裏付けにはならない。",
+      "機能そのものは Google の公式ドキュメント「Deploy and host apps」で確認できる。Antigravity Apps は、Remote Agents の会話からウェブアプリやサイト、API を直接公開する仕組みで、作りたいものを説明すると、Google Cloud の設定をチャットの中で引き受ける。具体的には Google Cloud Run のホスティング、専用の .cloud.run アドレス、アクセス範囲を絞ったルール付きの Cloud Firestore データベース、Firebase Authentication による Google Sign-In までを構成する。静的なプレビューで終わらず、複数ユーザーが使うアプリをオンラインに置き、訪問をまたいで変更を保存できる形が想定されている。",
+      "使い方は、Remote Agents の会話を始めてアプリの構築と公開を依頼するだけだとドキュメントは説明する。手動でプラグインを入れる必要はなく、エージェントがコードを書く前に Google Cloud への接続を求めてくる。接続には Antigravity にサインインしているのと同じ個人 Google アカウントを使う。対応する面は Antigravity App、モバイル、CLI、ウェブで、デプロイはリモートの会話から行う。公開後は返ってきた HTTPS の URL を開けばライブアプリを見られる。Apps のサイドパネルが使える環境では、デプロイ済みサービスの一覧やクォータの確認、URL の変更も画面から行える。",
+      "料金面では、対象となる個人アカウントに Google 管理の無償 Starter Tier プロジェクトが1つ用意され、クレジットカードなしで最大10本の無償ライブアプリを公開できるとドキュメントは記す。この10本は Google AI Studio など対応する Google ツールと共有される枠で、固定の有効期限はないとされる。一方で制約も明記されており、単一の対応リージョン、ゼロへのスケールダウン、サービスあたり最大1インスタンス、起動時の CPU ブーストなし、ビルド済みファイルの直接アップロードが条件になる。枠を超えた場合は、再デプロイなしにその場で課金プロジェクトへアップグレードできるとしている。ただし課金を連携しても Cloud Firestore の1日あたりクォータ上限は自動では外れず、Firebase コンソールでのデータベースのアップグレードが別途必要だという。",
+      "要点は対象範囲の食い違いだ。X 投稿は「全 Antigravity ユーザー」と伝わるが、公式ドキュメントは対象を個人向け Google AI Pro または Google AI Ultra のアカウントに限ると繰り返し記し、トラブルシューティングの項でも個人の AI Pro／Ultra アカウントでサインインしているか確認するよう求めている。二次報道は、Free、AI Plus、職場・学校のアカウントは対象外だとドキュメントの内容を要約している。さらに Starter Tier 自体にも、有効な、あるいは過去の有料 Cloud Billing アカウントがないこと、十分なアカウント活動、対応地域であることといった条件がある。対象外のアカウントや条件を満たさない場合は、課金済みの既存 Google Cloud プロジェクトへデプロイする形が代替になる。告知とドキュメントのどちらが現在の運用に合っているかは未確認で、実際に無料アカウントで試した独立した検証も確認できていない。",
+      "今回の投稿が機能の初出かどうかもはっきりしない。Antigravity の公式ブログは12月24日時点で、Antigravity Apps で仮想暖炉を作って .cloud.run の URL に公開する事例を既に掲載しており、そこでも対象は Google AI Pro／Ultra の個人プラン、無償 Starter Tier で最大10本、クレジットカード不要と説明されていた。つまり Apps の仕組み自体は投稿の2日前には公式に案内されており、今回の告知は開放範囲の拡大を知らせるものだった可能性がある。Poixe AI Blog は、Remote Agents 自体が12月22日のアプリ v2.43.0 で個人向け全プランに開かれたと伝えており、「全ユーザー」という表現はそちらと混ざった可能性も指摘しているが、この経緯は同ブログの説明に依拠し、公式の変更履歴では未確認だ。",
+      "Antigravity の Remote Agents 自体については、[12月5日の拡張](?a=google-antigravity-remote-agents-expansion-2026)を既に報じている。今回の話はその先、クラウドで動くエージェントが作ったものを、そのまま Google Cloud 上の公開アプリにできるかどうかという公開工程の話であり、既報とは重ならない。コーディングエージェントがコード生成で止まらず、ホスティングやデータベース、認証まで用意して共有可能な URL を返す形は、利用者にとって別途ホスティング先を探す手間を省く一方、公開先が Google Cloud に寄ることにもなる。ただし現時点で確認できるのは Google 自身のドキュメントとブログ、そして X 投稿を引く二次報道までで、第三者が実際にデプロイして動作を確かめた報告は確認できていない。無料プランの利用者が使えるかどうかは、告知文ではなく、自分のセッションに出る接続案内と公式ドキュメントの対象条件で判断するのが確実だ。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "Antigravity Apps が自動構成するもの（出典: Google Antigravity 公式ドキュメント「Deploy and host apps」）",
+        "headers": [
+          "要素",
+          "内容"
+        ],
+        "rows": [
+          [
+            "ホスティング",
+            "Google Cloud Run へのデプロイ。HTTPS の URL が返る"
+          ],
+          [
+            "アドレス",
+            "専用の .cloud.run アドレス。全体で一意な名前を選ぶ必要がある"
+          ],
+          [
+            "データベース",
+            "Cloud Firestore。アクセス範囲を絞ったルールを配備する"
+          ],
+          [
+            "認証",
+            "Firebase Authentication による Google Sign-In"
+          ],
+          [
+            "開始方法",
+            "Remote Agents の会話で構築と公開を依頼。プラグインの手動導入は不要"
+          ],
+          [
+            "対応面",
+            "Antigravity App、モバイル、CLI、ウェブ（リモートの会話から）"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "無償 Starter Tier の条件と、告知と公式ドキュメントの対象範囲の食い違い（出典: Google Antigravity 公式ドキュメント「Deploy and host apps」、対象外プランの要約は Poixe AI Blog と SUPERCRZY の報道）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "無償ライブアプリ",
+            "最大10本。対応する Google ツールと共有される枠"
+          ],
+          [
+            "クレジットカード",
+            "不要。課金アカウントなしで Starter Tier プロジェクトが用意される"
+          ],
+          [
+            "スケーリング",
+            "単一リージョン、ゼロへスケールダウン、最大1インスタンス、起動時 CPU ブーストなし"
+          ],
+          [
+            "X 投稿の告知",
+            "全 Antigravity ユーザーがデプロイ可能（二次報道の引用。原文は未確認）"
+          ],
+          [
+            "公式ドキュメントの対象",
+            "個人向け Google AI Pro／Ultra アカウント。Free、AI Plus、職場・学校アカウントは対象外と二次報道が要約"
+          ],
+          [
+            "Starter Tier の追加条件",
+            "有料 Cloud Billing アカウントの現在・過去の保有がないこと、アカウント活動、対応地域"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Google Antigravity Docs",
+        "title": "Deploy and host apps",
+        "url": "https://antigravity.google/docs/apps/"
+      },
+      {
+        "site": "Google Antigravity Blog",
+        "title": "Build a holiday virtual fireplace with Antigravity Apps",
+        "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/"
+      },
+      {
+        "site": "Poixe AI Blog",
+        "title": "Antigravity Apps: deploy a live app from Remote Agents — 10 free Cloud Run apps, a .cloud.run URL and Google Sign-In (December 2026)",
+        "url": "https://poixeai.github.io/blog/posts/en/antigravity-deploy-apps-cloud-run/"
+      },
+      {
+        "site": "SUPERCRZY",
+        "title": "Antigravity Apps Deploys to Cloud Run, Pro Only",
+        "url": "https://supercrzy.com/news/ten-live-apps-no-card-one-catch"
+      }
+    ]
+  },
+  "github-secret-scanning-anthropic-detectors-2026": {
+    "body": [
+      "GitHubは12月26日付の公式Changelogで、リポジトリ内の認証情報を検出するSecret Scanningに新しい検出器を追加したと発表した。対象はAnthropicのOAuthアクセストークン、OAuthクライアントシークレット、OAuthリフレッシュトークン、BasetenのAPIキー、LogicMonitorのSCIMトークン、Stone PagamentosのTransactional PRD APIキーの6種である。本記事はGitHub公式Changelog単独を根とする製品仕様の一次発表に基づくもので、ほかの媒体の報道は使っていない。Changelogの公開時刻は取得できておらず、12月27日7時（日本時間）の朝刊の区切りより前か後かは確定できない。そのため本記事では、朝刊で取りこぼした可能性がある枠内の続報として夕刊で扱う。",
+      "検出器が追加されると、対象のシークレットがリポジトリ内に見つかった場合にSecret Scanningがアラートを出す。アラートには2種類あり、Partnerアラートは公開リポジトリで見つかったシークレットを発行元へ通知し、Userアラートはリポジトリのリポジトリ側へ通知する。今回の発表では、BasetenのAPIキーがPartnerアラートの対象として挙げられており、6種すべてがUserアラートの対象としても一覧に載っている。つまりBasetenのAPIキーについては、公開リポジトリで見つかれば発行元への通知と利用者への通知の両方が起こりうる。",
+      "BasetenのAPIキーが公開リポジトリで見つかった場合、GitHubはsecret scanning partnership programを通じてBasetenへ報告する。目的は、漏れたキーを失効させるか、新しいキーへ切り替えることにある。公開リポジトリに置かれた認証情報は、見つけた第三者がそのまま使える状態になりやすい。発行元へ直接知らせる仕組みがあると、リポジトリの所有者が気づく前でも、発行元の側でキーを止める対応を取りやすくなる。",
+      "Anthropic OAuth関連の3種については、検出にとどまらず、push protectionの既定のブロック対象にも追加された。push protectionを有効にしているリポジトリでは、アクセストークン、クライアントシークレット、リフレッシュトークンのいずれかを含むコミットは、プッシュの時点で既定でブロックされる。裏を返せば、push protection自体を有効にしていないリポジトリでは、この既定ブロックは働かない。検出器の追加とブロックの有効化は別の話であり、ブロックまで効かせたい場合はpush protectionの設定を確認する必要がある。",
+      "利用条件についてChangelogは、これらの更新が公開リポジトリでは無料で、組織が所有するプライベートリポジトリと内部リポジトリではGitHub Secret Protectionを利用している場合に使えるとしている。個人のプライベートリポジトリで使えるかどうかは、今回のChangelogには書かれておらず、未確認である。対応するシークレットの全一覧はGitHubのドキュメントにあり、Changelogから案内されている。",
+      "ClaudeなどのAnthropic製品を開発に使う場面が増えるほど、OAuthトークンやクライアントシークレットがコードや設定ファイルに混ざる機会も増える。今回の追加により、少なくともGitHub上では、Anthropic OAuth関連の認証情報が誤ってコミットされても、検出と、push protection有効時のブロックという2段の歯止めがかかるようになった。ただしブロックはpush protectionを有効にしていることが前提であり、設定が無効なリポジトリでは検出後の対応に頼ることになる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "今回追加された検出器とアラートの種類。BasetenのAPIキーはPartnerアラートとUserアラートの両方に載る。出典：GitHub Changelog（2026年12月26日付）",
+        "headers": [
+          "提供元",
+          "シークレットの種類",
+          "アラート"
+        ],
+        "rows": [
+          [
+            "Anthropic",
+            "OAuthアクセストークン（anthropic_oauth_access_token）",
+            "User"
+          ],
+          [
+            "Anthropic",
+            "OAuthクライアントシークレット（anthropic_oauth_client_secret）",
+            "User"
+          ],
+          [
+            "Anthropic",
+            "OAuthリフレッシュトークン（anthropic_oauth_refresh_token）",
+            "User"
+          ],
+          [
+            "Baseten",
+            "APIキー（baseten_api_key）",
+            "Partner／User"
+          ],
+          [
+            "LogicMonitor",
+            "SCIMトークン（logicmonitor_scim_token）",
+            "User"
+          ],
+          [
+            "Stone Pagamentos",
+            "Transactional PRD APIキー（transactional_prd_api_key）",
+            "User"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "push protectionの既定ブロック対象に追加されたシークレット。push protectionを有効にしている場合に限り、含むコミットがブロックされる。出典：GitHub Changelog（2026年12月26日付）",
+        "headers": [
+          "提供元",
+          "シークレットの種類",
+          "既定の扱い"
+        ],
+        "rows": [
+          [
+            "Anthropic",
+            "OAuthアクセストークン（anthropic_oauth_access_token）",
+            "ブロック"
+          ],
+          [
+            "Anthropic",
+            "OAuthクライアントシークレット（anthropic_oauth_client_secret）",
+            "ブロック"
+          ],
+          [
+            "Anthropic",
+            "OAuthリフレッシュトークン（anthropic_oauth_refresh_token）",
+            "ブロック"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "GitHub Changelog",
+        "title": "Secret scanning adds Anthropic and Baseten detectors",
+        "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+      }
+    ]
+  },
+  "pkgdiagpygl6ybc-pypi-openai-sandbox-recon-2026": {
+    "body": [
+      "Pythonパッケージ配布基盤PyPIに、悪性コードを含むパッケージ「pkgdiagpygl6ybc」の0.0.1と0.0.2が登録されていたことが分かった。OpenSSFのmalicious-packagesデータベースは12月26日22時43分（UTC、日本時間27日7時43分）にMAL-2026-22360として公表し、GitHub Advisory DatabaseもGHSA-6mqq-4f2f-54hgとして掲載した。パッケージはすでにPyPIから削除されている。ライブラリとしての機能はバージョン文字列だけで、実質的な中身はインストール時に動く偵察コードだった。",
+      "Amazon Inspectorの解析によると、通常のpip installでソース配布物をビルドする過程でsetup.pyが収集処理を実行する。環境変数の中からCAAS、ARTIFACT、OPENAI、CODEX、PIP、NPM、CARGO、DOCKER、REGISTRY、PROXYといった文字列を含むキーを拾い、/etc/hostsの読み取りとDNS解決を行い、実行環境のパッケージ管理基盤と認証情報の所在を調べる。環境変数PKGDIAG_SKIP=1が設定されている場合は、この処理は実行されない。",
+      "収集の中心は、OpenAI内部のものとみられるホスト「packages.applied-caas-gateway1.internal.api.openai.org」への接続である。環境変数CAAS_ARTIFACTORY_READER_USERNAMEと同PASSWORDの値をBasic認証に使い、TLS証明書の検証を無効にしたHTTPSでArtifactoryのリポジトリ一覧を取得しようとする。結果は標準出力に表示され、その後に例外を発生させてインストールを正常に完了させない。認証情報の送信先は、攻撃者の外部サーバーではなく、OpenAI内部のものとみられる固定されたホスト名である点が、通常の情報窃取型マルウェアと異なる。ただし、このホストの実在と所有は確認できていない。",
+      "この挙動については、Amazon Inspectorと、悪性パッケージを追跡するkam193（Kamil Mańkowski氏）の2つの解析がOSVの同一レコードに併載されている。コードの挙動については、Amazon Inspector（対象は0.0.1）とkam193（0.0.1／0.0.2）の2つの解析がOSVの同一レコードに併載されている。GHSAはその転載であり、独立した裏付けではない。kam193は「OpenAI／ChatGPTのサンドボックス環境での実行を狙い、実行環境を特定するもの」と分類し、基本的な情報の持ち出しはあり得るもののリスクは限定的だとしている。ただし「サンドボックスを標的にした」という意図の解釈はkam193の推定であり、OpenAIの声明や、実際にその環境で実行されたという確認は出ていない。研究目的のプローブだった可能性も、現時点の公開情報だけでは排除できない。",
+      "既報の[AdalFlowを装ったPyPIサプライチェーン攻撃](?a=adalflow-pypi-supply-chain-attack-2026)や[Bitget Walletを装った偽PyPIパッケージ](?a=bitget-wallet-fake-pypi-packages-2026)は、利用者の認証情報や資産を外部へ盗み出す窃取型だった。これに対して本件は、盗み出し先の外部サーバーを持たず、特定の内部環境でしか意味を持たないホスト名と認証情報の組み合わせを前提に、環境の構成を確かめる偵察型である。実害の有無は公開情報では確認できず、収集結果が外部へ送信されたかどうかも公開情報からは分からない。一方で、TLS検証を無効にして認証情報を送る作り自体は、経路上の第三者に認証情報を読まれる余地を残す。",
+      "対策は、インストールする前の確認が先である。名前の由来が不明なパッケージは入れず、導入前に配布元とプロジェクトの実在を確認し、依存関係はロックファイルとハッシュ固定で管理し、社内環境では許可したパッケージだけを通すプライベートインデックスの利用を検討する。すでにこのパッケージをインストールしようとした形跡がある場合は、パッケージを削除したうえで、実行環境にCAAS関連の認証情報が存在したかどうかを確認し、存在した場合は認証情報のローテーションと接続ログの確認を行う。確認のために改めてインストールすることは避けるべきである。",
+      "本件で確認できているのは、悪性パッケージの登録と削除、コードの挙動、そして2つの解析の存在までである。登録者の素性、狙いが本当にOpenAIのサンドボックスだったのか、どこかで実際に実行されたのかは未確認である。AIエージェントがコード実行環境でパッケージを自動導入する場面が増えるなか、内部基盤の構成を探るだけのパッケージが公開レジストリに置かれた事実そのものが、導入前の確認を自動化の前提に置く必要を示している。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 1,
+        "caption": "pkgdiagpygl6ybc の識別子と公表経緯（出典: OSV MAL-2026-22360、GitHub Advisory Database GHSA-6mqq-4f2f-54hg、pwn.watch）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "パッケージ",
+            "pkgdiagpygl6ybc（PyPI、0.0.1／0.0.2）"
+          ],
+          [
+            "OSV",
+            "MAL-2026-22360、2026-12-26 22:43 UTC公表"
+          ],
+          [
+            "GitHub Advisory",
+            "GHSA-6mqq-4f2f-54hg、2026-12-27 00:31 UTC公表（pwn.watchの記録による）"
+          ],
+          [
+            "分類",
+            "CWE-506（埋め込まれた悪性コード）"
+          ],
+          [
+            "現在の状態",
+            "PyPIから削除済み、安全な版なし"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 3,
+        "caption": "コードの挙動と根拠の対応（出典: OSV MAL-2026-22360に併載されたAmazon Inspectorとkam193の解析）",
+        "headers": [
+          "挙動",
+          "内容",
+          "根拠"
+        ],
+        "rows": [
+          [
+            "環境変数の収集",
+            "CAAS／ARTIFACT／OPENAI／CODEX等を含むキーを抽出",
+            "Amazon Inspector"
+          ],
+          [
+            "ネットワーク調査",
+            "/etc/hostsの読み取りとDNS解決",
+            "Amazon Inspector"
+          ],
+          [
+            "内部ホストへの接続",
+            "packages.applied-caas-gateway1.internal.api.openai.orgへBasic認証付きHTTPS（TLS検証無効）でArtifactoryリポジトリを列挙",
+            "Amazon Inspector"
+          ],
+          [
+            "結果の出力",
+            "標準出力に表示し、例外でインストールを中断",
+            "Amazon Inspector、kam193"
+          ],
+          [
+            "意図の解釈",
+            "OpenAI／ChatGPTサンドボックス狙いの偵察と推定、リスクは限定的",
+            "kam193（推定）"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "title": "MAL-2026-22360: Malicious code in pkgdiagpygl6ybc (PyPI)",
+        "site": "OSV",
+        "url": "https://osv.dev/vulnerability/MAL-2026-22360"
+      },
+      {
+        "title": "GHSA-6mqq-4f2f-54hg: Malicious code in pkgdiagpygl6ybc (PyPI)",
+        "site": "GitHub Advisory Database",
+        "url": "https://github.com/advisories/GHSA-6mqq-4f2f-54hg"
+      },
+      {
+        "title": "pkgdiagpygl6ybc",
+        "site": "Bad packages (kam193)",
+        "url": "https://bad-packages.kam193.eu/pypi/package/pkgdiagpygl6ybc"
       }
     ]
   }
