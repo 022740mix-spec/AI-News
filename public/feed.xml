@@ -56,6 +56,38 @@
     <summary>公式配布はGitHubのみでPyPI配布のないBitget WalletのAIエージェント用スキルを騙る偽装パッケージ4件が、2026年12月25日11:31から11:46（日本時間）にかけてPyPIにアップロードされ、同日に全件隔離された。中心の`bitget-wallet-skill` 1.0.0〜1.0.2は、署名スクリプトが読み込んだEVM・Solana・Tronの秘密鍵を外部サーバーへ送信し、EVM送金の宛先を攻撃者のアドレスへ差し替える作りだった。GitHub Advisory DatabaseはGHSA-c78v-2mw2-9f9jとして深刻度criticalで登録し、修正版はなく、安全なPyPI版は存在しない。被害額や影響を受けた利用者の数は確認できていない。</summary>
   </entry>
   <entry>
+    <title>SK hynix、8層HBM4Eの量産開始を発表　顧客需要の変化を受け前倒し</title>
+    <link rel="alternate" type="text/html" href="?a=sk-hynix-hbm4e-mass-production-2026"/>
+    <id>tag:ai-tool-news.jp,2026:sk-hynix-hbm4e-mass-production-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>SK hynixは12月27日、次世代HBM「HBM4E」の開発完了と量産開始を発表した。量産に入るのは32Gbダイを8層積んだ32GB品で、複数のグローバル顧客のqualification向けに量産品を供給する。本格出荷の時期や顧客名、出荷量は公表されていない。</summary>
+  </entry>
+  <entry>
+    <title>Antigravity Apps、リモートエージェントから Google Cloud へ直接デプロイ可能に — 対象は AI Pro／Ultra 限定と公式文書</title>
+    <link rel="alternate" type="text/html" href="?a=google-antigravity-apps-cloud-deploy-2026"/>
+    <id>tag:ai-tool-news.jp,2026:google-antigravity-apps-cloud-deploy-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>Antigravity 責任者の Varun Mohan 氏は X で、全 Antigravity ユーザーが Google Cloud 上のリモートエージェントから直接アプリをデプロイできるようになったと投稿したと二次報道が伝えている。公式ドキュメントでは Cloud Run ホスティングや .cloud.run アドレス、Firestore、Google Sign-In まで自動構成でき、クレジットカード不要で最大10本のライブアプリを公開できる。ただし対象は個人向け Google AI Pro／Ultra アカウントに限られ、「全ユーザー」という告知と食い違う。</summary>
+  </entry>
+  <entry>
+    <title>GitHub Secret ScanningにAnthropic OAuth等の検出器追加、push protectionで既定ブロック</title>
+    <link rel="alternate" type="text/html" href="?a=github-secret-scanning-anthropic-detectors-2026"/>
+    <id>tag:ai-tool-news.jp,2026:github-secret-scanning-anthropic-detectors-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>GitHubは12月26日付のChangelogで、Secret ScanningにAnthropicのOAuthアクセストークン、クライアントシークレット、リフレッシュトークンやBasetenのAPIキーなど6種の検出器を追加したと発表した。push protectionを有効にしているリポジトリでは、Anthropic OAuth関連の3種を含むコミットが既定でブロックされる。</summary>
+  </entry>
+  <entry>
+    <title>OpenAIのサンドボックス狙いとみられる悪性PyPIパッケージ、実行環境を偵察してインストールを中断</title>
+    <link rel="alternate" type="text/html" href="?a=pkgdiagpygl6ybc-pypi-openai-sandbox-recon-2026"/>
+    <id>tag:ai-tool-news.jp,2026:pkgdiagpygl6ybc-pypi-openai-sandbox-recon-2026</id>
+    <published>2026-12-27T15:00:00Z</published>
+    <updated>2026-12-27T15:00:00Z</updated>
+    <summary>PyPIに登録された pkgdiagpygl6ybc 0.0.1／0.0.2 は、インストール時に環境変数やネットワーク構成を調べ、OpenAI内部とみられるホストへ認証付きリクエストを送って結果を表示し、インストールを中断する。Amazon Inspectorは偵察が唯一の実行挙動と解析し、kam193は基本的情報の持ち出しの可能性を指摘しつつリスクは限定的と分類している。実害の有無は公開情報では確認できない。</summary>
+  </entry>
+  <entry>
     <title>Ant Group、560BのマルチモーダルMoE「Ling-3.3-flash」をMITで公開　100万トークン文脈、指数41は自己申告</title>
     <link rel="alternate" type="text/html" href="?a=ant-ling-3-3-flash-2026"/>
     <id>tag:ai-tool-news.jp,2026:ant-ling-3-3-flash-2026</id>
@@ -104,12 +136,12 @@
     <summary>mcp-server-git 2026.12.18 以前では、Git のエラーメッセージがリモートURL中のトークンをそのままモデルへ返し得た。 v2.10.0（mcp-server-git 2026.12.25）で全エラー経路が伏字化された。Python 3.11 未満では旧版が入り続ける点に注意。</summary>
   </entry>
   <entry>
-    <title>OpenAI、クリスマスに利用枠リセットを2回実施・予告 — 対象プランと回復範囲は投稿に明記なし</title>
+    <title>OpenAI、クリスマスの利用枠リセット2回目が完了し3回目を予告 — Plus分は遅れて完了</title>
     <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026"/>
     <id>tag:ai-tool-news.jp,2026:openai-christmas-usage-reset-twice-2026</id>
     <published>2026-12-26T15:00:00Z</published>
     <updated>2026-12-26T15:00:00Z</updated>
-    <summary>OpenAIのThibault Sottiaux氏は12月25日、利用枠のリセットを同日13時（PST、日本時間12月26日6時）までに行い、2回目を12月26日16時（PST、日本時間12月27日9時）までに行うとXで発表した。1回目は「ほぼ行き渡った」とされる。ただし投稿に対象製品、対象プラン、回復量の明記はなく、公式ブログやヘルプセンターの告知も確認できていない。12月初めの共有プール統合に伴うリセットや、Anthropicのbanked resetとは範囲の示し方が異なる。</summary>
+    <summary>OpenAIのThibault Sottiaux氏は12月27日7時21分（日本時間）に2回目の利用枠リセットが行き渡る旨を告知したが、Plus分は遅れ、同10時21分にPlus分の完了を報告し、3回目を12月27日16時（PST、日本時間12月28日9時）までに行うと予告した。12月25日、26日、27日（いずれもPST）と3日連続になる。ただし他プランへの適用が個別に明示されたわけではなく、回復する枠の種類、自動適用かbankedかは投稿に書かれていない。「数日間」の終了日や総回数、3回目より先の約束も示されていない。</summary>
   </entry>
   <entry>
     <title>デジタル庁「源内」、エージェント実行回数が対話型チャットを初めて上回る — 利用者数はほぼ半分、月間利用者は対象の約2割</title>

@@ -24714,8 +24714,8 @@ export const ARTICLES_META = [
     "id": "openai-christmas-usage-reset-twice-2026",
     "type": "news",
     "category": "product",
-    "title": "OpenAI、クリスマスに利用枠リセットを2回実施・予告 — 対象プランと回復範囲は投稿に明記なし",
-    "excerpt": "OpenAIのThibault Sottiaux氏は12月25日、利用枠のリセットを同日13時（PST、日本時間12月26日6時）までに行い、2回目を12月26日16時（PST、日本時間12月27日9時）までに行うとXで発表した。1回目は「ほぼ行き渡った」とされる。ただし投稿に対象製品、対象プラン、回復量の明記はなく、公式ブログやヘルプセンターの告知も確認できていない。12月初めの共有プール統合に伴うリセットや、Anthropicのbanked resetとは範囲の示し方が異なる。",
+    "title": "OpenAI、クリスマスの利用枠リセット2回目が完了し3回目を予告 — Plus分は遅れて完了",
+    "excerpt": "OpenAIのThibault Sottiaux氏は12月27日7時21分（日本時間）に2回目の利用枠リセットが行き渡る旨を告知したが、Plus分は遅れ、同10時21分にPlus分の完了を報告し、3回目を12月27日16時（PST、日本時間12月28日9時）までに行うと予告した。12月25日、26日、27日（いずれもPST）と3日連続になる。ただし他プランへの適用が個別に明示されたわけではなく、回復する枠の種類、自動適用かbankedかは投稿に書かれていない。「数日間」の終了日や総回数、3回目より先の約束も示されていない。",
     "date": "2026-12-26",
     "newsDate": "2026-12-26",
     "edition": "afternoon",
@@ -24762,7 +24762,7 @@ export const ARTICLES_META = [
       "AI安全性",
       "エージェント"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "mcp-inspector-2-21-0-security-server-cards-2026",
@@ -24858,6 +24858,83 @@ export const ARTICLES_META = [
       "オープンソース",
       "PyPI",
       "サプライチェーン"
+    ]
+  },
+  {
+    "id": "sk-hynix-hbm4e-mass-production-2026",
+    "type": "news",
+    "category": "business",
+    "title": "SK hynix、8層HBM4Eの量産開始を発表　顧客需要の変化を受け前倒し",
+    "excerpt": "SK hynixは12月27日、次世代HBM「HBM4E」の開発完了と量産開始を発表した。量産に入るのは32Gbダイを8層積んだ32GB品で、複数のグローバル顧客のqualification向けに量産品を供給する。本格出荷の時期や顧客名、出荷量は公表されていない。",
+    "date": "2026-12-27",
+    "newsDate": "2026-12-27",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "SK hynix",
+      "HBM",
+      "半導体"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "google-antigravity-apps-cloud-deploy-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Antigravity Apps、リモートエージェントから Google Cloud へ直接デプロイ可能に — 対象は AI Pro／Ultra 限定と公式文書",
+    "excerpt": "Antigravity 責任者の Varun Mohan 氏は X で、全 Antigravity ユーザーが Google Cloud 上のリモートエージェントから直接アプリをデプロイできるようになったと投稿したと二次報道が伝えている。公式ドキュメントでは Cloud Run ホスティングや .cloud.run アドレス、Firestore、Google Sign-In まで自動構成でき、クレジットカード不要で最大10本のライブアプリを公開できる。ただし対象は個人向け Google AI Pro／Ultra アカウントに限られ、「全ユーザー」という告知と食い違う。",
+    "date": "2026-12-27",
+    "newsDate": "2026-12-26",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "Google",
+      "Antigravity",
+      "Google Cloud"
+    ],
+    "coverImage": {
+      "alt": "Google のロゴ",
+      "src": "logos/google.svg"
+    }
+  },
+  {
+    "id": "github-secret-scanning-anthropic-detectors-2026",
+    "type": "news",
+    "category": "product",
+    "title": "GitHub Secret ScanningにAnthropic OAuth等の検出器追加、push protectionで既定ブロック",
+    "excerpt": "GitHubは12月26日付のChangelogで、Secret ScanningにAnthropicのOAuthアクセストークン、クライアントシークレット、リフレッシュトークンやBasetenのAPIキーなど6種の検出器を追加したと発表した。push protectionを有効にしているリポジトリでは、Anthropic OAuth関連の3種を含むコミットが既定でブロックされる。",
+    "date": "2026-12-27",
+    "newsDate": "2026-12-26",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 3,
+    "tags": [
+      "GitHub",
+      "セキュリティ",
+      "Anthropic"
+    ],
+    "coverImage": {
+      "alt": "GitHubのロゴ",
+      "src": "logos/github.svg"
+    }
+  },
+  {
+    "id": "pkgdiagpygl6ybc-pypi-openai-sandbox-recon-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAIのサンドボックス狙いとみられる悪性PyPIパッケージ、実行環境を偵察してインストールを中断",
+    "excerpt": "PyPIに登録された pkgdiagpygl6ybc 0.0.1／0.0.2 は、インストール時に環境変数やネットワーク構成を調べ、OpenAI内部とみられるホストへ認証付きリクエストを送って結果を表示し、インストールを中断する。Amazon Inspectorは偵察が唯一の実行挙動と解析し、kam193は基本的情報の持ち出しの可能性を指摘しつつリスクは限定的と分類している。実害の有無は公開情報では確認できない。",
+    "date": "2026-12-27",
+    "newsDate": "2026-12-27",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "PyPI",
+      "セキュリティ",
+      "OpenAI"
     ]
   }
 ];
