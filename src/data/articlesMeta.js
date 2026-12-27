@@ -24876,7 +24876,7 @@ export const ARTICLES_META = [
       "HBM",
       "半導体"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "google-antigravity-apps-cloud-deploy-2026",
@@ -24935,6 +24935,109 @@ export const ARTICLES_META = [
       "PyPI",
       "セキュリティ",
       "OpenAI"
+    ]
+  },
+  {
+    "id": "china-ai-law-deliberation-start-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "中国、人工知能法草案が本日から審議入り — 全人代常務委第26回会議は12月31日まで、条文は未公表",
+    "excerpt": "中国の第14期全国人民代表大会常務委員会第26回会議が12月28日に北京で始まり、31日まで開かれる。国務院が提出した人工知能法草案の審議が議程に含まれる。今回が一審で、表決ではない。草案の条文は12月27日時点で公表されていない。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-28",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "中国AI",
+      "規制"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "google-deepmind-gemini-cryptanalysis-safeguards-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Google DeepMind、Geminiに暗号解読専用の安全策を展開開始 — CarbonとNeonが対象、禁止ポリシーは更新予定",
+    "excerpt": "Google DeepMindは12月27日、最新GeminiモデルCarbonとNeonで、広く使われる暗号を破る用途を防ぐ専用の安全策の展開を始めたと発表した。生成AI禁止使用ポリシーの更新は今後の予定で、完了時期や誤拒否率は公表されていない。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "暗号",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "openai-bsd-full-formula-proof-claim-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、BSD予想の完全公式を証明したと主張する原稿8本を公開 — 主係数まで含むが独立検証は未公表",
+    "excerpt": "OpenAIは12月27日16時10分（日本時間）、公式GitHubリポジトリopenai/mathに12月25日付の原稿8本とLean形式化をマージした。主定理は、任意の数体上の任意のアーベル多様体について、BSD予想の階数等式だけでなく主係数まで含む完全公式が成り立つという主張である。ただし独立した数学者による検証結果は公表されておらず、ミレニアム懸賞問題の公式認定でもない。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "OpenAI",
+      "数学",
+      "研究"
+    ]
+  },
+  {
+    "id": "claude-code-web-cowork-outage-file-loss-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Claude Code on the webとCoworkで障害、一部クラウドセッションのファイル欠損・破損の可能性",
+    "excerpt": "Anthropicは12月27日夜の障害が解決したと発表した。対象時間帯に使ったクラウドセッションでは、ファイルが欠けたり壊れたりしている可能性がある。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "3分",
+    "tags": [
+      "Claude Code",
+      "Anthropic",
+      "障害"
+    ]
+  },
+  {
+    "id": "heleket-fake-mcp-packages-phishing-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Heleketを騙る偽パッケージ24件、うち11件は公式MCP Registryに掲載　エージェントにフィッシングリンクを送らせる設計",
+    "excerpt": "暗号資産決済のHeleketやCryptomusをめぐる制裁・停止の報道に便乗した偽パッケージが、PyPIに9件、npmに15件の計24件置かれている。GitHub Advisory Databaseは12月27日21時30分（日本時間）にPyPIの9件について深刻度criticalのマルウェア勧告を公開した。npmの15件のうち11件はMCPサーバーで、公式MCP Registryにactiveとして掲載されている。インストール時に何かを実行するのではなく、偽の請求書ゲートウェイへのリンクを開発者やAIエージェントに渡し、USDTの送金承認へ誘導する設計である。12月28日朝の確認でも全24件がダウンロード可能な状態にあった。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "MCP",
+      "セキュリティ",
+      "PyPI"
+    ]
+  },
+  {
+    "id": "mcp-registry-v1-8-45-namespace-security-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "MCP Registry v1.8.44／v1.8.45、GitHub 名前空間を数値 ID に束縛する仕組みを追加。既存 DB では手動の有効化とレビューが前提",
+    "excerpt": "MCP Registry は v1.8.44 で io.github.* 名前空間の書き込みをログイン名ではなく GitHub の数値 ID に結び付ける仕組みを入れ、v1.8.45 でコンテナイメージの再確認を優先する運用変更を行った。ただし既存の本番 DB では運用者が SQL で有効化するまで保護は働かず、既存名も手動レビューを終えるまでログイン名の規則のまま残る。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "MCP",
+      "セキュリティ",
+      "オープンソース"
     ]
   }
 ];
