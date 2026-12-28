@@ -16859,8 +16859,8 @@ export const ARTICLES_META = [
     "id": "meta-ai-glasses-dutch-lawsuit-2026",
     "type": "news",
     "category": "regulation",
-    "title": "オランダの消費者団体、Meta の AI グラス販売差し止めを提訴 — 気づかれずに撮影されるとして欧州プライバシー法違反を主張",
-    "excerpt": "オランダの消費者協会 Consumentenbond とデジタル人権団体 Offlimits が、Meta の AI 搭載スマートグラスの販売差し止めをアムステルダム地方裁判所に求めた。着用者が気づかれずに人を撮影でき、欧州のプライバシー法に違反すると主張している。不遵守の場合、被告1社あたり1日 10万ユーロ、上限 1億ユーロの制裁金を請求。Meta は訴えを否定した。判決は12月中旬に見込まれている。",
+    "title": "アムステルダム地裁、MetaのAIグラスのオランダ販売提供を即時禁止 — 処理とAI学習利用も制限、Metaは控訴方針",
+    "excerpt": "オランダの消費者協会Consumentenbondとデジタル人権団体OfflimitsなどがMetaのAI搭載スマートグラスの販売差し止めを求めた訴訟で、アムステルダム地方裁判所は2026年12月24日に仮処分2件（ECLI:NL:RBAMS:2026:12601、12602）の判決を出した。対象11モデルのオランダでの販売提供は第三者経由を含めて即時に禁じられ、オランダ居住者の録音・録画の処理とAI学習への利用も、GDPR上の法的根拠がない限り禁じられた。順守確認書の期限は2027年1月17日、制裁金は1月18日から1日10万ユーロで上限は命令1件あたり1,000万ユーロ。控訴中も効力は維持され、既販品の使用は禁じられていない。EssilorLuxotticaへの請求は棄却された。Metaは控訴方針を表明したが、申立ての実施は12月28日時点で確認できていない。",
     "date": "2026-11-27",
     "newsDate": "2026-11-26",
     "edition": "morning",
@@ -16870,7 +16870,8 @@ export const ARTICLES_META = [
       "Meta",
       "訴訟",
       "プライバシー"
-    ]
+    ],
+    "lastReviewed": "2026-12-28"
   },
   {
     "id": "huggingface-training-swarms-2026",
@@ -23755,8 +23756,8 @@ export const ARTICLES_META = [
     "id": "us-senate-chip-export-package-s6088-2026",
     "type": "news",
     "category": "regulation",
-    "title": "米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる",
-    "excerpt": "米上院は12月20日未明（米東部時間、日本時間同日午後）、AIチップ輸出規制パッケージExport Controls Modernization Act（S.6088）を全会一致（unanimous consent）で可決し、下院へ送った。AI Overwatch Act、Chip Security Act、MATCH Actの3法案の条項を束ねたもので、先端AIチップの中国などへの輸出制限、輸出チップの位置検証、同盟国への半導体製造装置規制の同調を盛り込む。ただし成立したわけではなく、下院の可決と大統領の署名が残る。下院は12月21日（米時間）に審議する予定だとReutersなどが報じている。",
+    "title": "米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる",
+    "excerpt": "米上院が12月20日に全会一致で可決し、下院も12月21日に331対0で可決したAIチップ輸出規制パッケージExport Controls Modernization Act（S.6088）について、トランプ大統領は12月27日（米東部時間）にTruth Socialで、署名しない一方で法案の進行は許すと表明した。12月24日に述べた署名方針からの転換である。署名も拒否権もなければ10日（日曜を除く）で無署名成立し、署名・拒否の期限は2027年1月1日で、成立日はAPが同日、Reutersが1月2日と報じて表記が割れている。現時点では未署名で未成立である。",
     "date": "2026-12-21",
     "newsDate": "2026-12-20",
     "edition": "morning",
@@ -23767,7 +23768,8 @@ export const ARTICLES_META = [
       "半導体",
       "中国",
       "NVIDIA"
-    ]
+    ],
+    "lastReviewed": "2026-12-28"
   },
   {
     "id": "safedep-fork-pr-secret-theft-2026",
@@ -24714,8 +24716,8 @@ export const ARTICLES_META = [
     "id": "openai-christmas-usage-reset-twice-2026",
     "type": "news",
     "category": "product",
-    "title": "OpenAI、クリスマスの利用枠リセット2回目が完了し3回目を予告 — Plus分は遅れて完了",
-    "excerpt": "OpenAIのThibault Sottiaux氏は12月27日7時21分（日本時間）に2回目の利用枠リセットが行き渡る旨を告知したが、Plus分は遅れ、同10時21分にPlus分の完了を報告し、3回目を12月27日16時（PST、日本時間12月28日9時）までに行うと予告した。12月25日、26日、27日（いずれもPST）と3日連続になる。ただし他プランへの適用が個別に明示されたわけではなく、回復する枠の種類、自動適用かbankedかは投稿に書かれていない。「数日間」の終了日や総回数、3回目より先の約束も示されていない。",
+    "title": "OpenAI、クリスマスの利用枠リセット3回目の実施を報告 — 対象プランと枠は今回も明示なし",
+    "excerpt": "OpenAIのThibault Sottiaux氏は日本時間12月28日9時4分、予告していた3回目の利用枠リセットについて「At 4pm PST today, something was pressed」と実施を報告した。予告期限は同日9時で、反映まで10〜15分かかるとしている。ただし全アカウントへの反映完了の確認文はなく、対象プラン、対象製品、回復する枠の種類は今回も明示されていない。二次的な観測ではProとPlusの回復報告がある一方、Businessの報告は確認できていない。4回目の予告や「数日間」の終了日、総回数も示されていない。",
     "date": "2026-12-26",
     "newsDate": "2026-12-26",
     "edition": "afternoon",
@@ -24941,8 +24943,8 @@ export const ARTICLES_META = [
     "id": "china-ai-law-deliberation-start-2026",
     "type": "news",
     "category": "regulation",
-    "title": "中国、人工知能法草案が本日から審議入り — 全人代常務委第26回会議は12月31日まで、条文は未公表",
-    "excerpt": "中国の第14期全国人民代表大会常務委員会第26回会議が12月28日に北京で始まり、31日まで開かれる。国務院が提出した人工知能法草案の審議が議程に含まれる。今回が一審で、表決ではない。草案の条文は12月27日時点で公表されていない。",
+    "title": "中国、人工知能法草案を全人代常務委に初次審議として提出 — 6章81条の骨子を新華社が公表、条文全文は未公表",
+    "excerpt": "中国の人工知能法草案が12月28日、第14期全国人民代表大会常務委員会第26回会議に初次審議として提出された。新華社によれば草案は6章81条で、国家AI協調機制と全ライフサイクルの安全リスク防止体系、発展促進、分級分類治理と关键人工智能への特別規定・倫理準則、国際協力、安全義務不履行などへの法律責任という骨子5点が示された。条文全文と意見公募の時期は公表されていない。",
     "date": "2026-12-28",
     "newsDate": "2026-12-28",
     "edition": "morning",
@@ -24952,7 +24954,8 @@ export const ARTICLES_META = [
       "中国AI",
       "規制"
     ],
-    "pinned": true
+    "pinned": false,
+    "lastReviewed": "2026-12-28"
   },
   {
     "id": "google-deepmind-gemini-cryptanalysis-safeguards-2026",
@@ -24976,8 +24979,8 @@ export const ARTICLES_META = [
     "id": "openai-bsd-full-formula-proof-claim-2026",
     "type": "news",
     "category": "research",
-    "title": "OpenAI、BSD予想の完全公式を証明したと主張する原稿8本を公開 — 主係数まで含むが独立検証は未公表",
-    "excerpt": "OpenAIは12月27日16時10分（日本時間）、公式GitHubリポジトリopenai/mathに12月25日付の原稿8本とLean形式化をマージした。主定理は、任意の数体上の任意のアーベル多様体について、BSD予想の階数等式だけでなく主係数まで含む完全公式が成り立つという主張である。ただし独立した数学者による検証結果は公表されておらず、ミレニアム懸賞問題の公式認定でもない。",
+    "title": "OpenAI、BSD予想の完全公式を証明したと主張する原稿8本を公開 — MITとWaterlooでLean形式化の独立チェックが進行中",
+    "excerpt": "OpenAIは12月27日16時10分（日本時間）、公式GitHubリポジトリopenai/mathに12月25日付の原稿8本とLean形式化をマージした。主定理は、任意の数体上の任意のアーベル多様体について、BSD予想の階数等式だけでなく主係数まで含む完全公式が成り立つという主張である。その後、MITのSutherland氏とWaterloo大学のRubinstein氏によるLean形式化の独立チェックが公表され、進行中である。ただし両者とも、Leanの命題が原稿の主張どおりかどうかは別の人間の作業だと明記しており、原稿の査読やミレニアム懸賞問題の公式認定ではない。",
     "date": "2026-12-28",
     "newsDate": "2026-12-27",
     "edition": "morning",
@@ -25039,5 +25042,86 @@ export const ARTICLES_META = [
       "セキュリティ",
       "オープンソース"
     ]
+  },
+  {
+    "id": "anthropic-claude-desktop-umber-finch-device-check-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "AnthropicのOsmani氏、Claude Desktopのデバイスチェック「umber-finch」テスト停止を説明 — 一部アカウントが対象、対象数とデータ保持は未回答",
+    "excerpt": "AnthropicのAddy Osmani氏は12月28日、Claude Desktopの一部アカウントで実施していたデバイスチェック「umber-finch」のテストを停止したとXで説明した。目的はアカウントファームと転売の摘発で、チャットは読んでいないという。対象アカウント数や収集済みデータの扱いは示されていない。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-28",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "セキュリティ",
+      "プライバシー"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "digital-agency-gennai-foundation-model-tender-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "デジタル庁、「源内」基盤モデル使用権の公募開始 — 政府クラウド配備と外部送信なしが必須、締切は1月27日",
+    "excerpt": "デジタル庁は12月28日、2027年度にガバメントAI「源内」で使う基盤モデルの使用権購入の公募を始めた。政府職員がガバメントクラウドへ直接配備でき、入力・出力・ログを事業者や第三者へ送る機能を持たないことが必須条件で、応募期限は2027年1月27日17時。書類審査通過者には300問の評価テストを行う。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-28",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "政府",
+      "行政",
+      "日本",
+      "基盤モデル"
+    ]
+  },
+  {
+    "id": "qwen-code-0-33-1-2026",
+    "type": "news",
+    "category": "cli",
+    "title": "Qwen Code v0.33.1 — Node不要の単一実行ファイルでserve／daemon、暗号化ディレクトリへのバックアップと復元、Web ShellからローカルCodexを呼ぶ",
+    "excerpt": "AlibabaのQwen Codeが12月28日にv0.33.1を公開した。新しいCLIをdarwin-arm64とglibc版Linux向けの単一実行ファイルにでき、NodeもBunもなしにserveとdaemonを実行できる。暗号化したディレクトリへのバックアップと復元、Web ShellからローカルのCodexを呼ぶ機能、管理エージェントの複数ワークスペース対応も入った。破壊的変更は「既知のものはない」とされている。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-28",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Qwen Code",
+      "CLI",
+      "Qwen",
+      "エージェント",
+      "オープンソース",
+      "中国AI"
+    ]
+  },
+  {
+    "id": "weekly-metrics-2026-week-dec21",
+    "type": "feature",
+    "category": "product",
+    "title": "週次の計器 — 12月21日〜12月27日は68本、セキュリティが10本から24本へ急増。モデル発表の週から、供給網攻撃と監視の週へ",
+    "excerpt": "2026年12月21日〜12月27日の週次データ。公開は68本（前週70本）で本数はほぼ横ばいだが、中身は大きく入れ替わった。タグ「セキュリティ」は前週10本から24本へ2倍以上に増えて首位になり、「モデル」は18本から6本へ落ちた。悪性パッケージやエージェント監視の記事が紙面を占めた週である。",
+    "date": "2026-12-28",
+    "newsDate": "2026-12-27",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "週刊まとめ",
+      "セキュリティ",
+      "エージェント",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "heroScope": "week",
+    "weekRoundupPeriod": {
+      "end": "2026-12-27",
+      "start": "2026-12-21"
+    }
   }
 ];
