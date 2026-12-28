@@ -18840,8 +18840,8 @@ export const ARTICLES_META = [
     "id": "antigravity-gemini-quota-reset-2026",
     "type": "news",
     "category": "product",
-    "title": "Google、Antigravity の Gemini 利用枠をリセット — 3.8 Flash と 4 Argon を選択肢から削除",
-    "excerpt": "Google は 12月1日、**Antigravity の Gemini 利用枠を全ユーザーでリセット**した。Varun Mohan 氏の X 投稿によるもので、あわせて **Gemini 3.8 Flash と Gemini 4 Argon が Antigravity の選択肢から外れる**。理由は Neon など人気モデルへの容量集約と選択肢の簡素化。Pro／Ultra は 5時間ごと、無料枠は週ごとに枠が更新される。x.com には到達できないため、X 投稿の転載と複数の報道の一致で確認している。",
+    "title": "Google、AntigravityのGemini利用枠を年末に再リセット — 全ユーザー対象、週次リフレッシュ時刻は変更なし",
+    "excerpt": "Google DeepMindのVarun Mohan氏は日本時間12月29日6時11分、全Antigravityユーザーを対象に、週次リフレッシュ時刻を変えずGemini利用枠を再びリセットすると投稿した。理由はNeonとHeliumでの年末の「最後のひと押し」とされる。リセット履歴トラッカーの集計では12月4回目（直近30日で5回目）だが、対象プランの内訳や回復量は明示されておらず、全アカウントへの反映完了の確認もない。投稿URLは未特定で、文面は二次引用経由で確認している。",
     "date": "2026-12-02",
     "newsDate": "2026-12-01",
     "edition": "afternoon",
@@ -18853,7 +18853,8 @@ export const ARTICLES_META = [
       "Gemini",
       "Gemini 4",
       "料金"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "chatgpt-outages-2026-12-01",
@@ -23769,7 +23770,7 @@ export const ARTICLES_META = [
       "中国",
       "NVIDIA"
     ],
-    "lastReviewed": "2026-12-28"
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "safedep-fork-pr-secret-theft-2026",
@@ -24558,7 +24559,8 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "日本",
       "研究"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "xai-grok-4-8-1-8t-looped-swap-2026",
@@ -25024,7 +25026,8 @@ export const ARTICLES_META = [
       "MCP",
       "セキュリティ",
       "PyPI"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "mcp-registry-v1-8-45-namespace-security-2026",
@@ -25041,7 +25044,8 @@ export const ARTICLES_META = [
       "MCP",
       "セキュリティ",
       "オープンソース"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "anthropic-claude-desktop-umber-finch-device-check-2026",
@@ -25060,7 +25064,7 @@ export const ARTICLES_META = [
       "セキュリティ",
       "プライバシー"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "digital-agency-gennai-foundation-model-tender-2026",
@@ -25123,5 +25127,123 @@ export const ARTICLES_META = [
       "end": "2026-12-27",
       "start": "2026-12-21"
     }
+  },
+  {
+    "id": "ui-tars-mcp-unauthenticated-exploitation-2026",
+    "type": "news",
+    "category": "product",
+    "title": "UI-TARSのMCPサーバー、無認証コマンド実行が実悪用——修正はGitHubのみでnpm未配布、リポジトリはアーカイブ済み",
+    "excerpt": "ByteDanceのUI-TARS同梱MCPサーバーがHTTPモードで全インターフェースに無認証で待ち受け、任意コマンドを実行できる脆弱性（CVE-2026-81735、CVSS 10.0）が実悪用されているとPluto Securityが12月28日に公表した。実悪用はVulnCheckのKEV掲載（12月26日、カナリアネットワーク観測）に基づく。修正は7月にGitHubへマージされたがnpm未配布で、@latestは今も脆弱版。まずHTTPモードを止めてstdio化するか除去し、到達可能だった機械は侵害前提で調査する必要がある。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-28",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "ByteDance",
+      "MCP",
+      "セキュリティ",
+      "脆弱性",
+      "エージェント",
+      "オープンソース"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "byd-gods-eye-c-city-navigation-ota-2026",
+    "type": "news",
+    "category": "product",
+    "title": "BYD、God's Eye C搭載300万ユーザー超に市街地ナビをOTA――34車種へ3批配信、ソフトウェア生涯無料、MoE-B6基座モデル搭載",
+    "excerpt": "BYDが12月27日の智能化発表会で、天神之眼C搭載の34車種・300万ユーザー超に城市領航（視覚版）をOTA配信すると発表した。12月27日、2027年1月末、2月末の3批で、ソフトウェアは生涯無料。ただし城市領航の安全兜底はA／BのみでCは対象外、智能泊車は生涯兜底が付く。純視覚・100TOPS級の既存車へMoE-B6基座モデルで市街地対応を広げる。公式発表文には到達できておらず、発表会を報じた各メディアの一致に基づく。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-27",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "BYD",
+      "自動運転",
+      "自動車",
+      "中国AI",
+      "OTA"
+    ]
+  },
+  {
+    "id": "openai-codex-cloud-iphone-ipad-preview-2026",
+    "type": "news",
+    "category": "product",
+    "title": "OpenAI、Codex CloudにiPhone／iPadアプリのライブプレビュー追加 — チャット横で操作可能、ただし実機インストールはMac＋Xcode必須",
+    "excerpt": "OpenAIは12月29日未明、Codex CloudにiPhone／iPadアプリのライブプレビューを追加したと告知した。Plus／Pro／BusinessでCodex Cloudアクセスがある利用者が対象で、チャット横のプレビューを操作しながら反復できる。AndroidとApple Watchは非対応で、リンクを開いてもアプリはインストールされず、ビルド・署名・実機インストールにはMacとXcodeが依然必要である。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "ChatGPT",
+      "エージェント",
+      "iOS"
+    ]
+  },
+  {
+    "id": "china-legged-robot-export-license-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "中国、脚式ロボットの輸出許可制が12月29日発効 — 組み立てられないヒューマノイド本体は対象外、ソフト4種と核心技術10種は閾値なしで対象",
+    "excerpt": "中国商務部と海関総署の公告2026年第63号（11月30日発表）が12月29日に発効し、脚式ロボットの本体・一体化関節・専用ソフト4種・核心技術10種が両用物項の輸出許可対象になった。本体は重量80kg、速度20km/hなど7条件のいずれかで対象となり、組み立てられない1〜2脚のヒューマノイド本体は対象外だが、ソフトと技術は性能閾値なしに全脚式ロボット向けが対象になる。禁止ではなく許可制で、審査は原則45営業日とされる。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "輸出規制",
+      "中国",
+      "ロボティクス",
+      "フィジカルAI"
+    ]
+  },
+  {
+    "id": "inclusionai-duo-v1-2-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "inclusionAI、全二重音声映像モデルDuo v1.2の重みを公開――因果base・4step蒸留・FP8量子化の3種、重みはEU・英国・韓国・米国を除外するMiniMax H3ライセンス",
+    "excerpt": "inclusionAIが12月28日、全二重音声映像モデルDuo v1.2の重み3種をHugging Faceで公開した。因果baseはIntentやcodecまで含む完全バンドルで50step、distillとFP8量子化版は4stepだがbase必須のoverlayである。重みはMiniMax H3 Community Licenseで、EU・英国・韓国・米国が適用地域から除外される。推論はGPU 8基級の構成が前提になる。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-28",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "マルチモーダル",
+      "オープンウェイト",
+      "中国AI",
+      "Hugging Face",
+      "世界モデル",
+      "動画生成"
+    ]
+  },
+  {
+    "id": "cverc-claude-code-cursor-credential-trojan-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "中国CVERC、Claude CodeとCursorの保存済み資格情報を盗む複合型トロイの木馬を警告——製品の脆弱性ではなく感染済みWindows機のローカル資格情報が標的",
+    "excerpt": "中国のCVERCが12月28日、Windowsのシステムサービスを偽装して常駐し、7種のマイニングプログラムで30超の通貨を採掘しつつ、AIプログラミング助手と18種のブラウザ、Discord／Telegramのログイン資格情報を盗む複合型トロイの木馬を警告した。附件PDFはClaude Codeの.credentials.jsonとCursorのstate.vscdb内のトークンを名指しする。両製品自体の脆弱性ではなく、感染済み端末のローカル保存資格情報が標的で、感染経路や被害件数は未公表である。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-28",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "セキュリティ",
+      "Claude Code",
+      "Cursor",
+      "マルウェア",
+      "Windows",
+      "中国"
+    ]
   }
 ];
