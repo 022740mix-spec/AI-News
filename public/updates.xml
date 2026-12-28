@@ -5,10 +5,50 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-27T15:00:00Z</updated>
+  <updated>2026-12-28T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
-    <title>【追記】OpenAI、クリスマスの利用枠リセット2回目が完了し3回目を予告 — Plus分は遅れて完了</title>
+    <title>【追記】中国、人工知能法草案を全人代常務委に初次審議として提出 — 6章81条の骨子を新華社が公表、条文全文は未公表</title>
+    <link rel="alternate" type="text/html" href="?a=china-ai-law-deliberation-start-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:china-ai-law-deliberation-start-2026:2026-12-28</id>
+    <updated>2026-12-28T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>人工知能法草案が12月28日に第14期全人代常務委員会第26回会議へ初次審議として提出されたこと、草案が6章81条で、国家AI協調機制と全ライフサイクルの安全リスク防止体系、発展促進…</summary>
+  </entry>
+  <entry>
+    <title>【追記】アムステルダム地裁、MetaのAIグラスのオランダ販売提供を即時禁止 — 処理とAI学習利用も制限、Metaは控訴方針</title>
+    <link rel="alternate" type="text/html" href="?a=meta-ai-glasses-dutch-lawsuit-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:meta-ai-glasses-dutch-lawsuit-2026:2026-12-28</id>
+    <updated>2026-12-28T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>販売提供の禁止対象が11モデルで第三者経由の提供にも及ぶこと、Metaが控訴方針を表明したとAPとReutersが伝えた一方、控訴申立ての実施は12月28日時点で未確認であること…</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、BSD予想の完全公式を証明したと主張する原稿8本を公開 — MITとWaterlooでLean形式化の独立チェックが進行中</title>
+    <link rel="alternate" type="text/html" href="?a=openai-bsd-full-formula-proof-claim-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-bsd-full-formula-proof-claim-2026:2026-12-28</id>
+    <updated>2026-12-28T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>MITのSutherland氏とWaterloo大学のRubinstein氏によるLean形式化の独立チェックの進行状況を追記し、タイトル、要約、表を更新した</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、クリスマスの利用枠リセット3回目の実施を報告 — 対象プランと枠は今回も明示なし</title>
+    <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2026-12-28</id>
+    <updated>2026-12-28T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>3回目の実施報告（日本時間12月28日9時4分の投稿）を追記し、タイトル、要約、表を更新した</summary>
+  </entry>
+  <entry>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-28</id>
+    <updated>2026-12-28T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>トランプ大統領が12月27日16時26分（米東部時間）にTruth Socialで、S.6088に署名しない一方で法案の進行は許すと表明し、12月24日にNBC…</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、クリスマスの利用枠リセット3回目の実施を報告 — 対象プランと枠は今回も明示なし</title>
     <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2026-12-27</id>
     <updated>2026-12-27T15:00:00Z</updated>
@@ -16,7 +56,7 @@
     <summary>Sottiaux氏が12月26日に「数日間、毎日リセットするのはどうだろう」と返信したことを追記した（同日に 追記 もあり）</summary>
   </entry>
   <entry>
-    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-26</id>
     <updated>2026-12-26T15:00:00Z</updated>
@@ -24,7 +64,7 @@
     <summary>中国商務部が12月25日夜（北京時間）に声明を出し、他国の主権への深刻な侵害だと批判したうえで、「必ず断固として反制する」とし（反制の文に条件節はないが、見出しやReuters英訳は条件付きに読む）…</summary>
   </entry>
   <entry>
-    <title>【追記】オランダの消費者団体、Meta の AI グラス販売差し止めを提訴 — 気づかれずに撮影されるとして欧州プライバシー法違反を主張</title>
+    <title>【追記】アムステルダム地裁、MetaのAIグラスのオランダ販売提供を即時禁止 — 処理とAI学習利用も制限、Metaは控訴方針</title>
     <link rel="alternate" type="text/html" href="?a=meta-ai-glasses-dutch-lawsuit-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:meta-ai-glasses-dutch-lawsuit-2026:2026-12-25</id>
     <updated>2026-12-25T15:00:00Z</updated>
@@ -32,7 +72,7 @@
     <summary>アムステルダム地方裁判所が12月24日に仮処分2件（ECLI:NL:RBAMS:2026:12601、ECLI:NL:RBAMS:2026:12602）の判決を出したこと…</summary>
   </entry>
   <entry>
-    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-25</id>
     <updated>2026-12-25T15:00:00Z</updated>
@@ -40,7 +80,7 @@
     <summary>トランプ大統領が12月24日（米東部時間）にNBC Newsの電話取材で「I&apos;m going to sign it」「I&apos;m not going to do a veto」と述べ…</summary>
   </entry>
   <entry>
-    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-24</id>
     <updated>2026-12-24T15:00:00Z</updated>
@@ -64,7 +104,7 @@
     <summary>CISAが12月22日にCVE-2026-138442をKEVカタログ（バージョン2026.12.22）へ追加し、実際に悪用されている証拠に基づく追加だと告知したこと…</summary>
   </entry>
   <entry>
-    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-23</id>
     <updated>2026-12-23T15:00:00Z</updated>
@@ -88,7 +128,7 @@
     <summary>欧州委員会がNVIDIAの移管申請を受けて買収審査を引き受けること（MEX/26/2893）と、民主党上院議員4名が司法省へ厳密な審査と違反時の阻止を求める書簡を送ったことを追記した</summary>
   </entry>
   <entry>
-    <title>【追記】米上院、AIチップ輸出規制パッケージS.6088を全会一致で可決し下院へ — Overwatch・Chip Security・MATCHの3法案を束ねる</title>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-22</id>
     <updated>2026-12-22T15:00:00Z</updated>
@@ -1166,45 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>本レビューの公開後、DeepSeek V4 は2026年7月24日に一般提供となり、動的料金が導入された（当サイト既報）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Gemini 3.1 Pro レビュー — Google の Pro 世代、1Mコンテキストと Google Cloud 統合</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-3-1-pro-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-3-1-pro-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進。Google のフラッグシップ世代は Gemini 4（Carbon / Argon / Hydrogen、2026年11月19日に Neon を追加）へ移った</summary>
-  </entry>
-  <entry>
-    <title>【追記】Gemini 4 レビュー — Carbon・Argon・Hydrogen の3モデルが統合1Mコンテキストを共有。Google 公表値では Carbon が AA Index v5.0 で59、Hydrogen は無料枠あり。一方で Carbon と Argon は12月1日に料金が倍になる</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-4-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-4-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>2026年11月19日に Gemini 4 の4つ目のモデル Neon が発表された（Carbon 派生、入力 $3 / 出力 $15、キャッシュ読み取り $0.15、無料枠なし…</summary>
-  </entry>
-  <entry>
-    <title>【追記】GPT-5.4 レビュー — OpenAI 2026年Q1の主力モデル、推論・コーディング・エージェント統合</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-5-4-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-5-4-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進と提供終了。本レビュー対象の GPT-5.4 は、2026年8月31日に ChatGPT サインインの Codex から廃止された（API と、API キーで使う Codex は対象外）</summary>
-  </entry>
-  <entry>
-    <title>【追記】GPT-5.5 レビュー — OpenAI 最新フラッグシップ、エージェント・コーディングで「半額の SOTA」、Plus/Pro/API/Copilot 全展開</title>
-    <link rel="alternate" type="text/html" href="?a=gpt-5-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gpt-5-5-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進と提供終了。本レビュー対象の GPT-5.5 は、2026年10月14日に ChatGPT・ChatGPT Work・Codex から全プランで廃止された（OpenAI API は対象外）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Kimi K2.5 レビュー — Moonshot AI 発、1兆パラメータ MoE でオープンウェイト</title>
-    <link rel="alternate" type="text/html" href="?a=kimi-k2-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:kimi-k2-5-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進。Moonshot AI の後継モデル Kimi K3 が公開され、当サイトの現行の Kimi レビューは Kimi K3 レビュー である</summary>
   </entry>
 </feed>
