@@ -5,6 +5,12 @@ function getSeason(accent) {
   return ACCENT_PRESETS.find(p => p.id === accent)?.season ?? null;
 }
 
+/* クリスマス固有の要素（サンタのソリ、モミの木の星・オーナメント）は
+   12月1日〜12月25日（閲覧者のローカル日付）のみ。冬テーマ自体（雪・モミ）は残す。 */
+function isChristmasSeason(now = new Date()) {
+  return now.getMonth() === 11 && now.getDate() >= 1 && now.getDate() <= 25;
+}
+
 /* ══════════════════════════════════════════════════════════════
    側面シーン（多層 SVG）
    遠景・中景・近景の層を重ねて奥行きを出す。モチーフは従来を踏襲:
@@ -182,8 +188,8 @@ function AutumnScene({ side }) {
   );
 }
 
-/* モミの木（層状の枝＋雪＋オーナメント） */
-function FirTree({ x, y, s = 1, opacity = 1, twinkle = false }) {
+/* モミの木（層状の枝＋雪。星とオーナメントはクリスマス期間のみ） */
+function FirTree({ x, y, s = 1, opacity = 1, twinkle = false, christmas = false }) {
   const ornaments = [[-10, 30, "#ef4444"], [12, 44, "#3b82f6"], [-16, 62, "#fbbf24"], [8, 78, "#ef4444"], [-4, 96, "#3b82f6"], [14, 108, "#fbbf24"]];
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`} opacity={opacity}>
@@ -201,10 +207,12 @@ function FirTree({ x, y, s = 1, opacity = 1, twinkle = false }) {
         <path d="M-30 80 L-14 84" />
         <path d="M16 82 L29 79" />
       </g>
-      {/* てっぺんの星 */}
-      <polygon points="0,-66 2.4,-59 9.5,-59 3.9,-54.8 6,-48 0,-52 -6,-48 -3.9,-54.8 -9.5,-59 -2.4,-59" fill="#fbbf24" opacity="0.75" className={twinkle ? "ornament-twinkle" : undefined} />
-      {/* オーナメント */}
-      {ornaments.map(([ox, oy, c], i) => (
+      {/* てっぺんの星（クリスマス期間のみ） */}
+      {christmas && (
+        <polygon points="0,-66 2.4,-59 9.5,-59 3.9,-54.8 6,-48 0,-52 -6,-48 -3.9,-54.8 -9.5,-59 -2.4,-59" fill="#fbbf24" opacity="0.75" className={twinkle ? "ornament-twinkle" : undefined} />
+      )}
+      {/* オーナメント（クリスマス期間のみ） */}
+      {christmas && ornaments.map(([ox, oy, c], i) => (
         <circle
           key={i}
           cx={ox}
@@ -222,14 +230,15 @@ function FirTree({ x, y, s = 1, opacity = 1, twinkle = false }) {
 
 function WinterScene({ side }) {
   const flip = side === "right" ? "scale(-1, 1)" : "";
+  const christmas = isChristmasSeason();
   return (
     <svg className={`seasonal-scene seasonal-scene--${side}`} viewBox="0 0 120 400" xmlns="http://www.w3.org/2000/svg" style={{ transform: flip }}>
       {/* 遠景：小さなモミ */}
-      <FirTree x={88} y={150} s={0.5} opacity={0.4} />
-      <FirTree x={96} y={300} s={0.38} opacity={0.3} />
+      <FirTree x={88} y={150} s={0.5} opacity={0.4} christmas={christmas} />
+      <FirTree x={96} y={300} s={0.38} opacity={0.3} christmas={christmas} />
       {/* 近景：主役のモミ */}
-      <FirTree x={42} y={130} s={1.05} opacity={0.95} twinkle />
-      <FirTree x={30} y={300} s={0.72} opacity={0.8} twinkle />
+      <FirTree x={42} y={130} s={1.05} opacity={0.95} twinkle christmas={christmas} />
+      <FirTree x={30} y={300} s={0.72} opacity={0.8} twinkle christmas={christmas} />
     </svg>
   );
 }
@@ -663,7 +672,7 @@ function createSeasonEngine(canvas, season) {
 }
 
 /* ══════════════════════════════════════════════════════════════
-   冬のサプライズ：サンタのソリ
+   冬のサプライズ：サンタのソリ（12月1日〜25日のみ）
    常時ではなく、数十秒に一度だけ画面上部の空をゆっくり横切る。
    prefers-reduced-motion では出さない。モバイルでは小さく・間隔長く。
    ══════════════════════════════════════════════════════════════ */
@@ -790,7 +799,7 @@ function SeasonalEffect({ visible, accent }) {
   return (
     <>
       <canvas ref={canvasRef} className="seasonal-canvas" aria-hidden="true" />
-      {season === "winter" && <SantaSleigh />}
+      {season === "winter" && isChristmasSeason() && <SantaSleigh />}
     </>
   );
 }
