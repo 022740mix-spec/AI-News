@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -7653,6 +7653,42 @@
   <url>
     <loc>https://022740mix-spec.github.io/AI-News/a/vllm-vime-v0-4-0-2026/</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/a/mcp-kit-malware-packages-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/a/bytedance-seedworld-1-0-preview-launch-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/a/singapore-megaspeed-charges-nvidia-servers-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/a/ghsa-gmail-godot-mcp-npm-unpatched-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/a/sony-playstation-privacy-policy-ai-training-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://022740mix-spec.github.io/AI-News/a/uk-fca-ai-agent-bank-login-warning-2026/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
