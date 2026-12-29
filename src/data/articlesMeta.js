@@ -25269,7 +25269,7 @@ export const ARTICLES_META = [
       "Apache-2.0",
       "フィジカルAI"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "mistral-vibe-sandbox-breach-2026",
@@ -25327,6 +25327,118 @@ export const ARTICLES_META = [
       "オープンソース",
       "Ascend NPU",
       "AMD ROCm"
+    ]
+  },
+  {
+    "id": "mcp-kit-malware-packages-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "公式MCPサーバーを装う悪性パッケージ8件、npmとPyPIで公開直後に削除 ウォレット窃取を狙う",
+    "excerpt": "Model Context Protocolの公式参照サーバーを装った「mcp-*-kit」8件がnpmとPyPIに公開され、起動やimportの時点でウォレット窃取用の第2段階ペイロードを取得する仕組みがOSVのMAL勧告で明らかになった。npmの4件は公開から約1時間強で削除され、PyPIの4件も現在は掲載されていない。導入した環境は侵害を前提に対応する必要がある。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "MCP",
+      "セキュリティ",
+      "マルウェア",
+      "サプライチェーン攻撃",
+      "npm",
+      "PyPI"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "bytedance-seedworld-1-0-preview-launch-2026",
+    "type": "news",
+    "category": "model",
+    "title": "ByteDance、世界モデルSeedWorld 1.0 Previewを正式ローンチ　空間・運動・カメラ・イベントを制御する「Programmable World Model」、提供は招待制企業パートナーのみ",
+    "excerpt": "ByteDanceのSeedチームは12月29日、世界モデルSeedWorld 1.0 Previewを正式にローンチした。世界の見た目だけでなく背後の規則まで模擬し、空間レイアウト、物体の運動、カメラ視点、イベントのロジックを正確に制御できる「Programmable World Model」を掲げる。公開ベンチマーク5件すべてで従来の最良結果を上回ったと主張するが、数値は図表内のみで本稿では読み取れず未確認。提供は招待制の企業パートナーのみで、パラメータ数、解像度、遅延、価格、API、重みは公式ブログではいずれも未公表。性能の主張はすべて自社申告で、独立した再現は行われていない。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "ByteDance",
+      "世界モデル",
+      "ロボティクス",
+      "動画生成",
+      "中国AI"
+    ]
+  },
+  {
+    "id": "singapore-megaspeed-charges-nvidia-servers-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "シンガポール、Megaspeed社自体を初起訴 — NVIDIA製チップ搭載サーバー576台、約1.62億ドルの違法移転共謀で2件",
+    "excerpt": "シンガポール警察は12月28日、クラウド事業者Megaspeed Internationalを、Aperia Internationalと共謀してNVIDIA製チップ搭載サーバー576台（約1億6,184万ドル相当）をSuperphiへ違法に移転したとして2件で起訴したと発表した。同社自体への刑事訴追は各国を通じて初めてと報じられている。起訴は有罪の確定ではなく、同社の弁護側はコメントを出していない。次回審理は2027年2月22日。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-28",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "NVIDIA",
+      "Megaspeed",
+      "輸出規制",
+      "中国",
+      "半導体"
+    ]
+  },
+  {
+    "id": "ghsa-gmail-godot-mcp-npm-unpatched-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Gmail／Godot 向け MCP サーバーに高深刻度の脆弱性2件、修正はあっても npm の npx 経路には届いていない",
+    "excerpt": "GitHub Advisory Database に Gmail-MCP-Server と godot-mcp の脆弱性が同日公開された。どちらも修正コード自体は GitHub 上の fork や main ブランチに存在するが、npm の latest は脆弱な版のままで、npx で起動する通常の導入経路では更新しても直らない。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": 4,
+    "tags": [
+      "MCP",
+      "セキュリティ",
+      "脆弱性",
+      "npm"
+    ]
+  },
+  {
+    "id": "sony-playstation-privacy-policy-ai-training-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "PlayStationのプライバシーポリシー、個人情報をAI・機械学習モデルの開発と学習に使えると明記――9月29日発効のVersion 10、利用者への通知は約3か月後の12月24日、AI学習専用のオプトアウトはなし",
+    "excerpt": "Sony Interactive Entertainment（SIE）の現行PlayStationプライバシーポリシー（Version 10、08.2026）は、個人情報を「人工知能および機械学習モデルの開発と学習を含む」新技術の開発に使う場合があると明記している。改定版は2026年9月29日に発効したが、利用者への通知メールが届き始めたのは12月24日ごろで、約3か月の開きがある。ポリシーに列挙された利用者の選択肢7項目に、AI学習だけを止める専用オプトアウトは含まれていない。条文は「使える」という許可の書き方で、実際に学習に使っているかどうかはポリシーからは分からない。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-24",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "プライバシー",
+      "規制",
+      "Sony",
+      "PlayStation"
+    ]
+  },
+  {
+    "id": "uk-fca-ai-agent-bank-login-warning-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "英FCA、AIエージェントへの銀行ログイン情報共有に警告——8人に1人が承認なしの投資代行を許容",
+    "excerpt": "英金融行為規制機構（FCA）が12月29日、個人向けAIエージェントに金融取引を任せる際の注意喚起を公表した。調査では8人に1人が、100ポンドの投資を個別承認なしにエージェントへ任せることに抵抗がないと回答。FCAは銀行のパスワードやログイン情報を決して共有しないよう求め、補償の有無は状況と関与する事業者次第だとした。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "規制",
+      "エージェント",
+      "セキュリティ"
     ]
   }
 ];
