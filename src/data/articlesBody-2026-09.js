@@ -4064,7 +4064,10 @@ const ARTICLES_BODY_2026_09 = {
       "報告された規模は、**48ヶ国・395組織にまたがる440台超のPaperCutサーバー**が侵害されたというもので、最初の26秒で11台が、一部のケースでは30秒に満たない時間で侵害が完了したとされる。被害は教育機関に集中しており204件に上り、米国のある高校では初期アクセスからドメイン管理者権限の掌握までわずか7分だったという。攻撃者がロシア語話者とみられる点や、侵入後の意図（ランサムウェアグループへのアクセス販売か、直接の恐喝か）は未確定と報じられている。",
       "この事案で注目されるのは、**エクスプロイトの開発は人間が担い、実際の大量侵害の実行はAIエージェントに委ねる**という分業の構図である。エージェントに脆弱性の検証コードとスキャン基盤を渡せば、標的の探索・侵入・後処理までを自律的に反復させられるという想定は、本サイトがこれまで報じてきた「開発者が使うエージェントの権限自体が攻撃面になる」事案（[→ GitSpawn](?a=gitspawn-ai-coding-agent-git-config-rce-2026)など、エージェントが利用者を保護する立場からリスクにさらされるケース）とは逆に、**エージェントが攻撃側のツールとして能動的に使われるケース**にあたる。防御側にとっても、パッチ適用までの猶予時間そのものが以前より短くなっていることを意味する。",
       "**確認状況**: 本稿の調査環境からはGreyNoise公式サイトおよび報道各社（The Hacker News・BleepingComputer・Help Net Security・TechRepublic・CyberSecurityNews等）のいずれにも、ネットワーク制限により本文を直接フェッチすることはできなかった。検索エンジンの索引上でGreyNoise自身のブログ記事URL（一次資料）の存在は確認できたが、複数の専門メディアが伝える数字（440台・395組織・48ヶ国・教育機関204件・CVE番号）は、いずれも同じGreyNoiseの調査結果を報じたものであり、**根はGreyNoise自身の発表1本**である。報道各社が独自に被害組織へ取材するなどして裏取りした形跡は確認できていない。数字自体はGreyNoiseという専門のセキュリティ企業の一次資料に基づくため掲載するが、**独立した第三者による検証は確認できていない**。",
-      "根拠: 攻撃規模・手口（440台超・395組織・AIエージェントによる自動化） — 一次資料 1（GreyNoise公式ブログ、検索索引で存在確認） / 独立観測 0 / 派生・転載 4（The Hacker News・BleepingComputer・Help Net Security・TechRepublicがいずれもGreyNoiseの発表を報道） / 不明 0"
+      "根拠: 攻撃規模・手口（440台超・395組織・AIエージェントによる自動化） — 一次資料 1（GreyNoise公式ブログ、検索索引で存在確認） / 独立観測 0 / 派生・転載 4（The Hacker News・BleepingComputer・Help Net Security・TechRepublicがいずれもGreyNoiseの発表を報道） / 不明 0",
+      "その後、PaperCutを狙う別の攻撃が確認され、PaperCutは日本時間2026年12月29日8時に修正版26.0.8と25.0.15を公開した。公式セキュリティ速報によると、インターネットから到達できるPaperCutサーバーへの標的型攻撃が少数報告されており、最大4件の脆弱性を連鎖させてApplication Server上でコードを実行できることが確認された。速報が挙げるCVEは7件で、うちCriticalは2件、いずれもCVSS 4.0で9.2である。CVE-2026-160619はMFの機器連携におけるJavaデシリアライズによるリモートコード実行、CVE-2026-160620はユーザー名の正規化の不備による権限昇格で、後者とCVE-2026-160617の発見は「Anthropic Threatsチーム、Claudeの支援」とクレジットされている。対象はWindows、Linux、macOS上のすべてのPaperCut NG/MFで、26.xは26.0.8へ、25.xは25.0.15か26.0.8へ更新し、24.x以前には修正がなく26.0.8への移行が必要とされる。",
+      "この12月の事案は、本記事が扱った9月のGreyNoise報告のキャンペーンとは別に扱う必要がある。PaperCutは12月24日の事前告知で、数か月前にPaperCutを狙った攻撃との関係について、攻撃者の身元を知らず、説明も受けていないと明記した。したがって、9月事案と12月事案が同一の攻撃者によるものかどうかは確立していない。12月事案について公式速報が確認しているのは、標的型攻撃の報告と脆弱性の連鎖によるリモートコード実行までであり、被害の全容は示されていない。",
+      "【追記 2026-12-29】PaperCutが日本時間12月29日8時に修正版26.0.8と25.0.15を公開し、公式セキュリティ速報で7件のCVE（うちCritical 2件、いずれもCVSS 4.0で9.2。CVE-2026-160619のJavaデシリアライズによるリモートコード実行とCVE-2026-160620のユーザー名正規化による権限昇格）を公表したこと、攻撃は最大4件の脆弱性を連鎖させ、標的型攻撃は少数とされること、24.x以前は修正なしで26.0.8への移行が必要なこと、CVE-2026-160620とCVE-2026-160617の発見が「Anthropic Threatsチーム、Claudeの支援」とクレジットされていることを追記した。あわせて、本記事の9月事案と12月事案が同一攻撃者によるものかどうかは未確立であり、別事案として扱うべきことを明記し、要約を更新した。"
     ],
     "primarySources": [
       {
@@ -4078,6 +4081,16 @@ const ARTICLES_BODY_2026_09 = {
       {
         "title": "PaperCut Attacker Uses Hundreds of AI Agents to Compromise 440+ Instances（The Hacker News）",
         "url": "https://thehackernews.com/2026/09/papercut-attacker-uses-hundreds-of-ai.html"
+      },
+      {
+        "title": "PaperCut NG/MF Security Bulletin (29 Dec 2026)（PaperCut公式セキュリティ速報）",
+        "site": "PaperCut",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "title": "Advance notice - PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026（PaperCut公式事前告知、12月24日公開）",
+        "site": "PaperCut",
+        "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
       }
     ]
   },

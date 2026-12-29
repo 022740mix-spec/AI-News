@@ -11,10 +11,10 @@ import BODY_2026_05 from "./articlesBody-2026-05.js?v=3d2ed1c55b50";
 import BODY_2026_06 from "./articlesBody-2026-06.js?v=1cc0a2a61a48";
 import BODY_2026_07 from "./articlesBody-2026-07.js?v=6c1cf8dcf42e";
 import BODY_2026_08 from "./articlesBody-2026-08.js?v=c78b7bda5b0c";
-import BODY_2026_09 from "./articlesBody-2026-09.js?v=395e70627d71";
+import BODY_2026_09 from "./articlesBody-2026-09.js?v=d9110cf85d4e";
 import BODY_2026_10 from "./articlesBody-2026-10.js?v=677e3ebe8166";
-import BODY_2026_11 from "./articlesBody-2026-11.js?v=d7e79d60e6d8";
-import BODY_2026_12 from "./articlesBody-2026-12.js?v=6244d76f5195";
+import BODY_2026_11 from "./articlesBody-2026-11.js?v=0e66126fdfda";
+import BODY_2026_12 from "./articlesBody-2026-12.js?v=66904b6281b1";
 
 const ARTICLES_BODY = {
   ...BODY_2026_03,
