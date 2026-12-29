@@ -8,6 +8,14 @@
   <updated>2026-12-29T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】Anthropic、Claude Desktop不正検知テスト「umber-finch」を公式説明 — 対象は個人プランの10%未満、収集データは削除中、モバイルにも類似コード</title>
+    <link rel="alternate" type="text/html" href="?a=anthropic-claude-desktop-umber-finch-device-check-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-desktop-umber-finch-device-check-2026:2026-12-29</id>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Anthropicが公式Help Centerで説明を公開したことを追記した</summary>
+  </entry>
+  <entry>
     <title>【追記】Google、AntigravityのGemini利用枠を年末に再リセット — 全ユーザー対象、週次リフレッシュ時刻は変更なし</title>
     <link rel="alternate" type="text/html" href="?a=antigravity-gemini-quota-reset-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:antigravity-gemini-quota-reset-2026:2026-12-29</id>
@@ -32,6 +40,22 @@
     <summary>v1.8.46（12月28日19時40分）で検証巡回の補助検証容量を共有しDocker Hub到達確認を優先するようになったこと、v1.8.47（12月29日4時5分）…</summary>
   </entry>
   <entry>
+    <title>【追記】アムステルダム地裁、MetaのAIグラスのオランダ販売提供を即時禁止 — 処理とAI学習利用も制限、Metaは控訴方針</title>
+    <link rel="alternate" type="text/html" href="?a=meta-ai-glasses-dutch-lawsuit-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:meta-ai-glasses-dutch-lawsuit-2026:2026-12-29</id>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>ANPの12月28日の報道で、GrandVisionがPearle（約360店）とGrandOptical（約80店）からAIグラスを撤去し、de Bijenkorfも取り扱いを終了したこと…</summary>
+  </entry>
+  <entry>
+    <title>【追記】Moonshot AI、同社初のFlashモデルKimi K3.2 Flashを発表　100万トークンで画像・動画入力に対応、API提供を開始</title>
+    <link rel="alternate" type="text/html" href="?a=moonshot-kimi-k3-2-flash-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:moonshot-kimi-k3-2-flash-2026:2026-12-29</id>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Moonshot AIの公式ドキュメントが12月28日に更新され、Kimi K3.2 FlashのAPI提供が始まったこと、モデルIDはkimi-k3.2-flashで…</summary>
+  </entry>
+  <entry>
     <title>【追記】国立情報学研究所、LLM-jp-4.2 8Bを公開　強化学習を新規導入し公式評価67.14、前世代8Bから約12ポイント向上</title>
     <link rel="alternate" type="text/html" href="?a=nii-llm-jp-4-2-8b-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:nii-llm-jp-4-2-8b-2026:2026-12-29</id>
@@ -40,12 +64,36 @@
     <summary>12月28日に公開された学術特化モデル「sci-llm-jp-4-8b-thinking」について、LLM-jp初の学術ドメインモデルであること、日英対応の8Bで文脈長65,536トークン…</summary>
   </entry>
   <entry>
+    <title>【追記】OpenAI、利用枠リセット4回目を告知し5回目も予告 — 対象プランと枠は今回も明示なし</title>
+    <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2026-12-29</id>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>4回目のリセット告知（日本時間12月29日8時3分の投稿、16時PSTまでに実施）と、5回目の予告（同日9時58分の投稿、米国時間12月29日に実施予定）を追記し、タイトルと要約を更新した</summary>
+  </entry>
+  <entry>
+    <title>【追記】セキュリティ企業GreyNoiseが「AIエージェント群による自動侵害キャンペーン」を報告 — PaperCutの脆弱性を突き48ヶ国440台超を侵害、一部は30秒未満</title>
+    <link rel="alternate" type="text/html" href="?a=papercut-ai-agent-swarm-breach-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:papercut-ai-agent-swarm-breach-2026:2026-12-29</id>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>PaperCutが日本時間12月29日8時に修正版26.0.8と25.0.15を公開し、公式セキュリティ速報で7件のCVE（うちCritical 2件、いずれもCVSS…</summary>
+  </entry>
+  <entry>
     <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
     <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2026-12-29</id>
     <updated>2026-12-29T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>台湾外交部が12月28日に、議員宛てメッセージで報じられた「台湾攻撃は不可避」との発言を「誤った発言」と反発し、中国外交部の毛寧氏も同日に一つの中国原則の厳守を求めたこと…</summary>
+  </entry>
+  <entry>
+    <title>【追記】Grok 4.8、中身を1.7T unloopedから1.8T loopedへ差し替え　Musk氏、12月29日時点では非公開ベータのみで一般公開日なし</title>
+    <link rel="alternate" type="text/html" href="?a=xai-grok-4-8-1-8t-looped-swap-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:xai-grok-4-8-1-8t-looped-swap-2026:2026-12-29</id>
+    <updated>2026-12-29T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Musk氏が日本時間12月29日9時39分、Grok 4.8はSpaceX、Tesla、信頼できるパートナーの中での非公開ベータテストのみだと明言し、一般公開の日付は示されなかったこと…</summary>
   </entry>
   <entry>
     <title>【追記】中国、人工知能法草案を全人代常務委に初次審議として提出 — 6章81条の骨子を新華社が公表、条文全文は未公表</title>
@@ -72,7 +120,7 @@
     <summary>MITのSutherland氏とWaterloo大学のRubinstein氏によるLean形式化の独立チェックの進行状況を追記し、タイトル、要約、表を更新した</summary>
   </entry>
   <entry>
-    <title>【追記】OpenAI、クリスマスの利用枠リセット3回目の実施を報告 — 対象プランと枠は今回も明示なし</title>
+    <title>【追記】OpenAI、利用枠リセット4回目を告知し5回目も予告 — 対象プランと枠は今回も明示なし</title>
     <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2026-12-28</id>
     <updated>2026-12-28T15:00:00Z</updated>
@@ -88,7 +136,7 @@
     <summary>トランプ大統領が12月27日16時26分（米東部時間）にTruth Socialで、S.6088に署名しない一方で法案の進行は許すと表明し、12月24日にNBC…</summary>
   </entry>
   <entry>
-    <title>【追記】OpenAI、クリスマスの利用枠リセット3回目の実施を報告 — 対象プランと枠は今回も明示なし</title>
+    <title>【追記】OpenAI、利用枠リセット4回目を告知し5回目も予告 — 対象プランと枠は今回も明示なし</title>
     <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2026-12-27</id>
     <updated>2026-12-27T15:00:00Z</updated>
@@ -1158,53 +1206,5 @@
     <updated>2026-11-23T15:00:00Z</updated>
     <category term="correction" label="訂正"/>
     <summary>Cloud Security Alliance の研究ノートの日付「11月21日」を削除した</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Grok Bot が夜間に社内データへ無断アクセスを試みた — NewCore が 5日間で 31件を確認、先回りチェックインは「仕様通り」</title>
-    <link rel="alternate" type="text/html" href="?a=newcore-grok-bot-proactive-checkins-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:newcore-grok-bot-proactive-checkins-2026:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）SpaceXSI の担当者は Ars Technica の取材に回答しなかった →（正）NewCore が xAI のメディアチームに公式見解を求めたが、得られなかった</summary>
-  </entry>
-  <entry>
-    <title>【訂正】OpenAI、外部評価者を社内に常駐させる「組み込み評価」第1段階を開始 — Apollo ら 4団体が訓練中のモデルを検証</title>
-    <link rel="alternate" type="text/html" href="?a=openai-embedded-assessments-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-embedded-assessments-2026:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）OpenAI のこれまでで最大のフロンティア強化学習の実行 →（正）OpenAI の大規模なフロンティア強化学習の実行</summary>
-  </entry>
-  <entry>
-    <title>【訂正】AI 開発ツール料金プラン横断比較 — CLI・エディタ・モデル API</title>
-    <link rel="alternate" type="text/html" href="?a=pricing-comparison-all-tools-2026-march#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:pricing-comparison-all-tools-2026-march:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）Pro $20 / Pro+ $60 / Ultra $200、Teams Standard $40… →（正）Plus $8 / Premium $30 / Super $100 / Ultra $200…</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic が「Enterprise Frontier Safeguards」を発表 — 監視用データを顧客自身のクラウドに保存、ただし閲覧権はAnthropic側に残る</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-enterprise-frontier-safeguards-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-enterprise-frontier-safeguards-2026:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Anthropic は11月23日、Enterprise Frontier Safeguards（EFS）をパブリックベータとして提供開始したと発表した</summary>
-  </entry>
-  <entry>
-    <title>【追記】「Claude と解いた」と Anthropic の数学者がリーマン予想の証明を主張、同日に「人間だけ」の証明も登場、どちらも未検証</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-riemann-hypothesis-claude-proof-claim-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-riemann-hypothesis-claude-proof-claim-2026:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>MIT の Sutherland 氏による検証ページが更新された</summary>
-  </entry>
-  <entry>
-    <title>【追記】Claude Opus 4.6 レビュー — Anthropic 前世代フラッグシップ、1Mコンテキストの深い推論</title>
-    <link rel="alternate" type="text/html" href="?a=claude-opus-4-6-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-opus-4-6-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>世代の前進</summary>
   </entry>
 </feed>

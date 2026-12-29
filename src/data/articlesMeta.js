@@ -10717,7 +10717,7 @@ export const ARTICLES_META = [
     "type": "feature",
     "category": "regulation",
     "title": "セキュリティ企業GreyNoiseが「AIエージェント群による自動侵害キャンペーン」を報告 — PaperCutの脆弱性を突き48ヶ国440台超を侵害、一部は30秒未満",
-    "excerpt": "脅威インテリジェンス企業GreyNoiseは2026年9月、印刷管理ソフトPaperCut NG/MFの脆弱性を突く攻撃キャンペーンで、実際の侵害作業をAIエージェント群に自律的に実行させた事例を報告した。48ヶ国・395組織にまたがる440台超のサーバーが侵害され、一部は30秒未満で完了、被害は教育機関に集中したという。人間はエクスプロイトの開発までを担い、その先の大量展開をエージェントに委ねる分業構造が見て取れる。",
+    "excerpt": "脅威インテリジェンス企業GreyNoiseは2026年9月、印刷管理ソフトPaperCut NG/MFの脆弱性を突く攻撃キャンペーンで、実際の侵害作業をAIエージェント群に自律的に実行させた事例を報告した。48ヶ国・395組織にまたがる440台超のサーバーが侵害され、一部は30秒未満で完了、被害は教育機関に集中したという。その後12月にはPaperCutを狙う別の標的型攻撃が確認され、PaperCutは日本時間12月29日8時に修正版26.0.8と25.0.15を公開した。公式速報のCVEは7件で、うちCritical 2件はいずれもCVSS 4.0で9.2である。9月事案と12月事案が同一攻撃者によるものかどうかは確立していない。",
     "date": "2026-09-26",
     "newsDate": "2026-09-11",
     "edition": "morning",
@@ -10727,7 +10727,8 @@ export const ARTICLES_META = [
       "セキュリティ",
       "エージェント",
       "AI安全性"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "spain-aepd-agentic-ai-breach-2026",
@@ -16860,7 +16861,7 @@ export const ARTICLES_META = [
     "type": "news",
     "category": "regulation",
     "title": "アムステルダム地裁、MetaのAIグラスのオランダ販売提供を即時禁止 — 処理とAI学習利用も制限、Metaは控訴方針",
-    "excerpt": "オランダの消費者協会Consumentenbondとデジタル人権団体OfflimitsなどがMetaのAI搭載スマートグラスの販売差し止めを求めた訴訟で、アムステルダム地方裁判所は2026年12月24日に仮処分2件（ECLI:NL:RBAMS:2026:12601、12602）の判決を出した。対象11モデルのオランダでの販売提供は第三者経由を含めて即時に禁じられ、オランダ居住者の録音・録画の処理とAI学習への利用も、GDPR上の法的根拠がない限り禁じられた。順守確認書の期限は2027年1月17日、制裁金は1月18日から1日10万ユーロで上限は命令1件あたり1,000万ユーロ。控訴中も効力は維持され、既販品の使用は禁じられていない。EssilorLuxotticaへの請求は棄却された。Metaは控訴方針を表明したが、申立ての実施は12月28日時点で確認できていない。",
+    "excerpt": "オランダの消費者協会Consumentenbondとデジタル人権団体OfflimitsなどがMetaのAI搭載スマートグラスの販売差し止めを求めた訴訟で、アムステルダム地方裁判所は2026年12月24日に仮処分2件（ECLI:NL:RBAMS:2026:12601、12602）の判決を出した。対象11モデルのオランダでの販売提供は第三者経由を含めて即時に禁じられ、オランダ居住者の録音・録画の処理とAI学習への利用も、GDPR上の法的根拠がない限り禁じられた。順守確認書の期限は2027年1月17日、制裁金は1月18日から1日10万ユーロで上限は命令1件あたり1,000万ユーロ。控訴中も効力は維持され、既販品の使用は禁じられていない。EssilorLuxotticaへの請求は棄却された。ANPは12月28日、GrandVisionがPearleとGrandOpticalからAIグラスを撤去し、de Bijenkorfも取り扱いを終了したと報じた。Metaは控訴方針を表明したが、申立ての実施は12月29日時点で確認できていない。",
     "date": "2026-11-27",
     "newsDate": "2026-11-26",
     "edition": "morning",
@@ -16871,7 +16872,7 @@ export const ARTICLES_META = [
       "訴訟",
       "プライバシー"
     ],
-    "lastReviewed": "2026-12-28"
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "huggingface-training-swarms-2026",
@@ -23945,8 +23946,8 @@ export const ARTICLES_META = [
     "id": "moonshot-kimi-k3-2-flash-2026",
     "type": "news",
     "category": "model",
-    "title": "Moonshot AI、同社初のFlashモデルKimi K3.2 Flashを発表　100万トークンで画像・動画入力に対応、APIと重みは今後数週間",
-    "excerpt": "Moonshot AIは12月22日、同社初のFlashモデルKimi K3.2 Flashを発表した。コンテキスト長は**100万トークン**で、画像と動画の入力にネイティブに対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開される（全利用者まで最大**12時間**）。APIと重みの公開は今後数週間以内で、発表時点では未提供である。APIの予定価格は入力 **$0.30** 、出力 **$1.20** （100万トークンあたり）、キャッシュ入力は **$0.006** とされた。難しいタスクではK3.1 Proのほうが強いと同社自身が明記している。",
+    "title": "Moonshot AI、同社初のFlashモデルKimi K3.2 Flashを発表　100万トークンで画像・動画入力に対応、API提供を開始",
+    "excerpt": "Moonshot AIは12月22日、同社初のFlashモデルKimi K3.2 Flashを発表した。コンテキスト長は**100万トークン**で、画像と動画の入力にネイティブに対応する。発表時に「今後数週間」とされたAPI提供はその後始まり、公式ドキュメントは12月28日に更新された。モデルIDはkimi-k3.2-flash、価格は入力 **$0.30** 、出力 **$1.20** 、キャッシュ入力 **$0.006** （いずれも100万トークンあたり）で、利用には最低1ドルのチャージと残高が必要である。重みの公開は12月28日時点で確認できていない。難しいタスクではK3.1 Proのほうが強いと同社自身が明記している。",
     "date": "2026-12-22",
     "newsDate": "2026-12-22",
     "edition": "afternoon",
@@ -23958,7 +23959,8 @@ export const ARTICLES_META = [
       "Kimi K3.2 Flash",
       "Kimi Code"
     ],
-    "pinned": false
+    "pinned": false,
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "mujin-series-d-extension-2026",
@@ -24566,8 +24568,8 @@ export const ARTICLES_META = [
     "id": "xai-grok-4-8-1-8t-looped-swap-2026",
     "type": "news",
     "category": "model",
-    "title": "Grok 4.8、中身を1.7T unloopedから1.8T loopedへ差し替え　Musk氏が発表、ベータ版はクリスマスの直後で実リリースはまだ",
-    "excerpt": "xAIのGrok 4.8はまだリリースされていない。Elon Musk氏は日本時間2026年12月25日7時8分のX投稿で、Grok 4.8に使うモデルを**1.7T unlooped**から**1.8T looped**へ差し替えると発表した。理由は、1.8T loopedモデルが1.7T unloopedモデルを大きく上回ったためだという。1.8Tモデルは現在**強化学習（RL）**の段階で、クリスマスの直後に少なくとも**ベータ版**を出すとしている。12月17日から18日にかけての計画では、1.7TモデルがGrok 4.8、1.8T loopedモデルが3週間から4週間後のGrok 4.9だったため、順序が入れ替わった形である。**3.6T looped**モデルも学習を始めており、完了まで約**20日**かかるという。パラメータ数はいずれもMusk氏の発言であり、12月25日時点でxAI公式のモデルカード、APIのモデルID、価格、ベンチマークは確認できていない。",
+    "title": "Grok 4.8、中身を1.7T unloopedから1.8T loopedへ差し替え　Musk氏、12月29日時点では非公開ベータのみで一般公開日なし",
+    "excerpt": "xAIのGrok 4.8はまだ一般公開されていない。Elon Musk氏は日本時間2026年12月25日7時8分のX投稿で、Grok 4.8に使うモデルを**1.7T unlooped**から**1.8T looped**へ差し替えると発表した。その後Musk氏は日本時間12月29日9時39分、Grok 4.8はSpaceX、Tesla、信頼できるパートナーの中でのベータテストのみだと明言し、一般公開や開発者向け公開の日付は示さなかった。同日9時25分には、Grok 4.8向けに作ったというCodebench v5への言及もあったが、仕様やスコアは未公開である。パラメータ数はいずれもMusk氏の発言であり、xAI公式のモデルカード、APIのモデルID、価格、ベンチマークは確認できていない。",
     "date": "2026-12-25",
     "newsDate": "2026-12-25",
     "edition": "afternoon",
@@ -24578,7 +24580,8 @@ export const ARTICLES_META = [
       "Grok",
       "モデル",
       "LLM"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "mistral-vibe-harness-coding-agent-index-2026",
@@ -24718,8 +24721,8 @@ export const ARTICLES_META = [
     "id": "openai-christmas-usage-reset-twice-2026",
     "type": "news",
     "category": "product",
-    "title": "OpenAI、クリスマスの利用枠リセット3回目の実施を報告 — 対象プランと枠は今回も明示なし",
-    "excerpt": "OpenAIのThibault Sottiaux氏は日本時間12月28日9時4分、予告していた3回目の利用枠リセットについて「At 4pm PST today, something was pressed」と実施を報告した。予告期限は同日9時で、反映まで10〜15分かかるとしている。ただし全アカウントへの反映完了の確認文はなく、対象プラン、対象製品、回復する枠の種類は今回も明示されていない。二次的な観測ではProとPlusの回復報告がある一方、Businessの報告は確認できていない。4回目の予告や「数日間」の終了日、総回数も示されていない。",
+    "title": "OpenAI、利用枠リセット4回目を告知し5回目も予告 — 対象プランと枠は今回も明示なし",
+    "excerpt": "OpenAIのThibault Sottiaux氏は日本時間12月29日8時3分、16時（PST）までに4回目の利用枠リセットを出すと投稿し、同日9時58分には「明日またリセットする」と米国時間12月29日の5回目を予告した。ただし4回目の実施完了の確認文はなく、対象プラン、対象製品、5時間枠と週間枠のどちらが戻るのかは今回も明示されていない。5回目は日本時間12月29日15時時点で未実施で、実施時刻も示されていない。",
     "date": "2026-12-26",
     "newsDate": "2026-12-26",
     "edition": "afternoon",
@@ -24729,7 +24732,8 @@ export const ARTICLES_META = [
       "OpenAI",
       "Codex",
       "料金"
-    ]
+    ],
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "digital-agency-gennai-agent-chat-usage-2026",
@@ -25051,8 +25055,8 @@ export const ARTICLES_META = [
     "id": "anthropic-claude-desktop-umber-finch-device-check-2026",
     "type": "news",
     "category": "regulation",
-    "title": "AnthropicのOsmani氏、Claude Desktopのデバイスチェック「umber-finch」テスト停止を説明 — 一部アカウントが対象、対象数とデータ保持は未回答",
-    "excerpt": "AnthropicのAddy Osmani氏は12月28日、Claude Desktopの一部アカウントで実施していたデバイスチェック「umber-finch」のテストを停止したとXで説明した。目的はアカウントファームと転売の摘発で、チャットは読んでいないという。対象アカウント数や収集済みデータの扱いは示されていない。",
+    "title": "Anthropic、Claude Desktop不正検知テスト「umber-finch」を公式説明 — 対象は個人プランの10%未満、収集データは削除中、モバイルにも類似コード",
+    "excerpt": "Anthropicは日本時間12月29日9時52分更新の公式Help Center記事で、Claude Desktopのデバイスチェックについて説明した。テストは12月15日から27日まで、Free、Pro、Max、Ultraアカウントの10%未満が対象で、Team、Enterprise、API、ターミナル版Claude Codeでは実施していないという。チャットや文書、入力内容は読んでいないとし、コードが必要範囲より広かったことを認めた。テストは停止済みで収集データは削除中だが、完了時期は示されていない。iOSとAndroidにも類似コードがあり、停止とデータ削除が進められている。",
     "date": "2026-12-28",
     "newsDate": "2026-12-28",
     "edition": "afternoon",
@@ -25064,7 +25068,8 @@ export const ARTICLES_META = [
       "セキュリティ",
       "プライバシー"
     ],
-    "pinned": false
+    "pinned": false,
+    "lastReviewed": "2026-12-29"
   },
   {
     "id": "digital-agency-gennai-foundation-model-tender-2026",
@@ -25147,7 +25152,7 @@ export const ARTICLES_META = [
       "エージェント",
       "オープンソース"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "byd-gods-eye-c-city-navigation-ota-2026",
@@ -25244,6 +25249,84 @@ export const ARTICLES_META = [
       "マルウェア",
       "Windows",
       "中国"
+    ]
+  },
+  {
+    "id": "dexmal-dm1-flash-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Dexmal、5Bロボット基盤モデル「DM1-Flash」をApache-2.0で公開——単一RTX 4090で検証、自社実機評価は成功率62.92%",
+    "excerpt": "Dexmalは12月28日、5Bパラメータのロボット基盤モデル「DM1-Flash」をApache-2.0で公開した。推論して行動計画を立てるThinkingモードと、低遅延のNon-Thinkingモードを単一ポリシーに統合し、両モードとも単一のRTX 4090（24GB）で検証済みだとする。実機178タスクのゼロショット評価ではThinkingモードの成功率62.92%を報告したが、数値はすべてDexmalの自社評価で、独立した再現はまだない。対応GPUは白名単方式で、SFTコードとレシピも未公開である。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-28",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Dexmal",
+      "ロボット基盤モデル",
+      "オープンウェイト",
+      "Apache-2.0",
+      "フィジカルAI"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "mistral-vibe-sandbox-breach-2026",
+    "type": "news",
+    "category": "product",
+    "title": "MistralのVibeサンドボックスに侵入、顧客コードや秘密が露出の可能性——公式アドバイザリは未公表、影響数と侵入経路も不明",
+    "excerpt": "Mistral AIは12月27日、AIアシスタントVibeのサンドボックスの一部が11月に不正アクセスを受けたとAFPやReutersに確認した。影響を受けた顧客へのメール通知はそれより前の12月24日で、11月3日と4日に作成され攻撃時に稼働していた限られた数の環境が対象とされる。GitHubリポジトリのソースコード、アップロードファイル、セッション内容や履歴、保存されていた資格情報が含まれ得たが、何がコピーされたかは同社も正確に確認できないという。公式アドバイザリは12月28日時点で公表されておらず、影響顧客数、侵入経路、発見時期も未公表である。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-27",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Mistral AI",
+      "Vibe",
+      "セキュリティ",
+      "データ侵害",
+      "エージェント",
+      "GitHub"
+    ]
+  },
+  {
+    "id": "ghsa-mcp-centaur-opencoop-ecc-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "MCP周辺の境界が破れた3件と、遅れて番号が付いたもう1件——Centaur内部SDKを騙る悪性PyPI、OpenCode共有プラグインの無認証MCP、ECCのサーバー名コマンド実行、Vibe KanbanのDNSリバインディング",
+    "excerpt": "GHSAに12月27〜28日、AIエージェント周辺の事案が並んだ。Centaurの内部SDKを騙るcentaur-sdk-pyはインストール時とimport時の両方でKubernetesトークンやAIキーを窃取し、安全な版はない。@opencoop/opencode-pluginの無認証MCPとecc-universalのコマンド実行は2026年秋に修正済みで、12月27日夜にCVEが付いた。Vibe KanbanのDNSリバインディングも11月29日に修正済みで、12月28日に番号が付いた同型の遅延である。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-28",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "7分",
+    "tags": [
+      "セキュリティ",
+      "MCP",
+      "脆弱性",
+      "エージェント",
+      "オープンソース"
+    ]
+  },
+  {
+    "id": "vllm-vime-v0-4-0-2026",
+    "type": "news",
+    "category": "product",
+    "title": "vLLMのRL訓練基盤vime v0.4.0——分散非同期rolloutとオンライン投機的デコーディング、重み同期の転送量は99.33%減（公式測定）",
+    "excerpt": "vLLM公式ブログが12月29日に発表したRL訓練フレームワークvime v0.4.0は、完全非同期rolloutを複数ノードへ広げ、EAGLE3とDSparkのドラフトモデルをオンラインで学習できるようにし、変わった重みだけを送る疎な差分同期を加えた。公式測定では、Qwen3.5-35B-A3B（2×16基のNPU）でrollout時間が15.15%減り、Qwen3-30B-A3BではDSparkでrolloutが2.02倍、重み同期の転送量が99.33%減ったとされる。Ascend NPUのネイティブ対応とAMD ROCmの改善も入った。",
+    "date": "2026-12-29",
+    "newsDate": "2026-12-29",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "vLLM",
+      "強化学習",
+      "オープンソース",
+      "Ascend NPU",
+      "AMD ROCm"
     ]
   }
 ];
