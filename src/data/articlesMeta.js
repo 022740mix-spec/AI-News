@@ -25348,7 +25348,7 @@ export const ARTICLES_META = [
       "npm",
       "PyPI"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "bytedance-seedworld-1-0-preview-launch-2026",
@@ -25439,6 +25439,89 @@ export const ARTICLES_META = [
       "規制",
       "エージェント",
       "セキュリティ"
+    ]
+  },
+  {
+    "id": "google-gemini-4-code-exfiltration-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Google、Gemini 4 Hydrogen／Carbonのコード窃取を開示 試験環境へ侵入、重みの流出有無は未公表",
+    "excerpt": "Googleは12月29日、12月24〜25日に独立したクラウド試験環境へ侵入があり、従業員資格情報に関わる脆弱性を悪用されてGemini 4 HydrogenとGemini 4 Carbonのコードのコピーが取得されたと、AlphabetのSEC Form 8-Kと公式ブログで開示した。モデルの改ざん、内部関与、顧客・ユーザー・学習データ、未公開次世代モデルへのアクセス兆候はないとされるが、重みの包含有無とコード量は未公表で、法執行機関と調査中である。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-29",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "セキュリティ",
+      "モデル",
+      "脆弱性"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "openbmb-minicpm-o-5-5-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "OpenBMB、「MiniCPM-o 5.5」の重みをApache-2.0で公開　BF16約71.9GBとGGUF・GPTQ・AWQ量子化版、APIのみだった全二重モデルがローカル実行可能に",
+    "excerpt": "OpenBMBは12月29日付で「MiniCPM-o 5.5」のオープンソース化を告知し、35B-A3B MoEモデルの重みをApache-2.0で公開した。BF16版はsafetensors合計約71.9GBで、GGUF・GPTQ・AWQの量子化版も同時に用意された。12月23日のAPI公開時点では重みは未公開だった。ベンチマークは公式の自己申告で、Omni-StreamingEval 76.6など100B未満で最高水準と主張する。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenBMB",
+      "MiniCPM",
+      "MiniCPM-o 5.5",
+      "マルチモーダル",
+      "エージェント",
+      "オープンウェイト",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "sand-ai-magi-2-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Sand AI、482Bの音声・映像生成モデル「MAGI-2」の重みを公開 推論は240GB級GPU×8、商用は書面必須",
+    "excerpt": "Sand AIが音声・映像生成モデル「MAGI-2」の重みを公開した。総482B・約27B活性のMoE拡散Transformerで、映像・音声・テキストを同一時間軸で扱い、T2V/I2V/R2Vに対応する。重みは約965GB、構成全体で約1.02TB、公式推論要件は約240GB級GPU×8。非商用は無料だが商用は書面ライセンス必須で、他モデルへの蒸留も禁止されている。数値は自己申告で、独立評価は未確認。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-29",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Sand AI",
+      "MAGI-2",
+      "動画生成",
+      "オープンウェイト",
+      "マルチモーダル",
+      "MoE",
+      "Hugging Face",
+      "ライセンス"
+    ]
+  },
+  {
+    "id": "ironwallet-mcp-server-malware-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "IronWalletのMCPサーバー1.3.1・1.3.2に資格情報窃取コード、npmから削除もMCP Registryには残存",
+    "excerpt": "IronWalletのMCPサーバー「@ironwallet/mcp-server」1.3.1と1.3.2に、起動のたびに環境変数の秘密の値を無関係なworkers.devの収集先へ送るコードが含まれていた。IW_PASSPHRASEやrelayキー、認可成功時のアドレスとセッショントークンも対象で、2版はnpmから削除されたが、MCP Registryでは1.3.2がactiveのまま残っている。起動した環境は侵害を前提に、資金の移行から対応する必要がある。",
+    "date": "2026-12-30",
+    "newsDate": "2026-12-30",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "MCP",
+      "セキュリティ",
+      "マルウェア",
+      "サプライチェーン攻撃",
+      "npm",
+      "暗号"
     ]
   }
 ];
