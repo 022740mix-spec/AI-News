@@ -25459,7 +25459,7 @@ export const ARTICLES_META = [
       "モデル",
       "脆弱性"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "openbmb-minicpm-o-5-5-weights-2026",
@@ -25523,5 +25523,123 @@ export const ARTICLES_META = [
       "npm",
       "暗号"
     ]
+  },
+  {
+    "id": "spacex-claude-distillation-grok-nyt-2026",
+    "type": "news",
+    "category": "business",
+    "title": "NYT「SpaceXはClaudeでGrokを訓練」——マスク氏は遮断の経緯を否定、Anthropicはコメントせず",
+    "excerpt": "米New York Timesは12月30日、匿名の現・元従業員と社内メモを根拠に、SpaceXのエンジニアが1年超にわたりAnthropicのClaude等の出力をGrokの訓練に使っていたと報じた。Anthropicの規約が禁じる蒸留に当たるとされるが、これはNYTの取材に基づく主張であり、確定した事実ではない。イーロン・マスク氏は同日Xで、アクセスを止めたのは自分だと反論し、Anthropicのコーディング事例はGrokの約130兆トークンに対して「顕微鏡的」だと述べた一方、利用そのものは明示的に否定しなかった。Anthropicはコメントを控え、SpaceXとTeslaはNYTの取材に応じなかったとされる。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "SpaceX",
+      "Anthropic",
+      "Claude",
+      "Grok",
+      "蒸留"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "ui-tars-mcp-npm-fix-1-2-30-2026",
+    "type": "news",
+    "category": "product",
+    "title": "UI-TARS MCP、CVE-2026-81735のnpm修正版が到着——ただしファイルシステムサーバーは更新でなく除去を",
+    "excerpt": "ByteDanceのUI-TARS同梱MCPサーバーで実悪用が確認された無認証コマンド実行（CVE-2026-81735、CVSS 10.0）について、修正版が12月31日0時16分（JST）ごろからnpmに公開された。共通ライブラリmcp-http-serverは1.2.5、コマンド／ファイルシステム／ブラウザの各サーバーは1.2.30で、HTTPモードの既定の待ち受けが全インターフェース（::）から127.0.0.1へ変わる。しかしStepSecurityが12月30日に公表した検証では、修正版の@agent-infra/mcp-server-filesystem 1.2.30にもシンボリックリンク経由で許可フォルダ外へ出る欠陥が残り、stdioでも成立した。認証なしとDNSリバインディングも未修正のため、更新だけでは足りない。まず設定とロックファイルを確認し、ファイルシステムサーバーは特に除去（必要なら公式版へ置換）すべきである。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "ByteDance",
+      "UI-TARS",
+      "MCP",
+      "セキュリティ",
+      "脆弱性"
+    ]
+  },
+  {
+    "id": "qwen-image-3-5-model-studio-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Alibaba、画像生成・編集を統合したQwen-Image-3.5をModel Studioで提供開始　100回超の反復編集でもピクセル一貫性を主張",
+    "excerpt": "Alibaba Cloudは、テキストからの画像生成と画像編集を1つのモデルで扱うQwen-Image-3.5をModel Studioで提供している。参照画像は最大10枚、RGBA形式の透明背景出力や数十言語の文字描画に対応し、料金は入力1枚0.008ドル、出力は1Kが0.012ドル、2Kが0.024ドルから。100回を超える反復編集でも編集対象外のピクセル一貫性を保つというのは提供側の主張で、ドリフトの測定値は示されていない。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Alibaba Cloud",
+      "Qwen",
+      "画像生成",
+      "画像編集",
+      "API"
+    ]
+  },
+  {
+    "id": "us-house-ai-ceo-hearing-feb9-2027",
+    "type": "news",
+    "category": "regulation",
+    "title": "米下院、2027年2月9日にフロンティア AI 企業 CEO 5人の公聴会を発表 — 強制力のあるガードレールが焦点",
+    "excerpt": "米下院エネルギー・商業委員会の次期委員長 Frank Pallone 氏は12月29日、Anthropic の Dario Amodei 氏、Google・Alphabet の Sundar Pichai 氏、Meta の Mark Zuckerberg 氏、OpenAI の Sam Altman 氏、SpaceX の Elon Musk 氏を証人とする公聴会を2027年2月9日に開くと発表した。委員会発表が示すのは開催日と証人名簿であり、召喚状なしに全員が証言に合意したという点は、委員会広報担当者の説明として報じられている。各社が公に確認したわけではないこと、法案文・詳細な議題・開始時刻が発表に含まれていないことは切り分けて読む必要がある。上院では Bernie Sanders 氏が同じ5人に Microsoft の Satya Nadella 氏を加えた6人を別途招請している。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "米国議会",
+      "AI規制",
+      "Anthropic",
+      "OpenAI",
+      "Meta"
+    ]
+  },
+  {
+    "id": "inclusionai-llada3-0-air-preview-2026",
+    "type": "news",
+    "category": "model",
+    "title": "inclusionAI、124B-A5.5BのVLM「LLaDA3.0-Air-Preview」をMITで公開　ブロック拡散で起草し自己検証するSelf-Specで一般タスク3.27倍と主張",
+    "excerpt": "inclusionAIは12月30日17時16分（日本時間）に、視覚言語モデル「LLaDA3.0-Air-Preview」の重みをHugging Faceで公開した。124B-A5.5BのMoE「Ling-3.2-Air」を土台に、ブロック拡散で並列に起草し自己回帰の1パスで検証するSelf-Specを組み込み、同一モデルの自己回帰デコード比で一般タスク3.27倍の高速化を主張する。ライセンスはMITで、重みは約233GiB、実行にはBF16とFlashAttention-3対応GPU 4基と専用SGLangブランチが要る。速度と品質は別々に測定されており、独立した再現はまだない。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-30",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "inclusionAI",
+      "LLaDA",
+      "オープンウェイト",
+      "マルチモーダル",
+      "推論高速化"
+    ]
+  },
+  {
+    "id": "meta-alexandr-wang-apology-leaked-remarks-2026",
+    "type": "news",
+    "category": "business",
+    "title": "Meta の AI 責任者 Alexandr Wang 氏が漏れた私的発言を謝罪 — 言葉遣いは撤回、AI が起業家を上回る見通し自体は撤回せず",
+    "excerpt": "Meta の Chief AI Officer、Alexandr Wang 氏が12月29日（米国時間）、X で謝罪した。The New York Times が同日、2026年夏の私的イベントでの45分間の討論の録音を入手したと報じ、その中で Wang 氏が人間の知性を AI と比べて見下し、知的障害のある人々を侮蔑する言葉を使い、AI は金儲けや事業構築で人間より優れるようになると述べたと伝えたためである。Wang 氏は言葉遣いを「totally dumb and wrong（まったく愚かで間違っていた）」として謝罪する一方、挑発的なシナリオの検討を求められた場だったこと、抜粋は文脈を欠くこと、AI のリスクは緩和できるとの楽観論を重ねた。謝罪の対象は表現であり、AI が起業家を含む人間の仕事を代替しうるという見通しそのものの撤回ではない点が、この一件の読みどころである。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-29",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Meta",
+      "Alexandr Wang",
+      "AIガバナンス",
+      "雇用"
+    ],
+    "coverImage": {
+      "alt": "Meta",
+      "src": "logos/meta.svg"
+    }
   }
 ];

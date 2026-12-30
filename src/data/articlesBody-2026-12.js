@@ -32824,6 +32824,605 @@ const ARTICLES_BODY_2026_12 = {
         "url": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ironwallet"
       }
     ]
+  },
+  "spacex-claude-distillation-grok-nyt-2026": {
+    "body": [
+      "米New York Times（NYT）は2026年12月30日10時27分（米東部時間、日本時間12月31日0時27分）、「How Elon Musk Copied Anthropic's A.I. and Got Caught」と題する記事で、SpaceXのエンジニアが1年超にわたり、AnthropicのClaudeをはじめとする同社モデルの出力を、自社のチャットボットGrokの訓練に使っていたと報じた。NYTによれば根拠は、匿名の現・元SpaceX従業員12人超への取材と、同紙が確認した社内メモである。ReutersやEngadgetなど他媒体の報道もこのNYT記事を引く形であり、秘匿利用の具体像についてはNYTの取材が単一の根になっている。したがって本稿では、以下の経緯を確定事実ではなくNYTの主張として扱う。",
+      "NYTの主張によれば、SpaceXのエンジニアやデータラベラーはClaude等とGrokの回答を比較し、場合によってはClaudeの回答をそのままGrokの訓練に投入していた。あるモデルの出力を別のモデルの訓練に使うこの手法は蒸留と呼ばれ、ReutersによればAnthropicを含む大手AI企業の利用規約で原則禁止されている。NYTはさらに、Claudeがコーディング課題を解く過程の事例を100万件集める計画のプロジェクトがあり、約10万件を集めた時点で止まったと伝えた。EngadgetもNYTを引いて同じ数字を報じているが、独立に裏付けたものではない。",
+      "アクセス遮断をめぐる経緯も、NYTの主張として次のように伝えられている。2026年1月にAnthropicがSpaceX側のアクセスを遮断した後も、一部のエンジニアは個人アカウントやBlackbox AIのような第三者サービス経由で利用を続けたという。その後、計算資源の供給をめぐる両社の関係改善に伴って4月ごろに多くのエンジニアがアクセスを取り戻したが、11月にはAnthropicの幹部が利用の実態を知ってSpaceX側に苦情を申し立て、SpaceXとTeslaのエンジニアにアクセスが「即時無効化」されると通知されたとNYTは報じた。数百人が関わるGrok訓練プロジェクトが止められたという点は、ReutersもNYT記事の要約として伝えている。",
+      "NYTによれば、数日後にTesla側と一部のSpaceXエンジニアはアクセスを回復したが、Grok訓練に直接関わったSpaceXエンジニアは恒久的に遮断されたままで、AnthropicはSpaceXによるモデル利用を監査する権利も得たという。これらはいずれも匿名関係者の証言に基づく主張であり、AnthropicはNYTの取材にコメントを控え、SpaceXとTeslaは応答しなかったとNYTは伝えている。Reutersの取材に対しても、AnthropicとSpaceXは即時の回答をしなかった。",
+      "これに対しイーロン・マスク氏は同日、Xへの投稿で経緯を真っ向から否定した。マスク氏の主張では、SpaceXとTeslaでAnthropicの利用を一時止めたのはAnthropicではなく自分であり、理由は同氏が「汚染されたデータ（tainted data）」と呼ぶデータ所有権をめぐる争いだったという。SpaceXやTeslaのデータをAnthropic、OpenAI、Googleのツールで処理したからといって、そのデータが提供企業の所有物になるはずがない、というのが同氏の言い分である。争いは数日で常識的に解決してアクセスを復旧させ、Teslaは前週にAnthropicと長期利用契約を結び、関係は「非常に良好」だとも述べた。ただし、これは当事者であるマスク氏自身の説明であり、Anthropic側の確認は得られていない。",
+      "訓練データの規模についても、マスク氏は「Grokは約130兆トークンで訓練しており、顕微鏡的な数のAnthropicのコーディング事例は無関係だ」と投稿し、NYTを「半分の真実とあからさまな嘘」を扱う媒体だと批判した。注目すべきは、同氏がClaude等の出力がGrokの訓練に使われたこと自体は明示的に否定しなかった点である。一方で、個人アカウントや第三者サービスによる迂回、Grok訓練担当者の恒久遮断、Anthropicの監査権といったNYTの具体的な主張には、同氏の投稿は触れていない。つまり、両者の説明が食い違うのは主に「誰が、なぜ止めたか」と「規模の意味」であり、利用の有無そのものについては、NYTの匿名証言とマスク氏の沈黙が残る形になっている。",
+      "背景には、競合でありながら巨額の取引相手でもある両社のねじれた関係がある。Engadgetによれば、AnthropicのIPO目論見書では、契約した計算容量がすべて引き渡された段階でSpaceXへ月額約31億ドルを支払うとされており、Reutersは2029年までに最大1,205億ドル規模の計算容量契約だと伝えた。NYTの報道を受け、SpaceX株は12月30日午前の取引で3%超下落したとReutersは報じている。Anthropicが最大級の計算資源供給元であるSpaceXを相手に、蒸留禁止の規約をどこまで厳格に運用するのかが、この一件の核心にある。",
+      "現時点で確認できるのは、NYTが匿名証言と社内メモに基づく詳細な主張を公表し、マスク氏が遮断の主体と理由、規模の評価を否定する一方で利用自体は否定せず、Anthropicが沈黙を保っている、という構図までである。蒸留の有無や規約違反の成否は、Anthropicの公式見解、監査結果、あるいは訴訟等での証拠開示がなければ確定しない。NYT自身もSpaceXのAI部門を相手にGrokの訓練をめぐる訴訟を抱えていると伝えられており、報道の当事者性も含めて、今後の公式発表を待って判断すべき事案である。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "NYTの主張とマスク氏の反論（出典: NYT報道2026年12月30日を伝えるReuters・Engadget、マスク氏の同日のX投稿を伝えるReuters配信記事。NYT側は匿名証言と社内メモに基づく主張、マスク氏側は当事者の説明であり、いずれも独立に確定した事実ではない）",
+        "headers": [
+          "論点",
+          "NYTの主張",
+          "マスク氏の反論（X投稿）"
+        ],
+        "rows": [
+          [
+            "Claude等の利用",
+            "SpaceXエンジニアが1年超、Claude等の回答を比較し、時にそのままGrok訓練に投入。コーディング事例100万件収集を計画し約10万件で停止",
+            "明示的な否定なし。「顕微鏡的な数のAnthropicのコーディング事例は無関係」と規模を問題視"
+          ],
+          [
+            "遮断の主体と理由",
+            "11月にAnthropic幹部が実態を知って苦情を申し立て、SpaceX・Teslaのアクセスが即時無効化。数百人規模の訓練プロジェクトが停止",
+            "止めたのは自分。データ所有権（「汚染されたデータ」）をめぐる争いが理由で、Anthropicが遮断したのではない"
+          ],
+          [
+            "復旧と現在",
+            "数日後にTeslaと一部SpaceXは復旧。Grok訓練担当者は恒久遮断、Anthropicは監査権を取得",
+            "数日で解決し復旧。Teslaは前週にAnthropicと長期利用契約を締結、関係は「非常に良好」"
+          ],
+          [
+            "各社の公式見解",
+            "Anthropicはコメントを控え、SpaceX・TeslaはNYTに応答なし",
+            "NYTを「半分の真実とあからさまな嘘」と批判。Anthropic側の確認はなし"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "経緯の時系列（出典: NYT報道2026年12月30日を伝えるReuters・Engadget、およびマスク氏のX投稿を伝えるReuters配信記事。2026年1月〜11月の出来事はNYTの匿名証言に基づく主張）",
+        "headers": [
+          "時期",
+          "出来事（帰属）"
+        ],
+        "rows": [
+          [
+            "2026年1月",
+            "AnthropicがSpaceX側のアクセスを制限。その後、個人アカウントや第三者サービス経由の利用が続いたとNYTが主張"
+          ],
+          [
+            "2026年4月〜5月",
+            "SpaceXがAnthropicへ計算資源を供給する関係が進み、多くのエンジニアがアクセスを回復したとNYTが主張。Anthropicは5月6日にColossus 1利用の合意を公表（Engadget）"
+          ],
+          [
+            "2026年11月",
+            "Anthropic幹部の苦情を受けSpaceX・Teslaのアクセスが即時無効化され、数百人規模のプロジェクトが停止したとNYTが主張。マスク氏は、データ所有権の争いで自分が一時止めたと反論"
+          ],
+          [
+            "2026年11月（数日後）",
+            "Teslaと一部SpaceXは復旧、Grok訓練担当者は恒久遮断、Anthropicが監査権を取得したとNYTが主張"
+          ],
+          [
+            "2026年12月30日",
+            "NYTが10時27分（米東部時間）に報道。SpaceX株は3%超下落（Reuters）。マスク氏が同日Xで反論。Anthropicはコメントせず"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Reuters",
+        "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports（2026年12月30日、NYT報道の要約）",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+      },
+      {
+        "site": "Engadget",
+        "title": "SpaceX reportedly used Anthropic's AI models to train Grok（2026年12月30日、NYT報道の要約）",
+        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropic-ai-models-to-train-grok/"
+      },
+      {
+        "site": "Reuters（配信）",
+        "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute（2026年12月30日、マスク氏のX投稿の報道）",
+        "url": "https://wtbx.com/2026/12/30/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports/"
+      }
+    ]
+  },
+  "ui-tars-mcp-npm-fix-1-2-30-2026": {
+    "body": [
+      "ByteDanceのオープンソースAIエージェント「UI-TARS」に同梱されるMCPサーバーで、無認証のまま任意コマンドを実行できる脆弱性（CVE-2026-81735、CVSS 10.0）について、修正版がnpmに公開された。共通ライブラリmcp-http-serverの1.2.5は12月31日0時16分（JST、npmレジストリ記録では12月30日15時16分UTC）に公開され、コマンド、ファイルシステム、ブラウザの各サーバーも1.2.30が続いた。[修正がnpmに無かった時点の既報](?a=ui-tars-mcp-unauthenticated-exploitation-2026)で伝えた「GitHubのソースだけ直り、npmの最新版は脆弱なまま」という状態は、これでようやく解消に向かう。ただし結論を先に言えば、直ったのは既定の待ち受けアドレスだけであり、とりわけファイルシステムサーバーは更新で済ませず除去すべきである。",
+      "この脆弱性は、HTTPモードで起動したサーバーが、ホスト未指定時に全ネットワークインターフェースを意味する「::」で待ち受け、認証なしに到達した相手へコマンド実行やファイルアクセスを許すものだった。GitHub Advisory Databaseの記録でも、認証ミドルウェアは呼び出し側が渡した場合にのみ適用され、コマンドとファイルシステムのサーバーはそれを渡していなかったと説明されている。実悪用については、VulnCheckが12月26日に自社のKnown Exploited Vulnerabilities（KEV）カタログへ掲載しており、発見者のPluto Securityによれば根拠は攻撃検知用カナリアネットワークの観測とされる。ByteDanceは7月1日に既定値を127.0.0.1へ戻す修正をGitHubへマージしながらnpmへ公開せず、リポジトリは11月9日にアーカイブされていた。",
+      "今回の公開内容は、二次分析によるパッケージ比較で裏付けられている。CyberMergeとCodeQubexはいずれも、1.2.4では「::」だった既定値が1.2.5では127.0.0.1、すなわち同一マシンからの接続のみを受け付ける値に変わったと報告した。コマンドとファイルシステムの1.2.30はmcp-http-server 1.2.5に依存する形になっており、ブラウザサーバーも1.2.30が出たとCodeQubexが確認している。なお、明示的に--hostを指定すれば既定値は上書きされるため、外部公開を意図した設定が残っていれば、更新しても露出は閉じない。",
+      "認証は追加されていない。二次分析の比較では、1.2.5でもログインは不要で、HostヘッダやOriginヘッダの検証も加わっていない。そのため、127.0.0.1限定でもウェブページ経由で到達し得るDNSリバインディング（GHSA-h392-jwjc-v348、Pluto評価CVSS 9.6、公開CVEなし）は未修正のまま残る。Plutoの実測では、現行のChromeやFirefoxは公開サイトからの攻撃を遮断するが、同一プライベートネットワーク上のページからは成立し得るとされていた。つまり今回の修正は「ネットワーク全体に開いていた扉を閉じた」もので、「ポートを開けておいて安全」になったわけではない。",
+      "さらに深刻なのが、StepSecurityが12月30日に公表したファイルシステムサーバーの残存欠陥である。同社の検証では、修正版@agent-infra/mcp-server-filesystem 1.2.30でも、クローンしたGitリポジトリ内のシンボリックリンクを経由して許可フォルダ外へ出ることができ、隔離した実験環境で~/.ssh配下のテスト用鍵の読み取り、~/.zshrcの上書き、~/.ssh/authorized_keysの作成に成功した。あわせて、許可パスの文字列前方一致で判定するため、許可フォルダと接頭辞を共有する別フォルダも許してしまう欠陥も確認されている。これらはstdio経由でも成立するため、CVE-2026-81735への定石である「stdioに切り替える」だけでは止まらない。StepSecurityによれば、npm上の全72バージョンが該当し、12月30日時点で修正版は無い。パス前方一致の欠陥については1.2.29までを対象とするCVE-2026-150238が12月17日に公表されているが、シンボリックリンク経由の脱出についてはByteDanceのパッケージを対象とするCVEは見つからなかったという。対照として、公式MCPファイルシステムサーバー（@modelcontextprotocol/server-filesystem）2.6.0は同じ試行をすべて遮断した。",
+      "対応の順序が重要である。まず、疑わしい旧版を新たにインストールして確かめるようなことはせず、MCPクライアントの設定、プロジェクトのロックファイル、npxのキャッシュ、実行中プロセスを確認し、mcp-http-serverや@agent-infra/mcp-server-commands、@agent-infra/mcp-server-filesystem、@agent-infra/mcp-server-browserがどこに、どの版で残っているかを棚卸しすること。ロックファイルが旧版を固定していれば、公開済みの修正版があっても脆弱なコードが入り続ける。そのうえで、ファイルシステムサーバーは特に除去し、必要なら公式版へ置き換えること。stdio化してもシンボリックリンク脱出は止まらないため、このサーバーについては「更新して使い続ける」選択肢は勧められない。コマンドとブラウザのサーバーも原則は除去とし、やむを得ず残す場合に限り1.2.30へ更新して--portと--hostを外し、stdioで動かすこと。",
+      "過去の露出についても確認が要る。信頼できないリポジトリをこのファイルシステムサーバーで開いたことがある場合は、SSH鍵、~/.ssh/authorized_keys、~/.zshrcや~/.bashrcといったシェル起動ファイルに身に覚えのない変更がないかを監査し、必要に応じて鍵やトークンをローテーションすべきである。ネットワークから到達可能だった期間がある機械については、実悪用が観測されている以上、更新の前に侵害を前提として扱い、想定外のプロセスや変更がないかを確認し、実行ユーザーが読めたSSH鍵、クラウド資格情報、各種トークンをローテーションすること。更新する場合は、実際にインストールされた版がmcp-http-server 1.2.5、各サーバー1.2.30であること、そして再起動後に待ち受けが127.0.0.1のみになっていることを必ず検証すること。--host 127.0.0.1を明示しておけば、既定値の変更に依存せずに済む。",
+      "残る懸念は保守体制である。リポジトリはアーカイブ済みで読み取り専用であり、今回の公開についてByteDance側の公式な説明は確認できていない。DNSリバインディングやファイルシステムサーバーのパス検証の修正が今後出る保証もない。MCPサーバーは開発者の権限で動きながら資産台帳に載らないことが多いが、今回の一件は、修正がマージされても配布されなければ利用者にとって未修正と同じであり、配布されても残存欠陥まで見なければ安全とは言えないという教訓を示した。使い続けるなら代替への移行計画を持ち、原則はstdio、HTTPは例外とする運用が求められる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "npmに公開された修正版（出典: npmレジストリ記録、CyberMergeおよびCodeQubexのパッケージ比較、2026年12月30日〜31日）",
+        "headers": [
+          "パッケージ",
+          "修正版",
+          "変更点"
+        ],
+        "rows": [
+          [
+            "mcp-http-server",
+            "1.2.5（12月31日0時16分JSTごろ公開）",
+            "HTTPモードの既定の待ち受けが「::」（全インターフェース）から127.0.0.1へ。認証の追加なし、Host／Origin検証の追加なし"
+          ],
+          [
+            "@agent-infra/mcp-server-commands",
+            "1.2.30",
+            "mcp-http-server 1.2.5に依存。認証は追加されていない"
+          ],
+          [
+            "@agent-infra/mcp-server-filesystem",
+            "1.2.30",
+            "mcp-http-server 1.2.5に依存。認証は追加されていない"
+          ],
+          [
+            "@agent-infra/mcp-server-browser",
+            "1.2.30",
+            "CodeQubexが公開を確認。既定の待ち受けは127.0.0.1"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "残る欠陥と今回の公開後の状態（出典: GitHub Advisory Database、Pluto Security公表2026年12月28日、StepSecurity公表2026年12月30日、CyberMerge／CodeQubexの比較）",
+        "headers": [
+          "欠陥",
+          "識別子",
+          "評価",
+          "今回の公開後の状態"
+        ],
+        "rows": [
+          [
+            "HTTP経由の無認証コマンド実行・ファイルアクセス",
+            "CVE-2026-81735",
+            "CVSS 10.0",
+            "実悪用をVulnCheckが観測し12月26日にKEV掲載。既定の待ち受けを127.0.0.1に戻す修正版がnpmに公開されたが、認証自体は追加されていない"
+          ],
+          [
+            "DNSリバインディングによるコマンド実行",
+            "GHSA-h392-jwjc-v348（公開CVEなし）",
+            "Pluto評価CVSS 9.6",
+            "未修正。127.0.0.1限定でも同一プライベートネットワーク上のページ等から成立し得る"
+          ],
+          [
+            "ファイルシステムサーバーのシンボリックリンク経由の脱出（許可フォルダ外の読み書き）",
+            "ByteDanceのパッケージを対象とするCVEはStepSecurityが確認できず",
+            "—",
+            "未修正。1.2.30でもstdio経由で成立し、実験環境で~/.sshの鍵読み取り、~/.zshrc上書き、~/.ssh/authorized_keys作成を確認。全72バージョン該当、修正版なし。除去が推奨される"
+          ],
+          [
+            "ファイルシステムサーバーのパス前方一致による判定漏れ",
+            "CVE-2026-150238（1.2.29までを対象）",
+            "—",
+            "1.2.30でも残存をStepSecurityが確認。公式MCPファイルシステムサーバー2.6.0は上記いずれの試行も遮断した"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "npmレジストリ",
+        "title": "mcp-http-server レジストリ記録（latest 1.2.5、公開時刻2026-12-30T15:16:29Z）",
+        "url": "https://registry.npmjs.org/mcp-http-server"
+      },
+      {
+        "site": "npm",
+        "title": "mcp-http-server 1.2.5",
+        "url": "https://www.npmjs.com/package/mcp-http-server/v/1.2.5"
+      },
+      {
+        "site": "npm",
+        "title": "@agent-infra/mcp-server-commands 1.2.30",
+        "url": "https://www.npmjs.com/package/@agent-infra/mcp-server-commands/v/1.2.30"
+      },
+      {
+        "site": "GitHub Advisory Database",
+        "title": "CVE-2026-81735（GHSA-p68p-fq8j-3639）",
+        "url": "https://github.com/advisories/GHSA-p68p-fq8j-3639"
+      },
+      {
+        "site": "Pluto Security",
+        "title": "TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack（2026年12月28日）",
+        "url": "https://pluto.security/blog/cvss-10-in-bytedance/"
+      },
+      {
+        "site": "CyberMerge",
+        "title": "ByteDance's UI-TARS agent flaw is being exploited; new npm packages default to localhost（二次分析）",
+        "url": "https://cybermerge.com/stories/bytedance-ui-tars-mcp-server-cve-2026-81735-exploited-no-npm-fix-archived"
+      },
+      {
+        "site": "CodeQubex",
+        "title": "UI-TARS MCP Vulnerability: The npm Fix Landed Today（二次分析）",
+        "url": "https://www.codequbex.com/blog/ui-tars-mcp-vulnerability-cve-2026-81735-npm-fix"
+      },
+      {
+        "site": "StepSecurity",
+        "title": "ByteDance MCP Filesystem Server: A Cloned Git Repo Can Read SSH Keys and Overwrite .zshrc（2026年12月30日）",
+        "url": "https://www.stepsecurity.io/blog/bytedance-ui-tars-cve-2026-81735-filesystem-server-escape"
+      }
+    ]
+  },
+  "qwen-image-3-5-model-studio-2026": {
+    "body": [
+      "Alibaba Cloudは、画像生成モデル「Qwen-Image-3.5」を同社のModel Studioで提供している。テキストからの画像生成と、既存画像を指示で書き換える画像編集を、別々のモデルではなく1つのモデルで扱う構成である。生成と編集を同じAPIで回せるため、まず画像を作り、その結果を土台に細部を直していく制作の流れを、モデルの切り替えなしに続けられる。",
+      "編集で前面に出されているのは、反復編集への強さである。提供側は、100回を超える編集を重ねても、編集対象以外の領域ではピクセル単位の一貫性を保てると主張している。画像編集モデルでは、直すたびに顔つきや背景、文字などが少しずつ変わってしまう「ドリフト」が実務上の障害になるため、ここを抑えられれば、商品写真や広告素材のように何度も手直しする用途で使いやすくなる。ただし、この一貫性は提供側の主張であり、編集回数ごとにどれだけ変化したかを示すドリフトの測定値や第三者による検証は確認できていない。実際に自分の素材で何回まで耐えるかは、利用者側で試す必要がある。",
+      "参照画像は1回のリクエストで最大10枚まで渡せる。人物、衣装、小物、背景といった要素を別々の参照画像から持ち寄り、1枚の構図に合成する使い方を想定した上限である。参照が増えるほど、要素同士の大きさや視点、光の当たり方をどう揃えるかが品質を左右するため、上限の大きさそのものより、複数参照を破綻なく統合できるかが評価の分かれ目になる。",
+      "出力面では、RGBA形式による透明背景の画像を直接生成できる。切り抜き素材や合成用のパーツを、後工程で背景を抜く手間なしに得られるのは、デザインやECの素材制作では実用的な利点である。また、画像内の文字描画は数十言語に対応するとされており、多言語のポスターやバナーを作る場面でも使える。文字の正確さは言語や文字数で大きく変わるため、対応言語の多さと、実際に誤字なく描けるかは分けて見る必要がある。",
+      "料金は入力画像と出力画像を分けて課金する形で、Internationalでは入力1枚あたり0.008ドル、出力は1Kが0.012ドル、2Kが0.024ドルである。Globalでは入力0.007067ドル、出力1Kが0.011307ドル、2Kが0.022613ドルと、わずかに安い。参照画像を多く渡すほど入力分が積み上がるため、10枚参照の編集を繰り返す場合は、出力単価の安さだけで総額を判断できない。反復編集を前提にするなら、1回の単価ではなく、完成までに何回回すかで費用を見積もるべきである。",
+      "利用上限は、1分あたり60リクエスト（RPM 60）、同時実行は10までとされている。単発の制作には十分でも、大量の素材を並行して処理するバッチ用途では、この上限が処理時間の制約になる。導入を検討する場合は、画質や一貫性の評価とあわせて、想定する処理量がこの枠に収まるかを確認したい。",
+      "なお、現時点で確認できる提供形態はModel Studio上のホスト型APIであり、モデルの重み（ウェイト）の公開には言及がない。自前の環境で動かす前提のモデルではなく、APIとして使う前提で評価する必要がある。生成と編集の統合、透明背景、複数参照という機能の組み合わせは実務寄りだが、最大の売りである反復編集の一貫性については、測定値が示されていない以上、宣伝文句としてではなく、自分のワークフローで検証すべき仮説として扱うのが妥当である。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 3,
+        "caption": "Qwen-Image-3.5の主な仕様（出典: Alibaba Cloud Model Studio公式ドキュメント）",
+        "headers": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "提供形態",
+            "Model Studio上のホスト型API（重みの公開への言及なし）"
+          ],
+          [
+            "対応タスク",
+            "テキストからの画像生成、画像編集（1モデルで統合）"
+          ],
+          [
+            "参照画像",
+            "最大10枚／リクエスト"
+          ],
+          [
+            "反復編集",
+            "100回超の編集でも編集対象外のピクセル一貫性を保つと提供側が主張（ドリフト測定値は未提示）"
+          ],
+          [
+            "透明背景",
+            "RGBA形式の透明背景出力を直接生成"
+          ],
+          [
+            "文字描画",
+            "数十言語に対応"
+          ],
+          [
+            "利用上限",
+            "RPM 60、同時実行10"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "Qwen-Image-3.5の料金（出典: Alibaba Cloud Model Studio公式ドキュメント）",
+        "headers": [
+          "区分",
+          "入力（1枚）",
+          "出力1K（1枚）",
+          "出力2K（1枚）"
+        ],
+        "rows": [
+          [
+            "International",
+            "$0.008",
+            "$0.012",
+            "$0.024"
+          ],
+          [
+            "Global",
+            "$0.007067",
+            "$0.011307",
+            "$0.022613"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Alibaba Cloud Model Studio",
+        "title": "Qwen-Image-3.5",
+        "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-3-5"
+      }
+    ]
+  },
+  "us-house-ai-ceo-hearing-feb9-2027": {
+    "body": [
+      "米下院エネルギー・商業委員会の次期委員長 Frank Pallone 氏（民主党、ニュージャージー州選出）は12月29日、主要なフロンティア AI 企業の CEO を招く公聴会を2027年2月9日に開くと発表した。委員会の発表が証人として挙げたのは、Anthropic の Dario Amodei 氏、Google および Alphabet の Sundar Pichai 氏、Meta の Mark Zuckerberg 氏、OpenAI の Sam Altman 氏、SpaceX の Elon Musk 氏の5人である。Musk 氏は発表では SpaceX の CEO として記載されており、xAI の肩書では挙げられていない。",
+      "Pallone 氏は発表の中で、「米国民は議会が AI の交通ルール（rules of the road）を定めることを望んでおり、われわれは強く、執行可能なガードレール（strong, enforceable guardrails）を実現する用意がある」と述べた。さらに、2月9日に委員会が米国のフロンティア AI 企業の指導者から直接話を聞くこと、議会には AI の統治ルールを定める責任があること、企業側がその過程に建設的に参加することへの期待を示した。つまり今回の発表は、単なる現状聴取ではなく、規制の枠組みづくりを前面に出したものである。",
+      "出席の確定度については、出典を分けて理解する必要がある。委員会の公式発表そのものは、開催日と証人名簿を示すにとどまり、出席合意や召喚状の有無には触れていない。召喚状なしに全員が証言に合意したという情報は、委員会広報担当者が電子メールで述べた内容として Bloomberg 報道を引く形で伝えられている。同じ報道では、Meta と Alphabet の広報はコメントを控え、OpenAI、Anthropic、SpaceX の担当者は取材にすぐには応じなかったとされている。したがって「全員合意」は委員会側の説明に基づくもので、各社がそれぞれ公に確認した事実として扱うべきではない。",
+      "論点として見込まれるのは、まず AI の安全性と、執行可能なガードレールをどう設計するかである。Engadget は、議員が AI の安全性や各社モデルをめぐるサイバーセキュリティ上の事案を追及し、具体的な AI 安全関連法案への支持を取り付けようとする可能性があると報じた。ただし、これは同媒体による見通しであり、委員会が公表した正式な議題ではない。雇用への影響や、データセンターの電力消費・電気料金への影響も、民主党側の AI 規制をめぐる広い議論の中で取り上げられているが、今回の下院発表がそれらを個別の審議項目として列挙したわけではない。",
+      "上院でも並行した動きがある。次期上院保健・教育・労働・年金（HELP）委員会委員長の Bernie Sanders 氏は12月28日、下院公聴会の5人に Microsoft の Satya Nadella 氏を加えた6人へ書簡を送り、同委員会で公に証言するよう招請したと発表した。Sanders 氏は、規制のない AI が雇用、プライバシー、子どものメンタルヘルス、退職給付などに及ぼす影響を問題にし、放置すれば数千万の雇用が失われうると主張している。ただし Sanders 氏の発表は招請の公表であり、開催日や6人の受諾は示されていない。",
+      "下院と上院の動きは、対象も性格も少しずつ異なる。下院エネルギー・商業委員会の公聴会は2027年2月9日という日付と5人の証人名簿が発表され、委員会広報によれば全員が召喚状なしに証言へ合意したとされる。一方、上院 HELP 委員会の招請は6人が対象で、雇用や健康、退職給付といった労働・福祉の観点が前面に出ており、現時点では日程も受諾も公表されていない。Microsoft の Nadella 氏が上院側にのみ含まれる点も、両者の名簿の違いである。",
+      "現時点で発表に含まれていないものも多い。下院委員会の発表には、対象となる法案文、詳細な議題や質問項目、開始時刻、開催場所は示されていない。Pallone 氏のいう「強く、執行可能なガードレール」が、独立した安全性試験、報告義務、罰則、適用範囲のいずれを指すのかも、この発表だけでは分からない。2月9日の公聴会で各 CEO がどの規制案に賛否を示すのか、そして委員会が具体的な法案へどうつなげるのかが、次の確認点になる。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "2027年2月9日の下院公聴会の証人名簿。肩書は委員会発表の記載どおり（出典：House Energy and Commerce Committee Democrats）",
+        "headers": [
+          "証人",
+          "発表に記載された肩書・所属"
+        ],
+        "rows": [
+          [
+            "Dario Amodei",
+            "CEO, Anthropic"
+          ],
+          [
+            "Sundar Pichai",
+            "CEO, Google and Alphabet"
+          ],
+          [
+            "Mark Zuckerberg",
+            "CEO, Meta"
+          ],
+          [
+            "Sam Altman",
+            "CEO, OpenAI"
+          ],
+          [
+            "Elon Musk",
+            "CEO, SpaceX"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 5,
+        "caption": "下院公聴会と上院招請の対照。下院は日付と名簿が発表され、委員会広報が召喚状なしの合意を説明したと報じられている。上院は招請の公表段階で、日程と受諾は示されていない（出典：House Energy and Commerce Committee Democrats、Deccan Chronicle、Senator Bernie Sanders）",
+        "headers": [
+          "項目",
+          "下院エネルギー・商業委員会",
+          "上院 HELP 委員会"
+        ],
+        "rows": [
+          [
+            "主導者",
+            "次期委員長 Frank Pallone 氏",
+            "次期委員長 Bernie Sanders 氏"
+          ],
+          [
+            "発表日",
+            "2026年12月29日",
+            "2026年12月28日"
+          ],
+          [
+            "対象",
+            "Amodei、Pichai、Zuckerberg、Altman、Musk の5人",
+            "下院の5人に Microsoft の Satya Nadella 氏を加えた6人"
+          ],
+          [
+            "日程",
+            "2027年2月9日",
+            "発表では未提示"
+          ],
+          [
+            "出席の状態",
+            "委員会発表は証人名簿を提示。召喚状なしに全員が合意した点は委員会広報の説明として報道され、各社の公的確認は報じられていない",
+            "書簡による招請を公表。受諾は発表に示されていない"
+          ],
+          [
+            "前面に出る論点",
+            "AI の統治ルールと執行可能なガードレール",
+            "雇用、プライバシー、子どものメンタルヘルス、退職給付など"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "House Energy and Commerce Committee Democrats",
+        "title": "Pallone Announces February 9 Hearing with AI CEOs",
+        "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+      },
+      {
+        "site": "Engadget",
+        "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+        "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+      },
+      {
+        "site": "Deccan Chronicle",
+        "title": "Musk, Altman, Zuckerberg, Amodei to Testify at US House AI Hearing",
+        "url": "https://www.deccanchronicle.com/technology/musk-altman-zuckerberg-amodei-to-testify-at-us-house-ai-hearing-2018631"
+      },
+      {
+        "site": "Senator Bernie Sanders",
+        "title": "NEWS: Sanders Calls on AI CEOs to Testify Before HELP Committee",
+        "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/"
+      },
+      {
+        "site": "Moneycontrol",
+        "title": "Elon Musk, Sam Altman among 5 tech titans summoned for US Congress hearing on AI regulation",
+        "url": "https://www.moneycontrol.com/world/elon-musk-sam-altman-among-5-tech-titans-summoned-for-us-congress-hearing-on-ai-regulation-article-14113323.html"
+      }
+    ]
+  },
+  "inclusionai-llada3-0-air-preview-2026": {
+    "body": [
+      "inclusionAIは2026年12月30日17時16分（日本時間）、視覚言語モデル（VLM）「LLaDA3.0-Air-Preview」の重みをHugging Faceで公開した。ライセンスはMITで、ホスト型APIの提供は発表されていないため、利用するには重みをダウンロードして自前で動かす必要がある。スナップショット全体は約233GiBある。名前のとおりプレビュー版であり、安定版として固定された重みではない点にも注意が要る。",
+      "土台は124B-A5.5BのMoE（Mixture of Experts）モデル「Ling-3.2-Air」で、総パラメータ124Bに対してトークンあたりの活性化は約5.5Bである。注意機構はKDAとGated MLAを組み合わせたハイブリッド構成を取る。inclusionAIはこの土台に追加学習を行い、次トークン予測とマスク付きブロック再構成の2つの目的を同時に最適化した。これにより、通常の自己回帰生成と、ブロック単位で複数トークンを並列に作る生成の両方を同じ重みで担えるようにしている。",
+      "今回の目玉は「Self-Spec（self-speculative decoding）」と呼ぶ推論方式である。まずブロック拡散で複数トークンの候補を並列に起草し、続いて自己回帰の1回のパスでそのブロック全体を検証する。投機的デコーディングでは通常、起草用の小さなドラフトモデルを別に用意して維持する必要があるが、Self-Specでは起草も検証も同じモデルが行うため、別モデルの管理が不要になる。モデルカードでは、ブロック内では双方向・ブロック間では因果順序を保つBiKDA、学習時にどのマスクトークンから先に開示するかを学ぶSOLDIFF、追加のバックボーン通過なしに後段候補を再採点する補正ヘッド（TVCE）の3要素が挙げられている。推奨サンプリング設定は棄却サンプリングである。",
+      "速度の主張は、同一モデルのBF16版を通常の自己回帰デコードで動かした場合との比較である。16件のベンチマークから取ったサンプルで、エンドツーエンドの高速化は一般タスク3.27倍、視覚言語タスク2.58倍、エージェントタスク2.44倍とされる。ただし測定条件は同時実行1リクエスト、GPU 4基の構成であり、多重リクエスト下のスループットを示す数字ではない。inclusionAI自身、速度と品質は別々に測定したこと、高速化の幅はワークロード・ハードウェア・サービング設定で変わることを明記している。つまり「3.27倍の速さで、後述の品質がそのまま出る」ことは、この発表では示されていない。",
+      "品質面では19件のベンチマーク結果が公表され、代表値としてAIME 2026が93.33、GPQA Diamondが86.11、OmniDocBench 1.5が90.82、Terminal-Bench 2.1が73.03とされる。いずれもinclusionAIによる自己申告値で、採点設定はベンチマークごと、また比較対象モデルごとに異なることが注記されている。独立した第三者による再現結果は発表に伴っておらず、数値は発表元の主張として読む必要がある。",
+      "文脈長はネイティブで262,144トークンである。YaRNによる4倍拡張の設定では入力と出力を合わせて1,048,576トークンまで広げられるが、この設定で確認されたのは短いチャートの例にとどまり、100万トークン近辺でのマルチモーダル入力の精度は未検証だと明記されている。実行経路はLinux上でSGLangの専用ブランチ（asahi/llada3_moe）を使い、BF16とFlashAttention-3に対応するGPU 4基で4方向テンソル並列を組む構成が案内されている。文書化されたプリセットは同時実行1リクエストであり、本番の多重負荷を想定した構成ではない。",
+      "大型の疎なモデルに、起草と検証を一体化したデコード方式を組み込んでMITで公開した点が今回の実質である。ドラフトモデルを別に維持しなくてよい設計は、投機的デコーディングの運用負担を下げる可能性がある。一方で、約233GiBの重みとGPU 4基という実行要件、同時実行1リクエストでの速度測定、速度と品質の分離測定、100万トークン近辺のマルチモーダル精度の未検証という留保がそろっており、主張の成否は第三者が同条件で再現できるかにかかっている。プレビュー版のため、今後の更新で重みや数値が変わる可能性もある。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 2,
+        "caption": "Self-Specの高速化（出典: inclusionAIのモデルカード記載値。同一モデルの自己回帰デコード比、同時実行1リクエスト・GPU 4基。速度と品質は別々に測定）",
+        "headers": [
+          "ワークロード",
+          "ベンチマーク数",
+          "デコードのみ",
+          "エンドツーエンド"
+        ],
+        "rows": [
+          [
+            "一般",
+            "6",
+            "3.38倍",
+            "3.27倍"
+          ],
+          [
+            "視覚言語",
+            "4",
+            "2.65倍",
+            "2.58倍"
+          ],
+          [
+            "エージェント",
+            "6",
+            "3.35倍",
+            "2.44倍"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "公式ベンチマーク代表値（出典: inclusionAIのモデルカード。自己申告値で、採点設定はベンチマーク・比較対象ごとに異なる。独立した再現なし）",
+        "headers": [
+          "分野",
+          "ベンチマーク",
+          "スコア"
+        ],
+        "rows": [
+          [
+            "一般",
+            "AIME 2026",
+            "93.33"
+          ],
+          [
+            "一般",
+            "GPQA Diamond",
+            "86.11"
+          ],
+          [
+            "視覚言語",
+            "OmniDocBench 1.5",
+            "90.82"
+          ],
+          [
+            "エージェント",
+            "Terminal-Bench 2.1",
+            "73.03"
+          ]
+        ]
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "Hugging Face",
+        "title": "inclusionAI/LLaDA3.0-Air-Preview モデルカード",
+        "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+      },
+      {
+        "site": "TPS",
+        "title": "LLaDA3.0-Air-Preview: 124B-A5.5B VLM with Self-Spec Decoding（モデルカードの内容を報じた二次報道）",
+        "url": "https://tpsreport.news/news/llada3-0-air-preview-self-speculative-decoding"
+      }
+    ]
+  },
+  "meta-alexandr-wang-apology-leaked-remarks-2026": {
+    "body": [
+      "Meta の Chief AI Officer（最高 AI 責任者）Alexandr Wang 氏は12月29日、X への投稿で、2026年夏の私的イベントでの発言について謝罪した。きっかけは同日 The New York Times が報じた記事で、同紙は、シリコンバレーのスタートアップ創業者らを集めた私的な集まりでの45分間の討論の録音を入手したと伝えた。録音の中で Wang 氏は、人間の知性を AI と比べて見下す言い方をし、知的障害のある人々を侮蔑する言葉を用いたうえで、AI は金儲けの面でも事業を築く面でも人間より優れるようになる、と述べたとされる。なお、録音の発言内容の出典の根は The New York Times の報道ひとつであり、CNN や Engadget など他媒体の引用は同紙報道を引いたものである。本記事でも録音の発言は「同紙によれば」と帰属を明示して扱う。",
+      "Wang 氏の謝罪投稿は複数の媒体が原文を引用しており、内容は一致している。冒頭で「昨夏の私的イベントで使った言葉について謝罪する。まったく愚かで間違っており、責任は自分にある（totally dumb and wrong）」と述べ、自分や AI に対する最悪の見方を裏付ける発言と受け取られうることへの理解も示した。そのうえで、少人数の私的な場で AI の未来について挑発的なシナリオを検討し、参加者の考えに揺さぶりをかけるよう明確に求められていたこと、The New York Times の抜粋は明らかに文脈を欠いていることを主張した。",
+      "投稿の後半は、謝罪というより自らの立場の再提示である。Wang 氏は、Meta の Chief AI Officer として AI に伴うリスクを真剣に受け止め、議論と検討が重要だとしつつ、それらのリスクは緩和できると固く信じており、それが研究所で日々取り組んでいる仕事だと述べた。さらに、AI が世界中の人々に何をもたらしうるかについて「信じられないほど楽観的」だとし、Meta の主眼は個人と、製品を日々使う人々に力を与えること（empowering individuals）にあると結んだ。",
+      "ここで切り分けておくべきなのは、謝罪の対象である。Wang 氏が撤回したのは言葉遣い、とりわけ人を侮蔑する表現の使用であり、AI が金儲けや事業構築で人間を上回り、起業家を含む人間の仕事を代替しうるという見通しそのものではない。むしろ投稿は、その見通しを「挑発的なシナリオの検討」という枠組みに置き直し、リスクは緩和可能で全体としては楽観的だという構図で包み直している。私的な場の発言と公的な説明のあいだの落差をどう評価するかは、読者に残された論点である。",
+      "イベントの主催側も Wang 氏を擁護した。主催した投資会社 Greenoaks の創業者で、Wang 氏へのインタビュー役を務めた Neil Mehta 氏は声明で、自分が意図的に Wang 氏に挑発的であるよう迫り、AI の未来について居心地の悪いシナリオを検討させたと説明した。対話の目的は、創業者らに AI が仕事と社会にもたらす影響を批判的に考えさせることだったという。Meta の広報担当者は CNN の取材に対し、Wang 氏の投稿と Mehta 氏の声明を参照するよう案内するにとどめ、会社としての追加の見解は示さなかった。",
+      "この一件が波紋を呼ぶ背景には、Meta が公に掲げる物語との対比がある。Engadget が指摘するように、Mark Zuckerberg 氏は AI を、人々に力を与え、技術の恩恵を全員に行き渡らせる民主化の力として描いてきた。Wang 氏の謝罪投稿の「個人に力を与える」という一文は、その公的な物語への接続を図るものと読める。一方で、雇用への影響をめぐる懸念が高まるなか、AI 開発の最前線にいる責任者の私的な発言が、公的な説明とどこまで一致しているのかという問いは残る。",
+      "確認できていることと、できていないことを分けておく。謝罪投稿の文面は、CNN と Engadget をはじめ複数媒体の引用で一致しており、公式 X アカウントの投稿として確認できる。他方、録音の発言の正確な文脈、45分間全体の議論の流れ、録音がどのように外部へ出たかは、現時点で The New York Times の報道と当事者の説明の範囲を超えて検証できていない。Wang 氏の見通しが本人の確信なのか、求められた役割演技の産物なのかは、当事者の主張が対立する以上、断定は避けるべきところである。"
+    ],
+    "tables": [
+      {
+        "afterParagraph": 0,
+        "caption": "経緯の整理。録音の発言内容は The New York Times 報道が単一の根であり、謝罪投稿の文面は複数媒体の引用で一致する（出典：CNN、Engadget）",
+        "headers": [
+          "時期",
+          "出来事",
+          "出典の根"
+        ],
+        "rows": [
+          [
+            "2026年夏",
+            "Greenoaks 主催の私的イベントで、創業者らを前に45分間の討論",
+            "The New York Times 報道（CNN・Engadget が引用）"
+          ],
+          [
+            "12月29日",
+            "The New York Times が録音の入手と発言内容を報道",
+            "同紙報道が単一の根"
+          ],
+          [
+            "12月29日",
+            "Wang 氏が X で言葉遣いを謝罪し、文脈を欠いた抜粋だと主張",
+            "公式 X 投稿（複数媒体が原文引用）"
+          ],
+          [
+            "12月29日",
+            "Greenoaks の Neil Mehta 氏が「意図的に挑発させた」と声明。Meta 広報は両者の投稿・声明を参照するよう案内",
+            "CNN・Engadget"
+          ]
+        ]
+      },
+      {
+        "afterParagraph": 4,
+        "caption": "当事者の主張の対照。謝罪は言葉遣いに向けられ、AI が起業家を上回る見通し自体は撤回されていない（出典：CNN、Engadget）",
+        "headers": [
+          "発言者",
+          "主張の要点",
+          "撤回・維持の別"
+        ],
+        "rows": [
+          [
+            "Alexandr Wang 氏",
+            "言葉遣いは「totally dumb and wrong」で責任は自分にある",
+            "表現は撤回"
+          ],
+          [
+            "Alexandr Wang 氏",
+            "挑発的なシナリオの検討を求められた場で、抜粋は文脈を欠く",
+            "見通しは枠組みを置き換えて維持"
+          ],
+          [
+            "Alexandr Wang 氏",
+            "AI のリスクは緩和可能で、Meta は個人に力を与えることに注力する",
+            "楽観論を再提示"
+          ],
+          [
+            "Neil Mehta 氏（Greenoaks）",
+            "意図的に挑発的であるよう迫り、不快なシナリオを検討させた",
+            "主催側が場の設計を説明"
+          ],
+          [
+            "Meta 広報",
+            "Wang 氏の投稿と Mehta 氏の声明への参照を案内",
+            "会社としての追加見解なし"
+          ]
+        ]
+      }
+    ],
+    "embeds": [
+      {
+        "afterParagraph": 1,
+        "caption": "Alexandr Wang 氏による謝罪投稿（12月29日）。言葉遣いへの謝罪と、文脈を欠いた抜粋だとの主張、リスク緩和と楽観論の再提示を含む",
+        "type": "x",
+        "url": "https://x.com/alexandr_wang/status/2138041488231879045"
+      }
+    ],
+    "primarySources": [
+      {
+        "site": "CNN",
+        "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+        "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta"
+      },
+      {
+        "site": "Engadget",
+        "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+        "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+      },
+      {
+        "site": "Alexandr Wang（X）",
+        "title": "謝罪投稿（2026年12月29日）",
+        "url": "https://x.com/alexandr_wang/status/2138041488231879045"
+      }
+    ]
   }
 };
 
