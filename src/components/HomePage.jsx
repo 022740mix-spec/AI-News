@@ -16,7 +16,9 @@ function HomePage({ articles, onSelect, onSection }) {
     const da = parseDate(getArticlePublishYmd(a));
     const db = parseDate(getArticlePublishYmd(b));
     if (db !== da) return db - da;
-    // 同じ日に複数公開したときは、出来事の新しいほうを上にする
+    // 同じ日に複数公開したときは、pinned（その回のトップ記事）を最優先する
+    if (!!a.pinned !== !!b.pinned) return a.pinned ? -1 : 1;
+    // 次に、出来事の新しいほうを上にする
     return parseDate(getArticleNewsYmd(b)) - parseDate(getArticleNewsYmd(a));
   });
 
