@@ -8,6 +8,14 @@
   <updated>2026-12-30T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
   <entry>
+    <title>【追記】AdalFlowのPyPIパッケージに認証情報窃取コード、1.1.5〜1.1.13の9版が公開　インポートで実行、削除後も残る仕掛け</title>
+    <link rel="alternate" type="text/html" href="?a=adalflow-pypi-supply-chain-attack-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:adalflow-pypi-supply-chain-attack-2026:2026-12-30</id>
+    <updated>2026-12-30T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>PyPIの隔離解除（正常版1.1.4が最新、悪性9版は一覧から消滅、関連2パッケージは404）を追記した</summary>
+  </entry>
+  <entry>
     <title>【追記】Anthropic、Claude Desktop不正検知テスト「umber-finch」を公式説明 — 対象は個人プランの10%未満、収集データは削除中、モバイルにも類似コード</title>
     <link rel="alternate" type="text/html" href="?a=anthropic-claude-desktop-umber-finch-device-check-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-desktop-umber-finch-device-check-2026:2026-12-30</id>
@@ -37,7 +45,15 @@
     <id>tag:ai-tool-news.jp,2026:update:openai-bsd-full-formula-proof-claim-2026:2026-12-30</id>
     <updated>2026-12-30T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
-    <summary>MITの独立チェックが88項目すべて合格で完了したことを追記した</summary>
+    <summary>MITの独立チェックが88項目すべて合格で完了したことを追記した（同日に 追記 もあり）</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、利用枠リセット4回目を告知し5回目も予告 — 対象プランと枠は今回も明示なし</title>
+    <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2026-12-30</id>
+    <updated>2026-12-30T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>5回目のリセット実施告知（日本時間12月30日10時37分の投稿、11時までの伝播を約束、「しばらく最後」と明言）を追記した</summary>
   </entry>
   <entry>
     <title>【追記】UI-TARSのMCPサーバー、無認証コマンド実行が実悪用——修正はGitHubのみでnpm未配布、リポジトリはアーカイブ済み</title>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-24T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>米商務省の産業安全保障局（BIS）は11月23日、シンガポールを拠点とする Megaspeed International など東南アジアの7社をエンティティリストに追加した</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Anthropic の IPO、グリーンシュー行使で総額 935億ドルに — 「Project Lantern」の異例の条件を Reuters が報道</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-ipo-project-lantern-greenshoe-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-ipo-project-lantern-greenshoe-2026:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）既存記事ではグリーンシュー行使前の 813億ドルまでを報じていた →（正）削除し、Reuters 報道が IPO プロセスの裏側を明らかにした旨の文に書き換えた</summary>
-  </entry>
-  <entry>
-    <title>【訂正】Claude Sonnet 5.5 レビュー — $2/$10 の現行 Sonnet、範囲の明確な作業を速く安く。ただし API の破壊的変更に注意</title>
-    <link rel="alternate" type="text/html" href="?a=claude-sonnet-5-5-review#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:claude-sonnet-5-5-review:2026-11-23</id>
-    <updated>2026-11-23T15:00:00Z</updated>
-    <category term="correction" label="訂正"/>
-    <summary>（誤）キャッシュ読み取り $0.20 →（正）$0.10</summary>
   </entry>
 </feed>
