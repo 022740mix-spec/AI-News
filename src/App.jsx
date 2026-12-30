@@ -341,9 +341,10 @@ export default function App() {
       return scope !== "none";
     });
     const sortedToday = [...todayPool].sort((a, b) => {
+      // pinned（その回のトップ記事）を出来事の日より優先する
+      if (!!a.pinned !== !!b.pinned) return a.pinned ? -1 : 1;
       const o = compareArticleOrder(a, b, sort);
       if (o !== 0) return o;
-      if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
       return a.id.localeCompare(b.id, "ja");
     });
     // 今日の記事が無い集合では「本日のニュース」を出さない。
