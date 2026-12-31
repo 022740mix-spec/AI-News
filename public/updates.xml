@@ -5,8 +5,24 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2026-12-30T15:00:00Z</updated>
+  <updated>2027-01-01T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Heleketを騙る偽パッケージ24件、うち11件は公式MCP Registryに掲載　エージェントにフィッシングリンクを送らせる設計</title>
+    <link rel="alternate" type="text/html" href="?a=heleket-fake-mcp-packages-phishing-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:heleket-fake-mcp-packages-phishing-2026:2027-01-01</id>
+    <updated>2027-01-01T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>npm版2件へのGHSA公開、MCP Registryで1件消滅・10件残存、npm 15件が全件入手可能なままであることを、Corgeaの12月31日更新分に基づいて追記した</summary>
+  </entry>
+  <entry>
+    <title>【追記】偽ウォレットMCPがPyPIで15パッケージに拡大、全件がPyPIで404　インストール済みは認証情報の再発行を</title>
+    <link rel="alternate" type="text/html" href="?a=wallet-fake-mcp-pypi-malware-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:wallet-fake-mcp-pypi-malware-2026:2027-01-01</id>
+    <updated>2027-01-01T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>送信元102台中101台が解析系・1台が運営者自身で開発者端末は未確認であること、第2波以降は初回起動から2日後に発火するため12月31日初回起動分は1月2日ごろまで遅延リスクが残ることを…</summary>
+  </entry>
   <entry>
     <title>【追記】AdalFlowのPyPIパッケージに認証情報窃取コード、1.1.5〜1.1.13の9版が公開　インポートで実行、削除後も残る仕掛け</title>
     <link rel="alternate" type="text/html" href="?a=adalflow-pypi-supply-chain-attack-2026#article-history"/>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-26T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>11月24日、評価団体の METR が、OpenAI の公開した perplexity の数値を分析した記事を発表した</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic の IPO、グリーンシュー行使で総額 935億ドルに — 「Project Lantern」の異例の条件を Reuters が報道</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-ipo-project-lantern-greenshoe-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-ipo-project-lantern-greenshoe-2026:2026-11-25</id>
-    <updated>2026-11-25T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月24日、Anthropic株はプレマーケットでIPO価格の83ドルを割り込み、一時75.61ドルまで下落した</summary>
-  </entry>
-  <entry>
-    <title>【追記】SEC が NVIDIA の会計を調査と報道、株価は14%急落、1日で約5,000億ドルの時価総額が消失</title>
-    <link rel="alternate" type="text/html" href="?a=nvidia-sec-accounting-probe-stock-drop-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:nvidia-sec-accounting-probe-stock-drop-2026:2026-11-24</id>
-    <updated>2026-11-24T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>米商務省の産業安全保障局（BIS）は11月23日、シンガポールを拠点とする Megaspeed International など東南アジアの7社をエンティティリストに追加した</summary>
   </entry>
 </feed>
