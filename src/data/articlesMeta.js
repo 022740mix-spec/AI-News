@@ -25542,7 +25542,7 @@ export const ARTICLES_META = [
       "Grok",
       "蒸留"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "ui-tars-mcp-npm-fix-1-2-30-2026",
@@ -25641,5 +25641,82 @@ export const ARTICLES_META = [
       "alt": "Meta",
       "src": "logos/meta.svg"
     }
+  },
+  {
+    "id": "xai-grok-5-limited-beta-2026",
+    "type": "news",
+    "category": "model",
+    "title": "xAI「Grok 5」、限定ユーザー向けベータを開始　Tesla/SpaceXの実務ベンチマークの一部で公開済みフロンティアモデル全てを上回るとマスク氏",
+    "excerpt": "イーロン・マスク氏は12月31日午前10時1分（日本時間）、Xへの投稿で新モデルを「Grok 5」と呼び、粗削りな点へのフィードバックを得るため限定ユーザーにベータ利用を開いたと発表した。TeslaとSpaceXの実務に由来するエンジニアリング・ベンチマークの一部で、公開済みのフロンティアモデル全てを上回っているというのが命名の理由だが、ベンチマーク名もスコアも示されていない。パラメータ数、価格、APIのモデルID、一般公開日はいずれも未公表である。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "xAI",
+      "Grok",
+      "モデル",
+      "Elon Musk",
+      "ベンチマーク"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "korea-frontier-ai-public-private-company-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "韓国、フロンティアAI開発の官民出資企業を2027年7月に発足へ　政府4兆6,450億ウォン出資、民間コンソーシアム公募を開始",
+    "excerpt": "韓国科学技術情報通信部は12月30日、「フロンティアAI事業推進計画」を審議・議決し、31日から2027年3月30日まで、官民出資によるフロンティアAI企業を率いる民間コンソーシアムの公募を行うと発表した。政府は2027年に総額4兆6,450億ウォンを出資し、持分は公共30%未満・民間70%超に設定する。応募側にはVera Rubin GPU 1万基規模の計算基盤と、2兆パラメータ級以上のモデル開発に着手できる技術力・人材計画の提示が求められる。2027年7月の企業発足が目標である。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "韓国",
+      "政府",
+      "フロンティアAI",
+      "投資",
+      "GPU"
+    ]
+  },
+  {
+    "id": "wallet-fake-mcp-pypi-malware-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "偽ウォレットMCPがPyPIで15パッケージに拡大、全件がPyPIで404　インストール済みは認証情報の再発行を",
+    "excerpt": "暗号資産ウォレットを装う悪性MCPパッケージがPyPIで相次いで見つかり、最初の4パッケージ（5リリース）に加えて11パッケージが追加で確認された。合計15パッケージは2026年12月31日15時過ぎの確認でいずれもPyPIのJSON APIで404を返し取得できない状態だったが、波によってはインストールやインポート、サーバー起動の時点でウォレットファイルやSSH鍵、クラウド認証情報を盗む作りのため、導入済みの環境では資金の移動と認証情報の再発行が必要になる。確認のためにインストールしてはならない。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "MCP",
+      "PyPI",
+      "マルウェア",
+      "セキュリティ",
+      "暗号資産"
+    ]
+  },
+  {
+    "id": "qwen-audio-4-global-launch-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Alibaba、音声モデル群Qwen-Audio-4をグローバル提供開始　全二重のLive、153言語のASR、発表では138言語のTTS",
+    "excerpt": "AlibabaのQwenチームは、音声モデル群「Qwen-Audio-4」のグローバル提供を12月31日に告知した。中国での発表は前日の12月30日である。構成は、ネイティブ全二重で対話しながら背景タスクを実行できるLive、153言語対応で話者分離を備えるASR、発表では138言語・24方言に対応するTTSの3モデル。国際料金はLiveがアクティブ1秒0.00065ドル、スタンバイ同0.000325ドル、ASRが同0.00003ドル、TTSが1万文字0.20ドルで、確認できる提供形態はAPIのみである。",
+    "date": "2026-12-31",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Alibaba",
+      "Qwen",
+      "音声認識",
+      "音声合成",
+      "API"
+    ]
   }
 ];
