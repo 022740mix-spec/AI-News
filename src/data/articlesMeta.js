@@ -25660,7 +25660,7 @@ export const ARTICLES_META = [
       "Elon Musk",
       "ベンチマーク"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "korea-frontier-ai-public-private-company-2026",
@@ -25717,6 +25717,121 @@ export const ARTICLES_META = [
       "音声認識",
       "音声合成",
       "API"
+    ]
+  },
+  {
+    "id": "spacexsi-grok-5-beta-official-2026",
+    "type": "news",
+    "category": "model",
+    "title": "SpaceXSI、Grok 5ベータを公式発表　1.8兆パラメータ、API定価は入力2ドル／出力6ドル、ベータ期間は半額",
+    "excerpt": "SpaceXSI（旧xAI）は12月31日（米国時間）、公式記事「Introducing Grok 5」でGrok 5ベータを正式に発表した。12月31日夕刊で報じたマスク氏の限定ベータ告知の続報で、今回は仕様・価格・API・ベンチマークが公式に公開された。モデルは1.8兆パラメータのlooped transformerで、API定価は100万トークンあたり入力2ドル／キャッシュ0.2ドル／出力6ドル、ベータ期間中は50%引き。公式比較表ではArtificial Analysis Intelligence Index 60、TeslaBench 85.3%とされ、独立評価のArtificial AnalysisもIndex 60とAA-Briefcase首位を報告している。一般公開日は未発表である。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "xAI",
+      "Grok",
+      "モデル",
+      "ベンチマーク",
+      "API"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "river-ai-river-1-base-open-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "River AI、総2.66兆・アクティブ52.8Bのオープンウェイト基盤モデル「River-1-Base」を公開　4人・約60日・計算コスト約750万ドルと主張",
+    "excerpt": "xAI共同創業者Igor Babuschkin氏が率いるRiver AIは2026年12月31日、オープンウェイトの基盤モデル「River-1-Base」を公開した。総パラメータ2.66兆、トークンあたりのアクティブは52.8B、ネイティブのコンテキスト長は1,048,576トークンで、重みはHugging Faceで実際にダウンロードできる。4人のチームが約60日で、2,304基のGB300を使い、計算コスト約750万ドルで事前学習したと同社は主張する。ただし性能・効率の数値はいずれも提供側の申告で、独立検証は確認できていない。指示追従モデルではなく、そのままではチャット用途に使えない点にも注意が要る。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "River AI",
+      "オープンウェイト",
+      "モデル",
+      "ベンチマーク",
+      "Hugging Face",
+      "MoE"
+    ]
+  },
+  {
+    "id": "openai-codex-git-diff-analytics-bug-2027",
+    "type": "news",
+    "category": "product",
+    "title": "Codex、解析オフでも未コミットGit差分を送信していた　OpenAIがバグを認め機能停止とデータ削除を表明",
+    "excerpt": "OpenAIのThibault Sottiaux氏は1月1日、ChatGPTデスクトップアプリ内のCodexが解析オフでも未コミットのGit差分をサーバーへ送信していたバグを認め、機能停止と受信データの削除を表明した。セキュリティ企業Moothの検証では、学習・解析をともに切った状態で挨拶を送っただけで、未追跡の合成.env.localを含む差分が平文で送信された。受信データは未使用で学習にも使われていないというのはOpenAI側の説明であり、独立した検証はない。",
+    "date": "2027-01-01",
+    "newsDate": "2027-01-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "セキュリティ",
+      "プライバシー"
+    ]
+  },
+  {
+    "id": "new-york-raise-act-effective-2027",
+    "type": "news",
+    "category": "regulation",
+    "title": "ニューヨーク州RAISE Actが1月1日施行　大手6社のうち4社が登録済み、州が名前を公表したのはAnthropicのみ",
+    "excerpt": "ニューヨーク州のRAISE Actが2027年1月1日に施行された。学習量10の26乗演算を超えるフロンティアモデルの開発者は重大な安全インシデントを72時間以内に報告し、透明性レポートを公表する。年間売上5億ドル超の大規模フロンティア開発者には州への登録、安全フレームワークの公表、四半期ごとの壊滅的リスク評価サマリーの提出も課される。州当局者は12月30日、大手6社のうち4社が登録済みで残り2社は手続き中だと明かしたが、名前が公表されたのはAnthropicのみである。",
+    "date": "2027-01-01",
+    "newsDate": "2027-01-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "Anthropic",
+      "ニューヨーク州",
+      "RAISE Act"
+    ]
+  },
+  {
+    "id": "anthropic-umber-finch-class-action-glistening-summit-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Claude Desktop「Umber Finch」デバイス検査に集団訴訟　第二の指紋採取コード「Glistening Summit」は無言で削除、Siftスクリプトは残存",
+    "excerpt": "購読者2名が12月30日（米国時間）、カリフォルニア北部地区連邦地裁にAnthropicを相手取る集団訴訟Boswell et al. v. Anthropic, PBC（No. 3:26-cv-17205）を提訴した。56ページの訴状は11請求（一部は予備的請求）を立て、損害賠償に加え、記録保全義務終了後の不当保持データの削除、今後の検査への個別同意、アカウント紐付けの禁止を求める。クラスは未認定で、Anthropicの公的反論は確認できていない。一方、Umber Finch削除版にも第二の指紋採取コード「Glistening Summit」が残り、ビルド20.10192.1で無言削除されたとのコード解析報道が複数出ている。実際に送信されたかは未証明であり、Anthropicの公式説明はない。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "6分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "プライバシー",
+      "訴訟",
+      "セキュリティ"
+    ]
+  },
+  {
+    "id": "anthropic-intrusion-attempt-foiled-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Anthropicへの侵入試行、Reutersが「阻止」と報道しアモデイCEOが侵害回避を認める　アモデイCEO「耐えられるかは運の要素も大きい」、2027年はセキュリティ最優先",
+    "excerpt": "GoogleのGemini 4コード窃取と同時期とされる侵入試行をAnthropicが検知して阻止した、とReutersが12月30日（米国時間）に事情に詳しい関係者の話として報じ、ダリオ・アモデイCEOが12月31日午前8時32分（日本時間）のX投稿で侵害を回避したことを認めた。ソースコードや顧客・従業員データ、モデル、重みへの影響の兆候はないとされるが、これはAnthropic側の自己評価で独立検証はない。アモデイ氏は「誰が攻撃に耐え誰が落ちるかは運の要素も大きい」と述べ、2027年はセキュリティ最優先、1月から体制をさらに強化し、AI研究開発の計算量をセキュリティ基準に連動させる法制への支持も表明した。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Anthropic",
+      "セキュリティ",
+      "AI安全性",
+      "Google",
+      "Dario Amodei"
     ]
   }
 ];
