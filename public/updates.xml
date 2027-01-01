@@ -5,8 +5,48 @@
   <link rel="alternate" type="text/html" href="./?view=updates"/>
   <link rel="self" type="application/atom+xml" href="./updates.xml"/>
   <id>tag:ai-tool-news.jp,2026:updates</id>
-  <updated>2027-01-01T15:00:00Z</updated>
+  <updated>2027-01-02T15:00:00Z</updated>
   <generator>ai-news-generate-updates</generator>
+  <entry>
+    <title>【追記】Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みを公開　1Mコンテキスト、FlashはApache-2.0・ProはQwen Community License</title>
+    <link rel="alternate" type="text/html" href="?a=agnes-ai-agnes-3-1-pro-flash-weights-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:agnes-ai-agnes-3-1-pro-flash-weights-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>独立したテストが1件出た</summary>
+  </entry>
+  <entry>
+    <title>【追記】カリフォルニア州AB1709、仮差止め却下で現地1月1日に施行予定　MetaとGoogleは控訴意向、申立ての確認はドケット追跡媒体1系統のみ</title>
+    <link rel="alternate" type="text/html" href="?a=california-ab1709-injunction-denied-appeal-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:california-ab1709-injunction-denied-appeal-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>その後、MetaとGoogle（YouTube）は2026年12月31日に第9巡回控訴裁への控訴通知を提出し、あわせて控訴審理中の執行停止（injunction pending appeal）を求めた</summary>
+  </entry>
+  <entry>
+    <title>【追記】Heleketを騙る偽パッケージ24件、うち11件は公式MCP Registryに掲載　エージェントにフィッシングリンクを送らせる設計</title>
+    <link rel="alternate" type="text/html" href="?a=heleket-fake-mcp-packages-phishing-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:heleket-fake-mcp-packages-phishing-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2027年1月2日朝に改めて実地照会したところ、npmのmcp-usdt-invoiceを含む確認した偽パッケージは依然として200を返し、削除されていなかった</summary>
+  </entry>
+  <entry>
+    <title>【追記】River AI、総2.66兆・アクティブ52.8Bのオープンウェイト基盤モデル「River-1-Base」を公開　4人・約60日・計算コスト約750万ドルと主張</title>
+    <link rel="alternate" type="text/html" href="?a=river-ai-river-1-base-open-weights-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:river-ai-river-1-base-open-weights-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>2027年1月2日朝時点で、River AI公表の性能スコアを独立に再現した評価は確認できていない</summary>
+  </entry>
+  <entry>
+    <title>【追記】Tesla、Optimus Gen 3の初公開動画を投稿　サッカー1対1とソファ運搬を「すべて自律動作、遠隔操作なし」と主張するも独立検証はなし</title>
+    <link rel="alternate" type="text/html" href="?a=tesla-optimus-gen-3-first-video-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:tesla-optimus-gen-3-first-video-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>公式ポストを特定し、上記のとおり埋め込みを追加した</summary>
+  </entry>
   <entry>
     <title>【追記】Heleketを騙る偽パッケージ24件、うち11件は公式MCP Registryに掲載　エージェントにフィッシングリンクを送らせる設計</title>
     <link rel="alternate" type="text/html" href="?a=heleket-fake-mcp-packages-phishing-2026#article-history"/>
@@ -1166,45 +1206,5 @@
     <updated>2026-11-29T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>シンガポールの Gan Kim Yong 副首相兼貿易産業相（貿易担当）は 11月27日、出荷停止について「確認していない」と述べた</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic の Claude Duet — 朝のブリーフを届け、送信や支払いの前に承認を求める「向こうから来る」エージェント。米国の Pro・Max 向けウェイトリスト</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-claude-duet-research-preview-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-duet-research-preview-2026:2026-11-28</id>
-    <updated>2026-11-28T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Anthropic は11月25日（米国太平洋時間）、Claude Duet の研究プレビューを米国以外へ初めて広げ、インド、インドネシア、ブラジル、日本で利用できるようにした</summary>
-  </entry>
-  <entry>
-    <title>【追記】llama.cpp v1.1.0 を公開 — Inkling 2 など新モデル群と音声・TTS 対応、旧バッチ API を非推奨に</title>
-    <link rel="alternate" type="text/html" href="?a=llama-cpp-1-1-0-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:llama-cpp-1-1-0-2026:2026-11-28</id>
-    <updated>2026-11-28T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>llama.cpp の開発チーム ggml-org は11月26日、AMD ハードウェア向けの公開ベンチマークダッシュボードを Hugging Face 上に開設した</summary>
-  </entry>
-  <entry>
-    <title>【追記】Google が Gemini 4 Neon を発表 — 4つ目の Gemini 4 は Carbon 派生で「深さと効率の両立」。AA Index 61 で全体3位、コーディングエージェント指標は首位。入力 $3・出力 $15</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-4-neon-launch-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-4-neon-launch-2026:2026-11-27</id>
-    <updated>2026-11-27T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月25日、Google DeepMind で Antigravity を作る Varun Mohan 氏は、Antigravity での Neon のキャッシュヒット率をさらに 4.5% 上げ…</summary>
-  </entry>
-  <entry>
-    <title>【追記】「Claude と解いた」と Anthropic の数学者がリーマン予想の証明を主張、同日に「人間だけ」の証明も登場、どちらも未検証</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-riemann-hypothesis-claude-proof-claim-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-riemann-hypothesis-claude-proof-claim-2026:2026-11-26</id>
-    <updated>2026-11-26T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月25日、Anthropic の Luke Sernau 氏が、Alpöge 氏の証明をもとにした短い版の Lean 証明「grh-lean」を GitHub に公開した</summary>
-  </entry>
-  <entry>
-    <title>【追記】Google が Gemini 4 Neon を発表 — 4つ目の Gemini 4 は Carbon 派生で「深さと効率の両立」。AA Index 61 で全体3位、コーディングエージェント指標は首位。入力 $3・出力 $15</title>
-    <link rel="alternate" type="text/html" href="?a=gemini-4-neon-launch-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:gemini-4-neon-launch-2026:2026-11-26</id>
-    <updated>2026-11-26T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月24日、Googleの最高経営責任者であるSundar Pichai氏は、NeonがGoogleの有料APIにおける初日利用量の記録を更新したとXで述べた</summary>
   </entry>
 </feed>
