@@ -13,7 +13,23 @@
     <id>tag:ai-tool-news.jp,2026:update:heleket-fake-mcp-packages-phishing-2026:2027-01-01</id>
     <updated>2027-01-01T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
-    <summary>npm版2件へのGHSA公開、MCP Registryで1件消滅・10件残存、npm 15件が全件入手可能なままであることを、Corgeaの12月31日更新分に基づいて追記した</summary>
+    <summary>npm版2件へのGHSA公開、MCP Registryで1件消滅・10件残存、npm 15件が全件入手可能なままであることを、Corgeaの12月31日更新分に基づいて追記した（同日に 追記 もあり）</summary>
+  </entry>
+  <entry>
+    <title>【追記】OpenAI、利用枠リセット4回目を告知し5回目も予告 — 対象プランと枠は今回も明示なし</title>
+    <link rel="alternate" type="text/html" href="?a=openai-christmas-usage-reset-twice-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-christmas-usage-reset-twice-2026:2027-01-01</id>
+    <updated>2027-01-01T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>1月1日午前10時10分（日本時間）の年始フル使用量リセット告知を追記した</summary>
+  </entry>
+  <entry>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2027-01-01</id>
+    <updated>2027-01-01T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>10日ルールの数え方と、1月1日午前9時15分（日本時間）時点で公式記録上まだ未成立であることを追記した</summary>
   </entry>
   <entry>
     <title>【追記】偽ウォレットMCPがPyPIで15パッケージに拡大、全件がPyPIで404　インストール済みは認証情報の再発行を</title>
@@ -21,7 +37,7 @@
     <id>tag:ai-tool-news.jp,2026:update:wallet-fake-mcp-pypi-malware-2026:2027-01-01</id>
     <updated>2027-01-01T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
-    <summary>送信元102台中101台が解析系・1台が運営者自身で開発者端末は未確認であること、第2波以降は初回起動から2日後に発火するため12月31日初回起動分は1月2日ごろまで遅延リスクが残ることを…</summary>
+    <summary>送信元102台中101台が解析系・1台が運営者自身で開発者端末は未確認であること、第2波以降は初回起動から2日後に発火するため12月31日初回起動分は1月2日ごろまで遅延リスクが残ることを…（同日に 追記 もあり）</summary>
   </entry>
   <entry>
     <title>【追記】AdalFlowのPyPIパッケージに認証情報窃取コード、1.1.5〜1.1.13の9版が公開　インポートで実行、削除後も残る仕掛け</title>
@@ -1190,21 +1206,5 @@
     <updated>2026-11-26T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>11月24日、Googleの最高経営責任者であるSundar Pichai氏は、NeonがGoogleの有料APIにおける初日利用量の記録を更新したとXで述べた</summary>
-  </entry>
-  <entry>
-    <title>【追記】OpenAI、VP ≠ VNPの証明主張に続き9本を追加 — スメールの第9問題への回答も</title>
-    <link rel="alternate" type="text/html" href="?a=openai-math-vp-vnp-smale-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-math-vp-vnp-smale-2026:2026-11-26</id>
-    <updated>2026-11-26T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月24日に追加された9本のうち、ユークリッドテンソル幾何の7本には、行列積の指数がちょうど 9/4 であることを示す論文が含まれていた</summary>
-  </entry>
-  <entry>
-    <title>【追記】OpenAI チーフサイエンティストが事前学習の perplexity を初公開 — 0.68〜0.70 の窓での変革的能力を予想し、業界共通の開発上限を提案</title>
-    <link rel="alternate" type="text/html" href="?a=openai-perplexity-intelligence-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:openai-perplexity-intelligence-2026:2026-11-26</id>
-    <updated>2026-11-26T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>11月24日、評価団体の METR が、OpenAI の公開した perplexity の数値を分析した記事を発表した</summary>
   </entry>
 </feed>

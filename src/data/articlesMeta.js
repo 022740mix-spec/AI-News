@@ -25737,7 +25737,7 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "API"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "river-ai-river-1-base-open-weights-2026",
@@ -25832,6 +25832,103 @@ export const ARTICLES_META = [
       "AI安全性",
       "Google",
       "Dario Amodei"
+    ]
+  },
+  {
+    "id": "anthropic-sift-chat-titles-disclosure-2027",
+    "type": "news",
+    "category": "regulation",
+    "title": "Anthropic、チャットタイトル等を不正検知ベンダーSiftへ意図せず送信していたと開示　web／Desktop全プランで2024年6月から",
+    "excerpt": "Anthropicは1月1日、Help Centerで、Claudeのチャット／プロジェクト／アーティファクトのタイトルを不正検知ベンダーSiftへ意図せず送信していたと開示した。web版とDesktop版は全プランで2024年6月から2026年12月までが対象で、事前入力プロンプトを含み得るページアドレスやConsoleのページアドレス（検索文字列等を含み得る）も含まれていた。モバイルでは位置許可ありの場合に位置情報が収集されていた可能性がある。APIやBedrock、Vertex、Foundry、ターミナル版Claude Code、Government向けは対象外で、会話全文とAPI入出力は未送信とAnthropicは説明している。Siftは学習不使用を保証し削除作業中だが、完了は発表されていない。影響人数は未公表である。",
+    "date": "2027-01-01",
+    "newsDate": "2027-01-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "プライバシー",
+      "セキュリティ",
+      "規制"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "agnes-ai-agnes-3-1-pro-flash-weights-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みを公開　1Mコンテキスト、FlashはApache-2.0・ProはQwen Community License",
+    "excerpt": "Agnes AIは2026年12月31日、オープンウェイトのマルチモーダルMoEモデル「Agnes 3.1 Pro」と「Agnes 3.1 Flash」をHugging Faceで公開した。どちらもテキスト・画像・動画入力、約100万トークンのコンテキスト、思考量の選択、ネイティブのツール呼び出しに対応する。Proは言語モデル約147B（活性8.3B）に51Bのn-gram表を加えた約198B構成で、BF16の重みは396GB、GPUメモリは約345GBを要する。Flashは約42B（活性4.4B）で127GB級、GPUメモリ約84GBである。ライセンスは分かれており、FlashはApache-2.0、ProはQwen Community License 1.0で、MaaSやAIワークアシスタント事業者はQwenから別途ライセンスを得る必要がある。ベンチマークはすべて提供側の自己申告で、独立検証は確認できていない。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "オープンウェイト",
+      "モデル",
+      "ベンチマーク",
+      "Hugging Face",
+      "MoE"
+    ],
+    "pinned": false
+  },
+  {
+    "id": "california-ab1709-injunction-denied-appeal-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "カリフォルニア州AB1709、仮差止め却下で現地1月1日に施行予定　MetaとGoogleは控訴意向、申立ての確認はドケット追跡媒体1系統のみ",
+    "excerpt": "16歳未満へのパーソナライズドフィードと自動再生を禁じるカリフォルニア州法AB1709について、連邦地裁のEdward Davila判事は2026年12月30日、Meta、Google（YouTube）、TikTokが求めた仮差止めを61頁の命令で却下した。修正第1条と通信品位法230条に基づく主張は現段階で勝訴する見込みが低いという判断である。MetaとGoogleが控訴する意向であることは複数の独立した報道で確認できる。一方、12月31日に両社が第9巡回控訴裁へ控訴通知（notice of appeal）を提出したという情報は、ドケット追跡媒体docketquantの1系統のみが根であり、TikTokの申立て有無については情報が食い違っている。緊急停止（stay）の申立ての有無は未確認である。施行は現地2027年1月1日で、日本時間の1月1日夕方時点ではカリフォルニアはまだ12月31日であり、施行前である。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "Meta",
+      "Google",
+      "カリフォルニア州",
+      "AB1709"
+    ]
+  },
+  {
+    "id": "google-gemini-flash-api-price-double-2027",
+    "type": "news",
+    "category": "business",
+    "title": "Gemini 3.8／3.6 FlashのAPI料金、2027年1月1日から2倍に　予告済み改定で標準入力$1.50・出力$7.50、無料ティアは無料のまま",
+    "excerpt": "GoogleのGemini APIで、Gemini 3.8 Flashと3.6 Flashの有料ティア料金が2027年1月1日から2倍になる。予告済みの価格改定で、標準は入力が100万トークンあたり0.75ドルから1.50ドル、思考トークンを含む出力が3.75ドルから7.50ドルへ。Batch／Flex、Priority、キャッシュ入力・保存料、3.8 Flash系TTSも全て2倍になる。無料ティアは無料のままで、テキスト系Flash-Lite、Gemini 4 Carbon、Heliumに日付付きの変更はない。適用開始のタイムゾーンは公式ページに示されていない。同日、MicrosoftのCopilot Credit Capacity Packも25,000クレジットで月額200ドルから250ドルへ上がる（新規購入・更新が対象）。",
+    "date": "2027-01-01",
+    "newsDate": "2027-01-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Google",
+      "Gemini",
+      "API",
+      "料金",
+      "Microsoft"
+    ]
+  },
+  {
+    "id": "tesla-optimus-gen-3-first-video-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Tesla、Optimus Gen 3の初公開動画を投稿　サッカー1対1とソファ運搬を「すべて自律動作、遠隔操作なし」と主張するも独立検証はなし",
+    "excerpt": "Teslaは2026年12月31日、ヒューマノイドロボット「Optimus Gen 3」の初公開動画（2分39秒）を公式Xに投稿した。2台によるサッカーの1対1、2台でのソファ運搬、食料品の仕分け、失敗からの回復などが映り、Teslaは「すべて自律動作で遠隔操作ではない。本体のカメラとAI計算基盤だけで動いている」と主張する。ただし編集済み動画で試行回数や成功率は未公表、仕様・価格・販売日も未発表であり、自律性の主張に独立検証はない。",
+    "date": "2027-01-01",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Tesla",
+      "Optimus",
+      "Elon Musk",
+      "ロボティクス",
+      "自動化"
     ]
   }
 ];
