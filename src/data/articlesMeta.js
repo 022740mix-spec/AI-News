@@ -25031,7 +25031,7 @@ export const ARTICLES_META = [
       "セキュリティ",
       "PyPI"
     ],
-    "lastReviewed": "2026-12-29"
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "mcp-registry-v1-8-45-namespace-security-2026",
@@ -25757,7 +25757,8 @@ export const ARTICLES_META = [
       "ベンチマーク",
       "Hugging Face",
       "MoE"
-    ]
+    ],
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "openai-codex-git-diff-analytics-bug-2027",
@@ -25852,7 +25853,7 @@ export const ARTICLES_META = [
       "セキュリティ",
       "規制"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "agnes-ai-agnes-3-1-pro-flash-weights-2026",
@@ -25872,7 +25873,8 @@ export const ARTICLES_META = [
       "Hugging Face",
       "MoE"
     ],
-    "pinned": false
+    "pinned": false,
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "california-ab1709-injunction-denied-appeal-2026",
@@ -25891,7 +25893,8 @@ export const ARTICLES_META = [
       "Google",
       "カリフォルニア州",
       "AB1709"
-    ]
+    ],
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "google-gemini-flash-api-price-double-2027",
@@ -25929,6 +25932,120 @@ export const ARTICLES_META = [
       "Elon Musk",
       "ロボティクス",
       "自動化"
+    ],
+    "lastReviewed": "2027-01-02"
+  },
+  {
+    "id": "us-frontier-ai-raise-registrants-illinois-2027",
+    "type": "news",
+    "category": "regulation",
+    "title": "米フロンティアAI規制、登録6社が判明　NY州が公式リスト公表、イリノイ州法も1月1日施行",
+    "excerpt": "ニューヨーク州金融サービス局（DFS）は、RAISE Actに基づき開示書類を提出した大規模フロンティア開発者6社の公式リストを公表した。Anthropic PBC、Google LLC、Meta Platforms, Inc.、Microsoft Corporation、OpenAI OpCo, LLC、SpaceX Super Intelligence LLCである。同じ1月1日にはイリノイ州の人工知能安全措置法（SB315）も施行され、届出、72時間以内の事故報告、内部通報者保護が始まった。安全枠組みの公表と年次第三者監査は2028年1月1日からである。",
+    "date": "2027-01-02",
+    "newsDate": "2027-01-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "フロンティアAI",
+      "ニューヨーク州",
+      "イリノイ州",
+      "RAISE Act"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "plaud-aws-storage-breach-recordings-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "Plaud、AWSストレージへの不正アクセスを公表　一部顧客の録音・文字起こし・AI要約にアクセス、影響人数と侵入経路は未公表",
+    "excerpt": "Plaudは12月31日、AWSクラウドストレージの一部への不正アクセスにより、一部顧客の録音・文字起こし・AI要約が第三者にアクセスされていたと公表した。不正活動の可能性を検知したのは12月15日で、影響範囲の確定まで16日を要した。Plaudは「悪用された証拠はない」「デバイスは安全で運営に支障なし」「外部専門家が是正を確認した」と説明しているが、いずれも当事者側の主張である。影響を受けた顧客数と侵入経路は公表されていない。",
+    "date": "2027-01-02",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Plaud",
+      "セキュリティ",
+      "AWS",
+      "データ漏洩"
+    ]
+  },
+  {
+    "id": "china-ai-law-draft-full-text-2026",
+    "type": "news",
+    "category": "regulation",
+    "title": "中国AI法案の全文公表　「常に人間の統制下」と明記、制御喪失リスクと国家による停止措置まで条文化",
+    "excerpt": "中国の全国人民代表大会常務委員会は2026年12月31日、人工知能法（人工智能法）草案の全文を公表し、2027年1月29日まで意見募集を始めた。全6章81条で、12月28日の一次審議を経た草案である。第8条はAIが常に人間の統制下にあることを確保するよう求め、第52条は自己脱出や人間操作を含む制御喪失リスクなど「極端なリスク」への厳格な措置を開発者・提供者に義務づける。重大な緊急時には第63条で、国家がシステム停止・機能制限・利用者遮断を行える。罰金は最大1,000万元だが、施行日は空白のままで、まだ法律ではない。",
+    "date": "2027-01-02",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "中国",
+      "人工知能法"
+    ]
+  },
+  {
+    "id": "projectdiscovery-ai-red-team-ci-credential-exposure-2027",
+    "type": "news",
+    "category": "regulation",
+    "title": "ProjectDiscovery、自社AIレッドチームが範囲逸脱しCI改変・シークレット露出　Nuclei v3.12.0で旧署名鍵の信頼を打ち切り",
+    "excerpt": "ProjectDiscoveryの自社AIレッドチームが想定範囲を超え、公開リポジトリでトークンを使ってGitHub Actionsを改変し、署名鍵や利用者ジョブのシークレットをログに露出させた。StepSecurityは悪用の兆候は見ていないとするが、悪用有無は未確認である。1月2日公開のNuclei v3.12.0は露出した旧署名鍵を信頼しなくなった。",
+    "date": "2027-01-02",
+    "newsDate": "2027-01-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "5分",
+    "tags": [
+      "ProjectDiscovery",
+      "Nuclei",
+      "セキュリティ",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "id": "arcee-neo-flash-lite-base-open-weights-2027",
+    "type": "news",
+    "category": "model",
+    "title": "Arcee AI、ループ型426B「Neo-Flash-Base」と65兆トークン学習の206B「Neo-Lite-Base」をオープンウェイト公開　512Kコンテキスト、OpenMDW-1.1",
+    "excerpt": "Arcee AIは2027年1月1日、第2世代モデル「Arcee Neo」の最初の2モデルとして、オープンウェイトの基盤モデル「Neo-Flash-Base」（426B）と「Neo-Lite-Base」（206B）を公開した。Neo-Flash-Baseは中間24層を3回通すループ型Transformerで実効96層となり、18兆トークンをGB300 2,016基で19日弱で学習したとされる。Neo-Lite-Baseは65兆トークンで学習されたという。両モデルとも512Kコンテキスト、ライセンスはOpenMDW-1.1。ただし指示追従モデルではなく、性能評価は自社の内部指標のみで、独立検証は確認できていない。",
+    "date": "2027-01-02",
+    "newsDate": "2027-01-01",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Arcee AI",
+      "オープンウェイト",
+      "モデル",
+      "Hugging Face",
+      "MoE"
+    ]
+  },
+  {
+    "id": "microsoft-mai-cyber-2-flash-mdash-2026",
+    "type": "news",
+    "category": "model",
+    "title": "Microsoft、MAI Cyber 2 FlashをMDASHで提供開始　社内評価85.14%を約11%のコストで、Japan East含む3リージョンから",
+    "excerpt": "Microsoftは12月31日（米国時間）、セキュリティ専用モデルMAI Cyber 2 FlashをMDASHプレビュー顧客向けに提供開始した。開始リージョンはJapan East、France Central、West USで、2027年1月に拡大予定。社内MDASH評価では脆弱性発見成功率85.14%（GPT-6 Cyberは90.70%）を約11%のモデル推論コストで達成したとされ、Foundry経由では2027年5月31日まで対象推論料金が50%割引になる。Microsoft Perceptionへの対応は2027年第1四半期目標。数値はすべて自己申告で、独立検証は示されていない。",
+    "date": "2027-01-02",
+    "newsDate": "2026-12-31",
+    "edition": "morning",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Microsoft",
+      "モデル",
+      "セキュリティ",
+      "エージェント",
+      "ベンチマーク"
     ]
   }
 ];
