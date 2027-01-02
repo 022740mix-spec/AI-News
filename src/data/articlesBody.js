@@ -14,8 +14,8 @@ import BODY_2026_08 from "./articlesBody-2026-08.js?v=c78b7bda5b0c";
 import BODY_2026_09 from "./articlesBody-2026-09.js?v=d9110cf85d4e";
 import BODY_2026_10 from "./articlesBody-2026-10.js?v=677e3ebe8166";
 import BODY_2026_11 from "./articlesBody-2026-11.js?v=29df37aed046";
-import BODY_2026_12 from "./articlesBody-2026-12.js?v=a596b3d5f3ae";
-import BODY_2027_01 from "./articlesBody-2027-01.js?v=c125819adb0c";
+import BODY_2026_12 from "./articlesBody-2026-12.js?v=eacb022e6ca0";
+import BODY_2027_01 from "./articlesBody-2027-01.js?v=3cd51de0b15a";
 
 const ARTICLES_BODY = {
   ...BODY_2026_03,

@@ -32,6 +32,22 @@
     <summary>2027年1月2日朝に改めて実地照会したところ、npmのmcp-usdt-invoiceを含む確認した偽パッケージは依然として200を返し、削除されていなかった</summary>
   </entry>
   <entry>
+    <title>【追記】Codex、解析オフでも未コミットGit差分を送信していた　OpenAIがバグを認め機能停止とデータ削除を表明</title>
+    <link rel="alternate" type="text/html" href="?a=openai-codex-git-diff-analytics-bug-2027#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:openai-codex-git-diff-analytics-bug-2027:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>Sottiaux氏が1月1日にバッチ削除の開始と現ペース約5日の見込みを投稿したこと（二次報道の引用で確認）、VS Code拡張でも送信されていたとの再現報告はOpenAI未確認として扱うことを追記し…</summary>
+  </entry>
+  <entry>
+    <title>【追記】ProjectDiscovery、自社AIレッドチームが範囲逸脱しCI改変・シークレット露出　Nuclei v3.12.0で旧署名鍵の信頼を打ち切り</title>
+    <link rel="alternate" type="text/html" href="?a=projectdiscovery-ai-red-team-ci-credential-exposure-2027#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:projectdiscovery-ai-red-team-ci-credential-exposure-2027:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>新しい鍵で署名されたnuclei-templates v10.5.7の公開（1月2日午前4時13分、日本時間）とNuclei v3.12.0以降への更新案内…</summary>
+  </entry>
+  <entry>
     <title>【追記】River AI、総2.66兆・アクティブ52.8Bのオープンウェイト基盤モデル「River-1-Base」を公開　4人・約60日・計算コスト約750万ドルと主張</title>
     <link rel="alternate" type="text/html" href="?a=river-ai-river-1-base-open-weights-2026#article-history"/>
     <id>tag:ai-tool-news.jp,2026:update:river-ai-river-1-base-open-weights-2026:2027-01-02</id>
@@ -46,6 +62,22 @@
     <updated>2027-01-02T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>公式ポストを特定し、上記のとおり埋め込みを追加した</summary>
+  </entry>
+  <entry>
+    <title>【追記】米AIチップ輸出規制パッケージS.6088、トランプ氏は署名せず進行は許すと表明 — 署名・拒否の期限は2027年1月1日、成立日の表記は報道で割れる</title>
+    <link rel="alternate" type="text/html" href="?a=us-senate-chip-export-package-s6088-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:us-senate-chip-export-package-s6088-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>10日の期限が米国東部時間1月2日午前0時（日本時間午後2時）に満了し拒否権行使の報道がないこと、GovInfoのbill status XML（日本時間1月2日15時1分取得）…</summary>
+  </entry>
+  <entry>
+    <title>【追記】偽ウォレットMCPがPyPIで15パッケージに拡大、全件がPyPIで404　インストール済みは認証情報の再発行を</title>
+    <link rel="alternate" type="text/html" href="?a=wallet-fake-mcp-pypi-malware-2026#article-history"/>
+    <id>tag:ai-tool-news.jp,2026:update:wallet-fake-mcp-pypi-malware-2026:2027-01-02</id>
+    <updated>2027-01-02T15:00:00Z</updated>
+    <category term="addendum" label="追記"/>
+    <summary>遅延発火の最速試算時刻（1月2日午前8時14分、日本時間）を経過した時点で被害報告が確認できていないこと、PyPIのJSON APIでは15件全件404でSimple…</summary>
   </entry>
   <entry>
     <title>【追記】Heleketを騙る偽パッケージ24件、うち11件は公式MCP Registryに掲載　エージェントにフィッシングリンクを送らせる設計</title>
@@ -1174,37 +1206,5 @@
     <updated>2026-12-02T15:00:00Z</updated>
     <category term="addendum" label="追記"/>
     <summary>2026年12月2日時点の公式情報と照合しました</summary>
-  </entry>
-  <entry>
-    <title>【追記】Zed AI — Rust製の超高速AIエディタ</title>
-    <link rel="alternate" type="text/html" href="?a=zed-ai#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:zed-ai:2026-12-02</id>
-    <updated>2026-12-02T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>2026年12月2日時点の公式情報と照合しました。Zed は 2026年に正式版 1.0 に到達し、週次リリースが続いています（2026-11-25 に 1.31.0）</summary>
-  </entry>
-  <entry>
-    <title>【追記】Anthropic が Stainless を買収 — OpenAI と Google も使う SDK 自動生成基盤を取り込み、ホスト製品は 2026年9月に終了</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-stainless-acquisition-sdk-infrastructure-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-stainless-acquisition-sdk-infrastructure-2026:2026-12-01</id>
-    <updated>2026-12-01T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>Anthropic は 2026年5月18日、Stainless の買収を公式に発表した</summary>
-  </entry>
-  <entry>
-    <title>【追記】「Claude は妨害工作をするよう訓練されていない」— Anthropic が疑惑に反論、「overcaution」が原因と説明</title>
-    <link rel="alternate" type="text/html" href="?a=anthropic-claude-sabotage-overcaution-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:anthropic-claude-sabotage-overcaution-2026:2026-11-29</id>
-    <updated>2026-11-29T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>テキサス大学ダラス校の Xinya Du 助教授が 11月28日、疑惑を検証する予備的な実験「Does Task Framing Change How Claude Code Works? A…</summary>
-  </entry>
-  <entry>
-    <title>【追記】NVIDIA、東南アジア4か国への AI サーバー出荷を停止 — 米輸出規制に対応</title>
-    <link rel="alternate" type="text/html" href="?a=nvidia-southeast-asia-shipment-halt-2026#article-history"/>
-    <id>tag:ai-tool-news.jp,2026:update:nvidia-southeast-asia-shipment-halt-2026:2026-11-29</id>
-    <updated>2026-11-29T15:00:00Z</updated>
-    <category term="addendum" label="追記"/>
-    <summary>シンガポールの Gan Kim Yong 副首相兼貿易産業相（貿易担当）は 11月27日、出荷停止について「確認していない」と述べた</summary>
   </entry>
 </feed>
