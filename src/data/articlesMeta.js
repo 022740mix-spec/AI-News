@@ -23771,7 +23771,7 @@ export const ARTICLES_META = [
       "中国",
       "NVIDIA"
     ],
-    "lastReviewed": "2026-12-29"
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "safedep-fork-pr-secret-theft-2026",
@@ -25698,7 +25698,8 @@ export const ARTICLES_META = [
       "マルウェア",
       "セキュリティ",
       "暗号資産"
-    ]
+    ],
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "qwen-audio-4-global-launch-2026",
@@ -25776,7 +25777,8 @@ export const ARTICLES_META = [
       "Codex",
       "セキュリティ",
       "プライバシー"
-    ]
+    ],
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "new-york-raise-act-effective-2027",
@@ -25954,7 +25956,7 @@ export const ARTICLES_META = [
       "イリノイ州",
       "RAISE Act"
     ],
-    "pinned": true
+    "pinned": false
   },
   {
     "id": "plaud-aws-storage-breach-recordings-2026",
@@ -26008,7 +26010,8 @@ export const ARTICLES_META = [
       "Nuclei",
       "セキュリティ",
       "GitHub Actions"
-    ]
+    ],
+    "lastReviewed": "2027-01-02"
   },
   {
     "id": "arcee-neo-flash-lite-base-open-weights-2027",
@@ -26046,6 +26049,82 @@ export const ARTICLES_META = [
       "セキュリティ",
       "エージェント",
       "ベンチマーク"
+    ]
+  },
+  {
+    "id": "openai-math-arithmetic-tensor-curve-2026",
+    "type": "news",
+    "category": "research",
+    "title": "OpenAI、数学原稿39本・19,125頁を追加 — 大リーマン予想とLanglands互恵性の証明を主張、Leanは11結果分のみ",
+    "excerpt": "OpenAIは公開リポジトリopenai/mathに2026年12月31日付で「The arithmetic tensor curve」（family 389）39本・計19,125頁を追加した。大リーマン予想と一般化Ramanujan予想の証明、大域Langlands群によるGLnの互恵性・関手性を主張し、強Artin予想やBloch–Kato予想も応用に挙げる。既存結果への優先権は主張しない。Lean形式化は11命題分で、MITのAndrew Sutherland氏が1月1日に隔離した2台の機械で再検証し88項目すべてが通過したと二次報道が伝える。ただし命題が通常の予想と一致するかは未検証で、査読を経たとの公表もない。",
+    "date": "2027-01-02",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "OpenAI",
+      "数学",
+      "研究",
+      "Lean"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "spacexsi-grok-terms-clarification-2027",
+    "type": "news",
+    "category": "business",
+    "title": "SpaceXSI、Grokで自社AIモデル・製品を構築できると規約明確化を告知　蒸留・抽出禁止は維持、改定文は未公開",
+    "excerpt": "SpaceXSIは1月2日10時1分（日本時間）、公式Xアカウント@SpaceXSIで、Grokアプリ、Grok Build、APIでGrokモデルを使って自社のAIモデルと製品を構築できるよう、利用規約の文言を明確化すると告知した。残る制限は、自社モデルの蒸留・抽出の禁止と、Grok BotおよびGrok Build内の第三者モデルに対する競合製品開発制限の継続である。改定後の規約文はまだ公開されておらず、現行の利用規範（AUP、2026年8月14日発効）は競合モデルの開発を明示的に禁じたままで、告知と食い違っている。あわせてイーロン・マスク氏は同日7時31分、Grok 5ベータを1,000人から10,000人へ拡大していると発表した。",
+    "date": "2027-01-02",
+    "newsDate": "2027-01-02",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "xAI",
+      "Grok",
+      "Grok Build",
+      "利用規約",
+      "蒸留",
+      "API"
+    ]
+  },
+  {
+    "id": "us-jeffries-advanced-ai-pause-2027",
+    "type": "news",
+    "category": "regulation",
+    "title": "次期米下院議長Jeffries氏、先端AI開発の減速と一時停止を主張　期間・対象は明示せず",
+    "excerpt": "次期米下院議長のHakeem Jeffries氏は2027年1月1日公開のFinancial Timesインタビューで、先端AIモデルの開発を減速し、米国国民と人類の安全を中心に据えられるまで一時停止する必要があると述べた。期間、対象モデルの定義、再開条件は示されておらず、法的効力も法案文もない。12月16日の民主党「AI Bill of Rights」が展開前審査を主軸としたのに対し、開発そのものの停止を求めた点で踏み込んでいる。民主党は1月3日に上下両院を掌握する予定である。",
+    "date": "2027-01-02",
+    "newsDate": "2027-01-01",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "規制",
+      "AI安全性",
+      "フロンティアAI",
+      "米国議会",
+      "AI規制"
+    ]
+  },
+  {
+    "id": "zapier-looker-unauthorized-access-2026",
+    "type": "news",
+    "category": "product",
+    "title": "Zapier、内部分析ツールへの不正アクセスを公表　平文資格情報は露出前提でローテーション要請",
+    "excerpt": "Zapierは、第三者がチームメンバーアカウントを使い内部分析ツールLooker経由で2026年3月30日から7月27日に顧客レコードとZap設定データを照会していたと公表した。Zapステップに直接入力された平文のAPIキーやパスワード等は露出したとみなしてローテーションするよう求めている。標準App Connectionsの資格情報とZap実行データについては、現時点で影響の証拠はないと同社は説明している。顧客名、メールアドレス、ハッシュ化パスワード、サポートチケット内容の一部も照会対象で、範囲は調査中である。",
+    "date": "2027-01-02",
+    "newsDate": "2026-12-31",
+    "edition": "afternoon",
+    "author": "AI News 編集部",
+    "readTime": "4分",
+    "tags": [
+      "Zapier",
+      "セキュリティ",
+      "不正アクセス",
+      "APIキー"
     ]
   }
 ];
